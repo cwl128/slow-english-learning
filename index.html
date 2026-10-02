@@ -1,382 +1,98 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>银龄英语 · 开口说</title>
-  <meta name="description" content="专为零基础老年人设计的英语开口学习小站：大字、慢读、跟读、录音识别发音反馈。" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white'%3E%E2%9C%94%EF%B8%8F%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <link rel="stylesheet" href="css/styles2.css" />
+  <meta name="description" content="第一课课后复习：大字、慢读，每次练5句。听一听，跟着读，下次接着学。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css?v=20261001-review1">
 </head>
 <body>
-  <!-- 顶部装饰云朵，让页面更亲切 -->
-  <div class="bg-decor" aria-hidden="true">
-    <span class="blob blob-1"></span>
-    <span class="blob blob-2"></span>
-    <span class="blob blob-3"></span>
-  </div>
-
-  <!-- ========== 开始界面 ========== -->
-  <section class="screen is-active" id="screen-start" aria-label="欢迎与鸣谢">
-    <div class="container start-wrap">
-      <div class="start-brand">
-        <span class="brand-mark">🎓</span>
-        <div>
-          <p class="brand-name">银龄英语 · 开口说</p>
-          <p class="brand-sub">公益英语启蒙小课堂</p>
-        </div>
+  <a class="skip-link" href="#main">跳到学习内容</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="银龄英语，返回首页"><span aria-hidden="true">🌱</span><span>银龄英语 · 开口说<small>公益英语启蒙小课堂</small></span></a>
+    <nav class="header-actions" aria-label="常用工具">
+      <button class="btn btn-soft" id="btn-home">返回首页</button>
+      <button class="btn btn-soft" id="btn-open-settings">字号语速</button>
+      <button class="btn btn-soft" id="btn-help">帮助</button>
+    </nav>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <section class="screen" id="screen-home" aria-labelledby="home-title">
+      <div class="home-hero">
+        <p class="eyebrow">第一课 · 课后复习</p>
+        <h1 id="home-title" tabindex="-1">用英语问候</h1>
+        <p class="hero-sub">听一听，跟着读。<br>每次练 5 句，按自己的节奏来。</p>
+        <button class="btn btn-primary btn-xl" id="btn-start-practice">开始复习 →</button>
+        <p class="progress-note" id="home-progress" aria-live="polite">共 15 句 · 分成 3 组</p>
+        <p class="storage-note" id="storage-note">学习位置只保存在这台设备上。</p>
       </div>
-
-      <p class="start-kicker">第一课 · Greetings in English</p>
-      <h1 class="start-title">用英语问候</h1>
-      <p class="start-title-en">Greetings in English</p>
-      <p class="start-sub">大字、慢读、跟着读、录下来——电脑帮你听发音</p>
-
-      <button class="btn btn-primary btn-xl start-enter" id="btn-start-enter">
-        开始学习
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-      </button>
-
-      <div class="support-box" role="note" aria-label="鸣谢协助机构">
-        <img class="support-logo" src="assets/logo-miguo.png" alt="米果教育 图标" />
-        <p class="support-text">本公益项目获得 <b>米果教育</b><br />和 <b>Heritage Bridges</b> 协助支持</p>
-        <img class="support-logo" src="assets/logo-heritage.png" alt="Heritage Bridges 图标" />
-      </div>
-
-      <p class="start-note">建议用 Chrome / Edge 浏览器并戴上耳机 🎧<br />第一次点麦克风时请选择“允许”</p>
-    </div>
-  </section>
-
-  <!-- ========== 主菜单 ========== -->
-  <section class="screen" id="screen-home" aria-label="主菜单" hidden>
-    <header class="topbar">
-      <div class="brand">
-        <span class="brand-mark">🎓</span>
-        <div>
-          <h1 class="brand-name">银龄英语 · 开口说</h1>
-          <p class="brand-sub">第一课 · Greetings in English</p>
-        </div>
-      </div>
-      <button class="icon-btn" id="btn-open-settings" title="设置" aria-label="打开设置">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-      </button>
-    </header>
-
-    <div class="container">
-      <h2 class="section-title">第一课 · Greetings in English</h2>
-      <p class="section-sub">用英语问候——今天想做什么？</p>
-
+      <div id="wechat-guide" class="notice" hidden><b>在微信里打开的？</b><p>若听不到声音或无法录音，请点右上角“…” → 选择“在浏览器中打开”。苹果手机选 Safari，安卓手机选系统浏览器或 Chrome。没有这个选项时，可复制链接到浏览器。您也可以先看句子、自己跟读。</p></div>
+      <h2>也可以这样复习</h2>
       <div class="menu-cards">
-        <button class="menu-card" id="btn-open-ppt">
-          <span class="menu-icon">📖</span>
-          <span class="menu-main"><b>查看课程 PPT</b><small>网页版课件 · 共 24 页 · 可整页朗读</small></span>
-          <span class="menu-arrow" aria-hidden="true">→</span>
-        </button>
-        <button class="menu-card menu-accent" id="btn-open-practice">
-          <span class="menu-icon">🎤</span>
-          <span class="menu-main"><b>发音练习</b><small>跟着 PPT 一句一句读 · 录音 + 电脑反馈</small></span>
-          <span class="menu-arrow" aria-hidden="true">→</span>
-        </button>
-
-        <a class="menu-card menu-download" href="docs/第一课-Greetings-in-English.pptx" download>
-          <span class="menu-icon">📥</span>
-          <span class="menu-main"><b>原版 PPT 文件</b><small>.pptx 课件原件 · 可下载、可发给家人朋友</small></span>
-          <span class="menu-arrow" aria-hidden="true">↓</span>
-        </a>
+        <button class="menu-card" id="btn-open-ppt"><span class="menu-icon" aria-hidden="true">📖</span><span><b>看课堂课件</b><small>回顾老师上课讲的内容</small></span><span aria-hidden="true">→</span></button>
+        <button class="menu-card" id="btn-open-practice"><span class="menu-icon" aria-hidden="true">👋</span><span><b>选一句练习</b><small>15 句问候语，想练哪句就选哪句</small></span><span aria-hidden="true">→</span></button>
+        <button class="menu-card" id="btn-open-sound"><span class="menu-icon" aria-hidden="true">👂</span><span><b>辨音练习</b><small>听音选词，分清容易混淆的声音</small></span><span aria-hidden="true">→</span></button>
       </div>
+      <div class="support-box"><img src="assets/logo-miguo.png" alt="米果教育" width="70" height="70"><p>本公益项目获得<br><b>米果教育</b> 和 <b>Heritage Bridges</b> 协助支持</p><img src="assets/logo-heritage.png" alt="Heritage Bridges" width="70" height="70"></div>
+      <p class="download-note"><a id="ppt-download" href="docs/第一课-Greetings-in-English.pptx" download hidden>下载原版课堂 PPT</a></p>
+    </section>
 
-      <div class="menu-how">
-        <p class="menu-how-title">怎么学？</p>
-        <p class="menu-how-body">① 先看课程 PPT 学句子　→　② 点“发音练习”，听一句读一句　→　③ 点红色麦克风跟读，电脑告诉你读得好不好。</p>
-      </div>
-    </div>
-  </section>
+    <section class="screen" id="screen-lesson" aria-labelledby="lesson-title" hidden>
+      <p class="eyebrow">第一课 · 用英语问候</p><h1 id="lesson-title" tabindex="-1">选一句练习</h1>
+      <p>点句子进入练习，点“听一听”听示范音。</p>
+      <div class="toolbar"><button class="btn btn-soft" id="btn-play-all">整课慢速朗读</button><button class="btn btn-outline stop-audio" type="button">停止朗读</button></div>
+      <div id="word-list"></div>
+    </section>
 
-  <!-- ========== 课程 PPT 页 ========== -->
-  <section class="screen" id="screen-ppt" aria-label="课程PPT" hidden>
-    <header class="topbar">
-      <button class="back-btn" id="btn-back-menu-ppt" aria-label="返回主菜单">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-        <span>返回</span>
-      </button>
-      <div class="lesson-heading">
-        <span class="lesson-heading-icon">📖</span>
-        <h2 id="ppt-title">第一课 · 课程PPT</h2>
-      </div>
-      <div class="topbar-spacer"></div>
-    </header>
-
-    <div class="container">
-      <p class="lesson-sub" id="ppt-sub">Greetings in English · 用英语问候（网页版课件）</p>
-
-      <div class="ppt-stage" id="ppt-stage" aria-live="polite"><!-- 由 JS 渲染 --></div>
-
-      <div class="ppt-controls">
-        <button class="btn btn-soft" id="ppt-prev">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-          上一页
-        </button>
-        <span class="ppt-page" id="ppt-page"></span>
-        <button class="btn btn-soft" id="ppt-next">
-          下一页
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </button>
-      </div>
-      <div class="ppt-dots" id="ppt-dots"></div>
-      <p class="ppt-note">💡 本页为原版 PPT 的网页版整理，方便电脑、平板复习；想更清楚时也可以把设备横过来看。</p>
-    </div>
-  </section>
-
-  <!-- ========== 学习列表页 ========== -->
-  <section class="screen" id="screen-lesson" aria-label="课程单词列表" hidden>
-    <header class="topbar">
-      <button class="back-btn" id="btn-back-home" aria-label="返回首页">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-        <span>返回</span>
-      </button>
-      <div class="lesson-heading">
-        <span class="lesson-heading-icon" id="lesson-heading-icon"></span>
-        <h2 id="lesson-title"></h2>
-      </div>
-      <div class="topbar-spacer"></div>
-    </header>
-
-    <div class="container">
-      <p class="lesson-sub" id="lesson-sub"></p>
-
-      <div class="toolbar" role="group" aria-label="朗读工具">
-        <button class="btn btn-soft" id="btn-play-all">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          整课慢速朗读
-        </button>
-        <label class="switch-line" title="认识新单词时自动朗读">
-          <input type="checkbox" id="chk-auto-speak" />
-          <span class="switch"></span>
-          <span class="switch-label">自动朗读</span>
-        </label>
-      </div>
-
-      <ul class="word-list" id="word-list"><!-- 由 JS 生成 --></ul>
-
-      <div class="start-bar">
-        <button class="btn btn-primary btn-xl" id="btn-start-practice">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 3a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4z"/><path d="M5 11a1 1 0 0 1 2 0 5 5 0 0 0 10 0 1 1 0 0 1 2 0 7 7 0 0 1-6 6.92V21h2a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2h2v-3.08A7 7 0 0 1 5 11z"/></svg>
-          开始跟读练习
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== 跟读练习页 ========== -->
-  <section class="screen" id="screen-practice" aria-label="跟读练习" hidden>
-    <header class="topbar">
-      <button class="back-btn" id="btn-back-lesson" aria-label="返回单词列表">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-        <span>返回</span>
-      </button>
-      <div class="practice-progress" id="practice-progress" aria-live="polite"></div>
-      <button class="icon-btn icon-btn-sm" id="btn-help" title="帮助" aria-label="使用帮助">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a5 5 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-      </button>
-    </header>
-
-    <div class="container practice-container">
-      <!-- 卡片：今天的句子 -->
-      <article class="practice-card" aria-label="今天练习的内容">
-        <div class="listen-area">
-          <button class="big-sound-btn" id="btn-say-phrase" aria-label="朗读整句">
-            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-          </button>
-          <div class="phrase-box">
-            <p class="phrase-en" id="phrase-en"></p>
-            <p class="phrase-zh" id="phrase-zh"></p>
-            <p class="phrase-hint" id="phrase-hint" hidden></p>
-          </div>
-        </div>
-
-        <div class="word-chips" id="word-chips" role="group" aria-label="一个词一个词听"></div>
-
-        <div class="listen-buttons" role="group" aria-label="朗读按钮">
-          <button class="btn btn-soft" id="btn-say-slow">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            整句慢读
-          </button>
-          <button class="btn btn-soft" id="btn-say-words">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h6"/><path d="M2 12h6"/><path d="M2 18h6"/><path d="m16 7 5 5-5 5"/></svg>
-            一个词一个词读
-          </button>
-        </div>
+    <section class="screen" id="screen-practice" aria-labelledby="phrase-en" hidden>
+      <div class="practice-top"><button class="btn btn-outline" id="btn-back-lesson">全部句子</button><p id="practice-progress" aria-live="polite"></p></div>
+      <article class="practice-card">
+        <p class="eyebrow">① 听一遍</p>
+        <h1 class="phrase-en" id="phrase-en" lang="en" tabindex="-1"></h1><p class="phrase-zh" id="phrase-zh"></p>
+        <div class="listen-buttons"><button class="btn btn-primary" id="btn-say-phrase">🔊 听一遍（慢速）</button><button class="btn btn-outline stop-audio">停止朗读</button></div>
+        <details class="word-details"><summary>一个词一个词听</summary><div id="word-chips" class="word-chips"></div><button class="btn btn-soft" id="btn-say-words">逐词慢读</button></details>
+        <details id="hint-details"><summary>展开中文谐音提示</summary><p id="phrase-hint"></p><p class="hint-note">仅供记忆参考，学发音请多听示范音。</p></details>
+        <p class="audio-note" id="audio-note" role="status"></p>
       </article>
-
-      <!-- 卡片：录音练习 -->
-      <article class="practice-card record-card" aria-label="录音练习">
-        <h3 class="record-title" id="record-title">轮到你了，大声读出来！</h3>
-
-        <!-- 录音前 -->
-        <div id="record-idle">
-          <p class="record-desc">点下面的麦克风，<strong>跟着老师把这句话读一遍</strong>。读完再点一次结束。</p>
-          <button class="mic-btn" id="btn-record" aria-label="开始录音">
-            <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
-            <span class="mic-label">点击开始录音</span>
-          </button>
-        </div>
-
-        <!-- 录音中 -->
-        <div id="record-live" hidden>
-          <p class="record-desc">正在听你读… 请对着麦克风大声读，读完<strong>点一下红色按钮结束</strong>。</p>
-          <button class="mic-btn mic-btn-live" id="btn-stop" aria-label="结束录音">
-            <svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3"/></svg>
-            <span class="mic-label">点我结束</span>
-          </button>
-          <p class="rec-timer" id="rec-timer" aria-live="polite"></p>
-        </div>
-
-        <!-- 识别中 -->
-        <div id="record-processing" hidden>
-          <div class="spinner" aria-hidden="true"></div>
-          <p class="record-desc">电脑正在认真听，<br />马上给你反馈…</p>
-        </div>
-
-        <!-- 反馈结果 -->
-        <div id="record-result" hidden>
-          <div class="score-row" id="score-row" aria-live="polite"></div>
-          <p class="recognized-label">电脑听到你读的是：</p>
-          <p class="recognized-text" id="recognized-text"></p>
-
-          <div class="feedback-words" id="feedback-words"></div>
-          <p class="feedback-msg" id="feedback-msg"></p>
-
-          <div class="result-actions" role="group" aria-label="结果操作">
-            <button class="btn btn-soft" id="btn-play-mine">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              听我读的
-            </button>
-            <button class="btn btn-soft" id="btn-retry">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
-              再练一次
-            </button>
-            <button class="btn btn-primary" id="btn-next">
-              下一句
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-
-        <p class="support-note" id="support-note"></p>
+      <article class="practice-card record-card">
+        <h2 id="record-title">② 跟着读一遍</h2><p>大声读出来就好。录音是可选的。</p>
+        <div id="record-idle"><button class="btn btn-record" id="btn-record">🎤 录下我读的声音</button></div>
+        <div id="record-live" hidden><p id="record-status" role="status">正在录音，读完点“结束录音”。</p><button class="btn btn-record" id="btn-stop">■ 结束录音</button><p id="rec-timer"></p></div>
+        <div id="record-processing" role="status" hidden><p>正在整理录音，请稍等…</p></div>
+        <div id="record-result" hidden aria-live="polite"><p class="recognized-label">电脑听到的内容：</p><p class="recognized-text" id="recognized-text" lang="en"></p><p class="feedback-msg" id="feedback-msg"></p><div class="feedback-words" id="feedback-words"></div><div class="result-actions"><button class="btn btn-soft" id="btn-play-mine">听我读的</button><button class="btn btn-outline" id="btn-retry">再录一次</button></div></div>
+        <p id="support-note" class="support-note" role="status"></p>
+        <label class="recognition-choice"><input type="checkbox" id="chk-recognition" checked> 显示电脑听到的内容</label>
+        <p class="privacy-note">开启时，浏览器可能把声音交给其在线识别服务。本站不上传或保存录音；关闭后只录音回放。</p>
       </article>
-    </div>
-  </section>
+      <div class="next-bar"><p>③ 自己跟读后，就可以继续</p><div class="next-actions"><button class="btn btn-outline" id="btn-prev">上一句</button><button class="btn btn-primary" id="btn-next">我练过了，下一句 →</button></div><p class="support-note">不需要录音，也可以完成复习。</p></div>
+    </section>
 
-  <!-- ========== 设置弹层 ========== -->
-  <div class="overlay" id="overlay-settings" hidden>
-    <div class="sheet" role="dialog" aria-modal="true" aria-label="设置">
-      <div class="sheet-head">
-        <h2>⚙️ 设置</h2>
-        <button class="icon-btn" id="btn-close-settings" aria-label="关闭设置">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
+    <section class="screen" id="screen-ppt" aria-labelledby="ppt-title" hidden>
+      <p class="eyebrow">第一课 · 课堂课件</p><h1 id="ppt-title" tabindex="-1">看课堂课件</h1>
+      <div class="toolbar"><label for="ppt-directory">课程目录</label><select id="ppt-directory" class="big-select"></select><button class="btn btn-outline stop-audio">停止朗读</button></div>
+      <div id="ppt-stage"></div><div class="ppt-controls"><button class="btn btn-outline" id="ppt-prev">上一页</button><span id="ppt-page"></span><button class="btn btn-primary" id="ppt-next">下一页</button></div><p id="ppt-audio-note" class="audio-note" role="status"></p>
+    </section>
 
-      <div class="setting-group">
-        <label class="setting-row" for="sel-voice">
-          <span class="setting-name">老师的声音<small>选择你听着最清楚的英语声音</small></span>
-          <select id="sel-voice" class="big-select"></select>
-        </label>
-        <label class="setting-row" for="sel-speed">
-          <span class="setting-name">朗读速度<small>慢速更适合跟读</small></span>
-          <select id="sel-speed" class="big-select">
-            <option value="0.65">🐢 很慢</option>
-            <option value="0.8" selected>😊 慢速（推荐）</option>
-            <option value="0.95">🚶 常速</option>
-          </select>
-        </label>
-        <label class="setting-row setting-switch" for="chk-hint">
-          <span class="setting-name">显示中文谐音<small>帮助记忆的小帮手</small></span>
-          <span class="switch-wrap">
-            <input type="checkbox" id="chk-hint" checked />
-            <span class="switch"></span>
-          </span>
-        </label>
-        <label class="setting-row setting-switch" for="chk-autospeak">
-          <span class="setting-name">翻页自动朗读<small>进入下一句时自动读一遍</small></span>
-          <span class="switch-wrap">
-            <input type="checkbox" id="chk-autospeak" checked />
-            <span class="switch"></span>
-          </span>
-        </label>
-        <label class="setting-row" for="sel-fontsize">
-          <span class="setting-name">文字大小<small>看着更清楚</small></span>
-          <select id="sel-fontsize" class="big-select">
-            <option value="1">标准</option>
-            <option value="1.14">更大</option>
-            <option value="1.28">特大</option>
-          </select>
-        </label>
-      </div>
+    <section class="screen" id="screen-sound" aria-labelledby="sound-title" hidden>
+      <p class="eyebrow">先练耳朵，再练嘴</p><h1 id="sound-title" tabindex="-1">辨音练习</h1><p>听示范音，再选出您听到的词。</p>
+      <div id="sound-groups" class="sound-groups" role="group" aria-label="选择易混音组"></div>
+      <article class="practice-card"><div class="practice-top"><p id="sound-progress"></p><p id="sound-score"></p></div><button class="btn btn-primary" id="sound-play">🔊 听一听</button><p class="sound-question">您听到的是哪一个词？</p><div id="sound-options" class="sound-options"></div><p id="sound-feedback" class="feedback-msg" role="status"></p><div class="result-actions"><button class="btn btn-soft" id="sound-replay">再听一遍</button><button class="btn btn-primary" id="sound-next">下一题 →</button><button class="btn btn-outline stop-audio">停止朗读</button></div><p id="sound-audio-note" class="audio-note" role="status"></p></article>
+      <article class="practice-card"><h2>跟我读一读</h2><p id="sound-tip"></p><div id="sound-pair" class="sound-options"></div><button class="btn btn-record" id="sound-rec">🎤 录下我读的声音</button><p id="sound-rec-status" role="status"></p><button class="btn btn-soft" id="sound-play-mine" hidden>听我读的</button><p class="privacy-note">辨音录音只供本次回放，不使用在线识别。读完再次点击结束，也会在 20 秒后停止。</p></article>
+    </section>
+  </main>
 
-      <button class="btn btn-primary btn-block" id="btn-test-voice">
-        🔊 试听老师的声音
-      </button>
-    </div>
-  </div>
-
-  <!-- ========== 帮助弹层 ========== -->
-  <div class="overlay" id="overlay-help" hidden>
-    <div class="sheet" role="dialog" aria-modal="true" aria-label="使用帮助">
-      <div class="sheet-head">
-        <h2>❓ 怎么用</h2>
-        <button class="icon-btn" id="btn-close-help" aria-label="关闭帮助">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
-      <div class="help-body">
-        <p><b>① 先听。</b>点绿色小喇叭 🔊 或“整句慢读”，听老师怎么读。</p>
-        <p><b>② 一个词一个词听。</b>点“一个词一个词读”，每个词中间会停一下，方便你听清。</p>
-        <p><b>③ 跟着读。</b>点红色麦克风 🎤 开始录音，大声把句子读一遍，读完再点一次结束。</p>
-        <p><b>④ 看反馈。</b>电脑会告诉你哪些词读得好（绿色 ✓），哪些还要再练练（红色 ✗），点一下有颜色的词可以再听老师读。</p>
-        <p class="help-tip">小提醒：录音识别需要麦克风权限和网络，请用 <b>Chrome 或 Edge 浏览器</b>，效果最好。识别结果是电脑“听”到的参考，不是考试打分，读错也没关系，多练几次就会越来越准！</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== 浏览器提示弹层 ========== -->
-  <div class="overlay" id="overlay-browser" hidden>
-    <div class="sheet sheet-small" role="alertdialog" aria-modal="true" aria-label="浏览器提示">
-      <div class="sheet-head"><h2>🌐 换个浏览器更好用</h2><button class="icon-btn" id="btn-close-browser" aria-label="关闭"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-      <div class="help-body">
-        <p id="browser-msg"></p>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== 学完一课弹层 ========== -->
-  <div class="overlay" id="overlay-done" hidden>
-    <div class="sheet sheet-small" role="dialog" aria-modal="true" aria-label="学习完成">
-      <div class="sheet-head">
-        <h2 id="done-heading">🎉 学完一课啦！</h2>
-        <button class="icon-btn" id="btn-close-done" aria-label="关闭并返回单词列表">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
-      <div id="done-body" style="text-align:center;">
-        <p class="done-title"></p>
-        <p class="done-stars"></p>
-        <p class="done-meta"></p>
-        <p class="done-note"></p>
-      </div>
-      <div class="done-actions">
-        <button class="btn btn-soft" id="btn-done-again">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
-          再学一遍
-        </button>
-        <button class="btn btn-primary" id="btn-done-list">返回单词列表</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
-  <script src="js/course.js"></script>
+  <dialog id="dialog-settings" aria-labelledby="settings-title"><div class="sheet-head"><h2 id="settings-title">字号与语速</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="setting-group">
+    <label class="setting-row" for="sel-fontsize">文字大小<select id="sel-fontsize" class="big-select"><option value="1">大字</option><option value="1.14">更大</option><option value="1.28">特大</option></select></label>
+    <label class="setting-row" for="sel-speed">朗读速度<select id="sel-speed" class="big-select"><option value="0.65">很慢</option><option value="0.8">慢速（推荐）</option><option value="0.95">常速</option></select></label>
+    <label class="setting-row" for="sel-voice">示范声音<select id="sel-voice" class="big-select"></select></label>
+    <label class="setting-row">进入下一句时自动朗读<input id="chk-autospeak" type="checkbox"></label>
+    <button class="btn btn-primary" id="btn-test-voice">🔊 试听声音</button><button class="btn btn-outline stop-audio">停止朗读</button><p id="settings-audio-note" class="audio-note" role="status"></p>
+  </div></dialog>
+  <dialog id="dialog-help" aria-labelledby="help-title"><div class="sheet-head"><h2 id="help-title">怎么复习</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="help-body"><p><b>① 听一遍：</b>点“听一遍”，听英语怎么说。也可以展开逐词慢读。</p><p><b>② 跟着读：</b>自己说一遍。想听自己的声音时，再点录音，读完点结束。</p><p><b>③ 继续：</b>点“我练过了，下一句”。每组 5 句，练完可以休息。</p><p>电脑显示的是识别出的文字，可能听错，不能判断发音是否标准。不用追求分数，多听、多开口就好。</p><p>微信内无法播放或录音时，点右上角“…”选择“在浏览器中打开”。也可复制链接到 Safari、Chrome 或系统浏览器。</p><p>没有声音？先检查设备音量和静音开关，再点试听。仍然无声时，可换浏览器；句子和中文仍可阅读。</p></div></dialog>
+  <dialog id="dialog-done" aria-labelledby="done-heading"><div class="sheet-head"><h2 id="done-heading">这一组练完啦！</h2><button class="btn btn-outline" id="btn-close-done">关闭并返回首页</button></div><div id="done-body"></div><div class="done-actions"><button class="btn btn-primary" id="btn-done-continue">继续下一组</button><button class="btn btn-outline" id="btn-done-again">再练这一组</button><button class="btn btn-soft" id="btn-done-rest">休息，回首页</button></div></dialog>
+  <noscript><p class="notice">请在浏览器中开启 JavaScript，才能听读和练习。</p></noscript>
+  <script src="js/data.js?v=20261001-review1"></script><script src="js/app.js?v=20261001-review1"></script><script src="js/course.js?v=20261001-review1"></script><script src="js/sound.js?v=20261001-review1"></script>
 </body>
 </html>
