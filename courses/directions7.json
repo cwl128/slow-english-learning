@@ -1,0 +1,1745 @@
+{
+  "id": "directions7",
+  "number": 7,
+  "title": "第7课 · 方向与地图",
+  "name": "方向与地图",
+  "titleEn": "Directions & Maps",
+  "pageCount": 41,
+  "itemCount": 38,
+  "data": "courses/directions7.json",
+  "download": "docs/directions7.pptx",
+  "downloadBytes": 12302449,
+  "sourceUrl": "https://docs.google.com/presentation/d/1vPoh1aUluPR4zBW2_NZcvp_Pa2DLW9Ep/edit",
+  "sourceSha256": "46618b02cf10b5dd9b879c68d62a33eb5d3bfe56d9babd97448fff549161f452",
+  "items": [
+    {
+      "en": "Map",
+      "zh": "地图",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Can you show me the location of the nearest gas station on this map?",
+      "zh": "你能告诉我这张地图上最近的加油站的位置吗？",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Left turn",
+      "zh": "左转",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "To get to the store, take a left turn.",
+      "zh": "要到达商店，请左转。",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Right turn",
+      "zh": "右转",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "After walking for 100 meters, take a right turn.",
+      "zh": "步行 100 米后，请右转。",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Close",
+      "zh": "附近",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "My house is very close to my neighbor",
+      "zh": "我的房子离我的邻居很近",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Far",
+      "zh": "远",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "China is very far from Boston",
+      "zh": "中国离波士顿很远。",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Straight",
+      "zh": "直走",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "To get to my house, head straight down the street.",
+      "zh": "要到我家，请沿着街道直走。",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Back",
+      "zh": "回去",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "To get to school, go back to main street",
+      "zh": "要去学校，请回到主街。",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "GPS",
+      "zh": "全球定位系统",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "We used the GPS to navigate our way through the unfamiliar city.",
+      "zh": "我们使用 GPS 在陌生的城市中导航。",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Scale",
+      "zh": "地图比例尺",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The scale on this map is 1 inch to 10 miles.",
+      "zh": "这张地图上的比例尺是 1 英寸比 10 英里。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Landmark",
+      "zh": "地标",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The Eiffel Tower is a famous landmark in Paris.",
+      "zh": "艾菲尔铁塔是巴黎著名的地标。",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "North",
+      "zh": "北",
+      "sourcePage": 13,
+      "note": "原文将 Massachusetts 描述为美国北部，具体区域表达待核对；保留原文。",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Massachusetts is in the Northern area of the U.S.",
+      "zh": "马萨诸塞州位于美国北部地区.",
+      "sourcePage": 13,
+      "note": "原文将 Massachusetts 描述为美国北部，具体区域表达待核对；保留原文。",
+      "kind": "example"
+    },
+    {
+      "en": "East",
+      "zh": "东方",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The sun rises in the east.",
+      "zh": "太阳从东边升起。",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "West",
+      "zh": "西方",
+      "sourcePage": 15,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The sun sets in the west.",
+      "zh": "太阳在西方落下。",
+      "sourcePage": 15,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Compass",
+      "zh": "指南针",
+      "sourcePage": 16,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I use the compass to show me the directions of North, East, South, West.",
+      "zh": "我用指南针辨别北、东、南、西的方向。",
+      "sourcePage": 16,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Distance",
+      "zh": "距离",
+      "sourcePage": 17,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The distance between the two cities is 200 miles.",
+      "zh": "这两个城市之间的距离是 200 英里。",
+      "sourcePage": 17,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Excuse me, how do I get to the Eiffel Tower?",
+      "zh": "请问，怎么去埃菲尔铁塔？",
+      "sourcePage": 38,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "The Eiffel Tower? That is a very famous landmark.",
+      "zh": "艾菲尔铁塔？那是一个非常有名的地标。",
+      "sourcePage": 38,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Here is a map, you should go north.",
+      "zh": "这是一张地图，你应该往北走。",
+      "sourcePage": 38,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "No problem! Make sure to turn left at the end of the street.",
+      "zh": "没问题！确保在街道尽头左转。",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Is it close to here?",
+      "zh": "离这里近吗?",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "It is not far from here. If you get confused, you can use a GPS.",
+      "zh": "不远. 如果你感到困惑，你可以使用全球定位系统。",
+      "sourcePage": 40,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Amazing, thank you!",
+      "zh": "太棒了，谢谢！",
+      "sourcePage": 40,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "Directions\n& Maps\n方向/与地图 Fāngxiàng/yǔ dìtú\n:第七课"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Directions & Maps",
+        "zh": "第7课 · 方向与地图"
+      },
+      "lines": [
+        {
+          "en": "Directions & Maps",
+          "zh": "方向/与地图",
+          "py": "Fāngxiàng/yǔ dìtú"
+        },
+        {
+          "en": "",
+          "zh": "第七课",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "1. Vocabulary"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "词汇",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Map\n地图\nDìtú\nCan you show me the location of the nearest gas station on this map?\n你能告诉我这张地图上最近的加油站的位置吗？\nNǐ néng gàosù wǒ zhè zhāng dìtú shàng zuìjìn de jiāyóu zhàn de wèizhì ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "地图：原课件第3页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/69e5ccb2cf36851e8289.svg",
+          "alt": "地图：原课件第3页插图",
+          "width": 1300,
+          "height": 917,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Map",
+        "zh": "地图",
+        "py": "Dìtú",
+        "readEn": "Map"
+      },
+      "lines": [
+        {
+          "en": "Can you show me the location of the nearest gas station on this map?",
+          "zh": "你能告诉我这张地图上最近的加油站的位置吗？",
+          "py": "Nǐ néng gàosù wǒ zhè zhāng dìtú shàng zuìjìn de jiāyóu zhàn de wèizhì ma?",
+          "readEn": "Can you show me the location of the nearest gas station on this map?"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Left turn\n左转\nZuǒ zhuǎn\nTo get to the store, take a left turn.\n要到达商店，请左转。\nYào dàodá shāngdiàn, qǐng zuǒ zhuǎn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "左转：原课件第4页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/9f0b40e896463db0c693.svg",
+          "alt": "左转：原课件第4页插图",
+          "width": 130,
+          "height": 130,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Left turn",
+        "zh": "左转",
+        "py": "Zuǒ zhuǎn",
+        "readEn": "Left turn"
+      },
+      "lines": [
+        {
+          "en": "To get to the store, take a left turn.",
+          "zh": "要到达商店，请左转。",
+          "py": "Yào dàodá shāngdiàn, qǐng zuǒ zhuǎn.",
+          "readEn": "To get to the store, take a left turn."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Right turn\n右转\nYòu zhuǎn\nAfter walking for 100 meters, take a right turn.\n步行 100 米后，请右转。\nBùxíng 100 mǐ hòu yòu zhuǎn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "右转：原课件第5页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/8203a090af086a02d08b.svg",
+          "alt": "右转：原课件第5页插图",
+          "width": 130,
+          "height": 130,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Right turn",
+        "zh": "右转",
+        "py": "Yòu zhuǎn",
+        "readEn": "Right turn"
+      },
+      "lines": [
+        {
+          "en": "After walking for 100 meters, take a right turn.",
+          "zh": "步行 100 米后，请右转。",
+          "py": "Bùxíng 100 mǐ hòu yòu zhuǎn.",
+          "readEn": "After walking for 100 meters, take a right turn."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Close\n附近\nfùjìn\nMy house is very close to my neighbor\n我的房子离我的邻居很近\nwǒ de fángzi lí wǒ de línjū hěn jìn"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "附近：原课件第6页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/37b62793a44234ecedf2.svg",
+          "alt": "附近：原课件第6页插图",
+          "width": 1600,
+          "height": 1071,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Close",
+        "zh": "附近",
+        "py": "fùjìn",
+        "readEn": "Close"
+      },
+      "lines": [
+        {
+          "en": "My house is very close to my neighbor",
+          "zh": "我的房子离我的邻居很近",
+          "py": "wǒ de fángzi lí wǒ de línjū hěn jìn",
+          "readEn": "My house is very close to my neighbor"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Far\n远\nyuǎn\nChina is very far from Boston\u000b\n中国离波士顿很远。\nzhōngguó lí bōshìdùn hěn yuǎn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "远：原课件第7页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d272e8e606c83081fd33.svg",
+          "alt": "远：原课件第7页插图",
+          "width": 225,
+          "height": 224,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Far",
+        "zh": "远",
+        "py": "yuǎn",
+        "readEn": "Far"
+      },
+      "lines": [
+        {
+          "en": "China is very far from Boston",
+          "zh": "中国离波士顿很远。",
+          "py": "zhōngguó lí bōshìdùn hěn yuǎn.",
+          "readEn": "China is very far from Boston"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Straight\n直走\nzhí zǒu\nTo get to my house, head straight down the street.\n要到我家，请沿着街道直走。\nYào dào wǒjiā, qǐng yánzhe jiēdào zhí zǒu."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "直走：原课件第8页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/61a4c256d6ef88cc2923.svg",
+          "alt": "直走：原课件第8页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Straight",
+        "zh": "直走",
+        "py": "zhí zǒu",
+        "readEn": "Straight"
+      },
+      "lines": [
+        {
+          "en": "To get to my house, head straight down the street.",
+          "zh": "要到我家，请沿着街道直走。",
+          "py": "Yào dào wǒjiā, qǐng yánzhe jiēdào zhí zǒu.",
+          "readEn": "To get to my house, head straight down the street."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Back\n回去\nhuíqù\nTo get to school, go back to main street\n回到主要街道去学校 去学校，回到大街。\nHuí dào zhǔyào jiēdào qù xuéxiào qù xuéxiào, huí dào dàjiē."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "回去：原课件第9页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/72284f81e5228d9bd5d2.svg",
+          "alt": "回去：原课件第9页插图",
+          "width": 185,
+          "height": 273,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Back",
+        "zh": "回去",
+        "py": "huíqù",
+        "readEn": "Back"
+      },
+      "lines": [
+        {
+          "en": "To get to school, go back to main street",
+          "zh": "要去学校，请回到主街。",
+          "py": "Yào qù xuéxiào, qǐng huí dào zhǔ jiē.",
+          "readEn": "To get to school, go back to main street"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "GPS\n全球定位系统 \nDìtú\nWe used the GPS to navigate our way through the unfamiliar city.\n我们使用 GPS 在陌生的城市中导航。\nWǒmen shǐyòng GPS lái dǎoháng mòshēng de chéngshì."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/3f5444feb39fd3029e1b.svg",
+          "alt": "全球定位系统：原课件第10页插图",
+          "width": 512,
+          "height": 512,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "全球定位系统：原课件第10页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "GPS",
+        "zh": "全球定位系统",
+        "py": "Quánqiú dìngwèi xìtǒng",
+        "readEn": "GPS"
+      },
+      "lines": [
+        {
+          "en": "We used the GPS to navigate our way through the unfamiliar city.",
+          "zh": "我们使用 GPS 在陌生的城市中导航。",
+          "py": "Wǒmen shǐyòng GPS lái dǎoháng mòshēng de chéngshì.",
+          "readEn": "We used the GPS to navigate our way through the unfamiliar city."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Scale\n地图比例尺\nDìtú bǐlìchǐ\nThe scale on this map is 1 inch to 10 miles.\n这张地图上的比例尺是 1 英寸比 10 英里。\nCǐ dìtú shàng de bǐlìchǐ shì 1 yīngcùn bǐ 10 yīnglǐ."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "地图比例尺：原课件第11页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/e50651147b3e3bcab33b.svg",
+          "alt": "地图比例尺：原课件第11页插图",
+          "width": 350,
+          "height": 134,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Scale",
+        "zh": "地图比例尺",
+        "py": "Dìtú bǐlìchǐ",
+        "readEn": "Scale"
+      },
+      "lines": [
+        {
+          "en": "The scale on this map is 1 inch to 10 miles.",
+          "zh": "这张地图上的比例尺是 1 英寸比 10 英里。",
+          "py": "Cǐ dìtú shàng de bǐlìchǐ shì 1 yīngcùn bǐ 10 yīnglǐ.",
+          "readEn": "The scale on this map is 1 inch to 10 miles."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Landmark\n地标\nDìbiāo\nThe Eiffel Tower is a famous landmark in Paris.\u000b\n艾菲尔铁塔是巴黎著名的地标。\nÀi fēi ěr tiětǎ shì bālí zhùmíng dì dìbiāo."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "地标：原课件第12页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/db573df77983479a5640.svg",
+          "alt": "地标：原课件第12页插图",
+          "width": 343,
+          "height": 147,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Landmark",
+        "zh": "地标",
+        "py": "Dìbiāo",
+        "readEn": "Landmark"
+      },
+      "lines": [
+        {
+          "en": "The Eiffel Tower is a famous landmark in Paris.",
+          "zh": "艾菲尔铁塔是巴黎著名的地标。",
+          "py": "Ài fēi ěr tiětǎ shì bālí zhùmíng dì dìbiāo.",
+          "readEn": "The Eiffel Tower is a famous landmark in Paris."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "North\n北\nBěi\nMassachusetts is in the Northern area of the U.S.\n马萨诸塞州位于美国北部地区.\nMǎsàzhūsāi zhōu wèiyú měiguó běibù dìqū"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "北：原课件第13页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/39e5fd5c792fd0bb826f.svg",
+          "alt": "北：原课件第13页插图",
+          "width": 1200,
+          "height": 1425,
+          "decorative": false
+        }
+      ],
+      "note": "原文将 Massachusetts 描述为美国北部，具体区域表达待核对；保留原文。",
+      "kind": "word",
+      "head": {
+        "en": "North",
+        "zh": "北",
+        "py": "Běi",
+        "readEn": "North"
+      },
+      "lines": [
+        {
+          "en": "Massachusetts is in the Northern area of the U.S.",
+          "zh": "马萨诸塞州位于美国北部地区.",
+          "py": "Mǎsàzhūsāi zhōu wèiyú měiguó běibù dìqū",
+          "readEn": "Massachusetts is in the Northern area of the U.S."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "East\n东方\nDōngfāng\nThe sun rises in the east.\n太阳从东边升起。\nTàiyáng cóng dōngbian shēng qǐ."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "东方：原课件第14页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/fc971dd64b29af9a2369.svg",
+          "alt": "东方：原课件第14页插图",
+          "width": 1280,
+          "height": 720,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "East",
+        "zh": "东方",
+        "py": "Dōngfāng",
+        "readEn": "East"
+      },
+      "lines": [
+        {
+          "en": "The sun rises in the east.",
+          "zh": "太阳从东边升起。",
+          "py": "Tàiyáng cóng dōngbian shēng qǐ.",
+          "readEn": "The sun rises in the east."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "West\n西方\nXīfāng\nThe sunsets in the west.\n太阳在西方落下。\nTàiyáng zài xīfāng luòxià."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "西方：原课件第15页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/8148498fba955ad83a58.svg",
+          "alt": "西方：原课件第15页插图",
+          "width": 910,
+          "height": 1365,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "West",
+        "zh": "西方",
+        "py": "Xīfāng",
+        "readEn": "West"
+      },
+      "lines": [
+        {
+          "en": "The sun sets in the west.",
+          "zh": "太阳在西方落下。",
+          "py": "Tàiyáng zài xīfāng luòxià.",
+          "readEn": "The sun sets in the west."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "Compass\n指南针\nLuópán\nI use the compass to show me the \ndirections of North, East, South, \nWest.\n我用指南针告诉我 北、东、南方向,西方。\nWǒ yòng zhǐnánzhēn gàosù wǒ běi, dōng, nánfāng xiàng, xīfāng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "指南针：原课件第16页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3fa6ddf36fe3d2fa95de.svg",
+          "alt": "指南针：原课件第16页插图",
+          "width": 900,
+          "height": 800,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Compass",
+        "zh": "指南针",
+        "py": "Luópán",
+        "readEn": "Compass"
+      },
+      "lines": [
+        {
+          "en": "I use the compass to show me the directions of North, East, South, West.",
+          "zh": "我用指南针辨别北、东、南、西的方向。",
+          "py": "Wǒ yòng zhǐnánzhēn biànbié běi, dōng, nán, xī de fāngxiàng.",
+          "readEn": "I use the compass to show me the directions of North, East, South, West."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Distance\n距离\nJùlí\nThe distance between the two cities is 200 miles.\n这两个城市之间的距离是 200 英里。\nliǎng gè chéngshì zhī jiān de jùlí shì 200 yīnglǐ."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "距离：原课件第17页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/1d46c07a6992ca5e4545.svg",
+          "alt": "距离：原课件第17页插图",
+          "width": 1400,
+          "height": 700,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Distance",
+        "zh": "距离",
+        "py": "Jùlí",
+        "readEn": "Distance"
+      },
+      "lines": [
+        {
+          "en": "The distance between the two cities is 200 miles.",
+          "zh": "这两个城市之间的距离是 200 英里。",
+          "py": "liǎng gè chéngshì zhī jiān de jùlí shì 200 yīnglǐ.",
+          "readEn": "The distance between the two cities is 200 miles."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第18页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 2. Translate to English"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "附近"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 附近：原课件第19页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/37b62793a44234ecedf2.svg",
+          "alt": "翻译练习 · 附近：原课件第19页插图",
+          "width": 1600,
+          "height": 1071,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 附近"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "附近",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "Close"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Close：原课件第20页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/37b62793a44234ecedf2.svg",
+          "alt": "翻译练习 · Close：原课件第20页插图",
+          "width": 1600,
+          "height": 1071,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Close"
+      },
+      "lines": [
+        {
+          "en": "Close",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "全球定位系统"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 全球定位系统：原课件第21页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3f5444feb39fd3029e1b.svg",
+          "alt": "翻译练习 · 全球定位系统：原课件第21页插图",
+          "width": 512,
+          "height": 512,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 全球定位系统"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "全球定位系统",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "GPS"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · GPS：原课件第22页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3f5444feb39fd3029e1b.svg",
+          "alt": "翻译练习 · GPS：原课件第22页插图",
+          "width": 512,
+          "height": 512,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · GPS"
+      },
+      "lines": [
+        {
+          "en": "GPS",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "东方"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/fc971dd64b29af9a2369.svg",
+          "alt": "翻译练习 · 东方：原课件第23页插图",
+          "width": 1280,
+          "height": 720,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 东方：原课件第23页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 东方"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "东方",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "East"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/fc971dd64b29af9a2369.svg",
+          "alt": "翻译练习 · East：原课件第24页插图",
+          "width": 1280,
+          "height": 720,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · East：原课件第24页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · East"
+      },
+      "lines": [
+        {
+          "en": "East",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "地图比例尺"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/e50651147b3e3bcab33b.svg",
+          "alt": "翻译练习 · 地图比例尺：原课件第25页插图",
+          "width": 350,
+          "height": 134,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 地图比例尺：原课件第25页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 地图比例尺"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "地图比例尺",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "Scale"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/e50651147b3e3bcab33b.svg",
+          "alt": "翻译练习 · Scale：原课件第26页插图",
+          "width": 350,
+          "height": 134,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Scale：原课件第26页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Scale"
+      },
+      "lines": [
+        {
+          "en": "Scale",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "地标"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/db573df77983479a5640.svg",
+          "alt": "翻译练习 · 地标：原课件第27页插图",
+          "width": 343,
+          "height": 147,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 地标：原课件第27页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 地标"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "地标",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [
+        "Landmark"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/db573df77983479a5640.svg",
+          "alt": "翻译练习 · Landmark：原课件第28页插图",
+          "width": 343,
+          "height": 147,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Landmark：原课件第28页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Landmark"
+      },
+      "lines": [
+        {
+          "en": "Landmark",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "sourceTexts": [
+        "右转"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8203a090af086a02d08b.svg",
+          "alt": "翻译练习 · 右转：原课件第29页插图",
+          "width": 130,
+          "height": 130,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 右转：原课件第29页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 右转"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "右转",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "sourceTexts": [
+        "Turn Right"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8203a090af086a02d08b.svg",
+          "alt": "翻译练习 · Turn Right：原课件第30页插图",
+          "width": 130,
+          "height": 130,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Turn Right：原课件第30页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Turn Right"
+      },
+      "lines": [
+        {
+          "en": "Turn Right",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "sourceTexts": [
+        "直走"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 直走：原课件第31页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/61a4c256d6ef88cc2923.svg",
+          "alt": "翻译练习 · 直走：原课件第31页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 直走"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "直走",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "sourceTexts": [
+        "Straight"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Straight：原课件第32页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/61a4c256d6ef88cc2923.svg",
+          "alt": "翻译练习 · Straight：原课件第32页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Straight"
+      },
+      "lines": [
+        {
+          "en": "Straight",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "sourceTexts": [
+        "远"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d272e8e606c83081fd33.svg",
+          "alt": "翻译练习 · 远：原课件第33页插图",
+          "width": 225,
+          "height": 224,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 远：原课件第33页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 远"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "远",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "sourceTexts": [
+        "Far"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d272e8e606c83081fd33.svg",
+          "alt": "翻译练习 · Far：原课件第34页插图",
+          "width": 225,
+          "height": 224,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Far：原课件第34页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Far"
+      },
+      "lines": [
+        {
+          "en": "Far",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "sourceTexts": [
+        "距离"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 距离：原课件第35页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/1d46c07a6992ca5e4545.svg",
+          "alt": "翻译练习 · 距离：原课件第35页插图",
+          "width": 1400,
+          "height": 700,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 距离"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "距离",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "sourceTexts": [
+        "Distance"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Distance：原课件第36页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/1d46c07a6992ca5e4545.svg",
+          "alt": "翻译练习 · Distance：原课件第36页插图",
+          "width": 1400,
+          "height": 700,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Distance"
+      },
+      "lines": [
+        {
+          "en": "Distance",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "sourceTexts": [
+        "          3.\nReading",
+        "读"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "3. Reading：原课件第37页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "3. Reading"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "读",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "sourceTexts": [
+        "Person 1 Excuse me, how do I get to the Eiffel Tower?\n请问，怎么去埃菲尔铁塔？\nQǐngwèn, zěnme qù āifēi'ěr tiětǎ?\nPerson 2 The Eiffel Tower? That is a very famous landmark. \n艾菲尔铁塔？那是一个非常有名的地标。\nÀi fēi ěr tiětǎ? Nà shì yīgè fēicháng yǒumíng dì dìbiāo.\u000b\nPerson 2  Here is a map, you should go north. \n这是一张地图，你应该往北走。\nZhè shì yī zhāng dìtú, nǐ yīnggāi wǎng běi zǒu."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/cb51b947c10efc688d4b.svg",
+          "alt": "对话练习：原课件第38页插图",
+          "width": 800,
+          "height": 1332,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Excuse me, how do I get to the Eiffel Tower?",
+          "readEn": "Excuse me, how do I get to the Eiffel Tower?",
+          "zh": "请问，怎么去埃菲尔铁塔？",
+          "py": "Qǐngwèn, zěnme qù āifēi'ěr tiětǎ?"
+        },
+        {
+          "en": "Person 2: The Eiffel Tower? That is a very famous landmark.",
+          "readEn": "The Eiffel Tower? That is a very famous landmark.",
+          "zh": "艾菲尔铁塔？那是一个非常有名的地标。",
+          "py": "Ài fēi ěr tiětǎ? Nà shì yīgè fēicháng yǒumíng dì dìbiāo."
+        },
+        {
+          "en": "Person 2: Here is a map, you should go north.",
+          "readEn": "Here is a map, you should go north.",
+          "zh": "这是一张地图，你应该往北走。",
+          "py": "Zhè shì yī zhāng dìtú, nǐ yīnggāi wǎng běi zǒu."
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "sourceTexts": [
+        "Person 1  Thank you!\n谢谢!\nXièxiè!\nPerson 2  No problem! Make sure to turn left at the end of the street.\n没问题！确保在街道尽头左转。\nMéi wèntí! Quèbǎo zài jiēdào jìntóu zuǒ zhuǎn.\nPerson 1  Is it close to here?\n离这里近吗?\nLí zhèlǐ jìn ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第39页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Thank you!",
+          "readEn": "Thank you!",
+          "zh": "谢谢!",
+          "py": "Xièxiè!"
+        },
+        {
+          "en": "Person 2: No problem! Make sure to turn left at the end of the street.",
+          "readEn": "No problem! Make sure to turn left at the end of the street.",
+          "zh": "没问题！确保在街道尽头左转。",
+          "py": "Méi wèntí! Quèbǎo zài jiēdào jìntóu zuǒ zhuǎn."
+        },
+        {
+          "en": "Person 1: Is it close to here?",
+          "readEn": "Is it close to here?",
+          "zh": "离这里近吗?",
+          "py": "Lí zhèlǐ jìn ma?"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "sourceTexts": [
+        "Person 2  It is not far from here. If you get confused, you can use a GPS.\n不远. 如果你感到困惑，你可以使用全球定位系统。\nRúguǒ nín gǎndào kùnhuò, kěyǐ shǐyòng GPS.\nPerson 1  Amazing, thank you!\n太棒了，谢谢！\nTài bàngle, xièxiè!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第40页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: It is not far from here. If you get confused, you can use a GPS.",
+          "readEn": "It is not far from here. If you get confused, you can use a GPS.",
+          "zh": "不远. 如果你感到困惑，你可以使用全球定位系统。",
+          "py": "Rúguǒ nín gǎndào kùnhuò, kěyǐ shǐyòng GPS."
+        },
+        {
+          "en": "Person 1: Amazing, thank you!",
+          "readEn": "Amazing, thank you!",
+          "zh": "太棒了，谢谢！",
+          "py": "Tài bàngle, xièxiè!"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c3d6b977660f7c32c1df.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第41页插图",
+          "width": 340,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/94593f813b50fc9151da.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第41页插图",
+          "width": 860,
+          "height": 768,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第41页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you everyone! · 课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ]
+    }
+  ]
+}

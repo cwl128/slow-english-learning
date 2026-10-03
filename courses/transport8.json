@@ -1,0 +1,1645 @@
+{
+  "id": "transport8",
+  "number": 8,
+  "title": "第8课 · 交通出行",
+  "name": "交通出行",
+  "titleEn": "Transportation",
+  "pageCount": 38,
+  "itemCount": 36,
+  "data": "courses/transport8.json",
+  "download": "docs/transport8.pptx",
+  "downloadBytes": 10197038,
+  "sourceUrl": "https://docs.google.com/presentation/d/1ZkWED6je-kKwUsolBbB9OrQZjg_7lJt9/edit",
+  "sourceSha256": "ed01afb8fa98320e0f9b6d42c0fd213339a42e21dda7675f3226937b955912d0",
+  "items": [
+    {
+      "en": "Bike",
+      "zh": "自行车",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I took my bike to school.",
+      "zh": "我骑自行车到学校。",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Car",
+      "zh": "车",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I took the car to work today.",
+      "zh": "我开车去上班。",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Bus",
+      "zh": "公共汽车",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "That bus was so crowded.",
+      "zh": "那辆公共汽车人太多了。",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "walking",
+      "zh": "走路",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Walking is very slow.",
+      "zh": "走路很慢。",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Subway",
+      "zh": "地铁",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The subway in New York is the most popular.",
+      "zh": "纽约的地铁是最受欢迎的",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Train",
+      "zh": "火车",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The train is one of the oldest ways of transportation",
+      "zh": "火车是最古老的交通工具之一",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Boat",
+      "zh": "船",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Boats can be used to import goods from different ports.",
+      "zh": "船可以从不同的港口被用来运输货物。",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Commuter Rail",
+      "zh": "通勤铁路",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The Commuter Rail is a type of train people use to get to work.",
+      "zh": "通勤铁路是一种火车被人们用来上班。",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Traffic light",
+      "zh": "红绿灯",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Do not go when the traffic light is red.",
+      "zh": "红绿灯红色的时候不要走。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Map",
+      "zh": "地图",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The map has a lot of roads.",
+      "zh": "地图上有很多路。",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Taxi",
+      "zh": "出租车",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Taxis in America are usually yellow.",
+      "zh": "美国的出租车平常是黄色的。",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Stop Sign",
+      "zh": "停止标志",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Watch out for stop signs when driving.",
+      "zh": "开车时要注意停车标志.",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Station",
+      "zh": "站",
+      "sourcePage": 15,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I need to hurry to the train station.",
+      "zh": "我得赶紧去火车站。",
+      "sourcePage": 15,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Line",
+      "zh": "线",
+      "sourcePage": 16,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "To get to China Town, I need to take the subway’s red line.",
+      "zh": "去中国城我需要坐地铁红线。",
+      "sourcePage": 16,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Hello! How can I help you?",
+      "zh": "你好！我怎么帮你？",
+      "sourcePage": 35,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Excuse me, how do I get to the park?",
+      "zh": "打扰一下，我怎么去公园？",
+      "sourcePage": 35,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "You will need to take the subway. Take the red line to the next stop.",
+      "zh": "你需要乘坐地铁。乘坐红线到下一站。",
+      "sourcePage": 35,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Can I borrow a map to help me get there?",
+      "zh": "我可以借一张地图来帮助我到达那里吗？",
+      "sourcePage": 36,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Sure! After you reach the station, take a taxi to Main Street.",
+      "zh": "当然！到达车站后，乘坐出租车前往主街。",
+      "sourcePage": 36,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "There is a lot of traffic on Main Street. Can I bike there instead?",
+      "zh": "主街上交通繁忙。我可以骑自行车去那里吗？",
+      "sourcePage": 37,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Sure! Be careful!",
+      "zh": "当然！当心！",
+      "sourcePage": 37,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Thank you!",
+      "zh": "谢谢你！",
+      "sourcePage": 37,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "第八课:Transportation\n运输\nYùnshū"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/e52cbe066a96ae599a2c.svg",
+          "alt": "第8课 · 交通出行：原课件第1页插图",
+          "width": 800,
+          "height": 472,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/8fffb86112f5f5fab416.svg",
+          "alt": "第8课 · 交通出行：原课件第1页插图",
+          "width": 600,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "第8课 · 交通出行：原课件第1页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Transportation",
+        "zh": "第8课 · 交通出行"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第八课:Transportation运输",
+          "py": "Yùnshū"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "Vocabulary\n词汇 Cíhuì"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Vocabulary · 词汇：原课件第2页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Vocabulary · 词汇"
+      },
+      "lines": [
+        {
+          "en": "Vocabulary",
+          "zh": "词汇",
+          "py": "Cíhuì"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Bike\n自行车 \nZìxíngchē\nI took my bike to school.\n我骑自行车到学校。\nWǒ qi zìxíngchē dào xuéxiào."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8fffb86112f5f5fab416.svg",
+          "alt": "自行车：原课件第3页插图",
+          "width": 600,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "自行车：原课件第3页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bike",
+        "zh": "自行车",
+        "py": "Zìxíngchē",
+        "readEn": "Bike"
+      },
+      "lines": [
+        {
+          "en": "I took my bike to school.",
+          "zh": "我骑自行车到学校。",
+          "py": "Wǒ qi zìxíngchē dào xuéxiào.",
+          "readEn": "I took my bike to school."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Car\n车\nChē\nI took the car to work today.\n我开车去上班。\nwǒ kāichē qù shàngbān."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/4cf452944b3c0e5f7b37.svg",
+          "alt": "车：原课件第4页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "车：原课件第4页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Car",
+        "zh": "车",
+        "py": "Chē",
+        "readEn": "Car"
+      },
+      "lines": [
+        {
+          "en": "I took the car to work today.",
+          "zh": "我开车去上班。",
+          "py": "wǒ kāichē qù shàngbān.",
+          "readEn": "I took the car to work today."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Bus\n公共汽车\n Gōnggòng qìchē\nThat bus was so crowded.\n那辆公共汽车人太多了。\nNà liàng gōnggòng qìchē rén tài duōle."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/47bdfadaf7fcd338ce5e.svg",
+          "alt": "公共汽车：原课件第5页插图",
+          "width": 1280,
+          "height": 905,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "公共汽车：原课件第5页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bus",
+        "zh": "公共汽车",
+        "py": "Gōnggòng qìchē",
+        "readEn": "Bus"
+      },
+      "lines": [
+        {
+          "en": "That bus was so crowded.",
+          "zh": "那辆公共汽车人太多了。",
+          "py": "Nà liàng gōnggòng qìchē rén tài duōle.",
+          "readEn": "That bus was so crowded."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "walking\n走路\nZǒulù\nWalking is very slow.\n走路很慢。\nZǒulù hěn màn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/b7955364b9507a68edeb.svg",
+          "alt": "走路：原课件第6页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "走路：原课件第6页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "walking",
+        "zh": "走路",
+        "py": "Zǒulù",
+        "readEn": "walking"
+      },
+      "lines": [
+        {
+          "en": "Walking is very slow.",
+          "zh": "走路很慢。",
+          "py": "Zǒulù hěn màn.",
+          "readEn": "Walking is very slow."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Subway  submerine \n地铁\nDìtiě\nThe subway in New York is \nthe most popular.\n纽约的地铁是最受欢迎的\nNiǔyuē dì dìtiě shì zuì shòu huānyíng de"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0eb62bd3dd0a3c4f3b8e.svg",
+          "alt": "地铁：原课件第7页插图",
+          "width": 360,
+          "height": 217,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "地铁：原课件第7页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Subway",
+        "zh": "地铁",
+        "py": "Dìtiě",
+        "readEn": "Subway"
+      },
+      "lines": [
+        {
+          "en": "The subway in New York is the most popular.",
+          "zh": "纽约的地铁是最受欢迎的",
+          "py": "Niǔyuē dì dìtiě shì zuì shòu huānyíng de",
+          "readEn": "The subway in New York is the most popular."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Train \n火车\nHuǒchē\nThe train is one of the oldest ways of transportation\n火车是最古老的交通工具之一\nHuǒchē shì zuì gǔlǎo de Jiaotong gongju zhī yī"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/ec928e900c89dcbd1472.svg",
+          "alt": "火车：原课件第8页插图",
+          "width": 321,
+          "height": 157,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "火车：原课件第8页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Train",
+        "zh": "火车",
+        "py": "Huǒchē",
+        "readEn": "Train"
+      },
+      "lines": [
+        {
+          "en": "The train is one of the oldest ways of transportation",
+          "zh": "火车是最古老的交通工具之一",
+          "py": "Huǒchē shì zuì gǔlǎo de Jiaotong gongju zhī yī",
+          "readEn": "The train is one of the oldest ways of transportation"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Boat\n船\nChuán\nBoats can be used to import goods from different ports.\n船可以从不同的港口被用来运输货物。\nChuán keyi cong butong de gangkou bei \nyonglai yunshu huowu. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/a95732fb3045207f31fc.svg",
+          "alt": "船：原课件第9页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "船：原课件第9页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Boat",
+        "zh": "船",
+        "py": "Chuán",
+        "readEn": "Boat"
+      },
+      "lines": [
+        {
+          "en": "Boats can be used to import goods from different ports.",
+          "zh": "船可以从不同的港口被用来运输货物。",
+          "py": "Chuán keyi cong butong de gangkou bei yonglai yunshu huowu.",
+          "readEn": "Boats can be used to import goods from different ports."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Commuter Rail \n通勤铁路\nTōngqín tiělù\nThe Commuter Rail is a type of train \npeople use to get to work.\n通勤铁路是一种火车被\n人们用来上班。\nTōngqín tiělù shì yī zhǒng huǒchē bei rénmen yòng lái shàngbān"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/cd03543c8572e9ed9426.svg",
+          "alt": "通勤铁路：原课件第10页插图",
+          "width": 1600,
+          "height": 1200,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "通勤铁路：原课件第10页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Commuter Rail",
+        "zh": "通勤铁路",
+        "py": "Tōngqín tiělù",
+        "readEn": "Commuter Rail"
+      },
+      "lines": [
+        {
+          "en": "The Commuter Rail is a type of train people use to get to work.",
+          "zh": "通勤铁路是一种火车被人们用来上班。",
+          "py": "Tōngqín tiělù shì yī zhǒng huǒchē bei rénmen yòng lái shàngbān",
+          "readEn": "The Commuter Rail is a type of train people use to get to work."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Traffic light \n红绿灯\nHónglǜdēng\nDo not go when the traffic light is red.\n红绿灯红色的时候不要走。\nHonglivdeng hongse de shihou buyao zou. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/f3a4a83ca45a316ab9df.svg",
+          "alt": "红绿灯：原课件第11页插图",
+          "width": 650,
+          "height": 650,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "红绿灯：原课件第11页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Traffic light",
+        "zh": "红绿灯",
+        "py": "Hónglǜdēng",
+        "readEn": "Traffic light"
+      },
+      "lines": [
+        {
+          "en": "Do not go when the traffic light is red.",
+          "zh": "红绿灯红色的时候不要走。",
+          "py": "Honglivdeng hongse de shihou buyao zou.",
+          "readEn": "Do not go when the traffic light is red."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Map \n地图\nDìtú\nThe map has a lot of roads.\n地图上有很多路。\nDìtú shàng yǒu hěnduō lù."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/ca07bc028c88faa43e6c.svg",
+          "alt": "地图：原课件第12页插图",
+          "width": 658,
+          "height": 362,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "地图：原课件第12页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Map",
+        "zh": "地图",
+        "py": "Dìtú",
+        "readEn": "Map"
+      },
+      "lines": [
+        {
+          "en": "The map has a lot of roads.",
+          "zh": "地图上有很多路。",
+          "py": "Dìtú shàng yǒu hěnduō lù.",
+          "readEn": "The map has a lot of roads."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "Taxi\n出租车\nChūzū chē\nTaxis in America are usually yellow.\n美国的出租车平常是黄色的。\nMěiguó de chuzuche píngshí shì huángsè de."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/65d14ff805e1f27c163e.svg",
+          "alt": "出租车：原课件第13页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "出租车：原课件第13页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Taxi",
+        "zh": "出租车",
+        "py": "Chūzū chē",
+        "readEn": "Taxi"
+      },
+      "lines": [
+        {
+          "en": "Taxis in America are usually yellow.",
+          "zh": "美国的出租车平常是黄色的。",
+          "py": "Měiguó de chuzuche píngshí shì huángsè de.",
+          "readEn": "Taxis in America are usually yellow."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "Stop Sign \n停止标志\nTíngzhǐ biāozhì \nWatch out for stop signs when \ndriving.\n开车时要注意停车标志.\nKaicheshi yao zhuyi tingchebiaozhi."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/7d88a72f27480e764dbf.svg",
+          "alt": "停止标志：原课件第14页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "停止标志：原课件第14页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Stop Sign",
+        "zh": "停止标志",
+        "py": "Tíngzhǐ biāozhì",
+        "readEn": "Stop Sign"
+      },
+      "lines": [
+        {
+          "en": "Watch out for stop signs when driving.",
+          "zh": "开车时要注意停车标志.",
+          "py": "Kaicheshi yao zhuyi tingchebiaozhi.",
+          "readEn": "Watch out for stop signs when driving."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "Station\n站\nZhàn\nI need to hurry to the train station. \n我得赶紧去火车站。\nWǒ dé gǎnjǐn qù huǒchē zhàn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d4be8441f6391760eb0a.svg",
+          "alt": "站：原课件第15页插图",
+          "width": 884,
+          "height": 500,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "站：原课件第15页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Station",
+        "zh": "站",
+        "py": "Zhàn",
+        "readEn": "Station"
+      },
+      "lines": [
+        {
+          "en": "I need to hurry to the train station.",
+          "zh": "我得赶紧去火车站。",
+          "py": "Wǒ dé gǎnjǐn qù huǒchē zhàn.",
+          "readEn": "I need to hurry to the train station."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "Line\n线\nXiàn\nTo get to China Town, I need to take the subway’s red line. \n去中国城我需要坐地铁红线。\nQù zhōngguó chéng wǒ xūyào zuò dìtiě hóngxiàn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/88ad1a18a7e996138c03.svg",
+          "alt": "线：原课件第16页插图",
+          "width": 275,
+          "height": 183,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "线：原课件第16页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Line",
+        "zh": "线",
+        "py": "Xiàn",
+        "readEn": "Line"
+      },
+      "lines": [
+        {
+          "en": "To get to China Town, I need to take the subway’s red line.",
+          "zh": "去中国城我需要坐地铁红线。",
+          "py": "Qù zhōngguó chéng wǒ xūyào zuò dìtiě hóngxiàn.",
+          "readEn": "To get to China Town, I need to take the subway’s red line."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Translation:\n翻译 Fānyì"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Translation: · 翻译：原课件第17页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Translation: · 翻译"
+      },
+      "lines": [
+        {
+          "en": "Translation:",
+          "zh": "翻译",
+          "py": "Fānyì"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "公共汽车"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/47bdfadaf7fcd338ce5e.svg",
+          "alt": "翻译练习 · 公共汽车：原课件第18页插图",
+          "width": 1280,
+          "height": 905,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 公共汽车：原课件第18页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 公共汽车"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "公共汽车",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "Bus"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/47bdfadaf7fcd338ce5e.svg",
+          "alt": "翻译练习 · Bus：原课件第19页插图",
+          "width": 1280,
+          "height": 905,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Bus：原课件第19页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bus"
+      },
+      "lines": [
+        {
+          "en": "Bus",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "地铁"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0eb62bd3dd0a3c4f3b8e.svg",
+          "alt": "翻译练习 · 地铁：原课件第20页插图",
+          "width": 360,
+          "height": 217,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 地铁：原课件第20页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 地铁"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "地铁",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "Subway"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0eb62bd3dd0a3c4f3b8e.svg",
+          "alt": "翻译练习 · Subway：原课件第21页插图",
+          "width": 360,
+          "height": 217,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Subway：原课件第21页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Subway"
+      },
+      "lines": [
+        {
+          "en": "Subway",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "船"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/a95732fb3045207f31fc.svg",
+          "alt": "翻译练习 · 船：原课件第22页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 船：原课件第22页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 船"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "船",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "Boat"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/a95732fb3045207f31fc.svg",
+          "alt": "翻译练习 · Boat：原课件第23页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Boat：原课件第23页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Boat"
+      },
+      "lines": [
+        {
+          "en": "Boat",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "自行车"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8fffb86112f5f5fab416.svg",
+          "alt": "翻译练习 · 自行车：原课件第24页插图",
+          "width": 600,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 自行车：原课件第24页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 自行车"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "自行车",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "Bike"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8fffb86112f5f5fab416.svg",
+          "alt": "翻译练习 · Bike：原课件第25页插图",
+          "width": 600,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Bike：原课件第25页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bike"
+      },
+      "lines": [
+        {
+          "en": "Bike",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "走路"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/b7955364b9507a68edeb.svg",
+          "alt": "翻译练习 · 走路：原课件第26页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 走路：原课件第26页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 走路"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "走路",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "Walking"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/b7955364b9507a68edeb.svg",
+          "alt": "翻译练习 · Walking：原课件第27页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Walking：原课件第27页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Walking"
+      },
+      "lines": [
+        {
+          "en": "Walking",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [
+        "红绿灯"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/f3a4a83ca45a316ab9df.svg",
+          "alt": "翻译练习 · 红绿灯：原课件第28页插图",
+          "width": 650,
+          "height": 650,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 红绿灯：原课件第28页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 红绿灯"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "红绿灯",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "sourceTexts": [
+        "Traffic Light"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/f3a4a83ca45a316ab9df.svg",
+          "alt": "翻译练习 · Traffic Light：原课件第29页插图",
+          "width": 650,
+          "height": 650,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Traffic Light：原课件第29页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Traffic Light"
+      },
+      "lines": [
+        {
+          "en": "Traffic Light",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "sourceTexts": [
+        "出租车"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/65d14ff805e1f27c163e.svg",
+          "alt": "翻译练习 · 出租车：原课件第30页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 出租车：原课件第30页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 出租车"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "出租车",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "sourceTexts": [
+        "Taxi"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/65d14ff805e1f27c163e.svg",
+          "alt": "翻译练习 · Taxi：原课件第31页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Taxi：原课件第31页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Taxi"
+      },
+      "lines": [
+        {
+          "en": "Taxi",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "sourceTexts": [
+        "线"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/88ad1a18a7e996138c03.svg",
+          "alt": "翻译练习 · 线：原课件第32页插图",
+          "width": 275,
+          "height": 183,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 线：原课件第32页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 线"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "线",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "sourceTexts": [
+        "Line"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/88ad1a18a7e996138c03.svg",
+          "alt": "翻译练习 · Line：原课件第33页插图",
+          "width": 275,
+          "height": 183,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Line：原课件第33页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Line"
+      },
+      "lines": [
+        {
+          "en": "Line",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "sourceTexts": [
+        "Reading:\n读 Dú"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Reading: · 读：原课件第34页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Reading: · 读"
+      },
+      "lines": [
+        {
+          "en": "Reading:",
+          "zh": "读",
+          "py": "Dú"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "sourceTexts": [
+        "Person 1: \u000bHello! How can I help you?\n你好！我怎么帮你？\nNǐ hǎo! Wǒ zěnme bāng nǐ?\u000b\nPerson 2: \nExcuse me, how do I get to the park?\n打扰一下，我怎么去公园？\nDǎrǎo yīxià, wǒ zěnme qù gōngyuán?\u000b\nPerson 1: You will need to take the subway. Take the red line to the next stop.\n你需要乘坐地铁。乘坐红线到下一站。\nNǐ xūyào chéngzuò dìtiě. Chéngzuò hóngxiàn dào xià yí zhàn,"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/cd8945aa07121768a28a.svg",
+          "alt": "对话练习：原课件第35页插图",
+          "width": 1068,
+          "height": 933,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第35页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Hello! How can I help you?",
+          "readEn": "Hello! How can I help you?",
+          "zh": "你好！我怎么帮你？",
+          "py": "Nǐ hǎo! Wǒ zěnme bāng nǐ?"
+        },
+        {
+          "en": "Person 2: Excuse me, how do I get to the park?",
+          "readEn": "Excuse me, how do I get to the park?",
+          "zh": "打扰一下，我怎么去公园？",
+          "py": "Dǎrǎo yīxià, wǒ zěnme qù gōngyuán?"
+        },
+        {
+          "en": "Person 1: You will need to take the subway. Take the red line to the next stop.",
+          "readEn": "You will need to take the subway. Take the red line to the next stop.",
+          "zh": "你需要乘坐地铁。乘坐红线到下一站。",
+          "py": "Nǐ xūyào chéngzuò dìtiě. Chéngzuò hóngxiàn dào xià yí zhàn,"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "sourceTexts": [
+        "Person 2: \u000bCan I borrow a map to help me get there?\n我可以借一张地图来帮助我到达那里吗？\nWǒ kěyǐ jiè yī zhāng dìtú lái bāngzhù wǒ dàodá nàlǐ ma?\nPerson 1: \u000bSure! After you reach the station, take a taxi to Main Street.\n当然！到达车站后，乘坐出租车前往主街。\nDāngrán! Dàodá chēzhàn hòu, chéngzuò chūzū chē qiánwǎng zhǔ jiē."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/b472e0b348dd6f9ff3fd.svg",
+          "alt": "对话练习：原课件第36页插图",
+          "width": 910,
+          "height": 607,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第36页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: Can I borrow a map to help me get there?",
+          "readEn": "Can I borrow a map to help me get there?",
+          "zh": "我可以借一张地图来帮助我到达那里吗？",
+          "py": "Wǒ kěyǐ jiè yī zhāng dìtú lái bāngzhù wǒ dàodá nàlǐ ma?"
+        },
+        {
+          "en": "Person 1: Sure! After you reach the station, take a taxi to Main Street.",
+          "readEn": "Sure! After you reach the station, take a taxi to Main Street.",
+          "zh": "当然！到达车站后，乘坐出租车前往主街。",
+          "py": "Dāngrán! Dàodá chēzhàn hòu, chéngzuò chūzū chē qiánwǎng zhǔ jiē."
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "sourceTexts": [
+        "Person 2: \nThere is a lot of traffic on Main Street. Can I bike there instead?\n主街上交通繁忙。我可以骑自行车去那里吗？\nZhǔ jiē shàng jiāotōng fánmáng. \nWǒ kěyǐ qí zìxíngchē qù nàlǐ ma?\u000b\nPerson 1: \nSure! Be careful!\n当然！当心！\nDāngrán! Dāngxīn!\nPerson 2: \nThank you!\n谢谢你！\nXièxiè nǐ!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/a1bab57252aff4bf499f.svg",
+          "alt": "对话练习：原课件第37页插图",
+          "width": 1024,
+          "height": 683,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第37页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: There is a lot of traffic on Main Street. Can I bike there instead?",
+          "readEn": "There is a lot of traffic on Main Street. Can I bike there instead?",
+          "zh": "主街上交通繁忙。我可以骑自行车去那里吗？",
+          "py": "Zhǔ jiē shàng jiāotōng fánmáng. Wǒ kěyǐ qí zìxíngchē qù nàlǐ ma?"
+        },
+        {
+          "en": "Person 1: Sure! Be careful!",
+          "readEn": "Sure! Be careful!",
+          "zh": "当然！当心！",
+          "py": "Dāngrán! Dāngxīn!"
+        },
+        {
+          "en": "Person 2: Thank you!",
+          "readEn": "Thank you!",
+          "zh": "谢谢你！",
+          "py": "Xièxiè nǐ!"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c3d6b977660f7c32c1df.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第38页插图",
+          "width": 340,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/94593f813b50fc9151da.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第38页插图",
+          "width": 860,
+          "height": 768,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第38页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you everyone! · 课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ]
+    }
+  ]
+}

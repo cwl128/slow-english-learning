@@ -1,0 +1,1326 @@
+{
+  "id": "summer5",
+  "number": 5,
+  "title": "第5课 · 暑期活动",
+  "name": "暑期活动",
+  "titleEn": "Summer Activities",
+  "pageCount": 28,
+  "itemCount": 40,
+  "data": "courses/summer5.json",
+  "download": "docs/summer5.pptx",
+  "downloadBytes": 22236806,
+  "sourceUrl": "https://docs.google.com/presentation/d/1CxpWY1rjz3yTnfAZVUaJrvdDOR8ALw64/edit",
+  "sourceSha256": "36665d0c0d336da9c9006a87a8586ff970b460f2de340139b9ccda67778b2891",
+  "items": [
+    {
+      "en": "Swimming",
+      "zh": "游泳",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I love spending my summer days at the beach swimming in the ocean.",
+      "zh": "我喜欢在海滩度过我的夏日时光，在清爽的海浪中游泳。",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Camping",
+      "zh": "野营",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "We plan to go camping in the mountains and enjoy nature.",
+      "zh": "我们计划去山上露营，享受大自然。",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Barbecuing",
+      "zh": "烧烤",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "We will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.",
+      "zh": "我们将邀请朋友到后院烧烤，这样我们就可以烤汉堡并享受温暖的天气。",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Hiking",
+      "zh": "远足",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Exploring the local trails and hiking through the woods is a great way to stay active during the summer.",
+      "zh": "探索当地的小径和徒步穿越树林是夏季保持活力的好方法。",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Outdoor concerts",
+      "zh": "户外音乐会",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Attending outdoor concerts and music festivals is a common way to spend summer days.",
+      "zh": "参加户外音乐会和音乐节是度过夏日的常见方式。",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Gardening",
+      "zh": "园艺",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.",
+      "zh": "夏季是锻炼园艺和种植水果、花卉和蔬菜的最佳时机。",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Sightseeing",
+      "zh": "观光",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I will be traveling around the world to go sightseeing. I will visit museums and statues.",
+      "zh": "我将环游世界去观光。我将参观博物馆和雕像。",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Fruit picking",
+      "zh": "摘果子",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.",
+      "zh": "去附近的果园采摘草莓、蓝莓或桃子等水果是全家愉快的夏日活动。",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Snorkeling",
+      "zh": "浮潜",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Observing colorful fish and coral reefs while snorkeling in water is a fun experience.",
+      "zh": "在水中浮潜的同时观察五颜六色的鱼和珊瑚礁是一种有趣的体验。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Kayaking",
+      "zh": "皮划艇",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.",
+      "zh": "皮划艇是一项有趣而轻松的水上活动，您可以在河流或湖泊上划着小船。",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Bike riding",
+      "zh": "骑自行车",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Riding my bike around the neighborhood with friends is a great way to have fun.",
+      "zh": "和朋友一起骑自行车在附近转转是享受乐趣的好方法。",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Surfing",
+      "zh": "冲浪",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "My brother loves surfing and spends every summer catching waves at the beach.",
+      "zh": "我的兄弟喜欢冲浪，每年夏天都会去海滩冲浪。",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "School is finally done!",
+      "zh": "学校终于放学了！",
+      "sourcePage": 23,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, we should do something to celebrate.",
+      "zh": "是的，我们应该做点什么来庆祝。",
+      "sourcePage": 23,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "We should do a fun summer activity.",
+      "zh": "我们应该做一个有趣的暑期活动",
+      "sourcePage": 23,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Okay, what should we do?",
+      "zh": "好吧，我们该怎么办？",
+      "sourcePage": 23,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Do you want to do something in the water? Like snorkeling, kayaking, or surfing?",
+      "zh": "你想在水里做点什么吗？比如浮潜、皮划艇或冲浪。",
+      "sourcePage": 24,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I think the water will be too cold for that.",
+      "zh": "我觉得水太冷了。",
+      "sourcePage": 24,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Okay, then we should travel somewhere.",
+      "zh": "好吧，那我们应该去某个地方旅行。",
+      "sourcePage": 24,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, we should go sightseeing",
+      "zh": "是的，我们应该去观光",
+      "sourcePage": 24,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, I agree.",
+      "zh": "是的，我同意。",
+      "sourcePage": 25,
+      "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。",
+      "kind": "dialogue"
+    },
+    {
+      "en": "We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.",
+      "zh": "我们可以参观自由女神像、金桥或大本钟。",
+      "sourcePage": 25,
+      "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。",
+      "kind": "dialogue"
+    },
+    {
+      "en": "We should go somewhere that is close to Massachusetts.",
+      "zh": "我们应该去靠近马萨诸塞州的地方。",
+      "sourcePage": 25,
+      "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I think New York is close. It takes 4 hours to drive there.",
+      "zh": "我认为纽约很近。开车到那里需要4个小时.",
+      "sourcePage": 25,
+      "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Great, we can take my car to see the Statue of Liberty",
+      "zh": "太好了，我们可以坐我的车去看自由女神像",
+      "sourcePage": 26,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, the road trip will be fun.",
+      "zh": "是的，公路旅行会很有趣。",
+      "sourcePage": 26,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Are you ready to go?",
+      "zh": "你准备好了吗？",
+      "sourcePage": 26,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, let’s drive to New York now.",
+      "zh": "是的，我们现在开车去纽约",
+      "sourcePage": 26,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "Summer Activities: 暑期活动"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "第5课 · 暑期活动：原课件第1页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Summer Activities",
+        "zh": "第5课 · 暑期活动"
+      },
+      "lines": [
+        {
+          "en": "Summer Activities",
+          "zh": "暑期活动",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "1. Vocabulary"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "词汇",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Swimming: 游泳\nYóuyǒng\nI love spending my summer days at the beach swimming in the ocean。 \n我喜欢在海滩度过我的夏日时光，在清爽的海浪中游泳。\nWǒ xǐhuān zài hǎitān hǎilàng zhōng yóuyǒng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d918275f26fea112be54.svg",
+          "alt": "游泳：原课件第3页插图",
+          "width": 900,
+          "height": 519,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "游泳：原课件第3页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Swimming",
+        "zh": "游泳",
+        "py": "Yóuyǒng",
+        "readEn": "Swimming"
+      },
+      "lines": [
+        {
+          "en": "I love spending my summer days at the beach swimming in the ocean.",
+          "zh": "我喜欢在海滩度过我的夏日时光，在清爽的海浪中游泳。",
+          "py": "Wǒ xǐhuān zài hǎitān hǎilàng zhōng yóuyǒng.",
+          "readEn": "I love spending my summer days at the beach swimming in the ocean."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Camping: 野营\nYěyíng\nWe plan to go camping in the mountains and enjoy nature.\n我们计划去山上露营，享受大自然。\nwǒmen jìhuà qù shānli lùyíng, xiǎngshòu dà zìrán."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/8f984cdac5332b46b11e.svg",
+          "alt": "野营：原课件第4页插图",
+          "width": 1600,
+          "height": 1200,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "野营：原课件第4页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Camping",
+        "zh": "野营",
+        "py": "Yěyíng",
+        "readEn": "Camping"
+      },
+      "lines": [
+        {
+          "en": "We plan to go camping in the mountains and enjoy nature.",
+          "zh": "我们计划去山上露营，享受大自然。",
+          "py": "wǒmen jìhuà qù shānli lùyíng, xiǎngshòu dà zìrán.",
+          "readEn": "We plan to go camping in the mountains and enjoy nature."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Barbecuing: 烧烤\nShāokǎo\nWe will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.\n我们将邀请朋友到后院烧烤，这样我们就可以烤汉堡并享受温暖的天气。\nWǒmen jiāng yāoqǐng péngyǒu lái hòuyuàn shāokǎo, zhèyàng wǒmen jiù kěyǐ kǎo"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/ed1a783603ddfd8027b1.svg",
+          "alt": "烧烤：原课件第5页插图",
+          "width": 1024,
+          "height": 684,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "烧烤：原课件第5页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Barbecuing",
+        "zh": "烧烤",
+        "py": "Shāokǎo",
+        "readEn": "Barbecuing"
+      },
+      "lines": [
+        {
+          "en": "We will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.",
+          "zh": "我们将邀请朋友到后院烧烤，这样我们就可以烤汉堡并享受温暖的天气。",
+          "py": "Wǒmen jiāng yāoqǐng péngyǒu lái hòuyuàn shāokǎo, zhèyàng wǒmen jiù kěyǐ kǎo",
+          "readEn": "We will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Hiking:远足\nYuǎnzú\nExploring the local trails and hiking through the woods is a great way to stay active during the summer.\n探索当地的小径和徒步穿越树林是夏季保持活力的好方法。\ntànsuǒ dāngdì xiǎojìng bìng zài shùlín zhōng túbù lǚxíng shì xiàjì bǎochí huólì de hǎo"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/fac278158987d4a0cf12.svg",
+          "alt": "远足：原课件第6页插图",
+          "width": 1300,
+          "height": 650,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "远足：原课件第6页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Hiking",
+        "zh": "远足",
+        "py": "Yuǎnzú",
+        "readEn": "Hiking"
+      },
+      "lines": [
+        {
+          "en": "Exploring the local trails and hiking through the woods is a great way to stay active during the summer.",
+          "zh": "探索当地的小径和徒步穿越树林是夏季保持活力的好方法。",
+          "py": "tànsuǒ dāngdì xiǎojìng bìng zài shùlín zhōng túbù lǚxíng shì xiàjì bǎochí huólì de hǎo",
+          "readEn": "Exploring the local trails and hiking through the woods is a great way to stay active during the summer."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Outdoor concerts: 户外音乐会\nHùwài yīnyuè hui\nAttending outdoor concerts and music festivals are common ways to spend summer days.\n参加户外音乐会和音乐节是度过夏日的常见方式。\nCānjiā hùwài yīnyuè huì hé yīnyuè jié shì dùguò xià rì de chángjiàn fāngshì."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6c856bf6c0f6c9d0a597.svg",
+          "alt": "户外音乐会：原课件第7页插图",
+          "width": 1280,
+          "height": 853,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "户外音乐会：原课件第7页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Outdoor concerts",
+        "zh": "户外音乐会",
+        "py": "Hùwài yīnyuè hui",
+        "readEn": "Outdoor concerts"
+      },
+      "lines": [
+        {
+          "en": "Attending outdoor concerts and music festivals is a common way to spend summer days.",
+          "zh": "参加户外音乐会和音乐节是度过夏日的常见方式。",
+          "py": "Cānjiā hùwài yīnyuè huì hé yīnyuè jié shì dùguò xià rì de chángjiàn fāngshì.",
+          "readEn": "Attending outdoor concerts and music festivals is a common way to spend summer days."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Gardening:园艺\nYuányì\nSummer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.\n夏季是锻炼园艺和种植水果、花卉和蔬菜的最佳时机。\nXiàjì shì duànliàn yuányì hé zhòngzhí shuǐguǒ, huāhuì hé shūcaì de zuìjiā shíjī"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07ef9041bcf5aadb679d.svg",
+          "alt": "园艺：原课件第8页插图",
+          "width": 1000,
+          "height": 666,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Gardening",
+        "zh": "园艺",
+        "py": "Yuányì",
+        "readEn": "Gardening"
+      },
+      "lines": [
+        {
+          "en": "Summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.",
+          "zh": "夏季是锻炼园艺和种植水果、花卉和蔬菜的最佳时机。",
+          "py": "Xiàjì shì duànliàn yuányì hé zhòngzhí shuǐguǒ, huāhuì hé shūcaì de zuìjiā shíjī",
+          "readEn": "Summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Sightseeing: 观光\nGuānguāng\nI will be traveling around the world to go sightseeing. I will visit museums and statues. \n我将环游世界去观光。我将参观博物馆和雕像。\nWǒ jiāng huán yóu shìjiè qù guānguāng. Wǒ jiāng cānguān bówùguǎn hé diāoxiàng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/00c8ea88a79829f88a61.svg",
+          "alt": "观光：原课件第9页插图",
+          "width": 669,
+          "height": 446,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Sightseeing",
+        "zh": "观光",
+        "py": "Guānguāng",
+        "readEn": "Sightseeing"
+      },
+      "lines": [
+        {
+          "en": "I will be traveling around the world to go sightseeing. I will visit museums and statues.",
+          "zh": "我将环游世界去观光。我将参观博物馆和雕像。",
+          "py": "Wǒ jiāng huán yóu shìjiè qù guānguāng. Wǒ jiāng cānguān bówùguǎn hé diāoxiàng.",
+          "readEn": "I will be traveling around the world to go sightseeing. I will visit museums and statues."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Fruit picking: 摘果子\nZhāi guǒzi\nGoing to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.\n去附近的果园采摘草莓、蓝莓或桃子等水果是全家愉快的夏日活动。\nqù fùjìn de guǒyuán cǎizhāi cǎoméi, lánméi huò táozi děng shuǐguǒ shì quánjiā rén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/628b7d78537a646b99d4.svg",
+          "alt": "摘果子：原课件第10页插图",
+          "width": 1400,
+          "height": 1400,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Fruit picking",
+        "zh": "摘果子",
+        "py": "Zhāi guǒzi",
+        "readEn": "Fruit picking"
+      },
+      "lines": [
+        {
+          "en": "Going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.",
+          "zh": "去附近的果园采摘草莓、蓝莓或桃子等水果是全家愉快的夏日活动。",
+          "py": "qù fùjìn de guǒyuán cǎizhāi cǎoméi, lánméi huò táozi děng shuǐguǒ shì quánjiā rén",
+          "readEn": "Going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Snorkeling: 浮潜\nFú qiǎn\nObserving colorful fish and coral reefs while snorkeling in water is a fun experience.\n在水中浮潜的同时观察五颜六色的鱼和珊瑚礁是一种有趣的体验。\nzài shuǐzhōng fú qiǎn shí guānchá sècǎi bīnfēn de yú lèi hé shānhújiāo shì yī zhǒng"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07f2920ea3b87e6dfabc.svg",
+          "alt": "浮潜：原课件第11页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Snorkeling",
+        "zh": "浮潜",
+        "py": "Fú qiǎn",
+        "readEn": "Snorkeling"
+      },
+      "lines": [
+        {
+          "en": "Observing colorful fish and coral reefs while snorkeling in water is a fun experience.",
+          "zh": "在水中浮潜的同时观察五颜六色的鱼和珊瑚礁是一种有趣的体验。",
+          "py": "zài shuǐzhōng fú qiǎn shí guānchá sècǎi bīnfēn de yú lèi hé shānhújiāo shì yī zhǒng",
+          "readEn": "Observing colorful fish and coral reefs while snorkeling in water is a fun experience."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Kayaking: 皮划艇\nPí huá tǐng\nKayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.\n皮划艇是一项有趣而轻松的水上活动，您可以在河流或湖泊上划着小船。\nPí huá tǐng shì yī xiàng yǒuqù qiě qīngsōng de shuǐshàng huódòng, nín kěyǐ zài héliú"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/13e7c6d576f6ad960937.svg",
+          "alt": "皮划艇：原课件第12页插图",
+          "width": 1600,
+          "height": 800,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Kayaking",
+        "zh": "皮划艇",
+        "py": "Pí huá tǐng",
+        "readEn": "Kayaking"
+      },
+      "lines": [
+        {
+          "en": "Kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.",
+          "zh": "皮划艇是一项有趣而轻松的水上活动，您可以在河流或湖泊上划着小船。",
+          "py": "Pí huá tǐng shì yī xiàng yǒuqù qiě qīngsōng de shuǐshàng huódòng, nín kěyǐ zài héliú",
+          "readEn": "Kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "Bike riding: 骑自行车\nQí zìxíngchē\nRiding my bike around the neighborhood with friends is a great way to have fun.\n和朋友一起骑自行车在附近转转是享受乐趣的好方法。\nHé péngyǒu yīqǐ qí zìxíngchē zài fùjìn zhuǎn zhuǎn shì xiǎngshòu lèqù de hǎo fāngfǎ."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/678ce57cebc49ab9a176.svg",
+          "alt": "骑自行车：原课件第13页插图",
+          "width": 1500,
+          "height": 1500,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bike riding",
+        "zh": "骑自行车",
+        "py": "Qí zìxíngchē",
+        "readEn": "Bike riding"
+      },
+      "lines": [
+        {
+          "en": "Riding my bike around the neighborhood with friends is a great way to have fun.",
+          "zh": "和朋友一起骑自行车在附近转转是享受乐趣的好方法。",
+          "py": "Hé péngyǒu yīqǐ qí zìxíngchē zài fùjìn zhuǎn zhuǎn shì xiǎngshòu lèqù de hǎo fāngfǎ.",
+          "readEn": "Riding my bike around the neighborhood with friends is a great way to have fun."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "Surfing: 冲浪\nChōnglàng\nMy brother loves surfing and spends every summer catching waves at the beach.\n我姐姐喜欢冲浪，每年夏天都会去海滩冲浪。\nWǒ jiějiě xǐhuān chōnglàng, měinián xiàtiān dūhuì qù hǎitān."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/65a3c751a8e46d69771a.svg",
+          "alt": "冲浪：原课件第14页插图",
+          "width": 612,
+          "height": 408,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Surfing",
+        "zh": "冲浪",
+        "py": "Chōnglàng",
+        "readEn": "Surfing"
+      },
+      "lines": [
+        {
+          "en": "My brother loves surfing and spends every summer catching waves at the beach.",
+          "zh": "我的兄弟喜欢冲浪，每年夏天都会去海滩冲浪。",
+          "py": "Wǒ de xiōngdì xǐhuān chōnglàng, měinián xiàtiān dūhuì qù hǎitān.",
+          "readEn": "My brother loves surfing and spends every summer catching waves at the beach."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第15页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第15页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 2. Translate to English"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "Let’s translate!",
+        "游泳",
+        "远足"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d918275f26fea112be54.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第16页插图",
+          "width": 900,
+          "height": 519,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/fac278158987d4a0cf12.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第16页插图",
+          "width": 1300,
+          "height": 650,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "游泳",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "远足",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Let’s translate!",
+        "Swimming",
+        "Hiking"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/d918275f26fea112be54.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第17页插图",
+          "width": 900,
+          "height": 519,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/fac278158987d4a0cf12.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第17页插图",
+          "width": 1300,
+          "height": 650,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Swimming",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Hiking",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "Let’s translate!",
+        "园艺",
+        "观光"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07ef9041bcf5aadb679d.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第18页插图",
+          "width": 1000,
+          "height": 666,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/00c8ea88a79829f88a61.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第18页插图",
+          "width": 669,
+          "height": 446,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "园艺",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "观光",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "Let’s translate!",
+        "Gardening",
+        "Sightseeing"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07ef9041bcf5aadb679d.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第19页插图",
+          "width": 1000,
+          "height": 666,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/00c8ea88a79829f88a61.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第19页插图",
+          "width": 669,
+          "height": 446,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Gardening",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Sightseeing",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "Let’s translate!",
+        "浮潜",
+        "冲浪"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07f2920ea3b87e6dfabc.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第20页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/65a3c751a8e46d69771a.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第20页插图",
+          "width": 612,
+          "height": 408,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "浮潜",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "冲浪",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "Let’s translate!",
+        "Snorkeling",
+        "Surfing"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/07f2920ea3b87e6dfabc.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第21页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/65a3c751a8e46d69771a.svg",
+          "alt": "翻译练习 · Let’s translate!：原课件第21页插图",
+          "width": 612,
+          "height": 408,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Let’s translate!"
+      },
+      "lines": [
+        {
+          "en": "Let’s translate!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Snorkeling",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "Surfing",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "          3.\nReading",
+        "读"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "3. Reading：原课件第22页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "3. Reading：原课件第22页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "3. Reading"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "读",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "Person 1: School is finally done!\n学校终于放学了！\nPerson 2:  Yes, we should do something to celebrate.\n是的，我们应该做点什么来庆祝。\nPerson 1: We should do a fun summer activity.\n我们应该做一个有趣的暑期活动\nPerson 2: Okay, what should we do?\n好吧，我们该怎么办？"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: School is finally done!",
+          "readEn": "School is finally done!",
+          "zh": "学校终于放学了！",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Yes, we should do something to celebrate.",
+          "readEn": "Yes, we should do something to celebrate.",
+          "zh": "是的，我们应该做点什么来庆祝。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: We should do a fun summer activity.",
+          "readEn": "We should do a fun summer activity.",
+          "zh": "我们应该做一个有趣的暑期活动",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Okay, what should we do?",
+          "readEn": "Okay, what should we do?",
+          "zh": "好吧，我们该怎么办？",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "Person 1: Do you want to do something in the water? Like snorkeling, kayaking, or surfing?\n你想在水里做点什么吗？喜欢浮潜、皮划艇或冲浪吗？\nPerson 2:  I think the water will be too cold for that.\n我觉得水太冷了。\nPerson 1: Okay, then we should travel somewhere.\n好吧，那我们应该去某个地方旅行。\nPerson 2: Yes, we should go sightseeing\n是的，我们应该去观光"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Do you want to do something in the water? Like snorkeling, kayaking, or surfing?",
+          "readEn": "Do you want to do something in the water? Like snorkeling, kayaking, or surfing?",
+          "zh": "你想在水里做点什么吗？比如浮潜、皮划艇或冲浪。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: I think the water will be too cold for that.",
+          "readEn": "I think the water will be too cold for that.",
+          "zh": "我觉得水太冷了。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: Okay, then we should travel somewhere.",
+          "readEn": "Okay, then we should travel somewhere.",
+          "zh": "好吧，那我们应该去某个地方旅行。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Yes, we should go sightseeing",
+          "readEn": "Yes, we should go sightseeing",
+          "zh": "是的，我们应该去观光",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "Person 1:  Yes, I agree.\n是的，我同意。\nPerson 2:  We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.\n我们可以参观自由女神像、金桥或大本钟。\nPerson 1: We should go somewhere that is close to Massachusetts.\n我们应该去靠近马萨诸塞州的地方。\nPerson 2: I think New York is close. It takes 4 hours to drive to there.\n我认为纽约很近。开车到那里需要4个小时."
+      ],
+      "images": [],
+      "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Yes, I agree.",
+          "readEn": "Yes, I agree.",
+          "zh": "是的，我同意。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.",
+          "readEn": "We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.",
+          "zh": "我们可以参观自由女神像、金桥或大本钟。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: We should go somewhere that is close to Massachusetts.",
+          "readEn": "We should go somewhere that is close to Massachusetts.",
+          "zh": "我们应该去靠近马萨诸塞州的地方。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: I think New York is close. It takes 4 hours to drive there.",
+          "readEn": "I think New York is close. It takes 4 hours to drive there.",
+          "zh": "我认为纽约很近。开车到那里需要4个小时.",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "Person 1: Great, we can take my car to see the Statue of Liberty \n太好了，我们可以坐我的车去看自由女神像\nPerson 2:  Yes, the road trip will be fun. \n是的，公路旅行会很有趣。\nPerson 1: Are you ready to go?\u000b你准备好了吗？\nPerson 2:  Yes, let’s drive to New York now.\n是的，我们现在开车去纽约"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Great, we can take my car to see the Statue of Liberty",
+          "readEn": "Great, we can take my car to see the Statue of Liberty",
+          "zh": "太好了，我们可以坐我的车去看自由女神像",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Yes, the road trip will be fun.",
+          "readEn": "Yes, the road trip will be fun.",
+          "zh": "是的，公路旅行会很有趣。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: Are you ready to go?",
+          "readEn": "Are you ready to go?",
+          "zh": "你准备好了吗？",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Yes, let’s drive to New York now.",
+          "readEn": "Yes, let’s drive to New York now.",
+          "zh": "是的，我们现在开车去纽约",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "Today is our last class. I hope you all have a wonderful summer! Remember to keep studying English, and I'll see you next year!",
+        "今天是我们最后一堂课。我希望你们都有一个美好的夏天！记得继续学习英语，我们明年再见！\nJīntiān shì wǒmen zuìhòu yī jié kè. Wǒ xīwàng nǐmen yǒu yīgè měihǎo de xiàtiān! Jìdé jìxù xuéxí yīngyǔ, wǒmen míngnián zàijiàn!"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Today is our last class. I hope you all have a wonderful summer! Remember to keep studying English, and I'll see you next year!"
+      },
+      "lines": [
+        {
+          "en": "Today is our last class. I hope you all have a wonderful summer! Remember to keep studying English, and I'll see you next year!",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "今天是我们最后一堂课。我希望你们都有一个美好的夏天！记得继续学习英语，我们明年再见！",
+          "py": "Jīntiān shì wǒmen zuìhòu yī jié kè. Wǒ xīwàng nǐmen yǒu yīgè měihǎo de xiàtiān! Jìdé jìxù xuéxí yīngyǔ, wǒmen míngnián zàijiàn!"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/972de04ba2ef5986a9b9.svg",
+          "alt": "彩色 Summer 字母、太阳和孩子们，英文祝福 Have a great Summer Vacation!",
+          "width": 1200,
+          "height": 675,
+          "decorative": false
+        }
+      ],
+      "note": "本页原文在图片内：Have a great Summer Vacation!（祝您暑假愉快！）",
+      "kind": "image",
+      "head": {
+        "en": "Have a great Summer Vacation!",
+        "zh": "暑假祝福"
+      },
+      "lines": []
+    }
+  ]
+}

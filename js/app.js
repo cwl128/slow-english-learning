@@ -1,9 +1,9 @@
-/* 第一课：本机续学、每组五句、可选录音。无账号、无本站上传。 */
+/* Eight independent local learning records; five items per group, optional recording. */
 "use strict";
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const tokenize = text => text.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || [];
+const tokenize = text => text.match(/[A-Za-z]+(?:['’‘-][A-Za-z]+)*|\d+(?::\d+)?(?:[-–]\d+)?/g) || [];
 const GROUP_SIZE = 5;
 const DEFAULT_SETTINGS = {speed:"0.8", fontScale:"1", autoSpeak:true, hint:false, voiceURI:"", recognition:true};
 let storageAvailable = true;
@@ -19,16 +19,72 @@ for (const key of ["speed", "fontScale"]) {
 }
 for (const key of ["autoSpeak", "recognition"]) if (typeof oldSettings[key] === "boolean") settings[key] = oldSettings[key];
 if (typeof oldSettings.voiceURI === "string") settings.voiceURI = oldSettings.voiceURI;
-let currentLesson = LESSONS[0];
-const totalItems = currentLesson.items.length;
-const storedProgress = readStored("yl-en-progress-v1");
-const progress = {lessonId: currentLesson.id, index:0, reviewed:[], started:false};
-if (storedProgress && storedProgress.lessonId === currentLesson.id) {
-  if (Number.isInteger(storedProgress.index) && storedProgress.index >= 0 && storedProgress.index < totalItems) progress.index = storedProgress.index;
-  if (Array.isArray(storedProgress.reviewed)) progress.reviewed = [...new Set(storedProgress.reviewed.filter(i => Number.isInteger(i) && i >= 0 && i < totalItems))];
-  progress.started = storedProgress.started === true;
+const legacyProgress = readStored("yl-en-progress-v1");
+const savedCourses = readStored("yl-en-progress-v2");
+const courseProgress = {version:2, lastCourseId:"greet1", courses:{}};
+if (savedCourses?.version === 2 && savedCourses.courses && typeof savedCourses.courses === "object") {
+  for (const lesson of LESSONS) if (savedCourses.courses[lesson.id]) courseProgress.courses[lesson.id] = savedCourses.courses[lesson.id];
+  if (LESSONS.some(l => l.id === savedCourses.lastCourseId)) courseProgress.lastCourseId = savedCourses.lastCourseId;
 }
-let currentIndex = progress.index;
+if (!courseProgress.courses.greet1 && legacyProgress?.lessonId === "greet1") courseProgress.courses.greet1 = legacyProgress;
+let currentLesson = {...LESSONS[0], items:[], slides:[]};
+let totalItems = 0;
+let progress = {index:0, reviewed:[], started:false, pptIndex:0};
+let currentIndex = 0;
+let courseLoadToken = 0;
+let courseLoading = false;
+const courseCache = new Map();
+function normalizeProgress(lesson) {
+  const old = courseProgress.courses[lesson.id] || {};
+  return {lessonId:lesson.id,
+    index:Number.isInteger(old.index) && old.index >= 0 && old.index < lesson.items.length ? old.index : 0,
+    reviewed:Array.isArray(old.reviewed) ? [...new Set(old.reviewed.filter(i => Number.isInteger(i) && i >= 0 && i < lesson.items.length))] : [],
+    started:old.started === true,
+    pptIndex:Number.isInteger(old.pptIndex) && old.pptIndex >= 0 && old.pptIndex < lesson.slides.length ? old.pptIndex : 0};
+}
+async function selectCourse(id) {
+  const meta = LESSONS.find(l => l.id === id);
+  if (!meta) return;
+  stopSpeaking(); stopRecSoft();
+  const token = ++courseLoadToken;
+  courseLoading = true; showScreen("home");
+  $("#course-status").textContent = "正在打开「" + meta.title + "」…";
+  try {
+    let lesson = courseCache.get(id);
+    if (!lesson) {
+      const response = await fetch(meta.data + "?v=20261003-courses1");
+      if (!response.ok) throw new Error("course load failed");
+      lesson = await response.json();
+      if (lesson.id !== id || lesson.items.length !== meta.itemCount || lesson.slides.length !== meta.pageCount) throw new Error("invalid course");
+      courseCache.set(id, lesson);
+    }
+    if (token !== courseLoadToken) return;
+    currentLesson = lesson; totalItems = lesson.items.length;
+    progress = normalizeProgress(lesson); currentIndex = progress.index;
+    courseProgress.lastCourseId = id; courseLoading = false; saveProgress();
+    $("#course-status").textContent = "已打开「" + meta.title + "」，请选择复习方式。";
+    showScreen("home");
+  } catch {
+    if (token !== courseLoadToken) return;
+    courseLoading = false; renderHome();
+    $("#course-status").textContent = "这课暂时没有打开，请检查网络，再点课程重试。";
+  }
+}
+function returnHome() {
+  ++courseLoadToken; courseLoading = false;
+  $("#course-status").textContent = ""; showScreen("home");
+}
+function renderCatalog() {
+  const catalog = $("#course-catalog"); catalog.replaceChildren();
+  for (const meta of LESSONS) {
+    const button = document.createElement("button"); button.type = "button";
+    button.className = "course-choice"; button.dataset.course = meta.id;
+    button.setAttribute("aria-pressed", String(meta.id === currentLesson.id));
+    const record = courseProgress.courses[meta.id];
+    button.innerHTML = '<b>' + escapeHtml(meta.title) + '</b><span>' + meta.pageCount + ' 页课件 · ' + meta.itemCount + ' 条跟读</span><small>' + (record?.started ? '已复习 ' + new Set(Array.isArray(record.reviewed) ? record.reviewed.filter(i => Number.isInteger(i) && i>=0 && i<meta.itemCount) : []).size + ' 条' : '从这里开始') + '</small>';
+    button.addEventListener("click", () => selectCourse(meta.id)); catalog.append(button);
+  }
+}
 let screen = "home";
 let completedGroup = 0;
 let speakToken = 0;
@@ -48,7 +104,10 @@ function storeValue(key, value) {
   updateStorageNote();
 }
 function saveSettings() { storeValue("yl-en-settings", settings); }
-function saveProgress() { storeValue("yl-en-progress-v1", progress); }
+function saveProgress() {
+  courseProgress.courses[currentLesson.id] = progress;
+  storeValue("yl-en-progress-v2", courseProgress);
+}
 function updateStorageNote() {
   const note = $("#storage-note");
   if (note) note.textContent = storageAvailable ? "学习位置只保存在这台设备上。" : "浏览器无法保存进度，本次仍可正常复习；下次可能需要重新选句子。";
@@ -179,11 +238,21 @@ function showScreen(name) {
 }
 function renderHome() {
   const count = progress.reviewed.length;
-  $("#btn-start-practice").textContent = count === totalItems ? "再复习一遍 →" : progress.started ? "继续上次学习 →" : "开始复习 →";
-  $("#home-progress").textContent = progress.started ? "已复习 " + count + "／" + totalItems + " 句 · 接着练第 " + (groupOf(progress.index)+1) + " 组第 " + (progress.index%GROUP_SIZE+1) + " 句" : "共 15 句 · 分成 3 组";
-  updateStorageNote();
+  $("#home-title").textContent = currentLesson.name;
+  $("#home-course-label").textContent = currentLesson.title + " · 课后复习";
+  $("#btn-start-practice").textContent = count === totalItems && totalItems ? "再复习一遍 →" : progress.started ? "继续上次学习 →" : "开始复习 →";
+  $("#home-progress").textContent = totalItems ? progress.started ? "已复习 " + count + "／" + totalItems + " 条 · 接着练第 " + (groupOf(progress.index)+1) + " 组第 " + (progress.index%GROUP_SIZE+1) + " 条" : "共 " + totalItems + " 条 · 分成 " + Math.ceil(totalItems/GROUP_SIZE) + " 组" : "请稍等，正在准备课程。";
+  for (const id of ["btn-start-practice","btn-open-ppt","btn-open-practice"]) $("#"+id).disabled = courseLoading || !totalItems;
+  $("#practice-menu-note").textContent = currentLesson.itemCount + " 条跟读，想练哪条就选哪条";
+  $$(".course-label").forEach(el => el.textContent = currentLesson.title);
+  const download = $("#ppt-download"); download.href = currentLesson.download;
+  download.textContent = "下载「" + currentLesson.title + "」原版 PPT（" + Math.ceil(currentLesson.downloadBytes/1048576) + " MB）";
+  download.hidden = !totalItems || courseLoading;
+  $("#ppt-course-download").href = currentLesson.download;
+  renderCatalog(); updateStorageNote();
 }
 function enterPractice(index, {play = true} = {}) {
+  if (courseLoading || !totalItems) return;
   currentIndex = index; progress.index = index; progress.started = true; saveProgress();
   showScreen("practice");
   if (play && settings.autoSpeak) speakWholePhrase();
@@ -213,6 +282,7 @@ function renderPractice() {
   const item = getCurrentItem(); const group = groupOf(currentIndex);
   $("#practice-progress").textContent = "第 " + (group+1) + " 组 · 本组第 " + (currentIndex%GROUP_SIZE+1) + "／" + Math.min(GROUP_SIZE,totalItems-group*GROUP_SIZE) + " 句";
   $("#phrase-en").textContent = item.en; $("#phrase-zh").textContent = item.zh;
+  $("#phrase-source").textContent = currentLesson.title + " · 原课件第 " + item.sourcePage + " 页" + (item.note ? " · " + item.note : "");
   $("#phrase-hint").textContent = item.hint || ""; $("#hint-details").hidden = !item.hint; $("#hint-details").open = false;
   $(".word-details").open = false; $("#audio-note").textContent = "";
   const chips = $("#word-chips"); chips.replaceChildren();
@@ -277,11 +347,12 @@ async function startRecording(owner = "practice") {
         recognition.start();
       } catch { session.error = "recognition-unavailable"; }
     }
-    const deadline = Date.now() + 20000;
+    const limitSeconds = isSound ? 20 : Math.min(90, Math.max(20, 10 + tokenize(getCurrentItem().en).length * 2));
+    const deadline = Date.now() + limitSeconds * 1000;
     const update = () => { if (!validSession(session)) return; const seconds = Math.max(0, Math.ceil((deadline-Date.now())/1000)); (isSound ? $("#sound-rec-status") : $("#rec-timer")).textContent = "正在录音，最多还有 " + seconds + " 秒。读完请点结束。"; };
     if (isSound) $("#sound-rec").textContent = "■ 结束录音";
     else $("#record-status").textContent = "正在录音，读完点“结束录音”。";
-    update(); session.timer = setInterval(update,1000); session.limit = setTimeout(() => finishRecording(),20000);
+    update(); session.timer = setInterval(update,1000); session.limit = setTimeout(() => finishRecording(),limitSeconds * 1000);
   } catch (error) {
     if (!validSession(session)) return;
     releaseRecording(session); rec = null;
@@ -370,7 +441,7 @@ function goNext() {
     const start = completedGroup*GROUP_SIZE;
     const count = progress.reviewed.filter(i => i >= start && i < start+GROUP_SIZE).length;
     $("#done-heading").textContent = "第 " + (completedGroup+1) + " 组复习告一段落！";
-    $("#done-body").innerHTML = '<p class="done-meta">这一组已复习 ' + count + '／5 句</p><p>第一课累计复习 ' + progress.reviewed.length + '／15 句，重复练习只计一次。</p><p>休息一下也很好，下次可以接着学。</p>';
+    $("#done-body").innerHTML = '<p class="done-meta">这一组已复习 ' + count + '／' + Math.min(GROUP_SIZE,totalItems-start) + ' 条</p><p>' + escapeHtml(currentLesson.title) + '累计复习 ' + progress.reviewed.length + '／' + totalItems + ' 条，重复练习只计一次。</p><p>休息一下也很好，下次可以接着学。</p>';
     $("#btn-done-continue").hidden = currentIndex === totalItems-1;
     $("#btn-done-again").textContent = "再练这一组";
     $("#dialog-done").showModal();
@@ -383,13 +454,13 @@ function updateSettingsUI() {
 }
 function openDialog(id) { stopSpeaking(); $("#"+id).showModal(); }
 function bindEvents() {
-  $(".brand").addEventListener("click", event => {event.preventDefault(); showScreen("home");});
-  $("#btn-home").addEventListener("click", () => showScreen("home"));
+  $(".brand").addEventListener("click", event => {event.preventDefault(); returnHome();});
+  $("#btn-home").addEventListener("click", returnHome);
   $("#btn-open-settings").addEventListener("click", () => {refreshVoices(); openDialog("dialog-settings");});
   $("#btn-help").addEventListener("click", () => openDialog("dialog-help"));
   $$(".close-dialog").forEach(button => button.addEventListener("click", () => button.closest("dialog").close()));
   $$("dialog").forEach(dialog => dialog.addEventListener("close", stopSpeaking));
-  $("#dialog-done").addEventListener("cancel", event => {event.preventDefault(); showScreen("home");});
+  $("#dialog-done").addEventListener("cancel", event => {event.preventDefault(); returnHome();});
   $("#btn-start-practice").addEventListener("click", () => enterPractice(progress.index));
   $("#btn-open-practice").addEventListener("click", () => showScreen("lesson"));
   $("#btn-back-lesson").addEventListener("click", () => showScreen("lesson"));
@@ -419,8 +490,7 @@ function init() {
   if(window.speechSynthesis) speechSynthesis.addEventListener("voiceschanged", refreshVoices);
   $("#wechat-guide").hidden = !/MicroMessenger/i.test(navigator.userAgent);
   showScreen("home");
-  const download = $("#ppt-download");
-  fetch(download.href, {method:"HEAD"}).then(response => { if (response.ok && !/text\/html/i.test(response.headers.get("content-type") || "")) download.hidden = false; }).catch(() => {});
+  selectCourse(courseProgress.lastCourseId);
   window.addEventListener("pagehide", () => {stopSpeaking();stopRecSoft();});
   document.addEventListener("visibilitychange", () => {if(document.hidden) {stopSpeaking();if(rec) {const owner=rec.owner;stopRecSoft();if(owner==="practice")resetRecordUI();else {$("#sound-rec").textContent="🎤 录下我读的声音";$("#sound-rec-status").textContent="已停止录音，可以重新录。";}}}});
 }

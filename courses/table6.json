@@ -1,0 +1,1224 @@
+{
+  "id": "table6",
+  "number": 6,
+  "title": "第6课 · 餐桌礼仪与餐具",
+  "name": "餐桌礼仪与餐具",
+  "titleEn": "Table Manners / Tableware",
+  "pageCount": 33,
+  "itemCount": 32,
+  "data": "courses/table6.json",
+  "download": "docs/table6.pptx",
+  "downloadBytes": 9562573,
+  "sourceUrl": "https://docs.google.com/presentation/d/1FQOSxkzNLVu3Vw6cReWx6vyDprcFtVVG/edit",
+  "sourceSha256": "bef3f6ab34cf694da99aac7c5120c0392a65aed950a02f39db41d2c1b471338a",
+  "items": [
+    {
+      "en": "Menu",
+      "zh": "菜单",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Can I have the menu?",
+      "zh": "我可以要菜单吗？",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Order",
+      "zh": "点菜",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Do you want to order the drinks first?",
+      "zh": "你想先点饮料吗？",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Check",
+      "zh": "帐单",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I can take the check now.",
+      "zh": "我现在可以拿账单了",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Dinner",
+      "zh": "晚餐",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Dinner is the last meal of the day.",
+      "zh": "晚餐是一天中的最后一餐。",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Dish",
+      "zh": "菜",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "That dish was very good.",
+      "zh": "那一道菜很好吃。",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Napkin",
+      "zh": "餐巾纸",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "There is a stack of napkins on the dinner table.",
+      "zh": "餐桌上有一叠餐巾纸。",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Spoon",
+      "zh": "勺子",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "You drink soup with a spoon.",
+      "zh": "你用勺子喝湯。",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Fork",
+      "zh": "叉子",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Food is easy to pick up with a fork.",
+      "zh": "用叉子很容易拿起食物.",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Drink",
+      "zh": "饮料",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "People order their drinks before their meal.",
+      "zh": "人们在饭前点饮料。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Waiter/Waitress",
+      "zh": "服务员",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The waitress brings you your food.",
+      "zh": "服务员为您端来食物。",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Allergic",
+      "zh": "过敏",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Tell the waiter what you are allergic to before you order.",
+      "zh": "点餐前告诉服务员你对什么过敏。",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "I will take you to your seat.",
+      "zh": "我会带你到你的座位.",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Thank you!",
+      "zh": "谢谢",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Here is the menu. What would you like to drink?",
+      "zh": "这是菜单。请问您想喝点什么？",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Just water please.",
+      "zh": "请给我水就好。",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "What do you want for your main dish?",
+      "zh": "您的主菜想要什么？",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Can I have pasta?",
+      "zh": "我可以吃面食吗？",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Do you have any allergies?",
+      "zh": "你对什么过敏吗？",
+      "sourcePage": 31,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I do not have any allergies.",
+      "zh": "我没有任何过敏症。",
+      "sourcePage": 31,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Okay, the food will come soon.",
+      "zh": "好的，食物很快就会来",
+      "sourcePage": 32,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "sourcePage": 32,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "第六课 \nTable Manners/Tableware:\n餐桌礼仪/餐具\nCānzhuō lǐyí"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/71eb0b46e92dc6413783.svg",
+          "alt": "第6课 · 餐桌礼仪与餐具：原课件第1页插图",
+          "width": 750,
+          "height": 938,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Table Manners / Tableware",
+        "zh": "第6课 · 餐桌礼仪与餐具"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第六课",
+          "py": ""
+        },
+        {
+          "en": "Table Manners/Tableware:",
+          "zh": "餐桌礼仪/餐具",
+          "py": "Cānzhuō lǐyí"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "1. Vocabulary"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "词汇",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Menu\n菜单 Càidān\nCan I have the menu? \n我可以要菜单吗？\nWǒ kěyǐ yào càidān ma? "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/05487ab5ba04f059428c.svg",
+          "alt": "菜单：原课件第3页插图",
+          "width": 385,
+          "height": 480,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Menu",
+        "zh": "菜单",
+        "py": "Càidān",
+        "readEn": "Menu"
+      },
+      "lines": [
+        {
+          "en": "Can I have the menu?",
+          "zh": "我可以要菜单吗？",
+          "py": "Wǒ kěyǐ yào càidān ma?",
+          "readEn": "Can I have the menu?"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Order\n点菜 Diǎn cài\nDo you want to order the drinks first?\n你想先点饮料吗？\nNín xiǎng xiān diǎn yǐnliào ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0495bd4d3eb897ee0aea.svg",
+          "alt": "点菜：原课件第4页插图",
+          "width": 201,
+          "height": 251,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Order",
+        "zh": "点菜",
+        "py": "Diǎn cài",
+        "readEn": "Order"
+      },
+      "lines": [
+        {
+          "en": "Do you want to order the drinks first?",
+          "zh": "你想先点饮料吗？",
+          "py": "Nín xiǎng xiān diǎn yǐnliào ma?",
+          "readEn": "Do you want to order the drinks first?"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Check\n帐单 Zhàng dān\nI can take the check now.\n我现在可以拿到食品账单\nWǒ xiànzài kěyǐ huòdé shípǐn zhàngdān"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/de706ec60a4577bc6d38.svg",
+          "alt": "帐单：原课件第5页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Check",
+        "zh": "帐单",
+        "py": "Zhàng dān",
+        "readEn": "Check"
+      },
+      "lines": [
+        {
+          "en": "I can take the check now.",
+          "zh": "我现在可以拿账单了",
+          "py": "Wǒ xiànzài kěyǐ ná zhàngdān le",
+          "readEn": "I can take the check now."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Dinner\n晚餐 Wǎncān\nDinner is the last meal of the day.\n晚餐是一天中的最后一餐。\nWǎncān shì yītiān zhōng de zuìhòu yī dùn fàn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/bf3211c454d3f86c9e5e.svg",
+          "alt": "晚餐：原课件第6页插图",
+          "width": 1600,
+          "height": 1136,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Dinner",
+        "zh": "晚餐",
+        "py": "Wǎncān",
+        "readEn": "Dinner"
+      },
+      "lines": [
+        {
+          "en": "Dinner is the last meal of the day.",
+          "zh": "晚餐是一天中的最后一餐。",
+          "py": "Wǎncān shì yītiān zhōng de zuìhòu yī dùn fàn.",
+          "readEn": "Dinner is the last meal of the day."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Dish\n菜 Cài\nThat dish was very good.\n那一道菜很好吃。\nNà dào cài fēicháng hǎo."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/4ac60f9ef85805c27081.svg",
+          "alt": "菜：原课件第7页插图",
+          "width": 851,
+          "height": 630,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Dish",
+        "zh": "菜",
+        "py": "Cài",
+        "readEn": "Dish"
+      },
+      "lines": [
+        {
+          "en": "That dish was very good.",
+          "zh": "那一道菜很好吃。",
+          "py": "Nà dào cài fēicháng hǎo.",
+          "readEn": "That dish was very good."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Napkin\n餐巾纸 cānjīnzhǐ\nThere is a stack of napkins on the dinner table.\n餐桌上有一叠餐巾纸。\nCānzhuō shàng yǒu dié cānjīnzhǐ"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/2bdef7ae5e94d3095bc7.svg",
+          "alt": "餐巾纸：原课件第8页插图",
+          "width": 300,
+          "height": 243,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Napkin",
+        "zh": "餐巾纸",
+        "py": "cānjīnzhǐ",
+        "readEn": "Napkin"
+      },
+      "lines": [
+        {
+          "en": "There is a stack of napkins on the dinner table.",
+          "zh": "餐桌上有一叠餐巾纸。",
+          "py": "Cānzhuō shàng yǒu dié cānjīnzhǐ",
+          "readEn": "There is a stack of napkins on the dinner table."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Spoon\n勺子 Sháozi\nYou drink soup with a spoon.\n你用勺子喝湯。\nNǐ yòng sháozi hē tāng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/58c4ea366f7618f71e82.svg",
+          "alt": "勺子：原课件第9页插图",
+          "width": 1600,
+          "height": 1063,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Spoon",
+        "zh": "勺子",
+        "py": "Sháozi",
+        "readEn": "Spoon"
+      },
+      "lines": [
+        {
+          "en": "You drink soup with a spoon.",
+          "zh": "你用勺子喝湯。",
+          "py": "Nǐ yòng sháozi hē tāng.",
+          "readEn": "You drink soup with a spoon."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Fork\n叉子 Chāzi\nFood is easy to pick up with a fork.\n用叉子很容易拿起食物.\nYòng chāzi hěn róngyì ná qǐ shíwù."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/30a31f52952b72499a66.svg",
+          "alt": "叉子：原课件第10页插图",
+          "width": 958,
+          "height": 918,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Fork",
+        "zh": "叉子",
+        "py": "Chāzi",
+        "readEn": "Fork"
+      },
+      "lines": [
+        {
+          "en": "Food is easy to pick up with a fork.",
+          "zh": "用叉子很容易拿起食物.",
+          "py": "Yòng chāzi hěn róngyì ná qǐ shíwù.",
+          "readEn": "Food is easy to pick up with a fork."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Drink\n饮料 Yǐnliào\nPeople order their drinks before their meal.\n人们在饭前点饮料。\nRénmen zài fàn qián diǎn yǐnliào."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6451e39f271f1f645dd2.svg",
+          "alt": "饮料：原课件第11页插图",
+          "width": 1600,
+          "height": 980,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Drink",
+        "zh": "饮料",
+        "py": "Yǐnliào",
+        "readEn": "Drink"
+      },
+      "lines": [
+        {
+          "en": "People order their drinks before their meal.",
+          "zh": "人们在饭前点饮料。",
+          "py": "Rénmen zài fàn qián diǎn yǐnliào.",
+          "readEn": "People order their drinks before their meal."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Waiter/Waitress\n服务员 Fúwùyuán\nThe waitress brings\nyou your food.\n服务员为您端来食物。\nFúwùyuán wèi nín duān lái shíwù."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6531041d95a06a5af455.svg",
+          "alt": "服务员：原课件第12页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Waiter/Waitress",
+        "zh": "服务员",
+        "py": "Fúwùyuán",
+        "readEn": "Waiter/Waitress"
+      },
+      "lines": [
+        {
+          "en": "The waitress brings you your food.",
+          "zh": "服务员为您端来食物。",
+          "py": "Fúwùyuán wèi nín duān lái shíwù.",
+          "readEn": "The waitress brings you your food."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "Allergic\n过敏 Guòmǐn\nTell the waiter what you are allergic to before you order.\n点餐前告诉服务员你对什\n么过敏。\nDiǎn cān qián gàosù fúwùyuán nǐ duì shénme guòmǐn."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c889c4cb9c0e595bfb4f.svg",
+          "alt": "过敏：原课件第13页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Allergic",
+        "zh": "过敏",
+        "py": "Guòmǐn",
+        "readEn": "Allergic"
+      },
+      "lines": [
+        {
+          "en": "Tell the waiter what you are allergic to before you order.",
+          "zh": "点餐前告诉服务员你对什么过敏。",
+          "py": "Diǎn cān qián gàosù fúwùyuán nǐ duì shénme guòmǐn.",
+          "readEn": "Tell the waiter what you are allergic to before you order."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 2. Translate to English"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "点菜"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0495bd4d3eb897ee0aea.svg",
+          "alt": "翻译练习 · 点菜：原课件第15页插图",
+          "width": 201,
+          "height": 251,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 点菜"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "点菜",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "Order"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/0495bd4d3eb897ee0aea.svg",
+          "alt": "翻译练习 · Order：原课件第16页插图",
+          "width": 201,
+          "height": 251,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Order"
+      },
+      "lines": [
+        {
+          "en": "Order",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "勺子"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/58c4ea366f7618f71e82.svg",
+          "alt": "翻译练习 · 勺子：原课件第17页插图",
+          "width": 1600,
+          "height": 1063,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 勺子"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "勺子",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "Spoon"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/58c4ea366f7618f71e82.svg",
+          "alt": "翻译练习 · Spoon：原课件第18页插图",
+          "width": 1600,
+          "height": 1063,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Spoon"
+      },
+      "lines": [
+        {
+          "en": "Spoon",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "菜单"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/05487ab5ba04f059428c.svg",
+          "alt": "翻译练习 · 菜单：原课件第19页插图",
+          "width": 385,
+          "height": 480,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 菜单"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "菜单",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "Menu"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/05487ab5ba04f059428c.svg",
+          "alt": "翻译练习 · Menu：原课件第20页插图",
+          "width": 385,
+          "height": 480,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Menu"
+      },
+      "lines": [
+        {
+          "en": "Menu",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "帐单"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/de706ec60a4577bc6d38.svg",
+          "alt": "翻译练习 · 帐单：原课件第21页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 帐单"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "帐单",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "Check"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/de706ec60a4577bc6d38.svg",
+          "alt": "翻译练习 · Check：原课件第22页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Check"
+      },
+      "lines": [
+        {
+          "en": "Check",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "Check"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/de706ec60a4577bc6d38.svg",
+          "alt": "翻译练习 · Check：原课件第23页插图",
+          "width": 612,
+          "height": 612,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Check"
+      },
+      "lines": [
+        {
+          "en": "Check",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "饮料"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6451e39f271f1f645dd2.svg",
+          "alt": "翻译练习 · 饮料：原课件第24页插图",
+          "width": 1600,
+          "height": 980,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 饮料"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "饮料",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "Drinks"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6451e39f271f1f645dd2.svg",
+          "alt": "翻译练习 · Drinks：原课件第25页插图",
+          "width": 1600,
+          "height": 980,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Drinks"
+      },
+      "lines": [
+        {
+          "en": "Drinks",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "服务员 "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6531041d95a06a5af455.svg",
+          "alt": "翻译练习 · 服务员：原课件第26页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 服务员"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "服务员",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "Waiter/Waitress"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6531041d95a06a5af455.svg",
+          "alt": "翻译练习 · Waiter/Waitress：原课件第27页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Waiter/Waitress"
+      },
+      "lines": [
+        {
+          "en": "Waiter/Waitress",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [
+        "          3.\nReading",
+        "读"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "3. Reading"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "读",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "sourceTexts": [
+        "Person 1: (Waiter/Waitress) \nI will take you to your seat. \n我会带你到你的座位.\nWǒ huì dài nǐ dào nǐ de zuòwèi shàng.\n\u000bPerson 2:  Thank you! \n谢谢 Xièxiè\nPerson 1: (Waiter/Waitress)\n Here is the menu. What would you like to drink? \n这是菜单。请问您想喝点什么？\nZhè shì càidān. Qǐngwèn nín xiǎng hē diǎn shénme?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/5b7a309190e501e68c1f.svg",
+          "alt": "对话练习：原课件第29页插图",
+          "width": 640,
+          "height": 395,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: I will take you to your seat.",
+          "readEn": "I will take you to your seat.",
+          "zh": "我会带你到你的座位.",
+          "py": "Wǒ huì dài nǐ dào nǐ de zuòwèi shàng."
+        },
+        {
+          "en": "Person 2: Thank you!",
+          "readEn": "Thank you!",
+          "zh": "谢谢",
+          "py": "Xièxiè"
+        },
+        {
+          "en": "Person 1: Here is the menu. What would you like to drink?",
+          "readEn": "Here is the menu. What would you like to drink?",
+          "zh": "这是菜单。请问您想喝点什么？",
+          "py": "Zhè shì càidān. Qǐngwèn nín xiǎng hē diǎn shénme?"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "sourceTexts": [
+        "Person 2:  Just water please. \n请只喝水。\nQǐng zhǐ hē shuǐ\nPerson 1: (Waiter/Waitress) \nWhat do you want for your main dish? \n您的主菜想要什么？\nNín de zhǔ cài xiǎng yào shénme?\nPerson 2:  Can I have pasta? \n我可以吃面食吗？\nWǒ kěyǐ chī miànshí ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/82b0838d2fc84273512e.svg",
+          "alt": "对话练习：原课件第30页插图",
+          "width": 800,
+          "height": 534,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: Just water please.",
+          "readEn": "Just water please.",
+          "zh": "请给我水就好。",
+          "py": "Qǐng gěi wǒ shuǐ jiù hǎo"
+        },
+        {
+          "en": "Person 1: What do you want for your main dish?",
+          "readEn": "What do you want for your main dish?",
+          "zh": "您的主菜想要什么？",
+          "py": "Nín de zhǔ cài xiǎng yào shénme?"
+        },
+        {
+          "en": "Person 2: Can I have pasta?",
+          "readEn": "Can I have pasta?",
+          "zh": "我可以吃面食吗？",
+          "py": "Wǒ kěyǐ chī miànshí ma?"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "sourceTexts": [
+        "Person 2: (Waiter/Waitress) \nDo you have any allergies? \n你对什么过敏吗？\nNǐ duì shénme guòmǐn ma?\nPerson 1:\nI do not have any allergies.\n我没有任何过敏症。\nWǒ méiyǒu rènhé guòmǐn zhèng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/6b993265ddecaacaa43d.svg",
+          "alt": "对话练习：原课件第31页插图",
+          "width": 250,
+          "height": 250,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Do you have any allergies?",
+          "readEn": "Do you have any allergies?",
+          "zh": "你对什么过敏吗？",
+          "py": "Nǐ duì shénme guòmǐn ma?"
+        },
+        {
+          "en": "Person 2: I do not have any allergies.",
+          "readEn": "I do not have any allergies.",
+          "zh": "我没有任何过敏症。",
+          "py": "Wǒ méiyǒu rènhé guòmǐn zhèng."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "sourceTexts": [
+        "Person 2: (Waiter/Waitress) \nOkay, the food will come soon.\n好的，食物很快就会来\nHǎo de, shíwù hěn kuài jiù huì lái\nPerson 1: \nThank you.\n谢谢。\nXièxiè."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/e7e2077254ca429a5cf8.svg",
+          "alt": "对话练习：原课件第32页插图",
+          "width": 540,
+          "height": 360,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Okay, the food will come soon.",
+          "readEn": "Okay, the food will come soon.",
+          "zh": "好的，食物很快就会来",
+          "py": "Hǎo de, shíwù hěn kuài jiù huì lái"
+        },
+        {
+          "en": "Person 2: Thank you.",
+          "readEn": "Thank you.",
+          "zh": "谢谢。",
+          "py": "Xièxiè."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c3d6b977660f7c32c1df.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第33页插图",
+          "width": 340,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/94593f813b50fc9151da.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第33页插图",
+          "width": 860,
+          "height": 768,
+          "decorative": false
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you everyone! · 课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ]
+    }
+  ]
+}

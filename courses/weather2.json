@@ -1,0 +1,2146 @@
+{
+  "id": "weather2",
+  "number": 2,
+  "title": "第2课 · 天气",
+  "name": "天气",
+  "titleEn": "Weather",
+  "pageCount": 42,
+  "itemCount": 35,
+  "data": "courses/weather2.json",
+  "download": "docs/weather2.pptx",
+  "downloadBytes": 16069102,
+  "sourceUrl": "https://docs.google.com/presentation/d/1oUf3ZDjCO3F8Rvo-9QBFBb_si62j12JXdaDDRf7QhSI/edit",
+  "sourceSha256": "77d0ff77449208ce7490719c74ce57d4d2ed257c60cb65abdab0f8a451a6540d",
+  "items": [
+    {
+      "en": "Sun/ Sunny",
+      "zh": "阳光灿烂/晴天",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Wow, it’s so sunny today!",
+      "zh": "哇，今天阳光好灿烂！",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Wind/Windy",
+      "zh": "大风",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The forecast says that it’ll be really windy tomorrow.",
+      "zh": "天气预报说明天有大风。",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Rain/Rainy/Raining",
+      "zh": "下雨",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "It has been raining the whole day!",
+      "zh": "今天下了一整天的雨！",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Cloud/ Cloudy",
+      "zh": "多云",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "This week’s weather has all been cloudy.",
+      "zh": "这一周的天气都是多云。",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Fog/Foggy",
+      "zh": "大雾",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I heard it is foggy in New York.",
+      "zh": "听说纽约雾很大。",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Snow/Snowy/Snowing",
+      "zh": "下雪",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "It’s always snowing in Boston during the winter.",
+      "zh": "波士顿冬天总是下很多雪。",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Thunder/ Thundering",
+      "zh": "打雷",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "My dog and cat dislike thunder.",
+      "zh": "我的狗和猫讨厌打雷。",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Cyclone",
+      "zh": "气旋",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "A cyclone is strong winds moving in a circular motion.",
+      "zh": "气旋风是一场循环风暴.",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Hurricane",
+      "zh": "飓风",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The last hurricane we had was seven years ago.",
+      "zh": "我们上一次的飓风是七年前。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Tornado",
+      "zh": "龙卷风",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Did you see that large tornado on TV last night?",
+      "zh": "你昨晚在电视上看到大龙卷风吗?",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Hail",
+      "zh": "冰雹",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The hail fell into his car and broke the window.",
+      "zh": "冰雹掉进了他的车里，砸碎了车窗。",
+      "sourcePage": 13,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Humid",
+      "zh": "潮湿",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "It’s usually very humid in the summer, especially after it rains.",
+      "zh": "夏天一般会很潮湿，特别是下过雨后。",
+      "sourcePage": 14,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Lightning",
+      "zh": "闪电",
+      "sourcePage": 36,
+      "kind": "vocabulary",
+      "note": "词语配对；原课件第37页给出对应答案。"
+    },
+    {
+      "en": "Hello! How are you today?",
+      "zh": "你好! 你今天咋样?",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Not well.",
+      "zh": "不怎么样。",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Why?",
+      "zh": "为什么？",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Last night was so windy and cold. I had to wear a jacket to sleep.",
+      "zh": "昨晚大风还冷. 我睡觉的时候都得穿个外套。",
+      "sourcePage": 39,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Really? It was not cold for me.",
+      "zh": "真的吗？我这边没这么冷。",
+      "sourcePage": 40,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Not only that, but it was also snowing too.",
+      "zh": "不只是冷，而且还下雪了。",
+      "sourcePage": 40,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, we have been getting so much snow lately.",
+      "zh": "对啊，最近下了好多雪。",
+      "sourcePage": 40,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "We also may have a snowstorm tomorrow.",
+      "zh": "我们明天可能还有一场暴风雪。",
+      "sourcePage": 41,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "That’s too bad, let’s hope everyone is safe.",
+      "zh": "太惨了，希望大家都注意安全。",
+      "sourcePage": 41,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Me too, I wish it was sunny again.",
+      "zh": "我也是，要是天气还是晴朗的就好了。",
+      "sourcePage": 41,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "中级班秋季第一课\n At the Airport\n在机场\nBy: Emma"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "第2课 · 天气：原课件第1页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "第2课 · 天气：原课件第1页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Weather",
+        "zh": "第2课 · 天气"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第2课 · 天气",
+          "py": ""
+        },
+        {
+          "en": "Weather",
+          "zh": "天气",
+          "py": ""
+        },
+        {
+          "en": "By: Emma",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "1. Vocabulary"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "词汇",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Sun/ Sunny (suhn/suh-nee)\n阳光灿烂/晴天\nYángguāng cànlàn",
+        "Wow, it’s (it is) so sunny today!\n哇，今天阳光好灿烂！\nWa, jīntiān yángguāng hǎo cànlàn!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "阳光灿烂/晴天：原课件第3页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3c78e843912f311c3cd4.svg",
+          "alt": "阳光灿烂/晴天：原课件第3页插图",
+          "width": 1320,
+          "height": 880,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "阳光灿烂/晴天：原课件第3页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Sun/ Sunny (suhn/suh-nee)",
+        "zh": "阳光灿烂/晴天",
+        "py": "Yángguāng cànlàn",
+        "readEn": "Sun/ Sunny"
+      },
+      "lines": [
+        {
+          "en": "Wow, it’s (it is) so sunny today!",
+          "zh": "哇，今天阳光好灿烂！",
+          "py": "Wa, jīntiān yángguāng hǎo cànlàn!",
+          "readEn": "Wow, it’s so sunny today!"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Wind/Windy (wind/windee)\n大风\nDàfēng",
+        "The forecast says that it’ll (it will) be really windy tomorrow. \n天气预报说明天有大风。\nTiānqì yùbào shuōmíng tiān yǒu dàfēng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/32d7fc96c11aaa5091f0.svg",
+          "alt": "大风：原课件第4页插图",
+          "width": 320,
+          "height": 201,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "大风：原课件第4页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "大风：原课件第4页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Wind/Windy (wind/windee)",
+        "zh": "大风",
+        "py": "Dàfēng",
+        "readEn": "Wind/Windy"
+      },
+      "lines": [
+        {
+          "en": "The forecast says that it’ll (it will) be really windy tomorrow.",
+          "zh": "天气预报说明天有大风。",
+          "py": "Tiānqì yùbào shuōmíng tiān yǒu dàfēng.",
+          "readEn": "The forecast says that it’ll be really windy tomorrow."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Rain/Rainy/Raining\n(rain/rainee/raining)\n下雨\nXià yǔ",
+        "It has been raining the whole day! \n今天下了一整天的雨！\nJīntiān xiàle yī zhěng tiān de yǔ!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "下雨：原课件第5页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/a611e2db40ed6cf8834c.svg",
+          "alt": "下雨：原课件第5页插图",
+          "width": 1557,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "下雨：原课件第5页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Rain/Rainy/Raining (rain/rainee/raining)",
+        "zh": "下雨",
+        "py": "Xià yǔ",
+        "readEn": "Rain/Rainy/Raining"
+      },
+      "lines": [
+        {
+          "en": "It has been raining the whole day!",
+          "zh": "今天下了一整天的雨！",
+          "py": "Jīntiān xiàle yī zhěng tiān de yǔ!",
+          "readEn": "It has been raining the whole day!"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Cloud/ Cloudy\n(klowd/klowd-ee)\n多云\nDuō yún",
+        "This week‘s weather has all been cloudy.\n这一周的天气都是多云。\nZhè yīzhōu de tiānqì dōu shì duōyún."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "多云：原课件第6页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/30dfe4a72bca1da7245f.svg",
+          "alt": "多云：原课件第6页插图",
+          "width": 860,
+          "height": 567,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "多云：原课件第6页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Cloud/ Cloudy (klowd/klowd-ee)",
+        "zh": "多云",
+        "py": "Duō yún",
+        "readEn": "Cloud/ Cloudy"
+      },
+      "lines": [
+        {
+          "en": "This week’s weather has all been cloudy.",
+          "zh": "这一周的天气都是多云。",
+          "py": "Zhè yīzhōu de tiānqì dōu shì duōyún.",
+          "readEn": "This week’s weather has all been cloudy."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Fog/Foggy\n(fawg/fawg-ee)\n大雾\nDà wù",
+        "I heard it is (it’s) foggy in New York。\n听说纽约雾很大。\nTīng shuō niǔyuē wù hěn dà."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "大雾：原课件第7页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/c0543dad0e39ef3d6ed9.svg",
+          "alt": "大雾：原课件第7页插图",
+          "width": 1600,
+          "height": 800,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "大雾：原课件第7页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Fog/Foggy (fawg/fawg-ee)",
+        "zh": "大雾",
+        "py": "Dà wù",
+        "readEn": "Fog/Foggy"
+      },
+      "lines": [
+        {
+          "en": "I heard it is (it’s) foggy in New York。",
+          "zh": "听说纽约雾很大。",
+          "py": "Tīng shuō niǔyuē wù hěn dà.",
+          "readEn": "I heard it is foggy in New York."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Snow/Snowy/Snowing\n(snow/snow-ee/snow-ing)\n下雪\nXià xuě",
+        "It’s (it is) always snowing in Boston during the winter。\n波士顿冬天总是下很多雪。\nBōshìdùn dōngtiān zǒng shì xià hěnduō xuě."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "下雪：原课件第8页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/79218468c3e44db041ac.svg",
+          "alt": "下雪：原课件第8页插图",
+          "width": 512,
+          "height": 491,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "下雪：原课件第8页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Snow/Snowy/Snowing (snow/snow-ee/snow-ing)",
+        "zh": "下雪",
+        "py": "Xià xuě",
+        "readEn": "Snow/Snowy/Snowing"
+      },
+      "lines": [
+        {
+          "en": "It’s (it is) always snowing in Boston during the winter。",
+          "zh": "波士顿冬天总是下很多雪。",
+          "py": "Bōshìdùn dōngtiān zǒng shì xià hěnduō xuě.",
+          "readEn": "It’s always snowing in Boston during the winter."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Thunder/ Thundering\n(thuhn-dr/thuhn-dr-ing)\n打雷\nDǎ léi",
+        "My dog and cat dislike thunder。\n我的狗和猫讨厌打雷。\nWǒ de gǒu hé māo tǎoyàn dǎléi."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "打雷：原课件第9页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/25d0719d7d7f74f8f1b9.svg",
+          "alt": "打雷：原课件第9页插图",
+          "width": 249,
+          "height": 168,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "打雷：原课件第9页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Thunder/ Thundering (thuhn-dr/thuhn-dr-ing)",
+        "zh": "打雷",
+        "py": "Dǎ léi",
+        "readEn": "Thunder/ Thundering"
+      },
+      "lines": [
+        {
+          "en": "My dog and cat dislike thunder。",
+          "zh": "我的狗和猫讨厌打雷。",
+          "py": "Wǒ de gǒu hé māo tǎoyàn dǎléi.",
+          "readEn": "My dog and cat dislike thunder."
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Cyclone\n(sai-klown)\n气旋\nQìxuán",
+        "A cyclone is strong winds moving in a circular motion.\n气旋风是一场循环风暴.\nQìxuán shì yī chǎng xúnhuán fēngbào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "气旋：原课件第10页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/cded31fac5d8d666ab30.svg",
+          "alt": "气旋：原课件第10页插图",
+          "width": 1600,
+          "height": 1059,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "气旋：原课件第10页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Cyclone (sai-klown)",
+        "zh": "气旋",
+        "py": "Qìxuán",
+        "readEn": "Cyclone"
+      },
+      "lines": [
+        {
+          "en": "A cyclone is strong winds moving in a circular motion.",
+          "zh": "气旋风是一场循环风暴.",
+          "py": "Qìxuán shì yī chǎng xúnhuán fēngbào",
+          "readEn": "A cyclone is strong winds moving in a circular motion."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Hurricane\n(hur-uh-cane)\n飓风\nJù fēng",
+        "The last hurricane we had was seven years ago.\n我们上一次的飓风是七年前。\nWǒmen shàng yīcì de jùfēng shì qī nián qián."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "飓风：原课件第11页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d51568bfad807bbbdcba.svg",
+          "alt": "飓风：原课件第11页插图",
+          "width": 1600,
+          "height": 1066,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "飓风：原课件第11页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Hurricane (hur-uh-cane)",
+        "zh": "飓风",
+        "py": "Jù fēng",
+        "readEn": "Hurricane"
+      },
+      "lines": [
+        {
+          "en": "The last hurricane we had was seven years ago.",
+          "zh": "我们上一次的飓风是七年前。",
+          "py": "Wǒmen shàng yīcì de jùfēng shì qī nián qián.",
+          "readEn": "The last hurricane we had was seven years ago."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Tornado\n(tor-nei-dow)\n龙卷风\nLóng juǎn fēng",
+        "Did you see that large tornado on TV last night?\n你昨晚在电视上看到大龙卷风吗?\nNǐ zuò wán zài diǎn shíshàng kàn dào dà lóngjuǎnfengle ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "龙卷风：原课件第12页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/7dae6ee6f26cb0305ce2.svg",
+          "alt": "龙卷风：原课件第12页插图",
+          "width": 1600,
+          "height": 1067,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "龙卷风：原课件第12页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Tornado (tor-nei-dow)",
+        "zh": "龙卷风",
+        "py": "Lóng juǎn fēng",
+        "readEn": "Tornado"
+      },
+      "lines": [
+        {
+          "en": "Did you see that large tornado on TV last night?",
+          "zh": "你昨晚在电视上看到大龙卷风吗?",
+          "py": "Nǐ zuò wán zài diǎn shíshàng kàn dào dà lóngjuǎnfengle ma?",
+          "readEn": "Did you see that large tornado on TV last night?"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "Hail \n(heil)\n冰雹\nBīngbáo",
+        "The hail fell into his car and broke the window.\n 冰雹掉进了他的车里，砸碎了车窗。\nBīngbáo diào jìnle tā de chē lǐ, zá suìle chē chuāng."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "冰雹：原课件第13页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/9aef3e8002cd64405127.svg",
+          "alt": "冰雹：原课件第13页插图",
+          "width": 300,
+          "height": 168,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/5a1258e39cfc0b1493de.svg",
+          "alt": "冰雹：原课件第13页插图",
+          "width": 1170,
+          "height": 678,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "冰雹：原课件第13页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Hail (heil)",
+        "zh": "冰雹",
+        "py": "Bīngbáo",
+        "readEn": "Hail"
+      },
+      "lines": [
+        {
+          "en": "The hail fell into his car and broke the window.",
+          "zh": "冰雹掉进了他的车里，砸碎了车窗。",
+          "py": "Bīngbáo diào jìnle tā de chē lǐ, zá suìle chē chuāng.",
+          "readEn": "The hail fell into his car and broke the window."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "Humid\n(hu-muhd)\n潮湿\nCháo shī",
+        "It’s usually very humid in the summer, especially after it rains.\n夏天一般会很潮湿，特别是下过雨后。\nXiàtiān yībān huì hěn cháoshī, yóuqí shì xiàguò yǔ hòu."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "潮湿：原课件第14页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/90c64e3ba582e6e719d8.svg",
+          "alt": "潮湿：原课件第14页插图",
+          "width": 1024,
+          "height": 594,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "潮湿：原课件第14页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Humid (hu-muhd)",
+        "zh": "潮湿",
+        "py": "Cháo shī",
+        "readEn": "Humid"
+      },
+      "lines": [
+        {
+          "en": "It’s usually very humid in the summer, especially after it rains.",
+          "zh": "夏天一般会很潮湿，特别是下过雨后。",
+          "py": "Xiàtiān yībān huì hěn cháoshī, yóuqí shì xiàguò yǔ hòu.",
+          "readEn": "It’s usually very humid in the summer, especially after it rains."
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第15页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第15页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 2. Translate to English"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "龙卷风\nLóng juǎn fēng"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 龙卷风：原课件第16页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/7dae6ee6f26cb0305ce2.svg",
+          "alt": "翻译练习 · 龙卷风：原课件第16页插图",
+          "width": 1600,
+          "height": 1067,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 龙卷风：原课件第16页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 龙卷风"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "龙卷风",
+          "py": "Lóng juǎn fēng"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Tornado"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Tornado：原课件第17页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/7dae6ee6f26cb0305ce2.svg",
+          "alt": "翻译练习 · Tornado：原课件第17页插图",
+          "width": 1600,
+          "height": 1067,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Tornado：原课件第17页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Tornado"
+      },
+      "lines": [
+        {
+          "en": "Tornado",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "潮湿\nCháo shī"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 潮湿：原课件第18页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/90c64e3ba582e6e719d8.svg",
+          "alt": "翻译练习 · 潮湿：原课件第18页插图",
+          "width": 1024,
+          "height": 594,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 潮湿：原课件第18页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 潮湿"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "潮湿",
+          "py": "Cháo shī"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "Humid"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Humid：原课件第19页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/90c64e3ba582e6e719d8.svg",
+          "alt": "翻译练习 · Humid：原课件第19页插图",
+          "width": 1024,
+          "height": 594,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Humid：原课件第19页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Humid"
+      },
+      "lines": [
+        {
+          "en": "Humid",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "飓风\nJù fēng"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 飓风：原课件第20页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d51568bfad807bbbdcba.svg",
+          "alt": "翻译练习 · 飓风：原课件第20页插图",
+          "width": 1600,
+          "height": 1066,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 飓风：原课件第20页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 飓风"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "飓风",
+          "py": "Jù fēng"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "Hurricane"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Hurricane：原课件第21页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d51568bfad807bbbdcba.svg",
+          "alt": "翻译练习 · Hurricane：原课件第21页插图",
+          "width": 1600,
+          "height": 1066,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Hurricane：原课件第21页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Hurricane"
+      },
+      "lines": [
+        {
+          "en": "Hurricane",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "多云\nDuō yún"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 多云：原课件第22页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/30dfe4a72bca1da7245f.svg",
+          "alt": "翻译练习 · 多云：原课件第22页插图",
+          "width": 860,
+          "height": 567,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 多云：原课件第22页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 多云"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "多云",
+          "py": "Duō yún"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "Cloudy/Cloud"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Cloudy/Cloud：原课件第23页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/30dfe4a72bca1da7245f.svg",
+          "alt": "翻译练习 · Cloudy/Cloud：原课件第23页插图",
+          "width": 860,
+          "height": 567,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Cloudy/Cloud：原课件第23页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Cloudy/Cloud"
+      },
+      "lines": [
+        {
+          "en": "Cloudy/Cloud",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "大雾\nDà wù"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 大雾：原课件第24页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/c0543dad0e39ef3d6ed9.svg",
+          "alt": "翻译练习 · 大雾：原课件第24页插图",
+          "width": 1600,
+          "height": 800,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 大雾：原课件第24页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 大雾"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "大雾",
+          "py": "Dà wù"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "Foggy/Fog"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Foggy/Fog：原课件第25页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/c0543dad0e39ef3d6ed9.svg",
+          "alt": "翻译练习 · Foggy/Fog：原课件第25页插图",
+          "width": 1600,
+          "height": 800,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Foggy/Fog：原课件第25页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Foggy/Fog"
+      },
+      "lines": [
+        {
+          "en": "Foggy/Fog",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "阳光灿烂\nYángguāng cànlàn"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 阳光灿烂：原课件第26页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/2d6fae58406495634d43.svg",
+          "alt": "翻译练习 · 阳光灿烂：原课件第26页插图",
+          "width": 1320,
+          "height": 880,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 阳光灿烂：原课件第26页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 阳光灿烂"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "阳光灿烂",
+          "py": "Yángguāng cànlàn"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "Sun/Sunny"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Sun/Sunny：原课件第27页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3c78e843912f311c3cd4.svg",
+          "alt": "翻译练习 · Sun/Sunny：原课件第27页插图",
+          "width": 1320,
+          "height": 880,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Sun/Sunny：原课件第27页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Sun/Sunny"
+      },
+      "lines": [
+        {
+          "en": "Sun/Sunny",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [
+        "气旋\nQìxuán"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 气旋：原课件第28页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/cded31fac5d8d666ab30.svg",
+          "alt": "翻译练习 · 气旋：原课件第28页插图",
+          "width": 1600,
+          "height": 1059,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 气旋：原课件第28页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 气旋"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "气旋",
+          "py": "Qìxuán"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "sourceTexts": [
+        "Cyclone"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Cyclone：原课件第29页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/cded31fac5d8d666ab30.svg",
+          "alt": "翻译练习 · Cyclone：原课件第29页插图",
+          "width": 1600,
+          "height": 1059,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Cyclone：原课件第29页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Cyclone"
+      },
+      "lines": [
+        {
+          "en": "Cyclone",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "sourceTexts": [
+        "下雪\nXià xuě"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 下雪：原课件第30页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/79218468c3e44db041ac.svg",
+          "alt": "翻译练习 · 下雪：原课件第30页插图",
+          "width": 512,
+          "height": 491,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 下雪：原课件第30页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 下雪"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "下雪",
+          "py": "Xià xuě"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "sourceTexts": [
+        "Snow/Snowy/Snowing"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Snow/Snowy/Snowing：原课件第31页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/79218468c3e44db041ac.svg",
+          "alt": "翻译练习 · Snow/Snowy/Snowing：原课件第31页插图",
+          "width": 512,
+          "height": 491,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Snow/Snowy/Snowing：原课件第31页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Snow/Snowy/Snowing"
+      },
+      "lines": [
+        {
+          "en": "Snow/Snowy/Snowing",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "sourceTexts": [
+        "大风\nDàfēng"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 大风：原课件第32页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/32d7fc96c11aaa5091f0.svg",
+          "alt": "翻译练习 · 大风：原课件第32页插图",
+          "width": 320,
+          "height": 201,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 大风：原课件第32页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 大风"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "大风",
+          "py": "Dàfēng"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "sourceTexts": [
+        "Windy/Wind"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Windy/Wind：原课件第33页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/32d7fc96c11aaa5091f0.svg",
+          "alt": "翻译练习 · Windy/Wind：原课件第33页插图",
+          "width": 320,
+          "height": 201,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Windy/Wind：原课件第33页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Windy/Wind"
+      },
+      "lines": [
+        {
+          "en": "Windy/Wind",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "sourceTexts": [
+        "打雷\nDǎ léi"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 打雷：原课件第34页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/25d0719d7d7f74f8f1b9.svg",
+          "alt": "翻译练习 · 打雷：原课件第34页插图",
+          "width": 249,
+          "height": 168,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 打雷：原课件第34页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 打雷"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "打雷",
+          "py": "Dǎ léi"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "sourceTexts": [
+        "Thunder/ Thundering"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Thunder/ Thundering：原课件第35页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/25d0719d7d7f74f8f1b9.svg",
+          "alt": "翻译练习 · Thunder/ Thundering：原课件第35页插图",
+          "width": 249,
+          "height": 168,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Thunder/ Thundering：原课件第35页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Thunder/ Thundering"
+      },
+      "lines": [
+        {
+          "en": "Thunder/ Thundering",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "sourceTexts": [
+        "Sunny\nFoggy\nHurricane\nWindy\nLightning",
+        "Match the terms: 匹配条款 Pǐpèi tiáokuǎn",
+        "A。大风 (Dàfēng)\nB。阳光 (Yángguāng)\u000b\nC。大雾 (Dà wù)\nD。闪电 (Shǎndiàn)\nE。飓风 (Fēngbào)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "词语配对：原课件第36页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "词语配对：原课件第36页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "en": "Match the terms",
+        "zh": "词语配对"
+      },
+      "lines": [
+        {
+          "en": "Sunny",
+          "zh": ""
+        },
+        {
+          "en": "Foggy",
+          "zh": ""
+        },
+        {
+          "en": "Hurricane",
+          "zh": ""
+        },
+        {
+          "en": "Windy",
+          "zh": ""
+        },
+        {
+          "en": "Lightning",
+          "zh": ""
+        },
+        {
+          "en": "",
+          "zh": "A. 大风"
+        },
+        {
+          "en": "",
+          "zh": "B. 阳光"
+        },
+        {
+          "en": "",
+          "zh": "C. 大雾"
+        },
+        {
+          "en": "",
+          "zh": "D. 闪电"
+        },
+        {
+          "en": "",
+          "zh": "E. 飓风"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "sourceTexts": [
+        "Sunny\nFoggy\nHurricane\nWindy\nLightning",
+        "Match the terms: 匹配条款 Pǐpèi tiáokuǎn",
+        "A。大风 (Dàfēng)\nB。阳光明媚 (Yángguāng míngmèi)\u000b\nC。大雾 (Dà wù)\nD。闪电 (Shǎndiàn)\nE。飓风 (Fēngbào)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "词语配对：原课件第37页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "词语配对：原课件第37页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "原课件连线答案：Sunny → B；Foggy → C；Hurricane → E；Windy → A；Lightning → D。",
+      "kind": "activity",
+      "head": {
+        "en": "Match the terms",
+        "zh": "词语配对"
+      },
+      "lines": [
+        {
+          "en": "Sunny",
+          "zh": ""
+        },
+        {
+          "en": "Foggy",
+          "zh": ""
+        },
+        {
+          "en": "Hurricane",
+          "zh": ""
+        },
+        {
+          "en": "Windy",
+          "zh": ""
+        },
+        {
+          "en": "Lightning",
+          "zh": ""
+        },
+        {
+          "en": "",
+          "zh": "A. 大风"
+        },
+        {
+          "en": "",
+          "zh": "B. 阳光明媚"
+        },
+        {
+          "en": "",
+          "zh": "C. 大雾"
+        },
+        {
+          "en": "",
+          "zh": "D. 闪电"
+        },
+        {
+          "en": "",
+          "zh": "E. 飓风"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "sourceTexts": [
+        "          3.\nReading",
+        "读"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "3. Reading：原课件第38页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "3. Reading：原课件第38页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "3. Reading"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "读",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "sourceTexts": [
+        "Person 1: Hello! How are you today? \n你好! 你今天咋样?\nPerson 2: Not well. 不怎么样。\nPerson 1: Why? 为什么？\nPerson 2: Last night was so windy and cold. I had to wear a jacket to sleep. \n昨晚大风还冷. 我睡觉的时候都得穿个外套。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第39页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "对话练习：原课件第39页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Hello! How are you today?",
+          "readEn": "Hello! How are you today?",
+          "zh": "你好! 你今天咋样?",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Not well.",
+          "readEn": "Not well.",
+          "zh": "不怎么样。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: Why?",
+          "readEn": "Why?",
+          "zh": "为什么？",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Last night was so windy and cold. I had to wear a jacket to sleep.",
+          "readEn": "Last night was so windy and cold. I had to wear a jacket to sleep.",
+          "zh": "昨晚大风还冷. 我睡觉的时候都得穿个外套。",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "sourceTexts": [
+        "Person 1: Really? It was not cold for me.\n真的吗？我这边没这么冷。\nPerson 2: Not only that, but it was also snowing too. \n不只是冷，而且还下雪了。\nPerson 1: Yes, we have been getting so much snow lately.\n 对啊，最近下了好多雪。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第40页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "对话练习：原课件第40页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Really? It was not cold for me.",
+          "readEn": "Really? It was not cold for me.",
+          "zh": "真的吗？我这边没这么冷。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Not only that, but it was also snowing too.",
+          "readEn": "Not only that, but it was also snowing too.",
+          "zh": "不只是冷，而且还下雪了。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: Yes, we have been getting so much snow lately.",
+          "readEn": "Yes, we have been getting so much snow lately.",
+          "zh": "对啊，最近下了好多雪。",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "sourceTexts": [
+        "Person 2: We also may have a snowstorm tomorrow. 我们明天可能还有一场暴风雪。\nPerson 1: That’s too bad, let’s hope everyone is safe.\n太惨了，希望大家都注意安全。\nPerson 2: Me too, I wish it was sunny again. \n我也是，要是天气还是晴朗的就好了。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "对话练习：原课件第41页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "对话练习：原课件第41页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: We also may have a snowstorm tomorrow.",
+          "readEn": "We also may have a snowstorm tomorrow.",
+          "zh": "我们明天可能还有一场暴风雪。",
+          "py": ""
+        },
+        {
+          "en": "Person 1: That’s too bad, let’s hope everyone is safe.",
+          "readEn": "That’s too bad, let’s hope everyone is safe.",
+          "zh": "太惨了，希望大家都注意安全。",
+          "py": ""
+        },
+        {
+          "en": "Person 2: Me too, I wish it was sunny again.",
+          "readEn": "Me too, I wish it was sunny again.",
+          "zh": "我也是，要是天气还是晴朗的就好了。",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第42页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/c3d6b977660f7c32c1df.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第42页插图",
+          "width": 340,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/94593f813b50fc9151da.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第42页插图",
+          "width": 860,
+          "height": 768,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第42页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you everyone! · 课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ]
+    }
+  ]
+}

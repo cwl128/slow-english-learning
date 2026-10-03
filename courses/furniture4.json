@@ -1,0 +1,1555 @@
+{
+  "id": "furniture4",
+  "number": 4,
+  "title": "第4课 · 家具",
+  "name": "家具",
+  "titleEn": "Furniture",
+  "pageCount": 31,
+  "itemCount": 33,
+  "data": "courses/furniture4.json",
+  "download": "docs/furniture4.pptx",
+  "downloadBytes": 25491477,
+  "sourceUrl": "https://docs.google.com/presentation/d/1FoURtS9ijPaHdUpp2kM1yTFyFL8c7gA_/edit",
+  "sourceSha256": "4f31ac388efcd8d422f7a5187f5a74d74ada2d17ea258c2240118da4bc75de65",
+  "items": [
+    {
+      "en": "Nightstand",
+      "zh": "床头柜",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Before going to sleep, I always put my phone on my nightstand.",
+      "zh": "我睡觉前会把我的手机放在床头柜上面",
+      "sourcePage": 3,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Bed",
+      "zh": "床",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I was sick yesterday so I had to stay in bed the whole day.",
+      "zh": "我昨天生病了所以一直在床上呆着.",
+      "sourcePage": 4,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Bookshelf",
+      "zh": "书架",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I have a large number of books on my bookshelf.",
+      "zh": "我的书架上有很多书",
+      "sourcePage": 5,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Lamp",
+      "zh": "台灯",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The lamp could also be used as a room decoration.",
+      "zh": "这个台灯也可以用来装饰房间",
+      "sourcePage": 6,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Picture frame",
+      "zh": "相框",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "I had my name on the wooden picture frame.",
+      "zh": "我把我的名字刻在了这个木头相框里",
+      "sourcePage": 7,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Fireplace",
+      "zh": "壁炉",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "You need to clean the ashes out of the fireplace.",
+      "zh": "你需要把炉灰从壁炉里清理掉",
+      "sourcePage": 8,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Curtains",
+      "zh": "窗帘",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "Do you know where I can buy new curtains for my apartment?",
+      "zh": "你知道我在哪里可以给我的公寓买窗帘吗？",
+      "sourcePage": 9,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Dining table",
+      "zh": "餐桌",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The dining table was so large that it could fit 12-16 guests.",
+      "zh": "这个餐桌大到可以坐下12-16个客人",
+      "sourcePage": 10,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Cupboard",
+      "zh": "碗柜 （厨房里放碗的柜子）",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "The plates are being kept in a locked cupboard.",
+      "zh": "盘子放在一个锁着的碗柜里。",
+      "sourcePage": 11,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Fridge",
+      "zh": "冰箱",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "vocabulary"
+    },
+    {
+      "en": "If you leave the butter out of the fridge, then it will melt.",
+      "zh": "你不把黄油放冰箱的话它会化的",
+      "sourcePage": 12,
+      "note": "",
+      "kind": "example"
+    },
+    {
+      "en": "Hello, how are you?",
+      "zh": "嗨你怎么样？",
+      "sourcePage": 28,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I am fine. I just moved into a new house!",
+      "zh": "挺好的，我今天刚搬完家！",
+      "sourcePage": 28,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Me too! Do you need to buy any furniture?",
+      "zh": "我也是！你需要买什么家具吗？",
+      "sourcePage": 28,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, I need new curtains.",
+      "zh": "对，我需要新的窗帘",
+      "sourcePage": 28,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "What color curtains do you want?",
+      "zh": "你想要买什么颜色的窗帘？",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Either blue or brown.",
+      "zh": "蓝色或者棕色",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I can always help buy some items for you. Is there anything else you need?",
+      "zh": "我可以帮你买啊，你还有什么别的要的吗？",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Yes, I need to buy a fridge since my current one is too small.",
+      "zh": "嗯，我还需要一个冰箱，现在那个太小了",
+      "sourcePage": 29,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "I just remembered, I need to get my mattress from my old apartment.",
+      "zh": "我突然想起来我需要把我的床垫从旧公寓里搬过来",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Why can’t you just buy a new bed?",
+      "zh": "你为什么不直接买个新床呢？",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Buying a new bed is too expensive.",
+      "zh": "因为太贵了",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Oh I understand. Good luck!",
+      "zh": "那倒也是，祝你好运！",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    },
+    {
+      "en": "Thank you!",
+      "zh": "谢谢！",
+      "sourcePage": 30,
+      "note": "",
+      "kind": "dialogue"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "Furniture\n第四课家具 Jiājù"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c35e48619e5abe745d55.svg",
+          "alt": "第4课 · 家具：原课件第1页插图",
+          "width": 900,
+          "height": 854,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "第4课 · 家具：原课件第1页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "第4课 · 家具：原课件第1页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "cover",
+      "head": {
+        "en": "Furniture",
+        "zh": "第4课 · 家具"
+      },
+      "lines": [
+        {
+          "en": "Furniture",
+          "zh": "第四课家具",
+          "py": "Jiājù"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "1. Vocabulary：原课件第2页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "1. Vocabulary"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "词汇",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "Nightstand \n床头柜\nchuángtóuguì\nBefore going to sleep, I always put my phone on my nightstand. \n我睡觉前会把我的手机放在床头柜上面\nWǒ shuìjiào qián huì bǎ wǒ de shǒujī fàng zài chuángtóuguì shang miàn"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "床头柜：原课件第3页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/4b9d2b4168d8130b6802.svg",
+          "alt": "床头柜：原课件第3页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "床头柜：原课件第3页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Nightstand",
+        "zh": "床头柜",
+        "py": "chuángtóuguì",
+        "readEn": "Nightstand"
+      },
+      "lines": [
+        {
+          "en": "Before going to sleep, I always put my phone on my nightstand.",
+          "zh": "我睡觉前会把我的手机放在床头柜上面",
+          "py": "Wǒ shuìjiào qián huì bǎ wǒ de shǒujī fàng zài chuángtóuguì shang miàn",
+          "readEn": "Before going to sleep, I always put my phone on my nightstand."
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "Bed \n床\nchuáng\nI was sick yesterday so I had to stay in bed the whole day.\n我昨天生病了所以一直在床上呆着.\nWǒ zuótiān shēngbìngle suǒyǐ yīzhí zài chuángshàng dāizhe."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "床：原课件第4页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/3c383406223813469cee.svg",
+          "alt": "床：原课件第4页插图",
+          "width": 1600,
+          "height": 960,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "床：原课件第4页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bed",
+        "zh": "床",
+        "py": "chuáng",
+        "readEn": "Bed"
+      },
+      "lines": [
+        {
+          "en": "I was sick yesterday so I had to stay in bed the whole day.",
+          "zh": "我昨天生病了所以一直在床上呆着.",
+          "py": "Wǒ zuótiān shēngbìngle suǒyǐ yīzhí zài chuángshàng dāizhe.",
+          "readEn": "I was sick yesterday so I had to stay in bed the whole day."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Bookshelf \n书架\nshūjià\nI have a large number of books on my bookshelf.\n我的书架上有很多书\nWǒ de shūjià shàng yǒu hěnduō shū."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "书架：原课件第5页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/1059a8b7e752f9a1b843.svg",
+          "alt": "书架：原课件第5页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "书架：原课件第5页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bookshelf",
+        "zh": "书架",
+        "py": "shūjià",
+        "readEn": "Bookshelf"
+      },
+      "lines": [
+        {
+          "en": "I have a large number of books on my bookshelf.",
+          "zh": "我的书架上有很多书",
+          "py": "Wǒ de shūjià shàng yǒu hěnduō shū.",
+          "readEn": "I have a large number of books on my bookshelf."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Lamp \n台灯\nDēngtái dēng\nThe lamp could also be used as a room decoration.\n这个台灯也可以用来装饰房间\nZhè kuǎn tái dēng yě kěyǐ yòng yú zhuāngshì fángjiān"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "台灯：原课件第6页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/96cb17651fa9ddc6ed7c.svg",
+          "alt": "台灯：原课件第6页插图",
+          "width": 488,
+          "height": 488,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "台灯：原课件第6页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Lamp",
+        "zh": "台灯",
+        "py": "Táidēng",
+        "readEn": "Lamp"
+      },
+      "lines": [
+        {
+          "en": "The lamp could also be used as a room decoration.",
+          "zh": "这个台灯也可以用来装饰房间",
+          "py": "Zhè kuǎn tái dēng yě kěyǐ yòng yú zhuāngshì fángjiān",
+          "readEn": "The lamp could also be used as a room decoration."
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Picture frame \n相框\nxiāngkuāng\nI had my name on the wooden picture frame.\n我把我的名字刻在了这个木头相框里\nWǒ bǎ wǒ de míngzì kè zài zhège mùtou xiāngkuāng lǐ"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/b09c201315514edd37e4.svg",
+          "alt": "相框：原课件第7页插图",
+          "width": 600,
+          "height": 600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "相框：原课件第7页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "相框：原课件第7页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Picture frame",
+        "zh": "相框",
+        "py": "xiāngkuāng",
+        "readEn": "Picture frame"
+      },
+      "lines": [
+        {
+          "en": "I had my name on the wooden picture frame.",
+          "zh": "我把我的名字刻在了这个木头相框里",
+          "py": "Wǒ bǎ wǒ de míngzì kè zài zhège mùtou xiāngkuāng lǐ",
+          "readEn": "I had my name on the wooden picture frame."
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Fireplace \n壁炉\nYou need to clean the ashes out of the fireplace.\n你需要把炉灰从壁炉里清理掉\ntā dǎkāi zhōng huǒ, ránhòu bǎ jiān guō fàng zài lúzào shàng"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/530cf8298425d33e2538.svg",
+          "alt": "壁炉：原课件第8页插图",
+          "width": 894,
+          "height": 894,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "壁炉：原课件第8页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Fireplace",
+        "zh": "壁炉",
+        "py": "",
+        "readEn": "Fireplace"
+      },
+      "lines": [
+        {
+          "en": "You need to clean the ashes out of the fireplace.",
+          "zh": "你需要把炉灰从壁炉里清理掉",
+          "py": "Nǐ xūyào bǎ lúhuī cóng bìlú lǐ qīnglǐ diào",
+          "readEn": "You need to clean the ashes out of the fireplace."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Curtains 窗帘\nChuānglián\nDo you know where I can buy new curtains for my apartment?\n你知道我在哪里可以给我的公寓买窗帘吗？\nNǐ zhīdào wǒ zài nǎlǐ kěyǐ gěi wǒ de gōngyù mǎi chuānglián ma?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "窗帘：原课件第9页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/06dce37a86cfd86a78cd.svg",
+          "alt": "窗帘：原课件第9页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "窗帘：原课件第9页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Curtains",
+        "zh": "窗帘",
+        "py": "Chuānglián",
+        "readEn": "Curtains"
+      },
+      "lines": [
+        {
+          "en": "Do you know where I can buy new curtains for my apartment?",
+          "zh": "你知道我在哪里可以给我的公寓买窗帘吗？",
+          "py": "Nǐ zhīdào wǒ zài nǎlǐ kěyǐ gěi wǒ de gōngyù mǎi chuānglián ma?",
+          "readEn": "Do you know where I can buy new curtains for my apartment?"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Dining table \n餐桌\nCānzhuō\nThe dining table was so large that it could fit 12-16 guests.\n这个餐桌大到可以坐下12-16个客人\nCānzhuō zhège dà dào kěyǐ róngnà 12-16 gè kèrén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "餐桌：原课件第10页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/be707ee7d85b93316020.svg",
+          "alt": "餐桌：原课件第10页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "餐桌：原课件第10页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Dining table",
+        "zh": "餐桌",
+        "py": "Cānzhuō",
+        "readEn": "Dining table"
+      },
+      "lines": [
+        {
+          "en": "The dining table was so large that it could fit 12-16 guests.",
+          "zh": "这个餐桌大到可以坐下12-16个客人",
+          "py": "Cānzhuō zhège dà dào kěyǐ róngnà 12-16 gè kèrén",
+          "readEn": "The dining table was so large that it could fit 12-16 guests."
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "Cupboard \n碗柜 （厨房里放碗的柜子）\nChúguì(chúfáng lǐ fàng wǎn de guìzi)\nThe plates are being kept in a locked cupboard.\n盘子放在一个锁着的碗柜里。\nZhèxiē pánzi bèi bǎocún zài yīgè shàng suǒ de guìzi lǐ."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "碗柜 （厨房里放碗的柜子）：原课件第11页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/05efee81473a0006d775.svg",
+          "alt": "碗柜 （厨房里放碗的柜子）：原课件第11页插图",
+          "width": 1600,
+          "height": 1142,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "碗柜 （厨房里放碗的柜子）：原课件第11页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Cupboard",
+        "zh": "碗柜 （厨房里放碗的柜子）",
+        "py": "Chúguì(chúfáng lǐ fàng wǎn de guìzi)",
+        "readEn": "Cupboard"
+      },
+      "lines": [
+        {
+          "en": "The plates are being kept in a locked cupboard.",
+          "zh": "盘子放在一个锁着的碗柜里。",
+          "py": "Zhèxiē pánzi bèi bǎocún zài yīgè shàng suǒ de guìzi lǐ.",
+          "readEn": "The plates are being kept in a locked cupboard."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Fridge \n冰箱\nBīngxiāng\nIf you leave the butter out of the fridge, then it will melt. \n你不把黄油放冰箱的话它会化的\nrúguǒ nǐ bǎ huángyóu cóng bīngxiāng lǐ ná chūlái, tā jiù huì rónghuà."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "冰箱：原课件第12页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/eeaed026034deeb085ca.svg",
+          "alt": "冰箱：原课件第12页插图",
+          "width": 736,
+          "height": 926,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "冰箱：原课件第12页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Fridge",
+        "zh": "冰箱",
+        "py": "Bīngxiāng",
+        "readEn": "Fridge"
+      },
+      "lines": [
+        {
+          "en": "If you leave the butter out of the fridge, then it will melt.",
+          "zh": "你不把黄油放冰箱的话它会化的",
+          "py": "rúguǒ nǐ bǎ huángyóu cóng bīngxiāng lǐ ná chūlái, tā jiù huì rónghuà.",
+          "readEn": "If you leave the butter out of the fridge, then it will melt."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第13页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 2. Translate to English：原课件第13页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 2. Translate to English"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "冰箱"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/eeaed026034deeb085ca.svg",
+          "alt": "翻译练习 · 冰箱：原课件第14页插图",
+          "width": 736,
+          "height": 926,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 冰箱：原课件第14页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 冰箱：原课件第14页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 冰箱"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "冰箱",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "Fridge"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/eeaed026034deeb085ca.svg",
+          "alt": "翻译练习 · Fridge：原课件第15页插图",
+          "width": 736,
+          "height": 926,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Fridge：原课件第15页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Fridge：原课件第15页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Fridge"
+      },
+      "lines": [
+        {
+          "en": "Fridge",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "床"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/3c383406223813469cee.svg",
+          "alt": "翻译练习 · 床：原课件第16页插图",
+          "width": 1600,
+          "height": 960,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 床：原课件第16页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 床：原课件第16页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 床"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "床",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Bed"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/3c383406223813469cee.svg",
+          "alt": "翻译练习 · Bed：原课件第17页插图",
+          "width": 1600,
+          "height": 960,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Bed：原课件第17页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Bed：原课件第17页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bed"
+      },
+      "lines": [
+        {
+          "en": "Bed",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "台灯"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/96cb17651fa9ddc6ed7c.svg",
+          "alt": "翻译练习 · 台灯：原课件第18页插图",
+          "width": 488,
+          "height": 488,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 台灯：原课件第18页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 台灯：原课件第18页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 台灯"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "台灯",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "Lamp"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/96cb17651fa9ddc6ed7c.svg",
+          "alt": "翻译练习 · Lamp：原课件第19页插图",
+          "width": 488,
+          "height": 488,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Lamp：原课件第19页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Lamp：原课件第19页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Lamp"
+      },
+      "lines": [
+        {
+          "en": "Lamp",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "壁炉"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/530cf8298425d33e2538.svg",
+          "alt": "翻译练习 · 壁炉：原课件第20页插图",
+          "width": 894,
+          "height": 894,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 壁炉：原课件第20页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 壁炉：原课件第20页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 壁炉"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "壁炉",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "Fireplace"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/530cf8298425d33e2538.svg",
+          "alt": "翻译练习 · Fireplace：原课件第21页插图",
+          "width": 894,
+          "height": 894,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Fireplace：原课件第21页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Fireplace：原课件第21页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Fireplace"
+      },
+      "lines": [
+        {
+          "en": "Fireplace",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "餐桌"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/be707ee7d85b93316020.svg",
+          "alt": "翻译练习 · 餐桌：原课件第22页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 餐桌：原课件第22页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 餐桌：原课件第22页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 餐桌"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "餐桌",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "Dining Table"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/be707ee7d85b93316020.svg",
+          "alt": "翻译练习 · Dining Table：原课件第23页插图",
+          "width": 1600,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Dining Table：原课件第23页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Dining Table：原课件第23页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Dining Table"
+      },
+      "lines": [
+        {
+          "en": "Dining Table",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "书架"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/1059a8b7e752f9a1b843.svg",
+          "alt": "翻译练习 · 书架：原课件第24页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 书架：原课件第24页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 书架：原课件第24页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 书架"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "书架",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "sourceTexts": [
+        "Bookshelf"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/1059a8b7e752f9a1b843.svg",
+          "alt": "翻译练习 · Bookshelf：原课件第25页插图",
+          "width": 1200,
+          "height": 1200,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · Bookshelf：原课件第25页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · Bookshelf：原课件第25页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bookshelf"
+      },
+      "lines": [
+        {
+          "en": "Bookshelf",
+          "zh": "",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "sourceTexts": [
+        "碗柜"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/aa3e514d97a0fba3973f.svg",
+          "alt": "翻译练习 · 碗柜：原课件第26页插图",
+          "width": 1501,
+          "height": 1600,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "翻译练习 · 碗柜：原课件第26页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "翻译练习 · 碗柜：原课件第26页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "原课件只有中文翻译题，没有单独的英文答案页；请参考第11页词汇。",
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 碗柜"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "碗柜",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "sourceTexts": [
+        "          3.\nReading",
+        "读"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "3. Reading：原课件第27页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "3. Reading：原课件第27页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "3. Reading"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "",
+          "py": ""
+        },
+        {
+          "en": "",
+          "zh": "读",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "sourceTexts": [
+        "Person 1: Hello, how are you? 嗨你怎么样？\nHāi nǐ zěnme yàng?\nPerson 2:  I am fine. I just moved into a new house! \n挺好的，我今天刚搬完家！\nTǐng hǎo de, wǒ jīntiān gāng bān wán jiā!\nPerson 1: Me too! Do you need to buy any furniture? 我也是！你需要买什么家具吗？\nWǒ yěshì! Nǐ xū yāo mǎi shénme jiājù ma?\nPerson 2:  Yes, I need new curtains. 对，我需要新的窗帘\nDuì, wǒ xūyào xīn de chuānglián."
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Hello, how are you?",
+          "readEn": "Hello, how are you?",
+          "zh": "嗨你怎么样？",
+          "py": "Hāi nǐ zěnme yàng?"
+        },
+        {
+          "en": "Person 2: I am fine. I just moved into a new house!",
+          "readEn": "I am fine. I just moved into a new house!",
+          "zh": "挺好的，我今天刚搬完家！",
+          "py": "Tǐng hǎo de, wǒ jīntiān gāng bān wán jiā!"
+        },
+        {
+          "en": "Person 1: Me too! Do you need to buy any furniture?",
+          "readEn": "Me too! Do you need to buy any furniture?",
+          "zh": "我也是！你需要买什么家具吗？",
+          "py": "Wǒ yěshì! Nǐ xū yāo mǎi shénme jiājù ma?"
+        },
+        {
+          "en": "Person 2: Yes, I need new curtains.",
+          "readEn": "Yes, I need new curtains.",
+          "zh": "对，我需要新的窗帘",
+          "py": "Duì, wǒ xūyào xīn de chuānglián."
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "sourceTexts": [
+        "Person 1: What color curtains do you want? 你想要买什么颜色的窗帘？\nNǐ xiǎng yāomǎi shénme yánsè de chuānglián?\nPerson 2: Either blue or brown. 蓝色或者棕色\u000bLán sè huòzhě zōngsè.\nPerson 1: I can always help buy some items for you. Is there anything else you need? 我可以帮你买啊，你还有什么别的要的吗？\nWǒ kěyǐ bāng nǐ mǎi a, nǐ hái yǒu shé me bié de yāo de ma?\nPerson 2: Yes, I need to buy a fridge since my current one is too small.嗯，我还需要一个冰箱，现在那个太小了\nwǒ xū yāo mǎi yī tái bīngxiāng, yīnwèi wǒ xiànzài de bīngxiāng tài xiǎole."
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: What color curtains do you want?",
+          "readEn": "What color curtains do you want?",
+          "zh": "你想要买什么颜色的窗帘？",
+          "py": "Nǐ xiǎng yāomǎi shénme yánsè de chuānglián?"
+        },
+        {
+          "en": "Person 2: Either blue or brown.",
+          "readEn": "Either blue or brown.",
+          "zh": "蓝色或者棕色",
+          "py": "Lán sè huòzhě zōngsè."
+        },
+        {
+          "en": "Person 1: I can always help buy some items for you. Is there anything else you need?",
+          "readEn": "I can always help buy some items for you. Is there anything else you need?",
+          "zh": "我可以帮你买啊，你还有什么别的要的吗？",
+          "py": "Wǒ kěyǐ bāng nǐ mǎi a, nǐ hái yǒu shé me bié de yāo de ma?"
+        },
+        {
+          "en": "Person 2: Yes, I need to buy a fridge since my current one is too small.",
+          "readEn": "Yes, I need to buy a fridge since my current one is too small.",
+          "zh": "嗯，我还需要一个冰箱，现在那个太小了",
+          "py": "wǒ xū yāo mǎi yī tái bīngxiāng, yīnwèi wǒ xiànzài de bīngxiāng tài xiǎole."
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "sourceTexts": [
+        "Person 1: I just remembered, I need to get my mattress from my old apartment. 我突然想起来我需要把我的床垫从旧公寓里搬过来\nWǒ túrán xiǎngdào wǒ xūyào bǎ wǒ de zhuōmiàn cóng jiù gōngyù lǐ bān guòlái\nPerson 2: Why can’t you just buy a new bed? \n你为什么不直接买个新床呢？\nNǐ wèishéme bù zhíjiē mǎi gè xīn chuáng ne?\nPerson 1: Buying a new bed is too expensive. 因为太贵了\nMǎi yī zhāng xīn chuáng tài guìle. Yīnwèi tài guìle\nPerson 2: Oh I understand. Good luck! 那倒也是，祝你好运！\nÓ, wǒ míngbáile. Zhù nǐ hǎo yùn! Nà dào yěshì, zhù nǐ hǎo yùn!\nPerson 1: Thank you! 谢谢！Xièxiè! Xièxiè!"
+      ],
+      "images": [],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: I just remembered, I need to get my mattress from my old apartment.",
+          "readEn": "I just remembered, I need to get my mattress from my old apartment.",
+          "zh": "我突然想起来我需要把我的床垫从旧公寓里搬过来",
+          "py": "Wǒ túrán xiǎngdào wǒ xūyào bǎ wǒ de chuángdiàn cóng jiù gōngyù lǐ bān guòlái"
+        },
+        {
+          "en": "Person 2: Why can’t you just buy a new bed?",
+          "readEn": "Why can’t you just buy a new bed?",
+          "zh": "你为什么不直接买个新床呢？",
+          "py": "Nǐ wèishéme bù zhíjiē mǎi gè xīn chuáng ne?"
+        },
+        {
+          "en": "Person 1: Buying a new bed is too expensive.",
+          "readEn": "Buying a new bed is too expensive.",
+          "zh": "因为太贵了",
+          "py": "Mǎi yī zhāng xīn chuáng tài guìle. Yīnwèi tài guìle"
+        },
+        {
+          "en": "Person 2: Oh I understand. Good luck!",
+          "readEn": "Oh I understand. Good luck!",
+          "zh": "那倒也是，祝你好运！",
+          "py": "Ó, wǒ míngbáile. Zhù nǐ hǎo yùn! Nà dào yěshì, zhù nǐ hǎo yùn!"
+        },
+        {
+          "en": "Person 1: Thank you!",
+          "readEn": "Thank you!",
+          "zh": "谢谢！",
+          "py": "Xièxiè! Xièxiè!"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/c3d6b977660f7c32c1df.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第31页插图",
+          "width": 340,
+          "height": 340,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/94593f813b50fc9151da.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第31页插图",
+          "width": 860,
+          "height": 768,
+          "decorative": false
+        },
+        {
+          "src": "assets/course-images/01882fdbc2220e0ad88f.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第31页插图",
+          "width": 500,
+          "height": 500,
+          "decorative": true
+        },
+        {
+          "src": "assets/course-images/d0b830aaece762a4e01c.svg",
+          "alt": "Thank you everyone! · 课程到此结束，记得复习一下材料.：原课件第31页插图",
+          "width": 640,
+          "height": 640,
+          "decorative": true
+        }
+      ],
+      "note": "",
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you everyone! · 课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ]
+    }
+  ]
+}

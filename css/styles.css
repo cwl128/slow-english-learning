@@ -690,3 +690,25 @@ dialog::backdrop {
 
 }
 
+
+/* Eight-course catalog and source illustrations. */
+.course-catalog {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 32px}
+.course-choice {text-align:left;border:2px solid var(--line);border-radius:18px;background:#fffdf8;padding:22px;min-height:140px;color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere}
+.course-choice[aria-pressed="true"] {border-color:var(--brand-deep);background:#f0f4e9}
+.course-choice b {font-size:1.25rem}
+.course-choice span,.course-choice small {font-size:1rem;color:#4a5045}
+.source-note {font-size:1rem;color:#50584d}
+#course-status:empty {display:none}
+.ppt-en,.ppt-zh,.phrase-en,.phrase-zh,.word-en {overflow-wrap:anywhere}
+.ppt-line-body p {margin:0 0 10px}
+.source-text {margin-top:24px;border-top:1px solid #cbc9b9;padding-top:16px}
+.source-text p {white-space:pre-wrap;overflow-wrap:anywhere}
+.course-figure {margin:24px 0}
+.picture-button {display:block;width:100%;background:transparent;border:2px solid #cbc9b9;padding:8px;border-radius:12px;cursor:zoom-in;min-height:56px}
+.picture-button img {display:block;max-width:100%;height:auto;margin:auto}
+.course-figure figcaption {font-size:1rem;color:#50584d;margin-top:10px}
+.pinyin {margin-top:10px}
+#dialog-image {width:min(95vw,1200px);max-width:95vw}
+.image-scroll {overflow:auto;max-height:65vh}
+#expanded-image {display:block;width:100%;height:auto}
+@media(max-width:600px) {.course-catalog {grid-template-columns:1fr}.course-choice {min-height:112px;padding:18px}.ppt-line {flex-wrap:wrap}.ppt-line-body {min-width:0!important;flex:1 1 100%}}

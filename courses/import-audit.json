@@ -1,0 +1,89 @@
+[
+  {
+    "id": "greet1",
+    "pages": 24,
+    "rawTextShapes": 100,
+    "pictures": 90,
+    "practiceItems": 15,
+    "dialogueUtterances": 0,
+    "notes": []
+  },
+  {
+    "id": "weather2",
+    "pages": 42,
+    "rawTextShapes": 61,
+    "pictures": 119,
+    "practiceItems": 35,
+    "dialogueUtterances": 10,
+    "notes": []
+  },
+  {
+    "id": "routine3",
+    "pages": 44,
+    "rawTextShapes": 48,
+    "pictures": 126,
+    "practiceItems": 43,
+    "dialogueUtterances": 11,
+    "notes": []
+  },
+  {
+    "id": "furniture4",
+    "pages": 31,
+    "rawTextShapes": 34,
+    "pictures": 81,
+    "practiceItems": 33,
+    "dialogueUtterances": 13,
+    "notes": [
+      {
+        "page": 26,
+        "note": "原课件只有中文翻译题，没有单独的英文答案页；请参考第11页词汇。"
+      }
+    ]
+  },
+  {
+    "id": "summer5",
+    "pages": 28,
+    "rawTextShapes": 43,
+    "pictures": 37,
+    "practiceItems": 40,
+    "dialogueUtterances": 16,
+    "notes": [
+      {
+        "page": 25,
+        "note": "待核对：原文“Golden Bridge / 金桥”可能指某一座桥，暂保留原文。"
+      }
+    ]
+  },
+  {
+    "id": "table6",
+    "pages": 33,
+    "rawTextShapes": 36,
+    "pictures": 31,
+    "practiceItems": 32,
+    "dialogueUtterances": 10,
+    "notes": []
+  },
+  {
+    "id": "directions7",
+    "pages": 41,
+    "rawTextShapes": 44,
+    "pictures": 75,
+    "practiceItems": 38,
+    "dialogueUtterances": 8,
+    "notes": [
+      {
+        "page": 13,
+        "note": "原文将 Massachusetts 描述为美国北部，具体区域表达待核对；保留原文。"
+      }
+    ]
+  },
+  {
+    "id": "transport8",
+    "pages": 38,
+    "rawTextShapes": 38,
+    "pictures": 75,
+    "practiceItems": 36,
+    "dialogueUtterances": 8,
+    "notes": []
+  }
+]
