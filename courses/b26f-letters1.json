@@ -1,0 +1,1548 @@
+{
+  "id": "b26f-letters1",
+  "number": 1,
+  "title": "第1课 · 英文字母",
+  "name": "英文字母",
+  "titleEn": "The Alphabet",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 29,
+  "itemCount": 52,
+  "data": "courses/b26f-letters1.json",
+  "download": "docs/b26f-letters1.pptx",
+  "downloadBytes": 4405372,
+  "sourceUrl": "https://docs.google.com/presentation/d/1IrjHpodWp4CD8yaQ9NudQLWb8qULls9C3gZQC-AT3IM/edit",
+  "sourceSha256": "73cb96a260291159141a7f265e3d5e0c0a1e19d921e5067440f2954f3d12deab",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "1737ecab221d99e2f295e6bbaf88efc49b03e80ffdabb5ec772570bfc675ff54",
+  "items": [
+    {
+      "en": "A a",
+      "zh": "字母 A（大写与小写）",
+      "kind": "letter",
+      "readEn": "A",
+      "speechKey": "letter-name:a",
+      "assessmentSupported": false,
+      "sourcePage": 2,
+      "hint": "诶"
+    },
+    {
+      "en": "Apple",
+      "zh": "苹果",
+      "kind": "vocabulary",
+      "sourcePage": 2,
+      "py": "píng guǒ"
+    },
+    {
+      "en": "B b",
+      "zh": "字母 B（大写与小写）",
+      "kind": "letter",
+      "readEn": "B",
+      "speechKey": "letter-name:b",
+      "assessmentSupported": false,
+      "sourcePage": 3,
+      "hint": "币"
+    },
+    {
+      "en": "Boy",
+      "zh": "男孩",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "py": "nán hái"
+    },
+    {
+      "en": "C c",
+      "zh": "字母 C（大写与小写）",
+      "kind": "letter",
+      "readEn": "C",
+      "speechKey": "letter-name:c",
+      "assessmentSupported": false,
+      "sourcePage": 4,
+      "hint": "西"
+    },
+    {
+      "en": "Cat",
+      "zh": "猫",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "py": "māo"
+    },
+    {
+      "en": "D d",
+      "zh": "字母 D（大写与小写）",
+      "kind": "letter",
+      "readEn": "D",
+      "speechKey": "letter-name:d",
+      "assessmentSupported": false,
+      "sourcePage": 5,
+      "hint": "地"
+    },
+    {
+      "en": "Dog",
+      "zh": "狗",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "py": "gǒu"
+    },
+    {
+      "en": "E e",
+      "zh": "字母 E（大写与小写）",
+      "kind": "letter",
+      "readEn": "E",
+      "speechKey": "letter-name:e",
+      "assessmentSupported": false,
+      "sourcePage": 6,
+      "hint": "亿"
+    },
+    {
+      "en": "Egg",
+      "zh": "鸡蛋",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "py": "jī dàn"
+    },
+    {
+      "en": "F f",
+      "zh": "字母 F（大写与小写）",
+      "kind": "letter",
+      "readEn": "F",
+      "speechKey": "letter-name:f",
+      "assessmentSupported": false,
+      "sourcePage": 7,
+      "hint": "唉付"
+    },
+    {
+      "en": "Fish",
+      "zh": "鱼",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "py": "yú"
+    },
+    {
+      "en": "G g",
+      "zh": "字母 G（大写与小写）",
+      "kind": "letter",
+      "readEn": "G",
+      "speechKey": "letter-name:g",
+      "assessmentSupported": false,
+      "sourcePage": 8,
+      "hint": "记"
+    },
+    {
+      "en": "Girl",
+      "zh": "女孩",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "py": "nǚ hái"
+    },
+    {
+      "en": "H h",
+      "zh": "字母 H（大写与小写）",
+      "kind": "letter",
+      "readEn": "H",
+      "speechKey": "letter-name:h",
+      "assessmentSupported": false,
+      "sourcePage": 9,
+      "hint": "哎吃"
+    },
+    {
+      "en": "Hat",
+      "zh": "帽子",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "py": "mào zi"
+    },
+    {
+      "en": "I i",
+      "zh": "字母 I（大写与小写）",
+      "kind": "letter",
+      "readEn": "I",
+      "speechKey": "letter-name:i",
+      "assessmentSupported": false,
+      "sourcePage": 10,
+      "hint": "爱"
+    },
+    {
+      "en": "Ice",
+      "zh": "冰",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "py": "bīng"
+    },
+    {
+      "en": "J j",
+      "zh": "字母 J（大写与小写）",
+      "kind": "letter",
+      "readEn": "J",
+      "speechKey": "letter-name:j",
+      "assessmentSupported": false,
+      "sourcePage": 11,
+      "hint": "借"
+    },
+    {
+      "en": "Juice",
+      "zh": "果汁",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "py": "guǒ zhī"
+    },
+    {
+      "en": "K k",
+      "zh": "字母 K（大写与小写）",
+      "kind": "letter",
+      "readEn": "K",
+      "speechKey": "letter-name:k",
+      "assessmentSupported": false,
+      "sourcePage": 12,
+      "hint": "开"
+    },
+    {
+      "en": "Key",
+      "zh": "钥匙",
+      "kind": "vocabulary",
+      "sourcePage": 12,
+      "py": "yào shi"
+    },
+    {
+      "en": "L l",
+      "zh": "字母 L（大写与小写）",
+      "kind": "letter",
+      "readEn": "L",
+      "speechKey": "letter-name:l",
+      "assessmentSupported": false,
+      "sourcePage": 13,
+      "hint": "哎勒"
+    },
+    {
+      "en": "Lion",
+      "zh": "狮子",
+      "kind": "vocabulary",
+      "sourcePage": 13,
+      "py": "shī zi"
+    },
+    {
+      "en": "M m",
+      "zh": "字母 M（大写与小写）",
+      "kind": "letter",
+      "readEn": "M",
+      "speechKey": "letter-name:m",
+      "assessmentSupported": false,
+      "sourcePage": 14,
+      "hint": "艾木"
+    },
+    {
+      "en": "Moon",
+      "zh": "月亮",
+      "kind": "vocabulary",
+      "sourcePage": 14,
+      "py": "yuè liang"
+    },
+    {
+      "en": "N n",
+      "zh": "字母 N（大写与小写）",
+      "kind": "letter",
+      "readEn": "N",
+      "speechKey": "letter-name:n",
+      "assessmentSupported": false,
+      "sourcePage": 15,
+      "hint": "艾恩"
+    },
+    {
+      "en": "Nose",
+      "zh": "鼻子",
+      "kind": "vocabulary",
+      "sourcePage": 15,
+      "py": "bí zi"
+    },
+    {
+      "en": "O o",
+      "zh": "字母 O（大写与小写）",
+      "kind": "letter",
+      "readEn": "O",
+      "speechKey": "letter-name:o",
+      "assessmentSupported": false,
+      "sourcePage": 16,
+      "hint": "欧"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙子",
+      "kind": "vocabulary",
+      "sourcePage": 16,
+      "py": "chéng zi"
+    },
+    {
+      "en": "P p",
+      "zh": "字母 P（大写与小写）",
+      "kind": "letter",
+      "readEn": "P",
+      "speechKey": "letter-name:p",
+      "assessmentSupported": false,
+      "sourcePage": 17,
+      "hint": "辟"
+    },
+    {
+      "en": "Pen",
+      "zh": "笔",
+      "kind": "vocabulary",
+      "sourcePage": 17,
+      "py": "bǐ"
+    },
+    {
+      "en": "Q q",
+      "zh": "字母 Q（大写与小写）",
+      "kind": "letter",
+      "readEn": "Q",
+      "speechKey": "letter-name:q",
+      "assessmentSupported": false,
+      "sourcePage": 18,
+      "hint": "k又"
+    },
+    {
+      "en": "Queen",
+      "zh": "女王",
+      "kind": "vocabulary",
+      "sourcePage": 18,
+      "py": "nǚ wáng"
+    },
+    {
+      "en": "R r",
+      "zh": "字母 R（大写与小写）",
+      "kind": "letter",
+      "readEn": "R",
+      "speechKey": "letter-name:r",
+      "assessmentSupported": false,
+      "sourcePage": 19,
+      "hint": "阿尔"
+    },
+    {
+      "en": "Rice",
+      "zh": "米饭",
+      "kind": "vocabulary",
+      "sourcePage": 19,
+      "py": "mǐ fàn"
+    },
+    {
+      "en": "S s",
+      "zh": "字母 S（大写与小写）",
+      "kind": "letter",
+      "readEn": "S",
+      "speechKey": "letter-name:s",
+      "assessmentSupported": false,
+      "sourcePage": 20,
+      "hint": "艾斯"
+    },
+    {
+      "en": "Sun",
+      "zh": "太阳",
+      "kind": "vocabulary",
+      "sourcePage": 20,
+      "py": "tài yáng"
+    },
+    {
+      "en": "T t",
+      "zh": "字母 T（大写与小写）",
+      "kind": "letter",
+      "readEn": "T",
+      "speechKey": "letter-name:t",
+      "assessmentSupported": false,
+      "sourcePage": 21,
+      "hint": "替"
+    },
+    {
+      "en": "Tea",
+      "zh": "茶",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "py": "chá"
+    },
+    {
+      "en": "U u",
+      "zh": "字母 U（大写与小写）",
+      "kind": "letter",
+      "readEn": "U",
+      "speechKey": "letter-name:u",
+      "assessmentSupported": false,
+      "sourcePage": 22,
+      "hint": "又"
+    },
+    {
+      "en": "Umbrella",
+      "zh": "雨伞",
+      "kind": "vocabulary",
+      "sourcePage": 22,
+      "py": "yǔ sǎn"
+    },
+    {
+      "en": "V v",
+      "zh": "字母 V（大写与小写）",
+      "kind": "letter",
+      "readEn": "V",
+      "speechKey": "letter-name:v",
+      "assessmentSupported": false,
+      "sourcePage": 23,
+      "hint": "维"
+    },
+    {
+      "en": "Van",
+      "zh": "面包车",
+      "kind": "vocabulary",
+      "sourcePage": 23,
+      "py": "miàn bāo chē"
+    },
+    {
+      "en": "W w",
+      "zh": "字母 W（大写与小写）",
+      "kind": "letter",
+      "readEn": "W",
+      "speechKey": "letter-name:w",
+      "assessmentSupported": false,
+      "sourcePage": 24,
+      "hint": "达不溜"
+    },
+    {
+      "en": "Water",
+      "zh": "水",
+      "kind": "vocabulary",
+      "sourcePage": 24,
+      "py": "shuǐ"
+    },
+    {
+      "en": "X x",
+      "zh": "字母 X（大写与小写）",
+      "kind": "letter",
+      "readEn": "X",
+      "speechKey": "letter-name:x",
+      "assessmentSupported": false,
+      "sourcePage": 25,
+      "hint": "艾克斯"
+    },
+    {
+      "en": "X-ray",
+      "zh": "X光",
+      "kind": "vocabulary",
+      "sourcePage": 25,
+      "py": "X guāng"
+    },
+    {
+      "en": "Y y",
+      "zh": "字母 Y（大写与小写）",
+      "kind": "letter",
+      "readEn": "Y",
+      "speechKey": "letter-name:y",
+      "assessmentSupported": false,
+      "sourcePage": 26,
+      "hint": "外"
+    },
+    {
+      "en": "Yo-yo",
+      "zh": "悠悠球",
+      "kind": "vocabulary",
+      "sourcePage": 26,
+      "py": "yōu yōu qiú"
+    },
+    {
+      "en": "Z z",
+      "zh": "字母 Z（大写与小写）",
+      "kind": "letter",
+      "readEn": "Z",
+      "speechKey": "letter-name:z",
+      "assessmentSupported": false,
+      "sourcePage": 27,
+      "hint": "Zee"
+    },
+    {
+      "en": "Zebra",
+      "zh": "斑马",
+      "kind": "vocabulary",
+      "sourcePage": 27,
+      "py": "bān mǎ"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "The Alphabet",
+        "zh": "初级班 · 第1课 · 英文字母"
+      },
+      "lines": [
+        {
+          "en": "Learning English · Introductory Class",
+          "zh": "英语初级班"
+        }
+      ],
+      "sourceTexts": [
+        "Learning English \u000b Introductory Class",
+        "Lesson 1: The Alphabet",
+        "英语课：第二课 \u000b(Yīngyǔ kè: Dì yī kè)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bd2cf5ffaf2a28cad5e0a34b.webp",
+          "alt": "初级班英文字母：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "word",
+      "head": {
+        "en": "A a",
+        "zh": "字母 A（大写与小写）",
+        "kind": "letter",
+        "readEn": "A",
+        "speechKey": "letter-name:a",
+        "assessmentSupported": false,
+        "hint": "诶"
+      },
+      "lines": [
+        {
+          "en": "Apple",
+          "zh": "苹果",
+          "py": "píng guǒ"
+        }
+      ],
+      "sourceTexts": [
+        "A a",
+        "Apple",
+        "苹果",
+        " píng guǒ ",
+        "Pronounce: 诶"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-60344d902998126dc89fa7fe.webp",
+          "alt": "初级班英文字母：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "B b",
+        "zh": "字母 B（大写与小写）",
+        "kind": "letter",
+        "readEn": "B",
+        "speechKey": "letter-name:b",
+        "assessmentSupported": false,
+        "hint": "币"
+      },
+      "lines": [
+        {
+          "en": "Boy",
+          "zh": "男孩",
+          "py": "nán hái"
+        }
+      ],
+      "sourceTexts": [
+        "B b",
+        "Boy",
+        "男孩",
+        " nán hái ",
+        "Pronounce: 币"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-92456a3a249db51806c5ed93.webp",
+          "alt": "初级班英文字母：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "C c",
+        "zh": "字母 C（大写与小写）",
+        "kind": "letter",
+        "readEn": "C",
+        "speechKey": "letter-name:c",
+        "assessmentSupported": false,
+        "hint": "西"
+      },
+      "lines": [
+        {
+          "en": "Cat",
+          "zh": "猫",
+          "py": "māo"
+        }
+      ],
+      "sourceTexts": [
+        "C c  ",
+        "Cat",
+        "猫",
+        " māo ",
+        "Pronounce: 西"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-90ccd57de00168ccc3fe1f54.webp",
+          "alt": "初级班英文字母：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "D d",
+        "zh": "字母 D（大写与小写）",
+        "kind": "letter",
+        "readEn": "D",
+        "speechKey": "letter-name:d",
+        "assessmentSupported": false,
+        "hint": "地"
+      },
+      "lines": [
+        {
+          "en": "Dog",
+          "zh": "狗",
+          "py": "gǒu"
+        }
+      ],
+      "sourceTexts": [
+        "D d",
+        "Dog",
+        "狗",
+        " gǒu ",
+        "Pronounce: 地"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-4459e3540e8e02658e92ad55.webp",
+          "alt": "初级班英文字母：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "E e",
+        "zh": "字母 E（大写与小写）",
+        "kind": "letter",
+        "readEn": "E",
+        "speechKey": "letter-name:e",
+        "assessmentSupported": false,
+        "hint": "亿"
+      },
+      "lines": [
+        {
+          "en": "Egg",
+          "zh": "鸡蛋",
+          "py": "jī dàn"
+        }
+      ],
+      "sourceTexts": [
+        "E e",
+        "Egg",
+        "鸡蛋",
+        " jī dàn ",
+        "Pronounce: 亿"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5a091e0a6479f85e1abb3215.webp",
+          "alt": "初级班英文字母：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "F f",
+        "zh": "字母 F（大写与小写）",
+        "kind": "letter",
+        "readEn": "F",
+        "speechKey": "letter-name:f",
+        "assessmentSupported": false,
+        "hint": "唉付"
+      },
+      "lines": [
+        {
+          "en": "Fish",
+          "zh": "鱼",
+          "py": "yú"
+        }
+      ],
+      "sourceTexts": [
+        "F f",
+        "Fish",
+        "鱼",
+        " yú ",
+        "Pronounce: 唉付"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-eb411a96cfda95a663d3c4bd.webp",
+          "alt": "初级班英文字母：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "G g",
+        "zh": "字母 G（大写与小写）",
+        "kind": "letter",
+        "readEn": "G",
+        "speechKey": "letter-name:g",
+        "assessmentSupported": false,
+        "hint": "记"
+      },
+      "lines": [
+        {
+          "en": "Girl",
+          "zh": "女孩",
+          "py": "nǚ hái"
+        }
+      ],
+      "sourceTexts": [
+        "G g",
+        "Girl",
+        "女孩",
+        " nǚ hái ",
+        "Pronounce: 记"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-13fbf92345c0dd6f60727fb4.webp",
+          "alt": "初级班英文字母：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "H h",
+        "zh": "字母 H（大写与小写）",
+        "kind": "letter",
+        "readEn": "H",
+        "speechKey": "letter-name:h",
+        "assessmentSupported": false,
+        "hint": "哎吃"
+      },
+      "lines": [
+        {
+          "en": "Hat",
+          "zh": "帽子",
+          "py": "mào zi"
+        }
+      ],
+      "sourceTexts": [
+        "H h",
+        "Hat",
+        "帽子",
+        " mào zi ",
+        "Pronounce: 哎吃"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-26c44aa1a7d78e6ee8d8784a.webp",
+          "alt": "初级班英文字母：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "I i",
+        "zh": "字母 I（大写与小写）",
+        "kind": "letter",
+        "readEn": "I",
+        "speechKey": "letter-name:i",
+        "assessmentSupported": false,
+        "hint": "爱"
+      },
+      "lines": [
+        {
+          "en": "Ice",
+          "zh": "冰",
+          "py": "bīng"
+        }
+      ],
+      "sourceTexts": [
+        "I i",
+        "Ice",
+        "冰",
+        " bīng ",
+        "Pronounce: 爱"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-325b314fbc0189b9ebdb2b74.webp",
+          "alt": "初级班英文字母：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "J j",
+        "zh": "字母 J（大写与小写）",
+        "kind": "letter",
+        "readEn": "J",
+        "speechKey": "letter-name:j",
+        "assessmentSupported": false,
+        "hint": "借"
+      },
+      "lines": [
+        {
+          "en": "Juice",
+          "zh": "果汁",
+          "py": "guǒ zhī"
+        }
+      ],
+      "sourceTexts": [
+        "J j",
+        "juice",
+        "果汁",
+        " guǒ zhī ",
+        "Pronounce: 借"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-9b20d9b58f08d2f74871f69b.webp",
+          "alt": "初级班英文字母：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "K k",
+        "zh": "字母 K（大写与小写）",
+        "kind": "letter",
+        "readEn": "K",
+        "speechKey": "letter-name:k",
+        "assessmentSupported": false,
+        "hint": "开"
+      },
+      "lines": [
+        {
+          "en": "Key",
+          "zh": "钥匙",
+          "py": "yào shi"
+        }
+      ],
+      "sourceTexts": [
+        "K k",
+        "Key",
+        "钥匙",
+        " yào shi ",
+        "Pronounce: 开"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0201747a2749d006731fdf42.webp",
+          "alt": "初级班英文字母：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "L l",
+        "zh": "字母 L（大写与小写）",
+        "kind": "letter",
+        "readEn": "L",
+        "speechKey": "letter-name:l",
+        "assessmentSupported": false,
+        "hint": "哎勒"
+      },
+      "lines": [
+        {
+          "en": "Lion",
+          "zh": "狮子",
+          "py": "shī zi"
+        }
+      ],
+      "sourceTexts": [
+        "L l",
+        "Lion",
+        "狮子",
+        " shī zi ",
+        "Pronounce: 哎勒"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-335e937e4c6414b56508c287.webp",
+          "alt": "初级班英文字母：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "M m",
+        "zh": "字母 M（大写与小写）",
+        "kind": "letter",
+        "readEn": "M",
+        "speechKey": "letter-name:m",
+        "assessmentSupported": false,
+        "hint": "艾木"
+      },
+      "lines": [
+        {
+          "en": "Moon",
+          "zh": "月亮",
+          "py": "yuè liang"
+        }
+      ],
+      "sourceTexts": [
+        "M m",
+        "Moon",
+        "月亮",
+        " yuè liang ",
+        "Pronounce: 艾木"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2dffbea96297924b57aaf75a.webp",
+          "alt": "初级班英文字母：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "N n",
+        "zh": "字母 N（大写与小写）",
+        "kind": "letter",
+        "readEn": "N",
+        "speechKey": "letter-name:n",
+        "assessmentSupported": false,
+        "hint": "艾恩"
+      },
+      "lines": [
+        {
+          "en": "Nose",
+          "zh": "鼻子",
+          "py": "bí zi"
+        }
+      ],
+      "sourceTexts": [
+        "N n",
+        "Nose",
+        "鼻子",
+        " bí zi ",
+        "Pronounce: 艾恩"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b9f0857e21d4dc287f6818bd.webp",
+          "alt": "初级班英文字母：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "O o",
+        "zh": "字母 O（大写与小写）",
+        "kind": "letter",
+        "readEn": "O",
+        "speechKey": "letter-name:o",
+        "assessmentSupported": false,
+        "hint": "欧"
+      },
+      "lines": [
+        {
+          "en": "Orange",
+          "zh": "橙子",
+          "py": "chéng zi"
+        }
+      ],
+      "sourceTexts": [
+        "O o",
+        "Orange",
+        "橙子",
+        " chéng zi ",
+        "Pronounce: 欧"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a5a9816394b1de5367eefff6.webp",
+          "alt": "初级班英文字母：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "word",
+      "head": {
+        "en": "P p",
+        "zh": "字母 P（大写与小写）",
+        "kind": "letter",
+        "readEn": "P",
+        "speechKey": "letter-name:p",
+        "assessmentSupported": false,
+        "hint": "辟"
+      },
+      "lines": [
+        {
+          "en": "Pen",
+          "zh": "笔",
+          "py": "bǐ"
+        }
+      ],
+      "sourceTexts": [
+        "P p",
+        "Pen",
+        "笔",
+        " bǐ ",
+        "Pronounce: 辟"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-78665abe2f67f4c03aaaa5a6.webp",
+          "alt": "初级班英文字母：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "word",
+      "head": {
+        "en": "Q q",
+        "zh": "字母 Q（大写与小写）",
+        "kind": "letter",
+        "readEn": "Q",
+        "speechKey": "letter-name:q",
+        "assessmentSupported": false,
+        "hint": "k又"
+      },
+      "lines": [
+        {
+          "en": "Queen",
+          "zh": "女王",
+          "py": "nǚ wáng"
+        }
+      ],
+      "sourceTexts": [
+        "Q q",
+        "Queen",
+        "女王",
+        " nǚ wáng ",
+        "Pronounce: k又"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fb32d76471361f9139563e19.webp",
+          "alt": "初级班英文字母：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "word",
+      "head": {
+        "en": "R r",
+        "zh": "字母 R（大写与小写）",
+        "kind": "letter",
+        "readEn": "R",
+        "speechKey": "letter-name:r",
+        "assessmentSupported": false,
+        "hint": "阿尔"
+      },
+      "lines": [
+        {
+          "en": "Rice",
+          "zh": "米饭",
+          "py": "mǐ fàn"
+        }
+      ],
+      "sourceTexts": [
+        "R r",
+        "Rice",
+        "米饭",
+        " mǐ fàn ",
+        "Pronounce: 阿尔"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-20219e470d4e1de2018c15f9.webp",
+          "alt": "初级班英文字母：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "word",
+      "head": {
+        "en": "S s",
+        "zh": "字母 S（大写与小写）",
+        "kind": "letter",
+        "readEn": "S",
+        "speechKey": "letter-name:s",
+        "assessmentSupported": false,
+        "hint": "艾斯"
+      },
+      "lines": [
+        {
+          "en": "Sun",
+          "zh": "太阳",
+          "py": "tài yáng"
+        }
+      ],
+      "sourceTexts": [
+        "S s",
+        "Sun",
+        "太阳",
+        " tài yáng ",
+        "Pronounce: 艾斯"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-56f86e16237e3a4042ef4a02.webp",
+          "alt": "初级班英文字母：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "word",
+      "head": {
+        "en": "T t",
+        "zh": "字母 T（大写与小写）",
+        "kind": "letter",
+        "readEn": "T",
+        "speechKey": "letter-name:t",
+        "assessmentSupported": false,
+        "hint": "替"
+      },
+      "lines": [
+        {
+          "en": "Tea",
+          "zh": "茶",
+          "py": "chá"
+        }
+      ],
+      "sourceTexts": [
+        "T t",
+        "Tea",
+        "茶",
+        " chá ",
+        "Pronounce: 替"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-51bac1398bbd4918146f507b.webp",
+          "alt": "初级班英文字母：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "word",
+      "head": {
+        "en": "U u",
+        "zh": "字母 U（大写与小写）",
+        "kind": "letter",
+        "readEn": "U",
+        "speechKey": "letter-name:u",
+        "assessmentSupported": false,
+        "hint": "又"
+      },
+      "lines": [
+        {
+          "en": "Umbrella",
+          "zh": "雨伞",
+          "py": "yǔ sǎn"
+        }
+      ],
+      "sourceTexts": [
+        "U u",
+        "Umbrella",
+        "雨伞",
+        " yǔ sǎn ",
+        "Pronounce: 又"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bc78a80628434d15fb27878d.webp",
+          "alt": "初级班英文字母：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "word",
+      "head": {
+        "en": "V v",
+        "zh": "字母 V（大写与小写）",
+        "kind": "letter",
+        "readEn": "V",
+        "speechKey": "letter-name:v",
+        "assessmentSupported": false,
+        "hint": "维"
+      },
+      "lines": [
+        {
+          "en": "Van",
+          "zh": "面包车",
+          "py": "miàn bāo chē"
+        }
+      ],
+      "sourceTexts": [
+        "V v",
+        "Van",
+        "面包车",
+        " miàn bāo chē ",
+        "Pronounce: 维"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e2b17becfc812fab26baa870.webp",
+          "alt": "初级班英文字母：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "word",
+      "head": {
+        "en": "W w",
+        "zh": "字母 W（大写与小写）",
+        "kind": "letter",
+        "readEn": "W",
+        "speechKey": "letter-name:w",
+        "assessmentSupported": false,
+        "hint": "达不溜"
+      },
+      "lines": [
+        {
+          "en": "Water",
+          "zh": "水",
+          "py": "shuǐ"
+        }
+      ],
+      "sourceTexts": [
+        "W w",
+        "Water",
+        "水",
+        " shuǐ ",
+        "Pronounce: 达不溜"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d0e8c59cc704d52afad5479a.webp",
+          "alt": "初级班英文字母：原课件第24页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "word",
+      "head": {
+        "en": "X x",
+        "zh": "字母 X（大写与小写）",
+        "kind": "letter",
+        "readEn": "X",
+        "speechKey": "letter-name:x",
+        "assessmentSupported": false,
+        "hint": "艾克斯"
+      },
+      "lines": [
+        {
+          "en": "X-ray",
+          "zh": "X光",
+          "py": "X guāng"
+        }
+      ],
+      "sourceTexts": [
+        "X x",
+        "X-ray ",
+        "X光",
+        " X guāng ",
+        "Pronounce: 艾克斯"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0851be33096b574b614ae559.webp",
+          "alt": "初级班英文字母：原课件第25页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "word",
+      "head": {
+        "en": "Y y",
+        "zh": "字母 Y（大写与小写）",
+        "kind": "letter",
+        "readEn": "Y",
+        "speechKey": "letter-name:y",
+        "assessmentSupported": false,
+        "hint": "外"
+      },
+      "lines": [
+        {
+          "en": "Yo-yo",
+          "zh": "悠悠球",
+          "py": "yōu yōu qiú"
+        }
+      ],
+      "sourceTexts": [
+        "Y y",
+        "Yo-yo",
+        "悠悠球",
+        " yōu yōu qiú ",
+        "Pronounce: 外"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0eab495612c765d6bd7352f1.webp",
+          "alt": "初级班英文字母：原课件第26页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "word",
+      "head": {
+        "en": "Z z",
+        "zh": "字母 Z（大写与小写）",
+        "kind": "letter",
+        "readEn": "Z",
+        "speechKey": "letter-name:z",
+        "assessmentSupported": false,
+        "hint": "Zee"
+      },
+      "lines": [
+        {
+          "en": "Zebra",
+          "zh": "斑马",
+          "py": "bān mǎ"
+        }
+      ],
+      "sourceTexts": [
+        "Z z",
+        "Zebra",
+        "斑马",
+        " bān mǎ ",
+        "Pronounce: Zee"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ccfa675fdc3f776f5253abb2.webp",
+          "alt": "初级班英文字母：原课件第27页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "名字 (Míngzì)：William年级 (nián)：10th愛好 (àihào)：Watching movies, scie"
+      },
+      "lines": [
+        {
+          "en": "INTRODUCTION",
+          "zh": "名字 (Míngzì)：William年级 (nián)：10th愛好 (àihào)：Watching movies, science fiction名字 (Míngzì)：愛好 (àihào)：",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "INTRODUCTION",
+        "名字 (Míngzì)：William\u000b 年级 (nián)：10th\u000b 愛好 (àihào)：Watching movies, science fiction",
+        "名字 (Míngzì)：\u000b 愛好 (àihào)："
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ce0389efb0605c308e969173.webp",
+          "alt": "初级班英文字母：原课件第28页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "感谢您的参加！"
+      },
+      "lines": [
+        {
+          "en": "Thank you for attending!",
+          "zh": "感谢您的参加！",
+          "py": ""
+        },
+        {
+          "en": "See you next class!",
+          "zh": "下次课见！",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Thank you for attending!",
+        "感谢您的参加！",
+        "See you next class! \u000b 下次课见！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a7e3f358e390aaa9caa7f30c.webp",
+          "alt": "初级班英文字母：原课件第29页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

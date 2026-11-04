@@ -1,0 +1,1300 @@
+{
+  "id": "b26f-weather7",
+  "number": 7,
+  "title": "第7课 · 天气",
+  "name": "天气",
+  "titleEn": "Weather",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 33,
+  "itemCount": 40,
+  "data": "courses/b26f-weather7.json",
+  "download": "docs/b26f-weather7.pptx",
+  "downloadBytes": 6198138,
+  "sourceUrl": "https://www.canva.com/design/DAHXoWs4gUQ/CJl9Jk6rAGbuTrr-y8VgfA/edit",
+  "sourceSha256": "1558fbf13d2f29a0dda4cc72d79ab703ea2ee0ab3e138a2c8be5bfb00fbcc033",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "pptx-font-and-heading-layout-adaptation",
+  "previewPdfSha256": "56d0b45de3568cadaf58124242b6b63be8d0c60ada6c16b2ef968cef6f0f7513",
+  "items": [
+    {
+      "en": "Sunny",
+      "zh": "阳光明媚的",
+      "kind": "vocabulary",
+      "sourcePage": 3
+    },
+    {
+      "en": "Sunny day",
+      "zh": "晴天",
+      "kind": "vocabulary",
+      "sourcePage": 3
+    },
+    {
+      "en": "It is sunny outside.",
+      "zh": "外面阳光明媚。",
+      "kind": "example",
+      "sourcePage": 3
+    },
+    {
+      "en": "Today is a sunny day",
+      "zh": "今天是晴天。",
+      "kind": "example",
+      "sourcePage": 3
+    },
+    {
+      "en": "Cloudy",
+      "zh": "阴云密布的",
+      "kind": "vocabulary",
+      "sourcePage": 4
+    },
+    {
+      "en": "Cloudy day",
+      "zh": "阴天",
+      "kind": "vocabulary",
+      "sourcePage": 4
+    },
+    {
+      "en": "It’s cloudy outside",
+      "zh": "外面阴云密布。",
+      "kind": "example",
+      "sourcePage": 4
+    },
+    {
+      "en": "It will be a cloudy day tomorrow",
+      "zh": "明天会是阴天。",
+      "kind": "example",
+      "sourcePage": 4
+    },
+    {
+      "en": "Snow",
+      "zh": "雪",
+      "kind": "vocabulary",
+      "sourcePage": 5
+    },
+    {
+      "en": "Snowy",
+      "zh": "下雪的",
+      "kind": "vocabulary",
+      "sourcePage": 5
+    },
+    {
+      "en": "Snowing",
+      "zh": "正在下雪",
+      "kind": "vocabulary",
+      "sourcePage": 5
+    },
+    {
+      "en": "It’s snowing outside",
+      "zh": "外面在下雪。",
+      "kind": "example",
+      "sourcePage": 5
+    },
+    {
+      "en": "There is snow on the ground",
+      "zh": "地面上有积雪。",
+      "kind": "example",
+      "sourcePage": 5
+    },
+    {
+      "en": "Windy",
+      "zh": "刮风的",
+      "kind": "vocabulary",
+      "sourcePage": 6
+    },
+    {
+      "en": "It is super windy.",
+      "zh": "现在风刮得很大。",
+      "kind": "example",
+      "sourcePage": 6
+    },
+    {
+      "en": "Foggy",
+      "zh": "有雾的",
+      "kind": "vocabulary",
+      "sourcePage": 7
+    },
+    {
+      "en": "It’s usually foggy in the morning.",
+      "zh": "早上通常有雾。",
+      "kind": "example",
+      "sourcePage": 7
+    },
+    {
+      "en": "Rain",
+      "zh": "雨",
+      "kind": "vocabulary",
+      "sourcePage": 8
+    },
+    {
+      "en": "Rainy",
+      "zh": "下雨的",
+      "kind": "vocabulary",
+      "sourcePage": 8
+    },
+    {
+      "en": "Raining",
+      "zh": "正在下雨",
+      "kind": "vocabulary",
+      "sourcePage": 8
+    },
+    {
+      "en": "It is often rainy in London",
+      "zh": "伦敦经常下雨。",
+      "kind": "example",
+      "sourcePage": 8
+    },
+    {
+      "en": "Drizzle",
+      "zh": "毛毛细雨",
+      "kind": "vocabulary",
+      "sourcePage": 9
+    },
+    {
+      "en": "It's only a drizzle",
+      "zh": "只不过是毛毛细雨。",
+      "kind": "example",
+      "sourcePage": 9
+    },
+    {
+      "en": "Shower",
+      "zh": "阵雨",
+      "kind": "vocabulary",
+      "sourcePage": 10
+    },
+    {
+      "en": "It showered outside just then.",
+      "zh": "刚刚下了一阵雨。",
+      "kind": "example",
+      "sourcePage": 10
+    },
+    {
+      "en": "Downpour",
+      "zh": "倾盆大雨",
+      "kind": "vocabulary",
+      "sourcePage": 11
+    },
+    {
+      "en": "There will be a downpour today.",
+      "zh": "今天要下一场倾盆大雨。",
+      "kind": "example",
+      "sourcePage": 11
+    },
+    {
+      "en": "Thunderstorm",
+      "zh": "雷阵雨",
+      "kind": "vocabulary",
+      "sourcePage": 12
+    },
+    {
+      "en": "My pets are afraid of thunderstorms",
+      "zh": "我的宠物怕雷阵雨。",
+      "kind": "example",
+      "sourcePage": 12
+    },
+    {
+      "en": "Thunder",
+      "zh": "雷声",
+      "kind": "vocabulary",
+      "sourcePage": 13
+    },
+    {
+      "en": "Lightning",
+      "zh": "闪电",
+      "kind": "vocabulary",
+      "sourcePage": 13
+    },
+    {
+      "en": "There is lightning and thunder during a thunderstorm.",
+      "zh": "雷阵雨期间会有闪电和雷声。",
+      "kind": "example",
+      "sourcePage": 13
+    },
+    {
+      "en": "Rainbow",
+      "zh": "彩虹",
+      "kind": "vocabulary",
+      "sourcePage": 14
+    },
+    {
+      "en": "There will always be a rainbow after rain",
+      "zh": "雨过后总会有彩虹。",
+      "kind": "example",
+      "sourcePage": 14
+    },
+    {
+      "en": "Hot",
+      "zh": "热",
+      "kind": "vocabulary",
+      "sourcePage": 15
+    },
+    {
+      "en": "It’s really hot in the summer.",
+      "zh": "暑期时格外热。",
+      "kind": "example",
+      "sourcePage": 15
+    },
+    {
+      "en": "Cold",
+      "zh": "冷",
+      "kind": "vocabulary",
+      "sourcePage": 16
+    },
+    {
+      "en": "I like winter because it’s cold.",
+      "zh": "我喜欢冬天，因为天气很冷。",
+      "kind": "example",
+      "sourcePage": 16
+    },
+    {
+      "en": "Mild",
+      "zh": "温和的",
+      "kind": "vocabulary",
+      "sourcePage": 17
+    },
+    {
+      "en": "The weather is always mild in fall.",
+      "zh": "秋天的天气很温和。",
+      "kind": "example",
+      "sourcePage": 17
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Weather",
+        "zh": "初级班 · 第7课 · 天气"
+      },
+      "lines": [
+        {
+          "en": "Weather",
+          "zh": "初级班",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        " Weather",
+        "初级班"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-c2238cf85690857fb91a0a23.webp",
+          "alt": "初级班天气：原课件第1页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "Vocabulary",
+          "zh": "词汇",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Vocabulary",
+        "词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-cad29a2c59f1590aaed71b33.webp",
+          "alt": "初级班天气：原课件第2页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Sunny",
+        "zh": "阳光明媚的",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "Sunny day",
+          "zh": "晴天",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "It is sunny outside.",
+          "zh": "外面阳光明媚。",
+          "kind": "example"
+        },
+        {
+          "en": "Today is a sunny day",
+          "zh": "今天是晴天。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "It is sunny outside. \n外面阳光明媚\nToday is a sunny day\n今天是晴天",
+        "\nSUNNY\n阳光明媚的\nSUNNY + DAY\n晴天\n "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-87b6fdc66dbadaf4cdb7145e.webp",
+          "alt": "初级班天气：原课件第3页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Cloudy",
+        "zh": "阴云密布的",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "Cloudy day",
+          "zh": "阴天",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "It’s cloudy outside",
+          "zh": "外面阴云密布。",
+          "kind": "example"
+        },
+        {
+          "en": "It will be a cloudy day tomorrow",
+          "zh": "明天会是阴天。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt’s cloudy outside\n外面阴云密布\nIt will be a cloudy day tomorrow\n明天会是阴天",
+        "\nCloudy\n阴云密布的\nCLOUDY + DAY\n阴天"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1aec622195c13ddc98e54439.webp",
+          "alt": "初级班天气：原课件第4页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Snow",
+        "zh": "雪",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "Snowy",
+          "zh": "下雪的",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Snowing",
+          "zh": "正在下雪",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "It’s snowing outside",
+          "zh": "外面在下雪。",
+          "kind": "example"
+        },
+        {
+          "en": "There is snow on the ground",
+          "zh": "地面上有积雪。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt’s snowing outside\n外面在下雪\nThere is snow on the ground\n地面上有积雪",
+        "\nSnow\n雪\nSNOWY/SNOWING\n下雪的"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-48421dddb1b5dc8316ee67f5.webp",
+          "alt": "初级班天气：原课件第5页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Windy",
+        "zh": "刮风的",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "It is super windy.",
+          "zh": "现在风刮得很大。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt is super windy.\n现在风刮的很大",
+        "WINDY\n刮风的"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5f15e8a64fab387cd6d6adf1.webp",
+          "alt": "初级班天气：原课件第6页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Foggy",
+        "zh": "有雾的",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "It’s usually foggy in the morning.",
+          "zh": "早上通常有雾。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt’s usually foggy in the morning. \n早上通常有雾。\n",
+        "\nFoggy\n有雾的"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-369fd6e94ce002d7561c525a.webp",
+          "alt": "初级班天气：原课件第7页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "Rain",
+        "zh": "雨",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "Rainy",
+          "zh": "下雨的",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Raining",
+          "zh": "正在下雨",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "It is often rainy in London",
+          "zh": "伦敦经常下雨。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "It is often rainy in London\n伦敦经常下雨",
+        "RAIN\n雨\nRainy/raining\n下雨的\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ef6898095234bb30e9c469f3.webp",
+          "alt": "初级班天气：原课件第8页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Drizzle",
+        "zh": "毛毛细雨",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "It's only a drizzle",
+          "zh": "只不过是毛毛细雨。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt's  only a drizzle\n只不过是毛毛细雨\n",
+        "\nDrizzle\n毛毛细雨"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5dd0ad7cd478222db3ea681c.webp",
+          "alt": "初级班天气：原课件第9页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Shower",
+        "zh": "阵雨",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "It showered outside just then.",
+          "zh": "刚刚下了一阵雨。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nIt showered outside just then. \n刚刚下了一阵雨",
+        "\nShower\n阵雨"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-7fa06ab7adbe278e37e53ecf.webp",
+          "alt": "初级班天气：原课件第10页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Downpour",
+        "zh": "倾盆大雨",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "There will be a downpour today.",
+          "zh": "今天要下一场倾盆大雨。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nToday will be a downpour. \n今天要下一场倾盆大雨\n",
+        "\nDownpour\n倾盆大雨"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ad821a70bb76ae9181946660.webp",
+          "alt": "初级班天气：原课件第11页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "Thunderstorm",
+        "zh": "雷阵雨",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "My pets are afraid of thunderstorms",
+          "zh": "我的宠物怕雷阵雨。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "THUNDERSTORM\n雷阵雨",
+        "\nMy pets are afraid of \nthunderstorms\n\n我的宠物怕雷阵雨\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5f2c15d14085144c0f6342a4.webp",
+          "alt": "初级班天气：原课件第12页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "Thunder",
+        "zh": "雷声",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "Lightning",
+          "zh": "闪电",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "There is lightning and thunder during a thunderstorm.",
+          "zh": "雷阵雨期间会有闪电和雷声。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nThere is lightning and thunder /\nduring a thunderstorm. \n\n雷阵雨期间会有闪电和雷声。",
+        "\nTHUNDER\n打雷\nLIGHTING\n闪电"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-c1707dfd62264ff7e5b67435.webp",
+          "alt": "初级班天气：原课件第13页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "网页将原词 LIGHTING（照明）修订为 Lightning（闪电）；原页图保留原文。"
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "Rainbow",
+        "zh": "彩虹",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "There will always be a rainbow after rain",
+          "zh": "雨过后总会有彩虹。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nThere will always be a rainbow after rain\n雨过后总会有彩虹。 \n",
+        "\nRainbow\n彩虹"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-acdfbef3127b961704bbe124.webp",
+          "alt": "初级班天气：原课件第14页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "Hot",
+        "zh": "热",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "It’s really hot in the summer.",
+          "zh": "暑期时格外热。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "HOT\n热",
+        "\nIt’s really hot in the summer. \n\n暑期时格外的热\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-509159e07d2eb85fbf15e593.webp",
+          "alt": "初级班天气：原课件第15页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "Cold",
+        "zh": "冷",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "I like winter because it’s cold.",
+          "zh": "我喜欢冬天，因为天气很冷。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nI like winter because it’s cold. \n我喜欢冬天，因为天气很冷。",
+        "\nCold\n冷"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d76b6c68e2b2bb8404b3117e.webp",
+          "alt": "初级班天气：原课件第16页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "word",
+      "head": {
+        "en": "Mild",
+        "zh": "温和的",
+        "kind": "vocabulary"
+      },
+      "lines": [
+        {
+          "en": "The weather is always mild in fall.",
+          "zh": "秋天的天气很温和。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nThe weather is always mild in\n fall. \n\n秋天的天气很温和",
+        "\nMild\n温和的"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-75dfe267e42ea747d153d33c.webp",
+          "alt": "初级班天气：原课件第17页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译练习"
+      },
+      "lines": [
+        {
+          "en": "Translate Practice",
+          "zh": "翻译练习",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Translate Practice",
+        "翻译练习"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-c1ea4e583058abf0d15deecc.webp",
+          "alt": "初级班天气：原课件第18页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Cloudy day"
+      },
+      "lines": [
+        {
+          "en": "Cloudy day",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Cloudy day"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-37df7acacfa57ac13bcd1364.webp",
+          "alt": "初级班天气：原课件第19页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 阴天"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "阴天",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "阴天"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fbac4bca52988a7d72cfaa2b.webp",
+          "alt": "初级班天气：原课件第20页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Snowing"
+      },
+      "lines": [
+        {
+          "en": "Snowing",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Snowing"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8512a20575b3ca1477cba194.webp",
+          "alt": "初级班天气：原课件第21页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 下雪"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "下雪",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "下雪"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-4349f2d8259ee1dd83382a8b.webp",
+          "alt": "初级班天气：原课件第22页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Foggy"
+      },
+      "lines": [
+        {
+          "en": "Foggy",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Foggy"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6efd40ebd69a1316ed7951c2.webp",
+          "alt": "初级班天气：原课件第23页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 起雾"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "起雾",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "起雾"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8d1ca7306548b4b179d31b81.webp",
+          "alt": "初级班天气：原课件第24页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Drizzle"
+      },
+      "lines": [
+        {
+          "en": "Drizzle",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Drizzle"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d79e6f42a4247a082da57d4e.webp",
+          "alt": "初级班天气：原课件第25页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 毛毛细雨"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "毛毛细雨",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "毛毛细雨"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-007bebd63e9d785ad9f95592.webp",
+          "alt": "初级班天气：原课件第26页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Downpour"
+      },
+      "lines": [
+        {
+          "en": "Downpour",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Downpour"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1408ee75c70c9a12e15b294b.webp",
+          "alt": "初级班天气：原课件第27页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 倾盆大雨"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "倾盆大雨",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "倾盆大雨"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-357ded2bd47ea0f03cb7fe4c.webp",
+          "alt": "初级班天气：原课件第28页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Lightning"
+      },
+      "lines": [
+        {
+          "en": "Lightning",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Lightning"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0271c249667fd012f9fba7ca.webp",
+          "alt": "初级班天气：原课件第29页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 闪电"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "闪电",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "闪电"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ad8b34f69c80c4b7060e8a65.webp",
+          "alt": "初级班天气：原课件第30页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Rainbow"
+      },
+      "lines": [
+        {
+          "en": "Rainbow",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "Rainbow"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-691acbd259e1fb12b8171266.webp",
+          "alt": "初级班天气：原课件第31页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 32,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 彩虹"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "彩虹",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Your paragraph text",
+        "彩虹"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-901b1060a95d7ab6a5a687bb.webp",
+          "alt": "初级班天气：原课件第32页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 33,
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you"
+      },
+      "lines": [
+        {
+          "en": "Thank you",
+          "zh": "谢谢"
+        }
+      ],
+      "sourceTexts": [
+        "Write a closing statement\nor call-to-action here.",
+        "Thank\nyou"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b6c75778083d896c11020c20.webp",
+          "alt": "初级班天气：原课件第33页整页预览，保留教学图片与图标（字体与换行适配）",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

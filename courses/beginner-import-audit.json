@@ -1,0 +1,93 @@
+{
+  "snapshotDate": "2026-11-03",
+  "courses": [
+    {
+      "id": "b26f-letters1",
+      "pages": 29,
+      "sourceTextShapes": 139,
+      "sourcePageImages": 29,
+      "practiceItems": 52,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-greetings2",
+      "pages": 24,
+      "sourceTextShapes": 100,
+      "sourcePageImages": 24,
+      "practiceItems": 15,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-numbers3",
+      "pages": 23,
+      "sourceTextShapes": 108,
+      "sourcePageImages": 23,
+      "practiceItems": 59,
+      "dialogueUtterances": 0,
+      "unresolved": [
+        {
+          "page": 17,
+          "note": "待核对：原页同时出现 pens 与 pencils，保留原文，不作为跟读示范。"
+        }
+      ]
+    },
+    {
+      "id": "b26f-numbers4",
+      "pages": 11,
+      "sourceTextShapes": 64,
+      "sourcePageImages": 11,
+      "practiceItems": 94,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-colors5",
+      "pages": 19,
+      "sourceTextShapes": 50,
+      "sourcePageImages": 19,
+      "practiceItems": 36,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-furniture6",
+      "pages": 34,
+      "sourceTextShapes": 37,
+      "sourcePageImages": 34,
+      "practiceItems": 23,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-weather7",
+      "pages": 33,
+      "sourceTextShapes": 66,
+      "sourcePageImages": 33,
+      "practiceItems": 40,
+      "dialogueUtterances": 0,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-body8",
+      "pages": 30,
+      "sourceTextShapes": 58,
+      "sourcePageImages": 30,
+      "practiceItems": 38,
+      "dialogueUtterances": 8,
+      "unresolved": []
+    },
+    {
+      "id": "b26f-routine9",
+      "pages": 38,
+      "sourceTextShapes": 42,
+      "sourcePageImages": 38,
+      "practiceItems": 39,
+      "dialogueUtterances": 11,
+      "unresolved": []
+    }
+  ],
+  "totalPages": 241,
+  "totalItems": 396
+}

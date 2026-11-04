@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "1. vocabulary": {
+      "src": "assets/speech/clips/a759beb6bb4111e24299118e.mp3",
+      "text": "1. Vocabulary",
+      "spokenText": "one. Vocabulary",
+      "duration": 1.956,
+      "sha256": "59d4303b246750aadf3f5340be1837413cc01174eff4bad08da08fdd35f41b11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "2. translate to english": {
+      "src": "assets/speech/clips/b363c67c811598a449855f3f.mp3",
+      "text": "2. Translate to English",
+      "spokenText": "two. Translate to English",
+      "duration": 2.491,
+      "sha256": "685ffb39b27c43947aba468252bb7222a2b6911c593346ffc2ca551bc4e7642d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bed": {
+      "src": "assets/speech/clips/c5052532c2206140dfdc3b0d.mp3",
+      "text": "bed",
+      "spokenText": "bed",
+      "duration": 0.516,
+      "sha256": "5c1912810f0d698bea24b93dcfd8d511dcf9582e21cd13d110672fe5e68eace6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "black": {
+      "src": "assets/speech/clips/c006c7e3ab14d686f6352413.mp3",
+      "text": "Black",
+      "spokenText": "Black",
+      "duration": 0.422,
+      "sha256": "2110a13d8dd196b2ef1a0a597d49506f2de9266bbb8883a48d25f527e717665c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "blue": {
+      "src": "assets/speech/clips/16477688c0e00699c6cfa449.mp3",
+      "text": "Blue",
+      "spokenText": "Blue",
+      "duration": 0.63,
+      "sha256": "71da4e52bc2c1e4de94f081aa116c24ac0106ad6a8502fdb23748504aefd99dc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bookshelf": {
+      "src": "assets/speech/clips/c636e2ea2ff0106c2238c979.mp3",
+      "text": "Bookshelf",
+      "spokenText": "Bookshelf",
+      "duration": 0.819,
+      "sha256": "dfc42bb47c156752b7c0467cad0955c32e2ab40e2af3188b22c3cad6997aad89",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "brown": {
+      "src": "assets/speech/clips/5eb67f9f8409b9c3f7397356.mp3",
+      "text": "brown",
+      "spokenText": "brown",
+      "duration": 0.723,
+      "sha256": "cb620707452cfb37f9e5f6b60d85e37a2653e6520b70fffac26892ebbfe40757",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "chair": {
+      "src": "assets/speech/clips/3d7eb3d3dab17ee509a6911e.mp3",
+      "text": "Chair",
+      "spokenText": "Chair",
+      "duration": 0.664,
+      "sha256": "fe2e09a43c2053f2a1c3ad076b2c0a722d0e447c365990f10450e1f660af4bfa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "chairs": {
+      "src": "assets/speech/clips/8a71ffb1cb03f587913dff1d.mp3",
+      "text": "chairs",
+      "spokenText": "chairs",
+      "duration": 0.724,
+      "sha256": "81f361b25a77728b16d92b3fb6fd2e683f8134e1e0f632cff80ae8e05c87c89a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "curtain": {
+      "src": "assets/speech/clips/05e884950dccb9aad0801f6e.mp3",
+      "text": "curtain",
+      "spokenText": "curtain",
+      "duration": 0.769,
+      "sha256": "a40dc2b0f75638cb169437fd5aa29f46ecd8f732bb6cc5171f92faa0b9538c7f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "curtains": {
+      "src": "assets/speech/clips/eb779995d61205ef8d5a474d.mp3",
+      "text": "Curtains",
+      "spokenText": "Curtains",
+      "duration": 0.827,
+      "sha256": "c0f21fa4ee4b73d79f451e101b1680ab741b2177acd67588777f20eca6bd34fa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "door": {
+      "src": "assets/speech/clips/2534e2de1dec24fedab4c002.mp3",
+      "text": "Door",
+      "spokenText": "Door",
+      "duration": 0.571,
+      "sha256": "8fd3dd57995fd8c4b2be17a49e8be6607967f66167d87458b18e9b90f8c949ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fridge": {
+      "src": "assets/speech/clips/997bc249599b74191aa0ee68.mp3",
+      "text": "Fridge",
+      "spokenText": "Fridge",
+      "duration": 0.669,
+      "sha256": "466c502c158cee55a46def7d6421e41e95c3ab18585bb9520131dff8368432d7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "furniture": {
+      "src": "assets/speech/clips/0a5a9bb73d93fca87ae1c91d.mp3",
+      "text": "Furniture",
+      "spokenText": "Furniture",
+      "duration": 0.888,
+      "sha256": "35a5e6144369e7eeb75bd8f81e2872d4f406534400cfb133ac9b50bc5b6936ef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "green": {
+      "src": "assets/speech/clips/ba4788b226aa8dc2e6dc7424.mp3",
+      "text": "Green",
+      "spokenText": "Green",
+      "duration": 0.554,
+      "sha256": "2d6dda9f72b323ecd55a5bfbd8d4ad06a5e0c08824c216bb5f708cc935d38c41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "grey": {
+      "src": "assets/speech/clips/67fc36385bb47db091a4d850.mp3",
+      "text": "Grey",
+      "spokenText": "Grey",
+      "duration": 0.686,
+      "sha256": "a7e8cf0f03b0b14b9c7a19880b4da5721d64f8b87845b76456b6bfced440be85",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lamp": {
+      "src": "assets/speech/clips/c98e85f249002f03068e2a61.mp3",
+      "text": "Lamp",
+      "spokenText": "Lamp",
+      "duration": 0.516,
+      "sha256": "81f3e5c19c3b25561955db42ec6ecaee6823ac7c2dfab56e6c2e126d1b162ee7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pink": {
+      "src": "assets/speech/clips/a67a41c8bc79d5da917b5051.mp3",
+      "text": "Pink",
+      "spokenText": "Pink",
+      "duration": 0.485,
+      "sha256": "e3c732be4cbddb7488f9073e49ff92abf5ca45fb8b11674295aae41b9f735b53",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "silver": {
+      "src": "assets/speech/clips/78cde64c3e47f2cbfd9da721.mp3",
+      "text": "Silver",
+      "spokenText": "Silver",
+      "duration": 0.939,
+      "sha256": "cb490ca9710ebcfa3ad897ea3e7b5852df5277999512b5f5cb15ebc49570643c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sofa": {
+      "src": "assets/speech/clips/d32ce7bf0277fd2ca3b66a30.mp3",
+      "text": "Sofa",
+      "spokenText": "Sofa",
+      "duration": 0.772,
+      "sha256": "7b8e1a8de8dd2c65c5a935906d0058c50003b967551fda2c10a924671892382c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "table": {
+      "src": "assets/speech/clips/0d4fc4a78d3706edccafb665.mp3",
+      "text": "Table",
+      "spokenText": "Table",
+      "duration": 0.663,
+      "sha256": "629343f0e3522bdd56f8992285f2d953e397c80ee16761243ebf0ceb8b5c5728",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "table and chair": {
+      "src": "assets/speech/clips/1ec879730ae5556a442dddc9.mp3",
+      "text": "Table and Chair",
+      "spokenText": "Table and Chair",
+      "duration": 1.796,
+      "sha256": "3c67ed1787729a10a3fe06a839ff3fe7f2873a1d4b524139de42a3b0964a1c8a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "television": {
+      "src": "assets/speech/clips/a031eda273ac18861d11324a.mp3",
+      "text": "Television",
+      "spokenText": "Television",
+      "duration": 0.716,
+      "sha256": "b31f611029df7b2e777d667651b340a7ee59ab6b3c8f477e36e1275a6d75a517",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you everyone!": {
+      "src": "assets/speech/clips/a78be29a21486bf5d81a00ad.mp3",
+      "text": "Thank you everyone!",
+      "spokenText": "Thank you everyone!",
+      "duration": 1.164,
+      "sha256": "4d708c1cb26eed41c260df5a6c5b5612416e1729e92e54e20609d14d98df2573",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the bed is grey.": {
+      "src": "assets/speech/clips/4e8f79ae04d205cd7b1bfb30.mp3",
+      "text": "The bed is grey.",
+      "spokenText": "The bed is grey.",
+      "duration": 1.284,
+      "sha256": "0dc6e4eeaf435ebbaad94645c1939d2070b0d203c8746710d9f65aa65a3f5799",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the chairs are brown.": {
+      "src": "assets/speech/clips/f0caacc4f8bbc32f7ad0e448.mp3",
+      "text": "The chairs are brown.",
+      "spokenText": "The chairs are brown.",
+      "duration": 1.385,
+      "sha256": "5da39cf122f4d61b6dc232f9cc2e4860e4617cea3eae595355eded251b97e208",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the fridge is silver.": {
+      "src": "assets/speech/clips/d8e982791b1d544a9c15fef5.mp3",
+      "text": "The fridge is silver.",
+      "spokenText": "The fridge is silver.",
+      "duration": 1.55,
+      "sha256": "e6ac09d14569398e396d15a6d0e514e8d31fd6dc506a370fe95f8929b0626729",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the lamp is black.": {
+      "src": "assets/speech/clips/209145927a880ebed989a8a9.mp3",
+      "text": "The lamp is black.",
+      "spokenText": "The lamp is black.",
+      "duration": 1.319,
+      "sha256": "59d440bf5fddb7177206ec032ab8a7ae1982fae51d4905765265cbe5bea3278f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the table is brown.": {
+      "src": "assets/speech/clips/5329e9ae365af50e2df0423c.mp3",
+      "text": "The table is brown.",
+      "spokenText": "The table is brown.",
+      "duration": 1.445,
+      "sha256": "0577bd2cc880347812031919ff0e67493afa49cf4b0c2a17adbcbcbe1080971a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there": {
+      "src": "assets/speech/clips/e244f187f696561d5fd7e00f.mp3",
+      "text": "there",
+      "spokenText": "there",
+      "duration": 0.481,
+      "sha256": "02608f0e12bd6171d5130cf4f86db2b659aa6d4b99bec18792a1ca405d05dadb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there is a tv.": {
+      "src": "assets/speech/clips/bd3f30ea2caccecf77786e0f.mp3",
+      "text": "There is a TV.",
+      "spokenText": "There is a TV.",
+      "duration": 1.812,
+      "sha256": "1ac7e2984637a4bf8645ba0c6047350110d23aea69e8a97dfd7bf4ae58aed037",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this curtain is pink.": {
+      "src": "assets/speech/clips/3c3103807155f918ec4328dc.mp3",
+      "text": "This curtain is pink.",
+      "spokenText": "This curtain is pink.",
+      "duration": 1.603,
+      "sha256": "ab078dc254bb1743e2eb6ce7510a62505f3a3476cb59be6efdc30a76ca39a1b4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this door is green.": {
+      "src": "assets/speech/clips/e4bceb25fdcb5957f9a05b5b.mp3",
+      "text": "This door is green.",
+      "spokenText": "This door is green.",
+      "duration": 1.578,
+      "sha256": "6d5bfa38191eeac8058cdcc7fbc3f044ae1e4e6476a775148049d709f0c21028",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this is a white bookshelf.": {
+      "src": "assets/speech/clips/369613724ca0dc30fe2540a8.mp3",
+      "text": "This is a white bookshelf.",
+      "spokenText": "This is a white bookshelf.",
+      "duration": 1.633,
+      "sha256": "9c61a9e75fc7e616f7719f7decc96687da68405ebefc635befbf35e8e88e1c7c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this sofa is blue": {
+      "src": "assets/speech/clips/411bb48a6403ef296cd9301b.mp3",
+      "text": "This sofa is blue",
+      "spokenText": "This sofa is blue",
+      "duration": 1.585,
+      "sha256": "23ed13c40be888b0467e01f7c8b2d0700f216a2c92baeaa828a4a06668f02a77",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this window is black.": {
+      "src": "assets/speech/clips/924660b63b6c6b221000269a.mp3",
+      "text": "This window is black.",
+      "spokenText": "This window is black.",
+      "duration": 1.553,
+      "sha256": "d1e4cc1794e5ffdcf485b3ee57490f403ccddf0acb45daf8b22b26cbaa6a5b9e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tv": {
+      "src": "assets/speech/clips/a46e5d2bbe2d3b05b2d28b60.mp3",
+      "text": "TV",
+      "spokenText": "TV",
+      "duration": 0.732,
+      "sha256": "f6ab98c5525fb35e290fe200021dee38b10afb4968dd8b906a79608d8315baa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "white": {
+      "src": "assets/speech/clips/018fa96a44715c90bf93be14.mp3",
+      "text": "white",
+      "spokenText": "white",
+      "duration": 0.696,
+      "sha256": "e6a2d8cc7955634176cce3a88e5c5520cf430ae872787cd27bd0ed30f47105e1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "window": {
+      "src": "assets/speech/clips/44ff7b02c80d38b26dd6aa31.mp3",
+      "text": "Window",
+      "spokenText": "Window",
+      "duration": 0.64,
+      "sha256": "7a1537c8d5103040197f8a4a157a21617cc952f59158168659a793d051956641",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

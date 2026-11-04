@@ -1,0 +1,700 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "afternoon": {
+      "src": "assets/speech/clips/c8e07c1ac268eae0661eb98f.mp3",
+      "text": "afternoon",
+      "spokenText": "afternoon",
+      "duration": 1.111,
+      "sha256": "dd6a04b17e9b958025715ae1681b8d4cf75400d99f472eaaee15c0ec3eb0fe8c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "am": {
+      "src": "assets/speech/clips/ab6db599234d2636659cba1a.mp3",
+      "text": "am",
+      "spokenText": "am",
+      "duration": 0.4,
+      "sha256": "347101d915cd6eef7d02564c687faaea528e236f6e0221450c46faca2568a26f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bye": {
+      "src": "assets/speech/clips/b49f425a7e1f9cff3856329a.mp3",
+      "text": "Bye",
+      "spokenText": "Bye",
+      "duration": 0.716,
+      "sha256": "0898c9375cec5c9af9dfece76de46adfdbd369f06134ebbbbb574d5d90c50d28",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bye then!": {
+      "src": "assets/speech/clips/618b1e3ec370eee0c0608e35.mp3",
+      "text": "Bye then!",
+      "spokenText": "Bye then!",
+      "duration": 0.761,
+      "sha256": "154914b150142ef0e8c6f709c345b29d7079c60fe0521986fc69d6df0fd88347",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "dialogue": {
+      "src": "assets/speech/clips/abe0ba24dae6eb854ba26a5f.mp3",
+      "text": "Dialogue",
+      "spokenText": "Dialogue",
+      "duration": 0.772,
+      "sha256": "af312e38db7497e1926accaa6204de09fb4e51dfd2187522b9ca3eac71b2cdcb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "evening": {
+      "src": "assets/speech/clips/e5bd0801d10e5965354604c2.mp3",
+      "text": "evening",
+      "spokenText": "evening",
+      "duration": 0.58,
+      "sha256": "f3135a53e3060423c8e6191e62185b353a9cc7abaa9ac4c5853041c49e602373",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "everyone say this": {
+      "src": "assets/speech/clips/bcb5927e1a226ca1a141dd7e.mp3",
+      "text": "Everyone say this",
+      "spokenText": "Everyone say this",
+      "duration": 1.314,
+      "sha256": "f0aafb276cd2824b797b2d8be514d929b22343e0cd8e58f87ce89bc8cf340b5d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fine": {
+      "src": "assets/speech/clips/d14a58bae804a2b80b5b76a0.mp3",
+      "text": "fine",
+      "spokenText": "fine",
+      "duration": 0.698,
+      "sha256": "c2b305ffabc10f31dd1e34b392d0268aecc58b6dbb2acb710a429a70056ab4c0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good": {
+      "src": "assets/speech/clips/770e607624d689265ca6c448.mp3",
+      "text": "good",
+      "spokenText": "good",
+      "duration": 0.579,
+      "sha256": "f07b8681bb3e3164ffe181c18ecadfe5df3fce5feace301d14881f3313c0c051",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good afternoon": {
+      "src": "assets/speech/clips/f01e727e7b79d92a23827be2.mp3",
+      "text": "Good afternoon",
+      "spokenText": "Good afternoon",
+      "duration": 1.464,
+      "sha256": "2e68d6bcecfadf0e958b9523624195805db6cdc07c184a3944bde18cebaa7c69",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good afternoon, everyone!": {
+      "src": "assets/speech/clips/e1bd092f1e93a5f8f03bdb15.mp3",
+      "text": "Good afternoon, everyone!",
+      "spokenText": "Good afternoon, everyone!",
+      "duration": 1.36,
+      "sha256": "993aff49028d07b7740fdc23646b69085c9f98fa1957749bfbe782b184939a24",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good evening": {
+      "src": "assets/speech/clips/1b2393b1cd37a2e96ef33d81.mp3",
+      "text": "Good evening",
+      "spokenText": "Good evening",
+      "duration": 1.319,
+      "sha256": "2d2170492f6eea27175c8c44555b0b3022ea5dd117a9c0d4876ab84ca4ad7d75",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good evening!": {
+      "src": "assets/speech/clips/4f8286441135ed3bab163085.mp3",
+      "text": "Good evening!",
+      "spokenText": "Good evening!",
+      "duration": 0.884,
+      "sha256": "ed77bcbe8487590d2b4b387e5a223080451807bac01dcd1316d5f8c4ac5c784e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good evening, ladies and gentlemen!": {
+      "src": "assets/speech/clips/6a61f65627a173621dec450f.mp3",
+      "text": "Good evening, ladies and gentlemen!",
+      "spokenText": "Good evening, ladies and gentlemen!",
+      "duration": 1.72,
+      "sha256": "3f23e9b8fdf64a3d7a2943c57fc2ea743497afd9662fc0877601c0f043f6dc4e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good morning": {
+      "src": "assets/speech/clips/cdf71dea7d7741a2b6f021f3.mp3",
+      "text": "Good morning",
+      "spokenText": "Good morning",
+      "duration": 0.875,
+      "sha256": "03d0c38b331616ebef328df770930c405ed63e75654c963c5b167183e9229d81",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good morning, everyone!": {
+      "src": "assets/speech/clips/44180e1c53fa5f524dab6b0e.mp3",
+      "text": "Good morning, everyone!",
+      "spokenText": "Good morning, everyone!",
+      "duration": 1.283,
+      "sha256": "aaace140ec52f8522c123bd87cb457c550fb18ff33c0f43d12c6dc2fdf84182b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good night": {
+      "src": "assets/speech/clips/f0c8f1860044529c1aa1676f.mp3",
+      "text": "Good night",
+      "spokenText": "Good night",
+      "duration": 0.754,
+      "sha256": "a455c3b8d1a9c857a430d9b076c05247e263b9a984c0d206262f589d7dfe1e23",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "goodnight!": {
+      "src": "assets/speech/clips/1e58938831ce342cc177f806.mp3",
+      "text": "Goodnight!",
+      "spokenText": "Goodnight!",
+      "duration": 0.932,
+      "sha256": "5ea188cdbc93cbc1d8e31383082603db4ea18392d2b7c033073418de73179c98",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "great. what's new?": {
+      "src": "assets/speech/clips/a14e3aaf00ec57f1b28a33e4.mp3",
+      "text": "Great. What's new?",
+      "spokenText": "Great. What's new?",
+      "duration": 1.756,
+      "sha256": "22fe49b4aaf7dfbdfb584e0b3b4df48a0924e40ce71ba8857e107306bc9cbfba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "greetings in english": {
+      "src": "assets/speech/clips/997fccf3a9f761f5572cf61d.mp3",
+      "text": "Greetings in English",
+      "spokenText": "Greetings in English",
+      "duration": 1.593,
+      "sha256": "94baddd4ae67650ecc09edf81cb514061a83126f966d06b9643cc1f22a7ebfef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello": {
+      "src": "assets/speech/clips/2cf24dba5fb0a30e26e83b2a.mp3",
+      "text": "Hello",
+      "spokenText": "Hello",
+      "duration": 0.677,
+      "sha256": "0f99ce36b9f596c5d5b3e5cc2ceca722f47373991e8876e5ac7098ccf80f834d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello! long time no see!": {
+      "src": "assets/speech/clips/53d0e47cae5a0888778dbf44.mp3",
+      "text": "Hello! Long time no see!",
+      "spokenText": "Hello! Long time no see!",
+      "duration": 2.277,
+      "sha256": "c32383a6b0c5fd06071a977ec6f2c00814f1fc58ea31ea3ed9a25f3559f6bc28",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello, everyone!": {
+      "src": "assets/speech/clips/190c2bcedbaa8468a0918756.mp3",
+      "text": "Hello, everyone!",
+      "spokenText": "Hello, everyone!",
+      "duration": 1.11,
+      "sha256": "0884a1a420cfb3e08cbbe5bd29befc1d5906511bea58e4898ffdb30a04fe4d94",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how": {
+      "src": "assets/speech/clips/8044aae1f86875d993f20d7f.mp3",
+      "text": "How",
+      "spokenText": "How",
+      "duration": 0.666,
+      "sha256": "231fd75092561d462e3bd8913732c5e39dad1de87bb4893bd2f0811ab71296e0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how are you doing?": {
+      "src": "assets/speech/clips/651ca5e5aa13f18cd676f195.mp3",
+      "text": "How are you doing?",
+      "spokenText": "How are you doing?",
+      "duration": 1.101,
+      "sha256": "04db0950e0624231ca2fe20909427f05118da2a1dccd417081f45d0b388baa20",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how are you feeling today?": {
+      "src": "assets/speech/clips/98aabd7e7f87c57cf9b21deb.mp3",
+      "text": "How are you feeling today?",
+      "spokenText": "How are you feeling today?",
+      "duration": 1.531,
+      "sha256": "3da0368c23e6931a53f02d63b0ad79963b573d8828444ef822558879aa71f3bc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how are you?": {
+      "src": "assets/speech/clips/f0b380c58db9fc81026fadc1.mp3",
+      "text": "How are you?",
+      "spokenText": "How are you?",
+      "duration": 0.874,
+      "sha256": "db057099d992e9cbd0343db3dc0a8457e6ecf5c7bfd839848954ac9d488500ec",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i am ___": {
+      "src": "assets/speech/clips/50b82142fa0a04d9eeb0d08e.mp3",
+      "text": "I am ___",
+      "spokenText": "I am ___",
+      "duration": 0.563,
+      "sha256": "94b6d8b6b01eed5097f43b69df5b070713db483c4cb86d9798a7530521c2f083",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i am fine": {
+      "src": "assets/speech/clips/da325095d4234923748f41ec.mp3",
+      "text": "I am fine",
+      "spokenText": "I am fine",
+      "duration": 1.045,
+      "sha256": "2ee23cd5b1e61814db42f5b76ccb2102bbefebc2f9e154c5861688ff353ce3ce",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i hope you feel better.": {
+      "src": "assets/speech/clips/f5c727a0f346f77f1435746f.mp3",
+      "text": "I hope you feel better.",
+      "spokenText": "I hope you feel better.",
+      "duration": 1.503,
+      "sha256": "66114112e434831e3bd67dc4f2b417c0ed220923e89689d1cb6a05a7d08210c8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i'm not feeling so well.": {
+      "src": "assets/speech/clips/4954ece7eec11513c571ed4f.mp3",
+      "text": "I'm not feeling so well.",
+      "spokenText": "I'm not feeling so well.",
+      "duration": 1.665,
+      "sha256": "33b8bcd201549629ac389fba8a9f29a2557648a100c55571daabba2197bae44b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "introduction": {
+      "src": "assets/speech/clips/d3db5338aae140c5cc04ac37.mp3",
+      "text": "INTRODUCTION",
+      "spokenText": "INTRODUCTION",
+      "duration": 1.272,
+      "sha256": "856cb4b714e0383f5e3555b465689413bb291df5100f52d0a14e3c3bcc116fc2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's nice to see you again!": {
+      "src": "assets/speech/clips/f558bcd709b311700be88d68.mp3",
+      "text": "It's nice to see you again!",
+      "spokenText": "It's nice to see you again!",
+      "duration": 1.903,
+      "sha256": "144e567079fb916ac9433d69909be0fb13e06718eb258e01e2252b2bcde25743",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's really nice to meet you!": {
+      "src": "assets/speech/clips/ca0bc11cccc9db62ebd989c4.mp3",
+      "text": "It's really nice to meet you!",
+      "spokenText": "It's really nice to meet you!",
+      "duration": 1.792,
+      "sha256": "ec6fa80489d20660a84a26109b2081cde06079f181cad20fc84b8b5f52b2e43d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "justin": {
+      "src": "assets/speech/clips/102cf10b5286bad9fcfe5e27.mp3",
+      "text": "Justin",
+      "spokenText": "Justin",
+      "duration": 0.754,
+      "sha256": "71d077f909c2b857bc974bbcdf24a6d1b883741ed08eca495b587aafaf8239f4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "long": {
+      "src": "assets/speech/clips/fc66f021c67d064c1490a12b.mp3",
+      "text": "Long",
+      "spokenText": "Long",
+      "duration": 0.887,
+      "sha256": "a6b5c9d8e2df4543973ef07f5d11cceace191ab77d0bfde1a64a017c97199d15",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "long time no see": {
+      "src": "assets/speech/clips/063dad045bc4c1176696789d.mp3",
+      "text": "Long time no see",
+      "spokenText": "Long time no see",
+      "duration": 1.449,
+      "sha256": "3e26c391a328cd3a01d574a60d9414f1c0ec01beb14a52c362e179aacc4d1a76",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "long time no see, how are you?": {
+      "src": "assets/speech/clips/58e1d2006060481e5db99454.mp3",
+      "text": "Long time no see, how are you?",
+      "spokenText": "Long time no see, how are you?",
+      "duration": 2.508,
+      "sha256": "48df54f15048f4e1691c2358ee5261e3fef355db1040998fa234813f728b10c6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "meet": {
+      "src": "assets/speech/clips/8ccb033c0e48b27ff91e1ab9.mp3",
+      "text": "meet",
+      "spokenText": "meet",
+      "duration": 0.586,
+      "sha256": "2718e9ecdea589d3df3d1a728fb3f606e7621feb9587e9d6cccb6266dbcb7633",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "morning": {
+      "src": "assets/speech/clips/c23b31a0179b550f8a18fb06.mp3",
+      "text": "morning",
+      "spokenText": "morning",
+      "duration": 0.808,
+      "sha256": "856dc40e246c94a5c83a39841d708c4352887812375433b27d4accbc5a53af39",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my name is": {
+      "src": "assets/speech/clips/72a29c03d8c3731c9480b1a4.mp3",
+      "text": "My name is",
+      "spokenText": "My name is",
+      "duration": 0.973,
+      "sha256": "62d735eee587b0182309f4893e69781e9b75f6e3d0bff4b4ee00efe48128f2e9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my name is ...": {
+      "src": "assets/speech/clips/d76393677eb09d8989b9b2ce.mp3",
+      "text": "My name is …",
+      "spokenText": "My name is ...",
+      "duration": 1.502,
+      "sha256": "cc73797e4ec5d725a01965aa75c3ea3db1ef1a5abf50bea744d44f761eb9832a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "name": {
+      "src": "assets/speech/clips/82a3537ff0dbce7eec35d69e.mp3",
+      "text": "name",
+      "spokenText": "name",
+      "duration": 0.736,
+      "sha256": "b2232400b962132a5f5a63cd751d3899e5e036bd0ad7f1d3a36071f9acc5f5bc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "new": {
+      "src": "assets/speech/clips/11507a0e2f5e69d5dfa40a62.mp3",
+      "text": "new",
+      "spokenText": "new",
+      "duration": 0.719,
+      "sha256": "52515db6633e296beb83752259b7ec021bb55384a4a3fca3d79a1ce1c2cd9784",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nice": {
+      "src": "assets/speech/clips/e186022d0931afe9fe069085.mp3",
+      "text": "Nice",
+      "spokenText": "Nice",
+      "duration": 0.657,
+      "sha256": "d97af17ca1e55f1f20d4aa5ae19bd523b5c0a2860dd25c330beeea8e50c2c7ee",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nice to meet you": {
+      "src": "assets/speech/clips/0eaa523b08690250307c1bd2.mp3",
+      "text": "Nice to meet you",
+      "spokenText": "Nice to meet you",
+      "duration": 1.241,
+      "sha256": "2f23b941dc64137b791f6b75f1e68fc10ae8acc4ad277840cd4179b8cd4e5ee0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "night": {
+      "src": "assets/speech/clips/176473d7313395b6e209bc6b.mp3",
+      "text": "night",
+      "spokenText": "night",
+      "duration": 0.437,
+      "sha256": "5216fbcb5075995cde9b12e700072b803e71b3caa6669422d06f42fd234a3ac5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "no": {
+      "src": "assets/speech/clips/9390298f3fb0c5b160498935.mp3",
+      "text": "no",
+      "spokenText": "no",
+      "duration": 0.593,
+      "sha256": "45ebcbc300c090f12a5ada20dbcfd6872daa44c8488b8f7222866f20392592e3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "our teachers": {
+      "src": "assets/speech/clips/d1eb855e8ab031395a95c416.mp3",
+      "text": "Our teachers",
+      "spokenText": "Our teachers",
+      "duration": 1.069,
+      "sha256": "a82e940b46425134a0c6ec969d634e9d01c4590e8a60300463c1b06a07bc39bf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "reading": {
+      "src": "assets/speech/clips/d70afca615203838da3d858e.mp3",
+      "text": "READING",
+      "spokenText": "READING",
+      "duration": 0.762,
+      "sha256": "15906ccbc33a86b2e0afd6a1f314b7559ef710f8bcd1bb16f340e732e9a25368",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "response": {
+      "src": "assets/speech/clips/a9f4b3d22a523fdada41c85c.mp3",
+      "text": "Response",
+      "spokenText": "Response",
+      "duration": 0.868,
+      "sha256": "bdea251d5d66211922a8df3d0017ac1927041f3ea640cbd1b736fe23838c6489",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ronnie": {
+      "src": "assets/speech/clips/5c97b89159ff8b70392cde58.mp3",
+      "text": "Ronnie",
+      "spokenText": "Ronnie",
+      "duration": 0.741,
+      "sha256": "681e26051970ec944fdafdf158a8484b9fa87c88065466872d2209b8a8accd90",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see": {
+      "src": "assets/speech/clips/aa9e9b5c907d50feb410f2a8.mp3",
+      "text": "see",
+      "spokenText": "see",
+      "duration": 0.742,
+      "sha256": "eedcacc77914eeeac6631b8465b585fd86027b9143e5f63a4049302002cba70d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see you": {
+      "src": "assets/speech/clips/10c91675b679b066d9619815.mp3",
+      "text": "See you",
+      "spokenText": "See you",
+      "duration": 0.885,
+      "sha256": "b144d1aefcc2183f4c81667dedfd99a04e9d7b50523978f46f5e7c5eb0558a6c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see you soon!": {
+      "src": "assets/speech/clips/984c9a4cd72f240e2639163b.mp3",
+      "text": "See you soon!",
+      "spokenText": "See you soon!",
+      "duration": 1.189,
+      "sha256": "11e4e60c247a48d96f1a0ac832f39a12748e4c01a3ce2138c05242406c5ee4d5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see you tomorrow": {
+      "src": "assets/speech/clips/31b13dbce48bced8177e0cb1.mp3",
+      "text": "See you tomorrow",
+      "spokenText": "See you tomorrow",
+      "duration": 1.334,
+      "sha256": "d63ae17d00bc92682249353113dd79ac790436bfc749fed126a79656ddb1e2de",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see you tomorrow!": {
+      "src": "assets/speech/clips/c514cf2ba2335bb23b91582d.mp3",
+      "text": "See you tomorrow!",
+      "spokenText": "See you tomorrow!",
+      "duration": 1.257,
+      "sha256": "8c440a524ceb03b9879957971a70ffe5dd61377823708f9d8729735583382397",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tendy": {
+      "src": "assets/speech/clips/b591857f4f6c281a7042a2d5.mp3",
+      "text": "Tendy",
+      "spokenText": "Tendy",
+      "duration": 0.676,
+      "sha256": "38963005e9e31fb328db8093bfc5f4a2cc41aaa3cf35dd1c1eacad4f8bace62b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank": {
+      "src": "assets/speech/clips/e67fd73a84918e64c84f082c.mp3",
+      "text": "Thank",
+      "spokenText": "Thank",
+      "duration": 0.558,
+      "sha256": "2ca11a48fadd396a4f5770dae6121aff50f7c2614bd404577ae0fd465631fb6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you": {
+      "src": "assets/speech/clips/844347e54f00c4b97fe47369.mp3",
+      "text": "Thank you",
+      "spokenText": "Thank you",
+      "duration": 0.913,
+      "sha256": "b54e9233ef37474f6e3eaf91d5c09fd28dad68845f9ae813e565760df1086750",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you!": {
+      "src": "assets/speech/clips/b8bd5abbecf181de794e2899.mp3",
+      "text": "Thank you!",
+      "spokenText": "Thank you!",
+      "duration": 0.816,
+      "sha256": "2fe25881c922f712509f2f598a31afc1667d6b76e135cc199fe2fb3a5b2bd12c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you, everyone!": {
+      "src": "assets/speech/clips/a944c85b197e7747aff1cd73.mp3",
+      "text": "Thank you, everyone!",
+      "spokenText": "Thank you, everyone!",
+      "duration": 1.361,
+      "sha256": "3011e88f214665f34de814ccb0ec637ea1364cc788d0462a4268fc7569711be5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "time": {
+      "src": "assets/speech/clips/336074805fc853987abe6f7f.mp3",
+      "text": "time",
+      "spokenText": "time",
+      "duration": 0.682,
+      "sha256": "7a71b131751ca868ac3c80d869a2a7ed73f552f00dffae4fa628105ee1f7a1c0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "to": {
+      "src": "assets/speech/clips/663ea1bfffe5038f3f0cf667.mp3",
+      "text": "to",
+      "spokenText": "to",
+      "duration": 0.629,
+      "sha256": "a92046e83865aae276aad89d4bc0a55780807fc12db773ba5fb8451b894f72fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tomorrow": {
+      "src": "assets/speech/clips/bafd151a86f9a573b153e76e.mp3",
+      "text": "Tomorrow",
+      "spokenText": "Tomorrow",
+      "duration": 0.781,
+      "sha256": "86b9bf2e65198d4adbc60331a9374d4337873e11a0fa170ff108e3b3b0bf12a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "translate to english": {
+      "src": "assets/speech/clips/2551d9081719018a2f8d817f.mp3",
+      "text": "TRANSLATE TO ENGLISH",
+      "spokenText": "TRANSLATE TO ENGLISH",
+      "duration": 1.858,
+      "sha256": "44165dfb25f7b6ba0604e24531f47fef9acc585a8653c09fa97f6d87394df0c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wechat qr code": {
+      "src": "assets/speech/clips/a555cee32434f6433dbc8360.mp3",
+      "text": "WeChat QR Code",
+      "spokenText": "WeChat QR Code",
+      "duration": 1.781,
+      "sha256": "af8eb54f897f9549fef545104acf057b7fee0d95a331465d1babb8fb922dc672",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what": {
+      "src": "assets/speech/clips/749ab2c0d06c42ae3b841b79.mp3",
+      "text": "What",
+      "spokenText": "What",
+      "duration": 0.418,
+      "sha256": "c27f7e12a7553cc006378eedfae63bc0ecfade02e6f310c6cd29f77a02adf0af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what is new with you guys?": {
+      "src": "assets/speech/clips/b2d2f3000655e76d38bd8fcd.mp3",
+      "text": "What is new with you guys?",
+      "spokenText": "What is new with you guys?",
+      "duration": 1.692,
+      "sha256": "ea1d25d9e57dd89d28a86f88ead8cc87749e6fd5e0a274c3be8ab9e5ec83db41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what is new?": {
+      "src": "assets/speech/clips/e65ad5d349f29f8712ae005c.mp3",
+      "text": "What is new?",
+      "spokenText": "What is new?",
+      "duration": 0.908,
+      "sha256": "8872520e9e0e3551c5bf967f2b79292bd74f420e4a41ad06540741ee9493a042",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what is your name?": {
+      "src": "assets/speech/clips/98257ced99b8b9432c14925d.mp3",
+      "text": "What is your name?",
+      "spokenText": "What is your name?",
+      "duration": 1.177,
+      "sha256": "aa4efd93ce67d8ca814a27c86e52c536b2420cc33564746388c7425f2fa0ec6b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "william": {
+      "src": "assets/speech/clips/d0784c6b1785dcd474688d46.mp3",
+      "text": "William",
+      "spokenText": "William",
+      "duration": 0.552,
+      "sha256": "4d05c12fe977c42f66e5ca8d8c4d346dbef3620f32dfa223ed60ab63d16eb641",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

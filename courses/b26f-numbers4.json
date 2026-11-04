@@ -1,0 +1,1656 @@
+{
+  "id": "b26f-numbers4",
+  "number": 4,
+  "title": "第4课 · 数字20以上",
+  "name": "数字20以上",
+  "titleEn": "Numbers 20+",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 11,
+  "itemCount": 94,
+  "data": "courses/b26f-numbers4.json",
+  "download": "docs/b26f-numbers4.pptx",
+  "downloadBytes": 4391970,
+  "sourceUrl": "https://www.canva.com/design/DAHT34dYYMQ/RnZrOzMqwE0dQ-Iv4LPK1w/edit",
+  "sourceSha256": "da3b35862a470627be3382fc8f72d1e088777505465f830bdb444cfdce793a8f",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "d2fd15bb7d60a5628d7bf67fcb75485319572c5e568f41ef6f7dc481ac74d9aa",
+  "items": [
+    {
+      "en": "twenty",
+      "zh": "二十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "hint": "湍替"
+    },
+    {
+      "en": "twenty-one",
+      "zh": "二十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-two",
+      "zh": "二十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-three",
+      "zh": "二十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-four",
+      "zh": "二十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-five",
+      "zh": "二十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-six",
+      "zh": "二十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-seven",
+      "zh": "二十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-eight",
+      "zh": "二十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "twenty-nine",
+      "zh": "二十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have twenty pencils.",
+      "zh": "我有二十支铅笔。",
+      "kind": "example",
+      "readEn": "I have twenty pencils.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty",
+      "zh": "三十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "hint": "涩儿替"
+    },
+    {
+      "en": "thirty-one",
+      "zh": "三十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-two",
+      "zh": "三十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-three",
+      "zh": "三十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-four",
+      "zh": "三十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-five",
+      "zh": "三十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-six",
+      "zh": "三十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-seven",
+      "zh": "三十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-eight",
+      "zh": "三十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty-nine",
+      "zh": "三十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have read over thirty books.",
+      "zh": "我已经读过三十多本书。",
+      "kind": "example",
+      "readEn": "I have read over thirty books.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty",
+      "zh": "四十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "hint": "佛儿替"
+    },
+    {
+      "en": "forty-one",
+      "zh": "四十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-two",
+      "zh": "四十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-three",
+      "zh": "四十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-four",
+      "zh": "四十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-five",
+      "zh": "四十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-six",
+      "zh": "四十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-seven",
+      "zh": "四十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-eight",
+      "zh": "四十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty-nine",
+      "zh": "四十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "This bag costs forty yuan.",
+      "zh": "这个包四十元。",
+      "kind": "example",
+      "readEn": "This bag costs forty yuan.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty",
+      "zh": "五十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "hint": "飞f替"
+    },
+    {
+      "en": "fifty-one",
+      "zh": "五十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-two",
+      "zh": "五十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-three",
+      "zh": "五十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-four",
+      "zh": "五十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-five",
+      "zh": "五十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-six",
+      "zh": "五十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-seven",
+      "zh": "五十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-eight",
+      "zh": "五十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty-nine",
+      "zh": "五十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "The bathroom is fifty meters away.",
+      "zh": "洗手间在五十米外。",
+      "kind": "example",
+      "readEn": "The bathroom is fifty meters away.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty",
+      "zh": "六十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "hint": "sei克斯替"
+    },
+    {
+      "en": "sixty-one",
+      "zh": "六十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-two",
+      "zh": "六十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-three",
+      "zh": "六十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-four",
+      "zh": "六十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-five",
+      "zh": "六十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-six",
+      "zh": "六十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-seven",
+      "zh": "六十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-eight",
+      "zh": "六十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty-nine",
+      "zh": "六十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "He bought more than sixty bottles of drinks.",
+      "zh": "他买了六十多瓶饮料。",
+      "kind": "example",
+      "readEn": "He bought more than sixty bottles of drinks.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy",
+      "zh": "七十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "hint": "塞文替"
+    },
+    {
+      "en": "seventy-one",
+      "zh": "七十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-two",
+      "zh": "七十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-three",
+      "zh": "七十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-four",
+      "zh": "七十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-five",
+      "zh": "七十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-six",
+      "zh": "七十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-seven",
+      "zh": "七十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-eight",
+      "zh": "七十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy-nine",
+      "zh": "七十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "He is seventy years old/ but he still plays basketball /every day.",
+      "zh": "他七十岁了，但仍然每天打篮球。",
+      "kind": "example",
+      "readEn": "He is seventy years old but he still plays basketball every day.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty",
+      "zh": "八十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "hint": "诶替"
+    },
+    {
+      "en": "eighty-one",
+      "zh": "八十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-two",
+      "zh": "八十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-three",
+      "zh": "八十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-four",
+      "zh": "八十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-five",
+      "zh": "八十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-six",
+      "zh": "八十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-seven",
+      "zh": "八十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-eight",
+      "zh": "八十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty-nine",
+      "zh": "八十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "This box weighs about eighty kilograms.",
+      "zh": "这个箱子重约八十千克。",
+      "kind": "example",
+      "readEn": "This box weighs about eighty kilograms.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety",
+      "zh": "九十",
+      "translationNote": "",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "hint": "乃恩替"
+    },
+    {
+      "en": "ninety-one",
+      "zh": "九十一",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-two",
+      "zh": "九十二",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-three",
+      "zh": "九十三",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-four",
+      "zh": "九十四",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-five",
+      "zh": "九十五",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-six",
+      "zh": "九十六",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-seven",
+      "zh": "九十七",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-eight",
+      "zh": "九十八",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety-nine",
+      "zh": "九十九",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "This team has about ninety people.",
+      "zh": "这个团队大约有九十人。",
+      "kind": "example",
+      "readEn": "This team has about ninety people.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "one-hundred",
+      "zh": "一百",
+      "readEn": "one hundred",
+      "kind": "vocabulary",
+      "sourcePage": 11
+    },
+    {
+      "en": "He got a hundred on his English exam",
+      "zh": "他的英语考试得了一百分。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 11,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "one-thousand",
+      "zh": "一千",
+      "readEn": "one thousand",
+      "kind": "vocabulary",
+      "sourcePage": 11
+    },
+    {
+      "en": "We bought a thousand cars.",
+      "zh": "我们买了一千辆汽车。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 11,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ten-thousand",
+      "zh": "一万",
+      "readEn": "ten thousand",
+      "kind": "vocabulary",
+      "sourcePage": 11
+    },
+    {
+      "en": "I employed ten-thousand people.",
+      "zh": "我雇用了一万人。",
+      "kind": "example",
+      "readEn": "I employed ten thousand people.",
+      "translationNote": "网页补充译文",
+      "sourcePage": 11,
+      "note": "网页补充译文"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Numbers 20+",
+        "zh": "初级班 · 第4课 · 数字20以上"
+      },
+      "lines": [
+        {
+          "en": "Numbers 20+",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Numbers 20+"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-f137aefe0391a04bd2bc795d.webp",
+          "alt": "初级班数字20以上：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "整十数怎么读规律：几十+几=合成词对于二十+数字简单的公式，只需要记住这个数字的每个数位怎么读就好了。例如21，读作twenty-"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "整十数怎么读规律：几十+几=合成词对于二十+数字简单的公式，只需要记住这个数字的每个数位怎么读就好了。例如21，读作twenty-one，是二十---一的英文的组合。",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "整十数怎么读",
+        "规律：几十+几=合成词\n",
+        "对于二十+数字简单的公式，只需要记住这个数字的每个数位怎么读就好了。\n\n例如21，读作twenty-one，是二十---一的英文的组合。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-22d345972097659efeb2459f.webp",
+          "alt": "初级班数字20以上：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "twenty",
+        "zh": "二十",
+        "displayEn": "20: twenty",
+        "translationNote": "",
+        "hint": "湍替"
+      },
+      "lines": [
+        {
+          "en": "twenty-one",
+          "zh": "二十一",
+          "displayEn": "21: twenty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-two",
+          "zh": "二十二",
+          "displayEn": "22: twenty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-three",
+          "zh": "二十三",
+          "displayEn": "23: twenty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-four",
+          "zh": "二十四",
+          "displayEn": "24: twenty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-five",
+          "zh": "二十五",
+          "displayEn": "25: twenty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-six",
+          "zh": "二十六",
+          "displayEn": "26: twenty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-seven",
+          "zh": "二十七",
+          "displayEn": "27: twenty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-eight",
+          "zh": "二十八",
+          "displayEn": "28: twenty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "twenty-nine",
+          "zh": "二十九",
+          "displayEn": "29: twenty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have twenty pencils.",
+          "zh": "我有二十支铅笔。",
+          "kind": "example",
+          "readEn": "I have twenty pencils.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "/ˈtwɛnti/",
+        "twenty ",
+        "二十",
+        "听起来像：湍替",
+        "20: twenty  /ˈtwenti/\n21: twenty-one  /ˈtwenti wʌn/\n22: twenty-two  /ˈtwenti tuː/\n23: twenty-three  /ˈtwenti θriː/\n24: twenty-four  /ˈtwenti fɔːr/\n25: twenty-five  /ˈtwenti faɪv/\n26: twenty-six  /ˈtwenti sɪks/\n27: twenty-seven  /ˈtwenti ˈsevn/\n28: twenty-eight  /ˈtwenti eɪt/\n29: twenty-nine  /ˈtwenti naɪn/\n",
+        "I have twenty pencils."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1bd66fcd5f05d549a39f5e6a.webp",
+          "alt": "初级班数字20以上：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "thirty",
+        "zh": "三十",
+        "displayEn": "30: thirty",
+        "translationNote": "",
+        "hint": "涩儿替"
+      },
+      "lines": [
+        {
+          "en": "thirty-one",
+          "zh": "三十一",
+          "displayEn": "31: thirty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-two",
+          "zh": "三十二",
+          "displayEn": "32: thirty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-three",
+          "zh": "三十三",
+          "displayEn": "33: thirty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-four",
+          "zh": "三十四",
+          "displayEn": "34: thirty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-five",
+          "zh": "三十五",
+          "displayEn": "35: thirty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-six",
+          "zh": "三十六",
+          "displayEn": "36: thirty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-seven",
+          "zh": "三十七",
+          "displayEn": "37: thirty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-eight",
+          "zh": "三十八",
+          "displayEn": "38: thirty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty-nine",
+          "zh": "三十九",
+          "displayEn": "39: thirty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have read over thirty books.",
+          "zh": "我已经读过三十多本书。",
+          "kind": "example",
+          "readEn": "I have read over thirty books.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "30: thirty /ˈθɜːrti/\n31: thirty-one /ˈθɜːrti wʌn/\n32: thirty-two /ˈθɜːrti tuː/\n33: thirty-three /ˈθɜːrti θriː/\n34: thirty-four /ˈθɜːrti fɔːr/\n35: thirty-five /ˈθɜːrti faɪv/\n36: thirty-six /ˈθɜːrti sɪks/\n37: thirty-seven /ˈθɜːrti ˈsevn/\n38: thirty-eight /ˈθɜːrti eɪt/\n39: thirty-nine /ˈθɜːrti naɪn/\n",
+        "/ˈθɜːrti/",
+        "thirty ",
+        "三十",
+        "听起来像：涩儿替",
+        "I have read over thirty books."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bde7ac88a5d1c4892bc03b84.webp",
+          "alt": "初级班数字20以上：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "forty",
+        "zh": "四十",
+        "displayEn": "40: forty",
+        "translationNote": "",
+        "hint": "佛儿替"
+      },
+      "lines": [
+        {
+          "en": "forty-one",
+          "zh": "四十一",
+          "displayEn": "41: forty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-two",
+          "zh": "四十二",
+          "displayEn": "42: forty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-three",
+          "zh": "四十三",
+          "displayEn": "43: forty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-four",
+          "zh": "四十四",
+          "displayEn": "44: forty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-five",
+          "zh": "四十五",
+          "displayEn": "45: forty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-six",
+          "zh": "四十六",
+          "displayEn": "46: forty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-seven",
+          "zh": "四十七",
+          "displayEn": "47: forty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-eight",
+          "zh": "四十八",
+          "displayEn": "48: forty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty-nine",
+          "zh": "四十九",
+          "displayEn": "49: forty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "This bag costs forty yuan.",
+          "zh": "这个包四十元。",
+          "kind": "example",
+          "readEn": "This bag costs forty yuan.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "40: forty /ˈfɔːrti/\n41: forty-one /ˈfɔːrti wʌn/\n42: forty-two /ˈfɔːrti tuː/\n43: forty-three /ˈfɔːrti θriː/\n44: forty-four /ˈfɔːrti fɔːr/\n45: forty-five /ˈfɔːrti faɪv/\n46: forty-six /ˈfɔːrti sɪks/\n47: forty-seven /ˈfɔːrti ˈsevn/\n48: forty-eight /ˈfɔːrti eɪt/\n49: forty-nine /ˈfɔːrti naɪn/\n",
+        "/ˈfɔːrti/",
+        "forty",
+        "四十",
+        "听起来像：佛儿替",
+        "This bag costs forty yuan."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5fe6c0d743d2d18075459655.webp",
+          "alt": "初级班数字20以上：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "fifty",
+        "zh": "五十",
+        "displayEn": "50: fifty",
+        "translationNote": "",
+        "hint": "飞f替"
+      },
+      "lines": [
+        {
+          "en": "fifty-one",
+          "zh": "五十一",
+          "displayEn": "51: fifty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-two",
+          "zh": "五十二",
+          "displayEn": "52: fifty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-three",
+          "zh": "五十三",
+          "displayEn": "53: fifty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-four",
+          "zh": "五十四",
+          "displayEn": "54: fifty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-five",
+          "zh": "五十五",
+          "displayEn": "55: fifty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-six",
+          "zh": "五十六",
+          "displayEn": "56: fifty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-seven",
+          "zh": "五十七",
+          "displayEn": "57: fifty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-eight",
+          "zh": "五十八",
+          "displayEn": "58: fifty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty-nine",
+          "zh": "五十九",
+          "displayEn": "59: fifty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "The bathroom is fifty meters away.",
+          "zh": "洗手间在五十米外。",
+          "kind": "example",
+          "readEn": "The bathroom is fifty meters away.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "50: fifty /ˈfɪfti/\n51: fifty-one /ˈfɪfti wʌn/\n52: fifty-two /ˈfɪfti tuː/\n53: fifty-three /ˈfɪfti θriː/\n54: fifty-four /ˈfɪfti fɔːr/\n55: fifty-five /ˈfɪfti faɪv/\n56: fifty-six /ˈfɪfti sɪks/\n57: fifty-seven /ˈfɪfti ˈsevn/\n58: fifty-eight /ˈfɪfti eɪt/\n59: fifty-nine /ˈfɪfti naɪn/",
+        "/ˈfɪfti/",
+        "fifty ",
+        "五十",
+        "听起来像：飞f替",
+        "The bathroom is fifty meters away."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ce3b15c502134d9f53171e77.webp",
+          "alt": "初级班数字20以上：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "sixty",
+        "zh": "六十",
+        "displayEn": "60: sixty",
+        "translationNote": "",
+        "hint": "sei克斯替"
+      },
+      "lines": [
+        {
+          "en": "sixty-one",
+          "zh": "六十一",
+          "displayEn": "61: sixty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-two",
+          "zh": "六十二",
+          "displayEn": "62: sixty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-three",
+          "zh": "六十三",
+          "displayEn": "63: sixty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-four",
+          "zh": "六十四",
+          "displayEn": "64: sixty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-five",
+          "zh": "六十五",
+          "displayEn": "65: sixty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-six",
+          "zh": "六十六",
+          "displayEn": "66: sixty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-seven",
+          "zh": "六十七",
+          "displayEn": "67: sixty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-eight",
+          "zh": "六十八",
+          "displayEn": "68: sixty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty-nine",
+          "zh": "六十九",
+          "displayEn": "69: sixty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "He bought more than sixty bottles of drinks.",
+          "zh": "他买了六十多瓶饮料。",
+          "kind": "example",
+          "readEn": "He bought more than sixty bottles of drinks.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "60: sixty /ˈsɪksti/\n61: sixty-one /ˈsɪksti wʌn/\n62: sixty-two /ˈsɪksti tuː/\n63: sixty-three /ˈsɪksti θriː/\n64: sixty-four /ˈsɪksti fɔːr/\n65: sixty-five /ˈsɪksti faɪv/\n66: sixty-six /ˈsɪksti sɪks/\n67: sixty-seven /ˈsɪksti ˈsevn/\n68: sixty-eight /ˈsɪksti eɪt/\n69: sixty-nine /ˈsɪksti naɪn/",
+        "/ˈsɪksti/",
+        "sixty",
+        "六十",
+        "听起来像：sei克斯替",
+        "He bought more than sixty bottles of drinks."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6dc503f1a83b2fd87be1d2dd.webp",
+          "alt": "初级班数字20以上：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "seventy",
+        "zh": "七十",
+        "displayEn": "70: seventy",
+        "translationNote": "",
+        "hint": "塞文替"
+      },
+      "lines": [
+        {
+          "en": "seventy-one",
+          "zh": "七十一",
+          "displayEn": "71: seventy-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-two",
+          "zh": "七十二",
+          "displayEn": "72: seventy-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-three",
+          "zh": "七十三",
+          "displayEn": "73: seventy-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-four",
+          "zh": "七十四",
+          "displayEn": "74: seventy-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-five",
+          "zh": "七十五",
+          "displayEn": "75: seventy-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-six",
+          "zh": "七十六",
+          "displayEn": "76: seventy-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-seven",
+          "zh": "七十七",
+          "displayEn": "77: seventy-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-eight",
+          "zh": "七十八",
+          "displayEn": "78: seventy-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy-nine",
+          "zh": "七十九",
+          "displayEn": "79: seventy-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "He is seventy years old/ but he still plays basketball /every day.",
+          "zh": "他七十岁了，但仍然每天打篮球。",
+          "kind": "example",
+          "readEn": "He is seventy years old but he still plays basketball every day.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "70: seventy /ˈsevnti/\n71: seventy-one /ˈsevnti wʌn/\n72: seventy-two /ˈsevnti tuː/\n73: seventy-three /ˈsevnti θriː/\n74: seventy-four /ˈsevnti fɔːr/\n75: seventy-five /ˈsevnti faɪv/\n76: seventy-six /ˈsevnti sɪks/\n77: seventy-seven /ˈsevnti ˈsevn/\n78: seventy-eight /ˈsevnti eɪt/\n79: seventy-nine /ˈsevnti naɪn/",
+        "/ˈsevnti/",
+        "seventy",
+        "七十",
+        "听起来像：塞文替",
+        "He is seventy years old/ but he still plays basketball /every day."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-772ed7b9a066cc4ded1d0353.webp",
+          "alt": "初级班数字20以上：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "eighty",
+        "zh": "八十",
+        "displayEn": "80: eighty",
+        "translationNote": "",
+        "hint": "诶替"
+      },
+      "lines": [
+        {
+          "en": "eighty-one",
+          "zh": "八十一",
+          "displayEn": "81: eighty-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-two",
+          "zh": "八十二",
+          "displayEn": "82: eighty-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-three",
+          "zh": "八十三",
+          "displayEn": "83: eighty-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-four",
+          "zh": "八十四",
+          "displayEn": "84: eighty-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-five",
+          "zh": "八十五",
+          "displayEn": "85: eighty-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-six",
+          "zh": "八十六",
+          "displayEn": "86: eighty-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-seven",
+          "zh": "八十七",
+          "displayEn": "87: eighty-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-eight",
+          "zh": "八十八",
+          "displayEn": "88: eighty-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty-nine",
+          "zh": "八十九",
+          "displayEn": "89: eighty-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "This box weighs about eighty kilograms.",
+          "zh": "这个箱子重约八十千克。",
+          "kind": "example",
+          "readEn": "This box weighs about eighty kilograms.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "80: eighty /ˈeɪti/\n81: eighty-one /ˈeɪti wʌn/\n82: eighty-two /ˈeɪti tuː/\n83: eighty-three /ˈeɪti θriː/\n84: eighty-four /ˈeɪti fɔːr/\n85: eighty-five /ˈeɪti faɪv/\n86: eighty-six /ˈeɪti sɪks/\n87: eighty-seven /ˈeɪti ˈsevn/\n88: eighty-eight /ˈeɪti eɪt/\n89: eighty-nine /ˈeɪti naɪn/",
+        "/ˈeɪti/",
+        "eighty",
+        "八十",
+        "听起来像：诶替",
+        "This box weighs about eighty kilograms."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-01a4573dd5c89f3bd6d6bc57.webp",
+          "alt": "初级班数字20以上：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "ninety",
+        "zh": "九十",
+        "displayEn": "90: ninety",
+        "translationNote": "",
+        "hint": "乃恩替"
+      },
+      "lines": [
+        {
+          "en": "ninety-one",
+          "zh": "九十一",
+          "displayEn": "91: ninety-one",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-two",
+          "zh": "九十二",
+          "displayEn": "92: ninety-two",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-three",
+          "zh": "九十三",
+          "displayEn": "93: ninety-three",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-four",
+          "zh": "九十四",
+          "displayEn": "94: ninety-four",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-five",
+          "zh": "九十五",
+          "displayEn": "95: ninety-five",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-six",
+          "zh": "九十六",
+          "displayEn": "96: ninety-six",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-seven",
+          "zh": "九十七",
+          "displayEn": "97: ninety-seven",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-eight",
+          "zh": "九十八",
+          "displayEn": "98: ninety-eight",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety-nine",
+          "zh": "九十九",
+          "displayEn": "99: ninety-nine",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "This team has about ninety people.",
+          "zh": "这个团队大约有九十人。",
+          "kind": "example",
+          "readEn": "This team has about ninety people.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "0: ninety /ˈnaɪnti/\n91: ninety-one /ˈnaɪnti wʌn/\n92: ninety-two /ˈnaɪnti tuː/\n93: ninety-three /ˈnaɪnti θriː/\n94: ninety-four /ˈnaɪnti fɔːr/\n95: ninety-five /ˈnaɪnti faɪv/\n96: ninety-six /ˈnaɪnti sɪks/\n97: ninety-seven /ˈnaɪnti ˈsevn/\n98: ninety-eight /ˈnaɪnti eɪt/\n99: ninety-nine /ˈnaɪnti naɪn/",
+        "/ˈnaɪnti/",
+        "ninety",
+        "九十",
+        "听起来像：乃恩替",
+        "This team has about ninety people. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-17d879cefd16f6b0ec133589.webp",
+          "alt": "初级班数字20以上：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "原页将 ninety 的数字写为0；网页修订为90。"
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "one-hundred",
+        "zh": "一百",
+        "readEn": "one hundred"
+      },
+      "lines": [
+        {
+          "en": "He got a hundred on his English exam",
+          "zh": "他的英语考试得了一百分。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "one-thousand",
+          "zh": "一千",
+          "readEn": "one thousand"
+        },
+        {
+          "en": "We bought a thousand cars.",
+          "zh": "我们买了一千辆汽车。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ten-thousand",
+          "zh": "一万",
+          "readEn": "ten thousand"
+        },
+        {
+          "en": "I employed ten-thousand people.",
+          "zh": "我雇用了一万人。",
+          "kind": "example",
+          "readEn": "I employed ten thousand people.",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "/wʌn ˈhʌndrəd/",
+        "one-hundred",
+        "一百",
+        "/wʌn ˈθaʊzənd/",
+        "one-thousand",
+        "一千",
+        "/tɛn ˈθaʊzənd/",
+        "ten-thousand",
+        "一万",
+        "He got a hundred on his English exam",
+        "I employed ten-thousand people.",
+        "We bought a thousand cars."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-844330ab9fc8b3087ca2c871.webp",
+          "alt": "初级班数字20以上：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "wordOverrides": {
+    "read": {
+      "speechKey": "word-context:read-past",
+      "spokenText": "red",
+      "note": "本课 have read 为过去分词，读 /rɛd/。"
+    }
+  }
+}

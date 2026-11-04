@@ -2,13 +2,15 @@
 "use strict";
 function cleanSpeakText(text) { return String(text).replace(/^\s*Person\s*\d+\s*[:：]?\s*/i, "").split(/[\u4e00-\u9fff]/)[0].replace(/[·（(\s]+$/, "").trim(); }
 function pptEnglishText(slide) {
-  return [slide.head, ...(slide.lines || [])].map(line => cleanSpeakText(line?.readEn ?? line?.en ?? "")).filter(Boolean);
+  return [slide.head, ...(slide.lines || [])].map(line => line?.speechKey?teachingInput(line):cleanSpeakText(line?.readEn ?? line?.en ?? "")).filter(Boolean);
 }
 function lineHtml(line, heading = false) {
   const text = cleanSpeakText(line.readEn ?? line.en ?? "");
-  return '<div class="ppt-line">' + (text ? '<button class="btn btn-soft" data-read="' + escapeHtml(text) + '" aria-label="朗读 ' + escapeHtml(text) + '">🔊 听</button>' : '') + '<div class="ppt-line-body">' +
-    (line.en ? '<' + (heading ? 'h2' : 'p') + ' class="ppt-en" lang="en">' + escapeHtml(line.en) + '</' + (heading ? 'h2' : 'p') + '>' : '') +
+  return '<div class="ppt-line">' + (text ? '<button class="btn btn-soft" data-read="' + escapeHtml(text) + '" data-speech-key="' + escapeHtml(line.speechKey||"") + '" aria-label="朗读 ' + escapeHtml(text) + '">🔊 听</button>' : '') + '<div class="ppt-line-body">' +
+    (line.en ? '<' + (heading ? 'h2' : 'p') + ' class="ppt-en" lang="en">' + escapeHtml(line.displayEn||line.en) + '</' + (heading ? 'h2' : 'p') + '>' : '') +
     (line.zh ? '<p class="ppt-zh">' + escapeHtml(line.zh) + '</p>' : '') +
+    (line.translationNote ? '<p class="source-note">'+escapeHtml(line.translationNote)+'</p>' : '') +
+    (line.hint ? '<details class="pinyin"><summary>展开中文谐音提示</summary><p>'+escapeHtml(line.hint)+'</p><p>仅供记忆参考，学发音请多听示范音。</p></details>' : '') +
     (line.py ? '<details class="pinyin"><summary>中文拼音参考</summary><p class="ppt-py">' + escapeHtml(line.py) + '</p></details>' : '') + '</div></div>';
 }
 function renderPpt() {
@@ -22,7 +24,7 @@ function renderPpt() {
   $("#ppt-page").textContent = (pptIndex+1) + "／" + slides.length;
   directory.value = String(pptIndex);
   $("#ppt-prev").disabled = pptIndex === 0; $("#ppt-next").disabled = pptIndex === slides.length-1;
-  let html = '<article class="ppt-card"><p class="source-note">' + escapeHtml(currentLesson.title) + ' · 原课件第 ' + (pptIndex+1) + ' 页</p>';
+  let html = '<article class="ppt-card"><p class="source-note">' + escapeHtml(courseDisplayTitle()) + ' · 原课件第 ' + (pptIndex+1) + ' 页</p>';
   if (pptEnglishText(slide).length) html += '<button class="btn btn-soft" id="ppt-speak">🔊 朗读本页英文</button>';
   if (slide.head) html += lineHtml(slide.head,true);
   html += '<div class="ppt-lines">' + (slide.lines || []).map(line => lineHtml(line)).join('') + '</div>';
@@ -52,7 +54,7 @@ function bindCourseEvents() {
       $("#expanded-image").alt = button.dataset.description;
       $("#image-description").textContent = button.dataset.description;
       $("#dialog-image").showModal();
-    } else if (button.dataset.read) playSequence([button.dataset.read],button);
+    } else if (button.dataset.read) playSequence([button.dataset.speechKey?{text:button.dataset.read,speechKey:button.dataset.speechKey,letterName:true}:button.dataset.read],button);
     else if (button.id === "ppt-speak") playSequence(pptEnglishText(currentLesson.slides[progress.pptIndex]),button);
   });
 }

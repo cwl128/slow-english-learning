@@ -1,0 +1,128 @@
+[
+  {
+    "courseId": "b26f-letters1",
+    "page": 1,
+    "original": "英语课：第二课",
+    "revised": "英语课：第一课"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "original": "0: ninety",
+    "revised": "90: ninety"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "original": "He is seventy years old/ but he still plays basketball /every day.",
+    "revised": "朗读时将斜线作为停顿，不朗读斜线"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 11,
+    "original": "Today will be a downpour.",
+    "revised": "There will be a downpour today."
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 13,
+    "original": "LIGHTING（闪电）",
+    "revised": "Lightning（闪电）"
+  },
+  {
+    "courseId": "b26f-routine9",
+    "page": 35,
+    "original": "I have a lot of errands though. / 我有好多家务活",
+    "revised": "I have a lot of errands though. / 不过我有很多杂事要办。"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 19,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 20,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 21,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 22,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 23,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 24,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 25,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 26,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 27,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 28,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 29,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 30,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 31,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 32,
+    "original": "Your paragraph text",
+    "revised": "移除未填写的模板占位文字；原页图保留原样"
+  },
+  {
+    "courseId": "b26f-weather7",
+    "page": 33,
+    "original": "Write a closing statement or call-to-action here.",
+    "revised": "移除模板占位文字；保留原页 Thank you"
+  }
+]

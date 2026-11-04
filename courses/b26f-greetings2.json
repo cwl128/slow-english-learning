@@ -1,0 +1,927 @@
+{
+  "id": "b26f-greetings2",
+  "number": 2,
+  "title": "第2课 · 用英语问候",
+  "name": "用英语问候",
+  "titleEn": "Greetings in English",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 24,
+  "itemCount": 15,
+  "data": "courses/b26f-greetings2.json",
+  "download": "docs/b26f-greetings2.pptx",
+  "downloadBytes": 5341774,
+  "sourceUrl": "https://docs.google.com/presentation/d/1ygXKWyIgX1t87YAHoEHa-Nndyb_LTadJgv3U0H5pCzU/edit",
+  "sourceSha256": "0aa2c22e29f777e22db48ee8db1686c716649d3889d5a00a37696228f3842aec",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "8d1b4857e642edfc8f6e7937dad1662cdd0640525bf7c6fdc3e4134761476418",
+  "items": [
+    {
+      "en": "Hello",
+      "zh": "你好 / 您好",
+      "hint": "哈喽",
+      "sourcePage": 6
+    },
+    {
+      "en": "Good morning",
+      "zh": "早上好",
+      "hint": "古德 · 猫宁",
+      "sourcePage": 7
+    },
+    {
+      "en": "Good afternoon",
+      "zh": "下午好",
+      "hint": "古德 · 阿夫特努恩",
+      "sourcePage": 8
+    },
+    {
+      "en": "Good evening",
+      "zh": "晚上好",
+      "hint": "古德 · 伊夫宁",
+      "sourcePage": 9
+    },
+    {
+      "en": "Nice to meet you",
+      "zh": "高兴见到你",
+      "hint": "奈斯 · 图 · 米特 · 油",
+      "sourcePage": 10
+    },
+    {
+      "en": "My name is",
+      "zh": "我的名字是…",
+      "hint": "迈 · 内姆 · 伊兹",
+      "sourcePage": 4
+    },
+    {
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "hint": "好 · 阿 · 油",
+      "sourcePage": 11
+    },
+    {
+      "en": "I am fine",
+      "zh": "我很好",
+      "hint": "艾姆 · 范恩",
+      "sourcePage": 12
+    },
+    {
+      "en": "Long time no see",
+      "zh": "好久不见",
+      "hint": "朗 · 泰姆 · 诺 · 西",
+      "sourcePage": 13
+    },
+    {
+      "en": "See you",
+      "zh": "再见",
+      "hint": "西 · 油",
+      "sourcePage": 14
+    },
+    {
+      "en": "See you tomorrow",
+      "zh": "明天见",
+      "hint": "西 · 油 · 特猫柔",
+      "sourcePage": 16
+    },
+    {
+      "en": "What is new?",
+      "zh": "有什么新事吗？",
+      "hint": "沃特 · 伊兹 · 牛",
+      "sourcePage": 15
+    },
+    {
+      "en": "Good night",
+      "zh": "晚安",
+      "hint": "古德 · 奈特",
+      "sourcePage": 22
+    },
+    {
+      "en": "Thank you",
+      "zh": "谢谢",
+      "hint": "三克 · 油",
+      "sourcePage": 22
+    },
+    {
+      "en": "Bye",
+      "zh": "再见",
+      "hint": "拜",
+      "sourcePage": 17
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "sourceTexts": [
+        "Greetings in English",
+        "用英语问候第一课",
+        "Yòng yīngyǔ wènhòu dì yī kè",
+        "[2026-2027]",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a9e48f39d38901cc450cd9fb.webp",
+          "alt": "初级班用英语问候：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "2026-2027 · 公益英语小课堂",
+      "kind": "cover",
+      "head": {
+        "en": "Greetings in English",
+        "zh": "用英语问候 · 第一课",
+        "py": "Yòng yīngyǔ wènhòu dì yī kè"
+      },
+      "lines": []
+    },
+    {
+      "page": 2,
+      "sourceTexts": [
+        "INTRODUCTION",
+        "介绍",
+        "jièshào",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-feb3f5108c1ac80caf48dca3.webp",
+          "alt": "初级班用英语问候：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "section",
+      "head": {
+        "en": "INTRODUCTION",
+        "zh": "介绍",
+        "py": "jièshào"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "这一课，我们学习见面时怎样用英语打招呼。",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sourceTexts": [
+        "INTRODUCTION",
+        "名字 (Míngzì)：Ronnie \u000b 年级 (nián)：10th \u000b 愛好 (àihào)：Tennis, piano",
+        "名字 (Míngzì): Justin\u000b 年级 (nián)：10th\u000b 愛好 (àihào)：Viola, Badminton, Debate",
+        "名字 (Míngzì)：William\u000b 年级 (nián)：10th\u000b 愛好 (àihào)：Watching movies, science fiction",
+        "名字 (Míngzì)：Tendy \n 年级 (nián)：11th\u000b 愛好 (àihào)：guitar, singing, anime",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-cbf55589dafa023334533b79.webp",
+          "alt": "初级班用英语问候：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "教学团队由米果教育（Miguo Education）的老师和同学组成。",
+      "kind": "people",
+      "head": {
+        "en": "Our teachers",
+        "zh": "来自 米果教育（Miguo Education）的老师",
+        "py": ""
+      },
+      "lines": [
+        {
+          "en": "Ronnie",
+          "zh": "10th · Tennis, piano",
+          "py": ""
+        },
+        {
+          "en": "Justin",
+          "zh": "10th · Viola, Badminton, Debate",
+          "py": ""
+        },
+        {
+          "en": "William",
+          "zh": "10th · Watching movies, science fiction",
+          "py": ""
+        },
+        {
+          "en": "Tendy",
+          "zh": "11th · guitar, singing, anime",
+          "py": ""
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sourceTexts": [
+        "What is your name?",
+        "您叫什么名字？",
+        "Nín jiào shénme míngzì?",
+        "Wǒ de míngzì shì...",
+        "My name is… / 我的名字是...",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-98af61515a80f90a2dc0ecb0.webp",
+          "alt": "初级班用英语问候：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "qa",
+      "head": {
+        "en": "What is your name?",
+        "zh": "您叫什么名字？",
+        "py": "Nín jiào shénme míngzì?"
+      },
+      "lines": [
+        {
+          "en": "My name is …",
+          "zh": "我的名字是…",
+          "py": "Wǒ de míngzì shì..."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sourceTexts": [
+        "Měi gèrén dōu shìzhe shuō zhè jù huà",
+        "My name: 我的名字 (Wǒ de míngzì)",
+        "Everyone say this: 每个人都试着说这句话",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6f3a2c584bde41161bc6c6b8.webp",
+          "alt": "初级班用英语问候：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "speak",
+      "head": {
+        "en": "Everyone say this",
+        "zh": "每个人都试着说这句话",
+        "py": "Měi gèrén dōu shìzhe shuō zhè jù huà"
+      },
+      "lines": [
+        {
+          "en": "My name is ...",
+          "zh": "我的名字",
+          "py": "Wǒ de míngzì"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sourceTexts": [
+        "Hello: 你好 / 您好",
+        "Nǐ hǎo / Nín hǎo",
+        "例如 (lìrú): Hello, everyone! 大家好 (Dàjiā hǎo)。",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-583d8814a02cef46ae4f778e.webp",
+          "alt": "初级班用英语问候：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Hello",
+        "zh": "你好 / 您好",
+        "py": "Nǐ hǎo / Nín hǎo"
+      },
+      "lines": [
+        {
+          "en": "Hello, everyone!",
+          "zh": "大家好",
+          "py": "Dàjiā hǎo"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "sourceTexts": [
+        "Good Morning: 早上好",
+        "zǎoshang hǎo",
+        "Good morning, everyone! 大家早上好 (Dàjiā zǎoshang hǎo)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ee7dd6f023cbec1a9d5c0fa3.webp",
+          "alt": "初级班用英语问候：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Good Morning",
+        "zh": "早上好",
+        "py": "zǎoshang hǎo"
+      },
+      "lines": [
+        {
+          "en": "Good morning, everyone!",
+          "zh": "大家早上好",
+          "py": "Dàjiā zǎoshang hǎo"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "sourceTexts": [
+        "Good Afternoon: 下午好",
+        "xiàwǔ hǎo",
+        "Good afternoon, everyone! 大家下午好 (Dàjiā xiàwǔ hǎo)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-748a946597902212b8b86314.webp",
+          "alt": "初级班用英语问候：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Good Afternoon",
+        "zh": "下午好",
+        "py": "xiàwǔ hǎo"
+      },
+      "lines": [
+        {
+          "en": "Good afternoon, everyone!",
+          "zh": "大家下午好",
+          "py": "Dàjiā xiàwǔ hǎo"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "sourceTexts": [
+        "Good Evening: 晚上好",
+        "wǎnshàng hǎo",
+        "Good evening, ladies and gentlemen!\u000b 女士们先生们，晚上好 (Nǚshìmen xiānshēngmen, wǎnshàng hǎo)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-c612c5941cdae54df2a9701a.webp",
+          "alt": "初级班用英语问候：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Good Evening",
+        "zh": "晚上好",
+        "py": "wǎnshàng hǎo"
+      },
+      "lines": [
+        {
+          "en": "Good evening, ladies and gentlemen!",
+          "zh": "女士们先生们，晚上好",
+          "py": "Nǚshìmen xiānshēngmen, wǎnshàng hǎo"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "sourceTexts": [
+        "Nice to meet you: 高兴见到你",
+        "gāoxìng jiàn dào nǐ",
+        "It's really nice to meet you! 很高兴见到你 (Hěn gāoxìng jiàn dào nǐ)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-11d536b9b1750252ff16a52f.webp",
+          "alt": "初级班用英语问候：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Nice to meet you",
+        "zh": "高兴见到你",
+        "py": "gāoxìng jiàn dào nǐ"
+      },
+      "lines": [
+        {
+          "en": "It's really nice to meet you!",
+          "zh": "很高兴见到你",
+          "py": "Hěn gāoxìng jiàn dào nǐ"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "sourceTexts": [
+        "nǐ zěnmeyàng?",
+        "How are you feeling today? 你今天感觉怎么样 (Nǐ jīntiān gǎnjué zěnmeyàng)?",
+        "How are you?: 你怎么样?",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a552627d288f38a1812d8762.webp",
+          "alt": "初级班用英语问候：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "How are you?",
+        "zh": "你怎么样？",
+        "py": "nǐ zěnmeyàng?"
+      },
+      "lines": [
+        {
+          "en": "How are you feeling today?",
+          "zh": "你今天感觉怎么样？",
+          "py": "Nǐ jīntiān gǎnjué zěnmeyàng?"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "sourceTexts": [
+        "Response: 回复 (huífù)",
+        "I am ___ (我是 - wǒ shì) \u000b 选择以下单词之一 (xuǎnzé yǐxià dāncí zhī yī)",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-7f39088b5e7aa20e36cc6709.webp",
+          "alt": "初级班用英语问候：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "原图标注了情绪名称，请结合老师示范选择适合 I am … 的表达。",
+      "kind": "word",
+      "head": {
+        "en": "Response",
+        "zh": "回复"
+      },
+      "lines": [
+        {
+          "en": "I am ___",
+          "zh": "我是……（选择以下单词之一）"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "sourceTexts": [
+        "Long time no see: 好久不见",
+        "hǎojiǔ bùjiàn",
+        "Long time no see, how are you? 好久不见，你好吗 (Hǎojiǔ bùjiàn, nǐ hǎo ma)?",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d01b381bbb714ec5d91918bf.webp",
+          "alt": "初级班用英语问候：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Long time no see",
+        "zh": "好久不见",
+        "py": "hǎojiǔ bùjiàn"
+      },
+      "lines": [
+        {
+          "en": "Long time no see, how are you?",
+          "zh": "好久不见，你好吗？",
+          "py": "Hǎojiǔ bùjiàn, nǐ hǎo ma?"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "sourceTexts": [
+        "See you: 再见",
+        "zàijiàn",
+        "See you soon! 很快见到你 (hěn kuài jiàn dào nǐ)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0db268dd687dafda121533d0.webp",
+          "alt": "初级班用英语问候：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "See you",
+        "zh": "再见",
+        "py": "zàijiàn"
+      },
+      "lines": [
+        {
+          "en": "See you soon!",
+          "zh": "很快见到你",
+          "py": "hěn kuài jiàn dào nǐ"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "sourceTexts": [
+        "What is new?: 有什么新的吗?",
+        "yǒu shéme xīn de ma?",
+        "What is new with you guys? 有什么新的吗 (yǒu shéme xīn de ma)?",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2e26920a7d9ec669fd90deff.webp",
+          "alt": "初级班用英语问候：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "What is new?",
+        "zh": "有什么新的吗？",
+        "py": "yǒu shéme xīn de ma?"
+      },
+      "lines": [
+        {
+          "en": "What is new with you guys?",
+          "zh": "你们有什么新事吗？",
+          "py": "yǒu shéme xīn de ma?"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "sourceTexts": [
+        "Tomorrow: 明天",
+        "míngtiān",
+        "See you Tomorrow! 明天见 (Míngtiān jiàn)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5473fe9ff5c9e6a0f7e4cc8e.webp",
+          "alt": "初级班用英语问候：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Tomorrow",
+        "zh": "明天",
+        "py": "míngtiān"
+      },
+      "lines": [
+        {
+          "en": "See you tomorrow!",
+          "zh": "明天见",
+          "py": "Míngtiān jiàn"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "sourceTexts": [
+        "Bye: 再见",
+        "zàijiàn",
+        "Bye then! 那再见 (nà zàijiàn)",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2bb6c358907906f1acb8df6d.webp",
+          "alt": "初级班用英语问候：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "word",
+      "head": {
+        "en": "Bye",
+        "zh": "再见",
+        "py": "zàijiàn"
+      },
+      "lines": [
+        {
+          "en": "Bye then!",
+          "zh": "那再见",
+          "py": "nà zàijiàn"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "sourceTexts": [
+        "fānyì chéng yīngwén",
+        "TRANSLATE TO ENGLISH",
+        "翻译成英文",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2cd9f73b63d723e581660bdc.webp",
+          "alt": "初级班用英语问候：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "看着 PPT 上的中文，试着说出对应的英文。",
+      "kind": "activity",
+      "head": {
+        "en": "TRANSLATE TO ENGLISH",
+        "zh": "翻译成英文",
+        "py": "fānyì chéng yīngwén"
+      },
+      "lines": []
+    },
+    {
+      "page": 19,
+      "sourceTexts": [
+        "READING",
+        "读 (dú)",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fec5083a6b9472ce7cae72c6.webp",
+          "alt": "初级班用英语问候：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "跟着老师大声朗读下面的对话。",
+      "kind": "activity",
+      "head": {
+        "en": "READING",
+        "zh": "读一读",
+        "py": "dú"
+      },
+      "lines": []
+    },
+    {
+      "page": 20,
+      "sourceTexts": [
+        "Person 1: Good evening! 晚上好 (wǎnshàng hǎo)!",
+        "Person 2: Hello! Long time no see! 你好 (nǐ hǎo)! 好久不见 (hǎojiǔ bùjiàn)!",
+        "Person 1: It’s nice to see you again! 很高兴再次见到你 (hěn gāoxìng zàicì jiàn dào nǐ)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e185889ed253adb026da8f32.webp",
+          "alt": "初级班用英语问候：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "en": "Dialogue · 对话练习（第 1 段）",
+        "zh": "晚上好，好久不见！",
+        "py": ""
+      },
+      "lines": [
+        {
+          "en": "Person 1: Good evening!",
+          "zh": "晚上好",
+          "py": "wǎnshàng hǎo"
+        },
+        {
+          "en": "Person 2: Hello! Long time no see!",
+          "zh": "你好！好久不见",
+          "py": "nǐ hǎo! hǎojiǔ bùjiàn"
+        },
+        {
+          "en": "Person 1: It's nice to see you again!",
+          "zh": "很高兴再次见到你",
+          "py": "hěn gāoxìng zàicì jiàn dào nǐ"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "sourceTexts": [
+        "Person 2: How are you doing? 你今天怎么样 (nǐ jīntiān zěnmeyàng)?",
+        "Person 1: Great. What’s new? 挺好的 (tǐng hǎo de). 你有什么新事 (nǐ yǒu shéme xīnshì)?",
+        "Person 2: I'm not feeling so well. 我感觉不太好 (wǒ gǎnjué bù tài hǎo).",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d7e613d249f7a0bf16a3bb37.webp",
+          "alt": "初级班用英语问候：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "en": "Dialogue · 对话练习（第 2 段）",
+        "zh": "你最近怎么样？",
+        "py": ""
+      },
+      "lines": [
+        {
+          "en": "Person 2: How are you doing?",
+          "zh": "你今天怎么样？",
+          "py": "nǐ jīntiān zěnmeyàng"
+        },
+        {
+          "en": "Person 1: Great. What's new?",
+          "zh": "挺好的。你有什么新事？",
+          "py": "tǐng hǎo de. nǐ yǒu shéme xīnshì"
+        },
+        {
+          "en": "Person 2: I'm not feeling so well.",
+          "zh": "我感觉不太好",
+          "py": "wǒ gǎnjué bù tài hǎo"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "sourceTexts": [
+        "Person 1: I hope you feel better. 我希望你好点了 (wǒ xīwàng nǐ hǎo diǎnle).",
+        "Person 2: Thank you! 谢谢 (xièxiè)",
+        "Person 1: See you tomorrow! 明天见 (míngtiān jiàn)!",
+        "Person 2: Goodnight! 晚安 (wǎn'ān)!",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-928f62735f8e5f32493b97e6.webp",
+          "alt": "初级班用英语问候：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "",
+      "kind": "dialogue",
+      "head": {
+        "en": "Dialogue · 对话练习（第 3 段）",
+        "zh": "再见，明天见！",
+        "py": ""
+      },
+      "lines": [
+        {
+          "en": "Person 1: I hope you feel better.",
+          "zh": "我希望你好点了",
+          "py": "wǒ xīwàng nǐ hǎo diǎn le"
+        },
+        {
+          "en": "Person 2: Thank you!",
+          "zh": "谢谢",
+          "py": "xièxiè"
+        },
+        {
+          "en": "Person 1: See you tomorrow!",
+          "zh": "明天见",
+          "py": "míngtiān jiàn"
+        },
+        {
+          "en": "Person 2: Goodnight!",
+          "zh": "晚安",
+          "py": "wǎn'ān"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "sourceTexts": [
+        "WeChat QR Code",
+        "扫描微信加入英语群",
+        "sǎomiáo wēixìn jiārù yīngyǔ qún",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-3f31459281cbf640c0935fad.webp",
+          "alt": "初级班用英语问候：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "扫描原课件二维码可加入英语群。",
+      "kind": "qr",
+      "head": {
+        "en": "WeChat QR Code",
+        "zh": "扫描微信加入英语群",
+        "py": "sǎomiáo wēixìn jiārù yīngyǔ qún"
+      },
+      "lines": []
+    },
+    {
+      "page": 24,
+      "sourceTexts": [
+        "Thank you everyone!",
+        "课程到此结束，记得复习一下材料.",
+        "Kèchéng dào cǐ jiéshù, jìdé fùxí yīxià cái liào",
+        "本公益项目获得米果教育和Heritage Bridges 协助支持"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fbcc565b550a6ba1654d532c.webp",
+          "alt": "初级班用英语问候：原课件第24页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "复习小提示：每天跟着网页里的「发音练习」读一遍，进步最快！",
+      "kind": "end",
+      "head": {
+        "en": "Thank you, everyone!",
+        "zh": "课程到此结束，记得复习一下材料",
+        "py": "Kèchéng dào cǐ jiéshù, jìdé fùxí yīxià cái liào"
+      },
+      "lines": []
+    }
+  ]
+}

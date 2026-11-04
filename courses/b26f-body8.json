@@ -1,0 +1,1267 @@
+{
+  "id": "b26f-body8",
+  "number": 8,
+  "title": "第8课 · 身体部位",
+  "name": "身体部位",
+  "titleEn": "Body Parts",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 30,
+  "itemCount": 38,
+  "data": "courses/b26f-body8.json",
+  "download": "docs/b26f-body8.pptx",
+  "downloadBytes": 8528060,
+  "sourceUrl": "https://docs.google.com/presentation/d/1s3B7FSG3SzG1wXaj7owKgVtyB5JW1AdT/edit",
+  "sourceSha256": "6b42eda15f8c10656a215315e271c658f1996d17d59af5223d48c609646560fc",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "b3e63a5f69e6e5ee870e49a2cf6451105f0003ef9ef0f2f7ceef0ac9d7d4038b",
+  "items": [
+    {
+      "en": "Hand",
+      "zh": "手",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "py": "Shǒu"
+    },
+    {
+      "en": "I have two hands.",
+      "zh": "我有两只手。",
+      "kind": "example",
+      "sourcePage": 3,
+      "py": "Wǒ yǒu liǎng zhī shǒu."
+    },
+    {
+      "en": "Foot",
+      "zh": "脚",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "py": "Jiǎo"
+    },
+    {
+      "en": "I have two feet.",
+      "zh": "我有两只脚。",
+      "kind": "example",
+      "sourcePage": 4,
+      "py": "Wǒ yǒu liǎng zhī jiǎo."
+    },
+    {
+      "en": "Nose",
+      "zh": "鼻子",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "py": "Bízi"
+    },
+    {
+      "en": "I have one nose.",
+      "zh": "我有一个鼻子。",
+      "kind": "example",
+      "sourcePage": 5,
+      "py": "Wǒ yǒu yí ge bízi."
+    },
+    {
+      "en": "Eyes",
+      "zh": "眼睛",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "py": "Yǎnjīng"
+    },
+    {
+      "en": "I have two eyes.",
+      "zh": "我有两只眼睛。",
+      "kind": "example",
+      "sourcePage": 6,
+      "py": "Wǒ yǒu liǎng zhī yǎnjīng."
+    },
+    {
+      "en": "Ears",
+      "zh": "耳朵",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "py": "ěrduo"
+    },
+    {
+      "en": "I have two ears.",
+      "zh": "我有两只耳朵。",
+      "kind": "example",
+      "sourcePage": 7,
+      "py": "Wǒ yǒu liǎng zhī ěrduo."
+    },
+    {
+      "en": "Finger",
+      "zh": "手指",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "py": "Shǒuzhǐ"
+    },
+    {
+      "en": "I have ten fingers.",
+      "zh": "我有十根手指。",
+      "kind": "example",
+      "sourcePage": 8,
+      "py": "Wǒ yǒu shí gēn shǒuzhǐ."
+    },
+    {
+      "en": "Hair",
+      "zh": "头发",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "py": "tóufa"
+    },
+    {
+      "en": "My hair is black.",
+      "zh": "我的头发是黑色的。",
+      "kind": "example",
+      "sourcePage": 9,
+      "py": "Wǒ de tóufa shì hēisè de."
+    },
+    {
+      "en": "Mouth",
+      "zh": "嘴",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "py": "zuǐ"
+    },
+    {
+      "en": "I have one mouth.",
+      "zh": "我有一张嘴。",
+      "kind": "example",
+      "sourcePage": 10,
+      "py": "Wǒ yǒu yì zhāng zuǐ."
+    },
+    {
+      "en": "Ankle",
+      "zh": "脚腕",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "py": "jiǎo wàn."
+    },
+    {
+      "en": "I have two ankles.",
+      "zh": "我有两个脚腕。",
+      "kind": "example",
+      "sourcePage": 11,
+      "py": "Wǒ yǒu liǎng ge jiǎowàn."
+    },
+    {
+      "en": "Face",
+      "zh": "脸",
+      "kind": "vocabulary",
+      "sourcePage": 12,
+      "py": "liǎn"
+    },
+    {
+      "en": "This is my face.",
+      "zh": "这是我的脸。",
+      "kind": "example",
+      "sourcePage": 12,
+      "py": "Zhè shì wǒ de liǎn."
+    },
+    {
+      "en": "Stomach",
+      "zh": "胃",
+      "kind": "vocabulary",
+      "sourcePage": 13,
+      "py": "Wèi"
+    },
+    {
+      "en": "This is my stomach.",
+      "zh": "这是我的胃。",
+      "kind": "example",
+      "sourcePage": 13,
+      "py": "Zhè shì wǒ de wèi."
+    },
+    {
+      "en": "Teeth",
+      "zh": "牙齿",
+      "kind": "vocabulary",
+      "sourcePage": 14,
+      "py": "yáchǐ"
+    },
+    {
+      "en": "My teeth are white.",
+      "zh": "我的牙齿是白色的。",
+      "kind": "example",
+      "sourcePage": 14,
+      "py": "Wǒ de yáchǐ shì báisè de."
+    },
+    {
+      "en": "Leg",
+      "zh": "腿",
+      "kind": "vocabulary",
+      "sourcePage": 15,
+      "py": "Tuǐ"
+    },
+    {
+      "en": "A rabbit has four legs.",
+      "zh": "兔子有四条腿。",
+      "kind": "example",
+      "sourcePage": 15,
+      "py": "Tùzi yǒu sì tiáo tuǐ."
+    },
+    {
+      "en": "Back",
+      "zh": "背",
+      "kind": "vocabulary",
+      "sourcePage": 16,
+      "py": "bèi"
+    },
+    {
+      "en": "This is my back.",
+      "zh": "这是我的背。",
+      "kind": "example",
+      "sourcePage": 16,
+      "py": "Zhè shì wǒ de bèi."
+    },
+    {
+      "en": "Wrist",
+      "zh": "手腕",
+      "kind": "vocabulary",
+      "sourcePage": 17,
+      "py": "shǒuwàn"
+    },
+    {
+      "en": "I have two wrists.",
+      "zh": "我有两个手腕。",
+      "kind": "example",
+      "sourcePage": 17,
+      "py": "Wǒ yǒu liǎng ge shǒuwàn."
+    },
+    {
+      "en": "I have two hands.",
+      "zh": "我有两只手。",
+      "readEn": "I have two hands.",
+      "kind": "dialogue",
+      "sourcePage": 26,
+      "py": "Wǒ yǒu liǎng zhī shǒu."
+    },
+    {
+      "en": "I have ten fingers.",
+      "zh": "我有十根手指。",
+      "readEn": "I have ten fingers.",
+      "kind": "dialogue",
+      "sourcePage": 26,
+      "py": "Wǒ yǒu shí gēn shǒuzhǐ."
+    },
+    {
+      "en": "I have two eyes.",
+      "zh": "我有两只眼睛。",
+      "readEn": "I have two eyes.",
+      "kind": "dialogue",
+      "sourcePage": 27,
+      "py": "Wǒ yǒu liǎng zhī yǎnjīng."
+    },
+    {
+      "en": "I have two ears.",
+      "zh": "我有两只耳朵。",
+      "readEn": "I have two ears.",
+      "kind": "dialogue",
+      "sourcePage": 27,
+      "py": "Wǒ yǒu liǎng zhī ěrduo."
+    },
+    {
+      "en": "A rabbit has four legs.",
+      "zh": "兔子有四条腿。",
+      "readEn": "A rabbit has four legs.",
+      "kind": "dialogue",
+      "sourcePage": 28,
+      "py": "Tùzi yǒu sì tiáo tuǐ."
+    },
+    {
+      "en": "It has two ears.",
+      "zh": "它有两只耳朵。",
+      "readEn": "It has two ears.",
+      "kind": "dialogue",
+      "sourcePage": 28,
+      "py": "Tā yǒu liǎng zhī ěrduo."
+    },
+    {
+      "en": "My hair is black.",
+      "zh": "我的头发是黑色的。",
+      "readEn": "My hair is black.",
+      "kind": "dialogue",
+      "sourcePage": 29,
+      "py": "Wǒ de tóufa shì hēisè de."
+    },
+    {
+      "en": "My teeth are white.",
+      "zh": "我的牙齿是白色的。",
+      "readEn": "My teeth are white.",
+      "kind": "dialogue",
+      "sourcePage": 29,
+      "py": "Wǒ de yáchǐ shì báisè de."
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Body Parts",
+        "zh": "初级班 · 第8课 · 身体部位"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第8课",
+          "py": ""
+        },
+        {
+          "en": "Body Parts",
+          "zh": "身体部位",
+          "py": "Shēntǐ bùwèi"
+        }
+      ],
+      "sourceTexts": [
+        "\n\n\n\n第8课  \nBody Parts: 身体部位\nShēntǐ bùwèi\n\n\n\n\n",
+        "‹#›"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-318576cf278746744dc6a890.webp",
+          "alt": "初级班身体部位：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "词汇",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a165b2f0303d35fe0241266f.webp",
+          "alt": "初级班身体部位：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Hand",
+        "zh": "手",
+        "py": "Shǒu"
+      },
+      "lines": [
+        {
+          "en": "I have two hands.",
+          "zh": "我有两只手。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng zhī shǒu."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Hand  （汉德）\n手\nShǒu \u000b\nI have two hands.\n我有两只手。\nWǒ yǒu liǎng zhī shǒu.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0e6a4a0f6239b0e2aaf83f6d.webp",
+          "alt": "初级班身体部位：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Foot",
+        "zh": "脚",
+        "py": "Jiǎo"
+      },
+      "lines": [
+        {
+          "en": "I have two feet.",
+          "zh": "我有两只脚。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng zhī jiǎo."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Foot   （福德）\n脚\nJiǎo\u000b\nI have two feet. \u000b我有两只脚。\nWǒ yǒu liǎng zhī jiǎo.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e3dca5a2eb3ca5599583c58f.webp",
+          "alt": "初级班身体部位：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Nose",
+        "zh": "鼻子",
+        "py": "Bízi"
+      },
+      "lines": [
+        {
+          "en": "I have one nose.",
+          "zh": "我有一个鼻子。",
+          "kind": "example",
+          "py": "Wǒ yǒu yí ge bízi."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Nose  \n鼻子\nBízi\u000b\nI have one nose. \n我有一个鼻子。\nWǒ yǒu yí ge bízi.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b750ceb09f8f3b1a94b0d06b.webp",
+          "alt": "初级班身体部位：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Eyes",
+        "zh": "眼睛",
+        "py": "Yǎnjīng"
+      },
+      "lines": [
+        {
+          "en": "I have two eyes.",
+          "zh": "我有两只眼睛。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng zhī yǎnjīng."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Eyes  （爱思）\n眼睛\nYǎnjīng\u000b\nI have two eyes. \u000b我有两只眼睛。\nWǒ yǒu liǎng zhī yǎnjīng.\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b2ae28060b2218085de0213e.webp",
+          "alt": "初级班身体部位：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Ears",
+        "zh": "耳朵",
+        "py": "ěrduo"
+      },
+      "lines": [
+        {
+          "en": "I have two ears.",
+          "zh": "我有两只耳朵。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng zhī ěrduo."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Ears  （亿耳丝）\n耳朵\u000běrduo\n\nI have two ears.  \n我有两只耳朵。\nWǒ yǒu liǎng zhī ěrduo.\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fd18b07973a9544b638353b6.webp",
+          "alt": "初级班身体部位：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "Finger",
+        "zh": "手指",
+        "py": "Shǒuzhǐ"
+      },
+      "lines": [
+        {
+          "en": "I have ten fingers.",
+          "zh": "我有十根手指。",
+          "kind": "example",
+          "py": "Wǒ yǒu shí gēn shǒuzhǐ."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Finger （芬格尔）\n手指\nShǒuzhǐ\u000b\nI have ten fingers.\n我有十根手指。\nWǒ yǒu shí gēn shǒuzhǐ.\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-dd839d33dca4cca6db431635.webp",
+          "alt": "初级班身体部位：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Hair",
+        "zh": "头发",
+        "py": "tóufa"
+      },
+      "lines": [
+        {
+          "en": "My hair is black.",
+          "zh": "我的头发是黑色的。",
+          "kind": "example",
+          "py": "Wǒ de tóufa shì hēisè de."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Hair  （害而）\n头发\ntóufa\nMy hair is black.\n我的头发是黑色的。\nWǒ de tóufa shì hēisè de.\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-278065fb074d1313274f598a.webp",
+          "alt": "初级班身体部位：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Mouth",
+        "zh": "嘴",
+        "py": "zuǐ"
+      },
+      "lines": [
+        {
+          "en": "I have one mouth.",
+          "zh": "我有一张嘴。",
+          "kind": "example",
+          "py": "Wǒ yǒu yì zhāng zuǐ."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Mouth (冒丝)\n嘴\nzuǐ\n\nI have one mouth.\n我有一张嘴。\nWǒ yǒu yì zhāng zuǐ.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ad1900e17466447fffc6e37b.webp",
+          "alt": "初级班身体部位：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Ankle",
+        "zh": "脚腕",
+        "py": "jiǎo wàn."
+      },
+      "lines": [
+        {
+          "en": "I have two ankles.",
+          "zh": "我有两个脚腕。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng ge jiǎowàn."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Ankle （安扣）\n脚腕\njiǎo wàn.\n\nI have two ankles.\n我有两个脚腕。\nWǒ yǒu liǎng ge jiǎowàn.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-321e3b49e71cf9912836a290.webp",
+          "alt": "初级班身体部位：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "Face",
+        "zh": "脸",
+        "py": "liǎn"
+      },
+      "lines": [
+        {
+          "en": "This is my face.",
+          "zh": "这是我的脸。",
+          "kind": "example",
+          "py": "Zhè shì wǒ de liǎn."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Face   （费司）\n脸\nliǎn\n\nThis is my face.\n这是我的脸。\nZhè shì wǒ de liǎn.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2e1ce4e79e936c4607777a09.webp",
+          "alt": "初级班身体部位：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "Stomach",
+        "zh": "胃",
+        "py": "Wèi"
+      },
+      "lines": [
+        {
+          "en": "This is my stomach.",
+          "zh": "这是我的胃。",
+          "kind": "example",
+          "py": "Zhè shì wǒ de wèi."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Stomach （丝大美克）\n胃\nWèi\n\nThis is my stomach.\n这是我的胃。\nZhè shì wǒ de wèi.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8c4d36d173e34a6a8f162810.webp",
+          "alt": "初级班身体部位：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "Teeth",
+        "zh": "牙齿",
+        "py": "yáchǐ"
+      },
+      "lines": [
+        {
+          "en": "My teeth are white.",
+          "zh": "我的牙齿是白色的。",
+          "kind": "example",
+          "py": "Wǒ de yáchǐ shì báisè de."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Teeth （替丝)\n牙齿\nyáchǐ\n\nMy teeth are white. \n我的牙齿是白色的。\nWǒ de yáchǐ shì báisè de.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-96a2151ac634937a963893c4.webp",
+          "alt": "初级班身体部位：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "Leg",
+        "zh": "腿",
+        "py": "Tuǐ"
+      },
+      "lines": [
+        {
+          "en": "A rabbit has four legs.",
+          "zh": "兔子有四条腿。",
+          "kind": "example",
+          "py": "Tùzi yǒu sì tiáo tuǐ."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Leg （来各）\n腿\nTuǐ\n\nA rabbit has four legs. \n兔子有四条腿。\nTùzi yǒu sì tiáo tuǐ.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-dcb34613d3c21cda9fed7528.webp",
+          "alt": "初级班身体部位：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "Back",
+        "zh": "背",
+        "py": "bèi"
+      },
+      "lines": [
+        {
+          "en": "This is my back.",
+          "zh": "这是我的背。",
+          "kind": "example",
+          "py": "Zhè shì wǒ de bèi."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Back （败克）\n背\nbèi\n\nThis is my back.\n这是我的背。\nZhè shì wǒ de bèi.\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-7ad3fbd915aeebf7bdb2bea4.webp",
+          "alt": "初级班身体部位：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "word",
+      "head": {
+        "en": "Wrist",
+        "zh": "手腕",
+        "py": "shǒuwàn"
+      },
+      "lines": [
+        {
+          "en": "I have two wrists.",
+          "zh": "我有两个手腕。",
+          "kind": "example",
+          "py": "Wǒ yǒu liǎng ge shǒuwàn."
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Wrist （瑞斯特）\n手腕\nshǒuwàn\n\nI have two wrists.\n我有两个手腕。\nWǒ yǒu liǎng ge shǒuwàn.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-991867bd06db6d7e3b623168.webp",
+          "alt": "初级班身体部位：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ],
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5603706a9346800c548c5025.webp",
+          "alt": "初级班身体部位：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8fe4ccac9a13ede9a04d553b.webp",
+          "alt": "初级班身体部位：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        },
+        {
+          "en": "Nose, Ears, Hair",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文",
+        "Nose, Ears, Hair"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0d862e14b3c95317bcc68820.webp",
+          "alt": "初级班身体部位：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b3408699f7f6d4b99d37f4e3.webp",
+          "alt": "初级班身体部位：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        },
+        {
+          "en": "Face, Stomach, Back",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文",
+        "Face, Stomach, Back"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6bc17ece896e6bebd49888cd.webp",
+          "alt": "初级班身体部位：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fbc8fc6e8544280429d1bb34.webp",
+          "alt": "初级班身体部位：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Let’s Translate!",
+          "zh": "翻译成英文",
+          "py": ""
+        },
+        {
+          "en": "Feet, Hands, Eyes",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "‹#›",
+        "Let’s Translate!：翻译成英文",
+        "Feet, Hands, Eyes"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8f8bf81098db5ae3186be5c7.webp",
+          "alt": "初级班身体部位：原课件第24页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "读"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "读",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "          3.\nReading",
+        "读\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-124334defba5776b86437192.webp",
+          "alt": "初级班身体部位：原课件第25页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: I have two hands.",
+          "zh": "我有两只手。",
+          "readEn": "I have two hands.",
+          "kind": "dialogue",
+          "py": "Wǒ yǒu liǎng zhī shǒu."
+        },
+        {
+          "en": "Person 2: I have ten fingers.",
+          "zh": "我有十根手指。",
+          "readEn": "I have ten fingers.",
+          "kind": "dialogue",
+          "py": "Wǒ yǒu shí gēn shǒuzhǐ."
+        }
+      ],
+      "sourceTexts": [
+        "Person 1: I have two hands.\n我有两只手。\nWǒ yǒu liǎng zhī shǒu.\n\nPerson 2: I have ten fingers.\n我有十根手指。\nWǒ yǒu shí gēn shǒuzhǐ.\n\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2ce5357f164115f340bf470b.webp",
+          "alt": "初级班身体部位：原课件第26页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: I have two eyes.",
+          "zh": "我有两只眼睛。",
+          "readEn": "I have two eyes.",
+          "kind": "dialogue",
+          "py": "Wǒ yǒu liǎng zhī yǎnjīng."
+        },
+        {
+          "en": "Person 2: I have two ears.",
+          "zh": "我有两只耳朵。",
+          "readEn": "I have two ears.",
+          "kind": "dialogue",
+          "py": "Wǒ yǒu liǎng zhī ěrduo."
+        }
+      ],
+      "sourceTexts": [
+        "Person 1:  I have two eyes.\n我有两只眼睛。\nWǒ yǒu liǎng zhī yǎnjīng.\n\n\nPerson 2: I have two ears.\n我有两只耳朵。\nWǒ yǒu liǎng zhī ěrduo.\n\n\n\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-223c379e7945a8105916026c.webp",
+          "alt": "初级班身体部位：原课件第27页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: A rabbit has four legs.",
+          "zh": "兔子有四条腿。",
+          "readEn": "A rabbit has four legs.",
+          "kind": "dialogue",
+          "py": "Tùzi yǒu sì tiáo tuǐ."
+        },
+        {
+          "en": "Person 2: It has two ears.",
+          "zh": "它有两只耳朵。",
+          "readEn": "It has two ears.",
+          "kind": "dialogue",
+          "py": "Tā yǒu liǎng zhī ěrduo."
+        }
+      ],
+      "sourceTexts": [
+        "Person 1: A rabbit has four legs.\n兔子有四条腿。\u000bTùzi yǒu sì tiáo tuǐ.\n\nPerson 2:  It has two ears.\n它有两只耳朵。\nTā yǒu liǎng zhī ěrduo.\n\n\n\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a3593bdea1f0265335bc831f.webp",
+          "alt": "初级班身体部位：原课件第28页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: My hair is black.",
+          "zh": "我的头发是黑色的。",
+          "readEn": "My hair is black.",
+          "kind": "dialogue",
+          "py": "Wǒ de tóufa shì hēisè de."
+        },
+        {
+          "en": "Person 2: My teeth are white.",
+          "zh": "我的牙齿是白色的。",
+          "readEn": "My teeth are white.",
+          "kind": "dialogue",
+          "py": "Wǒ de yáchǐ shì báisè de."
+        }
+      ],
+      "sourceTexts": [
+        "\nPerson 1:  My hair is black.\n我的头发是黑色的。\nWǒ de tóufa shì hēisè de.\n\nPerson 2:  My teeth are white.\n我的牙齿是白色的。\nWǒ de yáchǐ shì báisè de.\n\n\n\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d31af13072df9ba41a2a44e2.webp",
+          "alt": "初级班身体部位：原课件第29页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ],
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-3babf371227a342972909d74.webp",
+          "alt": "初级班身体部位：原课件第30页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

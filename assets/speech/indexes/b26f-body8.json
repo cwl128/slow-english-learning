@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "1. vocabulary": {
+      "src": "assets/speech/clips/a759beb6bb4111e24299118e.mp3",
+      "text": "1. Vocabulary",
+      "spokenText": "one. Vocabulary",
+      "duration": 1.956,
+      "sha256": "59d4303b246750aadf3f5340be1837413cc01174eff4bad08da08fdd35f41b11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "2. translate to english": {
+      "src": "assets/speech/clips/b363c67c811598a449855f3f.mp3",
+      "text": "2. Translate to English",
+      "spokenText": "two. Translate to English",
+      "duration": 2.491,
+      "sha256": "685ffb39b27c43947aba468252bb7222a2b6911c593346ffc2ca551bc4e7642d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "3. reading": {
+      "src": "assets/speech/clips/8d051a8358d5ba2f29f98f52.mp3",
+      "text": "3. Reading",
+      "spokenText": "three. Reading",
+      "duration": 1.193,
+      "sha256": "5260ef1b989980899b49f283c39f71b6a8b942a1889e82af6c09f028654a5d5c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "a rabbit has four legs.": {
+      "src": "assets/speech/clips/48623ecf350bbce81f1ec0d6.mp3",
+      "text": "A rabbit has four legs.",
+      "spokenText": "A rabbit has four legs.",
+      "duration": 1.917,
+      "sha256": "f2c56232425a519a07599ad215b9610c217393d8862fb975e9f30764999792ff",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ankle": {
+      "src": "assets/speech/clips/9abfc382e356ede3cbeba794.mp3",
+      "text": "Ankle",
+      "spokenText": "Ankle",
+      "duration": 0.703,
+      "sha256": "4845caeda2599217510d2ad0fab11ebd8cbab2f2fb22a609a38d708bc29cc8bf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ankles": {
+      "src": "assets/speech/clips/ffcd79461f006a5334257df3.mp3",
+      "text": "ankles",
+      "spokenText": "ankles",
+      "duration": 0.852,
+      "sha256": "5216ff00ab304ac78fb2a4dd9e3e7f1e59ab7195b8d72de87ae1d73ad85555f2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "back": {
+      "src": "assets/speech/clips/3c482346f375027677fa8a0d.mp3",
+      "text": "Back",
+      "spokenText": "Back",
+      "duration": 0.434,
+      "sha256": "35c650fca1a593a149be43bd6e9a83026ecfb4db2db2c46d4a73eee962c28d4b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "black": {
+      "src": "assets/speech/clips/c006c7e3ab14d686f6352413.mp3",
+      "text": "Black",
+      "spokenText": "Black",
+      "duration": 0.422,
+      "sha256": "2110a13d8dd196b2ef1a0a597d49506f2de9266bbb8883a48d25f527e717665c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "body parts": {
+      "src": "assets/speech/clips/e807a2a1040838e0875a2dc0.mp3",
+      "text": "Body Parts",
+      "spokenText": "Body Parts",
+      "duration": 0.946,
+      "sha256": "94f98b1c50f95f8c3012758edbdfcb3cfd600e9e4485dea2e561bc10cd1d890f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ears": {
+      "src": "assets/speech/clips/97e1f3fc7beaed63fc4ae087.mp3",
+      "text": "Ears",
+      "spokenText": "Ears",
+      "duration": 0.632,
+      "sha256": "4d75b3afde1aed3b4ebba3f818efa34bdfcf082dabebce6d40ed72668467a309",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eyes": {
+      "src": "assets/speech/clips/d8fe183f5b8e732496891b98.mp3",
+      "text": "Eyes",
+      "spokenText": "Eyes",
+      "duration": 0.63,
+      "sha256": "a25ee3a81c22c91a30b12adab15fdc6d036db5f3d90adb763c5c316812c81f29",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "face": {
+      "src": "assets/speech/clips/0282d9b79f42c74c1550b20f.mp3",
+      "text": "Face",
+      "spokenText": "Face",
+      "duration": 0.644,
+      "sha256": "23f4d34f90c054868e6b7f232c8c0de75debd155de21a198752c23ae28b6db5b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "face, stomach, back": {
+      "src": "assets/speech/clips/0a369be33814ffaff5441406.mp3",
+      "text": "Face, Stomach, Back",
+      "spokenText": "Face, Stomach, Back",
+      "duration": 2.459,
+      "sha256": "a618a52f5bdff1fb3117f0537194b695c86f1a11aab9eaeda2bc4342260f16c5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "feet": {
+      "src": "assets/speech/clips/a5add13655291fd6bbe9175d.mp3",
+      "text": "feet",
+      "spokenText": "feet",
+      "duration": 0.583,
+      "sha256": "2c81fd2c963a47b565be8b8ad0d31e5e42282207b2ea47033c5ea44bfac10874",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "feet, hands, eyes": {
+      "src": "assets/speech/clips/9a06902e4b027d62fcc0e02f.mp3",
+      "text": "Feet, Hands, Eyes",
+      "spokenText": "Feet, Hands, Eyes",
+      "duration": 2.486,
+      "sha256": "ec0503fd9400d8a37e14b06eda6301ee74e633c473038ec98e20fe4e28ec0d7a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "finger": {
+      "src": "assets/speech/clips/400b181c878493867e7293db.mp3",
+      "text": "Finger",
+      "spokenText": "Finger",
+      "duration": 0.739,
+      "sha256": "09a6f5648f9ed25662bd4e8c26cc00be16ccec7523d89ee5083562799d250f22",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fingers": {
+      "src": "assets/speech/clips/5d10c166177ef188ac4e5234.mp3",
+      "text": "fingers",
+      "spokenText": "fingers",
+      "duration": 0.836,
+      "sha256": "64d2f850fdb902a77f4c40c00a4a96d32b86c47771c8136e5f4fadf15e7979af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "foot": {
+      "src": "assets/speech/clips/22e4f6912a6980d6fd59e0c5.mp3",
+      "text": "Foot",
+      "spokenText": "Foot",
+      "duration": 0.432,
+      "sha256": "ffbeeecd2e5d4979fd86d455d3c82606a2b005c76ee85b12315af134e8a15ffb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "four": {
+      "src": "assets/speech/clips/04efaf080f5a3e74e1c29d1c.mp3",
+      "text": "Four",
+      "spokenText": "Four",
+      "duration": 0.734,
+      "sha256": "23bcf02ccb8552c0aa045c4c740ab58dc7e9192b8c8d085ad4e9462ad74dad1a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hair": {
+      "src": "assets/speech/clips/4dc2159bba05da394c3b94c6.mp3",
+      "text": "Hair",
+      "spokenText": "Hair",
+      "duration": 0.726,
+      "sha256": "b22a498804e4d3257d5fa0af8c453f2ddc2ebddbf5a74490c4917c03bbd7e811",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hand": {
+      "src": "assets/speech/clips/1b001706a418bdfca3536135.mp3",
+      "text": "Hand",
+      "spokenText": "Hand",
+      "duration": 0.762,
+      "sha256": "7fe4088c4d798561f9607abe955141cad8861e1f32b90b06b8ee64b8317f8108",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hands": {
+      "src": "assets/speech/clips/45a229d57d35d935b67ce83a.mp3",
+      "text": "hands",
+      "spokenText": "hands",
+      "duration": 0.695,
+      "sha256": "71f3ec7b1d84ea2945e5c7703dfb9c57cd2456a6caa85032d4172598ef1ae476",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "has": {
+      "src": "assets/speech/clips/9150c74c5f92d51a92857f4b.mp3",
+      "text": "has",
+      "spokenText": "has",
+      "duration": 0.506,
+      "sha256": "74e7679ba6425b30da688f209ef9a5947b3f8e863ea555f8c9e9a8b08adc06f1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have one mouth.": {
+      "src": "assets/speech/clips/455e8c7c45db4acd8984eb3a.mp3",
+      "text": "I have one mouth.",
+      "spokenText": "I have one mouth.",
+      "duration": 1.316,
+      "sha256": "842e9b45191c0cd263356b052f7a446fae18f2d5284f5c18c2ad2205a1ec7543",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have one nose.": {
+      "src": "assets/speech/clips/2e364612614a3369280d0057.mp3",
+      "text": "I have one nose.",
+      "spokenText": "I have one nose.",
+      "duration": 1.324,
+      "sha256": "01029c9190f12461f6a9c5fa150933ce31bd78b75cd374bb3c2b8d08279e72f0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have ten fingers.": {
+      "src": "assets/speech/clips/ec26b3eee3c4ee045398bd1c.mp3",
+      "text": "I have ten fingers.",
+      "spokenText": "I have ten fingers.",
+      "duration": 1.804,
+      "sha256": "0cc6ba909fa789ee2cc07dff5daa3e1a686ae7d419c3b1e2571ca2e4d606f10e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two ankles.": {
+      "src": "assets/speech/clips/3cc264653007313b4872a6e4.mp3",
+      "text": "I have two ankles.",
+      "spokenText": "I have two ankles.",
+      "duration": 1.5,
+      "sha256": "190f63ae731b775a8cf437e1e2e43463a16b4dcf2fea22e375f048bbfa8df133",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two ears.": {
+      "src": "assets/speech/clips/163ad78ab085ade469409668.mp3",
+      "text": "I have two ears.",
+      "spokenText": "I have two ears.",
+      "duration": 1.446,
+      "sha256": "854963f3d668203a0a29ca72d3f35548c4d00338ed3c71c3ddf73b2a4f61f820",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two eyes.": {
+      "src": "assets/speech/clips/77b502d80510e02b54fb330f.mp3",
+      "text": "I have two eyes.",
+      "spokenText": "I have two eyes.",
+      "duration": 1.379,
+      "sha256": "89dc0a7f6340b6d5b0fd7fe3c636282d64ed30505286da0cdecb47cff77a1358",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two feet.": {
+      "src": "assets/speech/clips/0a7b1934969ebfeff7b20424.mp3",
+      "text": "I have two feet.",
+      "spokenText": "I have two feet.",
+      "duration": 1.373,
+      "sha256": "b28b3c1fd7a8ee8efcec7e5ebafca6dad925958b74747949564c4ade00f5f7e0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two hands.": {
+      "src": "assets/speech/clips/5c3a4f2d66b53881c1748d53.mp3",
+      "text": "I have two hands.",
+      "spokenText": "I have two hands.",
+      "duration": 1.377,
+      "sha256": "409da4e49deef442548b9954e059c9bb1b03612d39c2c825da63053b59d38d1d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have two wrists.": {
+      "src": "assets/speech/clips/8185939d3109c319200d8062.mp3",
+      "text": "I have two wrists.",
+      "spokenText": "I have two wrists.",
+      "duration": 1.485,
+      "sha256": "d561b80ac65927fbb74f51fda78ccf41bfe6cd92c26d24ce79d96bc882ac13ae",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it": {
+      "src": "assets/speech/clips/2ad8a7049d7c5511ac254f5f.mp3",
+      "text": "it",
+      "spokenText": "it",
+      "duration": 0.317,
+      "sha256": "ee250954d17a7e51fd6550352ca12c7693ea49875dbc3488ddc75cea701addaf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it has two ears.": {
+      "src": "assets/speech/clips/80b8a01f2fa90c9a4b160496.mp3",
+      "text": "It has two ears.",
+      "spokenText": "It has two ears.",
+      "duration": 1.616,
+      "sha256": "afb9f340a1a8f5d98bf61e5e2e92c71a1ea166225054f4e03e9723a2b07f3c11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "leg": {
+      "src": "assets/speech/clips/c7c8fc91abb8ed76c29a8833.mp3",
+      "text": "Leg",
+      "spokenText": "Leg",
+      "duration": 0.577,
+      "sha256": "1c35ce4ac765aa896e1150ea8ddaf2824dc315ed669d6c124ef8d7c190581ff9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "legs": {
+      "src": "assets/speech/clips/14e32f3cbdd3b4c414be5f81.mp3",
+      "text": "legs",
+      "spokenText": "legs",
+      "duration": 0.651,
+      "sha256": "496780bda5a20ec7888603a940118abb3764334a6081e39015a0f68fc9f9d3d0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let's translate!": {
+      "src": "assets/speech/clips/a3d61e57e92829854b6418eb.mp3",
+      "text": "Let’s translate!",
+      "spokenText": "Let's translate!",
+      "duration": 1.196,
+      "sha256": "5e601052bf7f6106171917f62504be8e730d3a1142aa1a1feb8198401fa14d96",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "mouth": {
+      "src": "assets/speech/clips/4cf35cf87435b1ba3c6d96ce.mp3",
+      "text": "Mouth",
+      "spokenText": "Mouth",
+      "duration": 0.522,
+      "sha256": "a41ce58af6db4976c2f39d2f9f99a9fd59080c3bfed352063ed06b345b3d6b69",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my hair is black.": {
+      "src": "assets/speech/clips/eb4b564a629519150beadf24.mp3",
+      "text": "My hair is black.",
+      "spokenText": "My hair is black.",
+      "duration": 1.366,
+      "sha256": "2cb1412be85dfb2a4bf4264e6a443a2f25a26b8d017e093af7b852a995112708",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my teeth are white.": {
+      "src": "assets/speech/clips/d5daa5284d37def32681cf53.mp3",
+      "text": "My teeth are white.",
+      "spokenText": "My teeth are white.",
+      "duration": 1.521,
+      "sha256": "7bfbb37eb088e885c298de78745fb01575d1bf302ccf249a57aeec4693337415",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nose": {
+      "src": "assets/speech/clips/d77e22123e64d3d87f1f95d9.mp3",
+      "text": "Nose",
+      "spokenText": "Nose",
+      "duration": 0.576,
+      "sha256": "443786f48dbdf90d3608723483ba911112266de98390c24f36059834388b5c9a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nose, ears, hair": {
+      "src": "assets/speech/clips/c9d6a74f14e732cf1277fd33.mp3",
+      "text": "Nose, Ears, Hair",
+      "spokenText": "Nose, Ears, Hair",
+      "duration": 1.892,
+      "sha256": "4e6a1978ffb379c2b7e2d4ec8852385f71c18bb4970ad8d5ee5ec56376237903",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "one": {
+      "src": "assets/speech/clips/7692c3ad3540bb803c020b3a.mp3",
+      "text": "One",
+      "spokenText": "One",
+      "duration": 0.521,
+      "sha256": "2a4f1eeff11d9cdae8263ca22712fd7b35ca70a3e11c76b400be69f061d72d61",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rabbit": {
+      "src": "assets/speech/clips/d37d96b42ad43384915e4513.mp3",
+      "text": "rabbit",
+      "spokenText": "rabbit",
+      "duration": 0.722,
+      "sha256": "38e164113a11d2620cc615dcefbb4dabe8699809065e97e5d12851d3925b9b9b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stomach": {
+      "src": "assets/speech/clips/d5a0d90574d530f83da195b1.mp3",
+      "text": "Stomach",
+      "spokenText": "Stomach",
+      "duration": 0.804,
+      "sha256": "a4553cc0aeb342854fd276db174f64603cb0bc9d180be5e39a2fde839d798bb1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "teeth": {
+      "src": "assets/speech/clips/c9349dabb6a092747a12efa7.mp3",
+      "text": "Teeth",
+      "spokenText": "Teeth",
+      "duration": 0.571,
+      "sha256": "f3ee592fca3588daa5b07a4410e8a5e92f73ee3a7a1be58c7b2b18eac4ad6424",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ten": {
+      "src": "assets/speech/clips/e4432baa90819aaef51d2a7f.mp3",
+      "text": "Ten",
+      "spokenText": "Ten",
+      "duration": 0.483,
+      "sha256": "6d903a8e2c0865f31d2add03e91fc6a65e6b366d83850b4326773fc6e05791a0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you everyone!": {
+      "src": "assets/speech/clips/a78be29a21486bf5d81a00ad.mp3",
+      "text": "Thank you everyone!",
+      "spokenText": "Thank you everyone!",
+      "duration": 1.164,
+      "sha256": "4d708c1cb26eed41c260df5a6c5b5612416e1729e92e54e20609d14d98df2573",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this is my back.": {
+      "src": "assets/speech/clips/1881231dc0aecbe669eff144.mp3",
+      "text": "This is my back.",
+      "spokenText": "This is my back.",
+      "duration": 1.037,
+      "sha256": "9108f104da7cb713dad5ecb9754deae8de1ef7459850002ed134dc3d8b5dbdcf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this is my face.": {
+      "src": "assets/speech/clips/22decf70754052f566a5a116.mp3",
+      "text": "This is my face.",
+      "spokenText": "This is my face.",
+      "duration": 1.152,
+      "sha256": "d8a0ade3f759fcafbf67a0b5b4d4b535fc73f6f818279fbe3d707bbfcf8bfd10",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this is my stomach.": {
+      "src": "assets/speech/clips/815098eb8656272fad408139.mp3",
+      "text": "This is my stomach.",
+      "spokenText": "This is my stomach.",
+      "duration": 1.238,
+      "sha256": "74a1d4d051fcb6188c46289d0d85360e2375a17fc88a7d3b96534b039a772b64",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "two": {
+      "src": "assets/speech/clips/3fc4ccfe745870e2c0d99f71.mp3",
+      "text": "Two",
+      "spokenText": "Two",
+      "duration": 0.566,
+      "sha256": "6272f0a2ef089fd4754e1932a8fb37e0e665c4ca5258120c5d7e39d65c23b789",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "white": {
+      "src": "assets/speech/clips/018fa96a44715c90bf93be14.mp3",
+      "text": "white",
+      "spokenText": "white",
+      "duration": 0.696,
+      "sha256": "e6a2d8cc7955634176cce3a88e5c5520cf430ae872787cd27bd0ed30f47105e1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wrist": {
+      "src": "assets/speech/clips/e3c04dfa6e1192a9b21bd2b9.mp3",
+      "text": "Wrist",
+      "spokenText": "Wrist",
+      "duration": 0.576,
+      "sha256": "d1286ad6c67ad2c68dff775f152df9fda40f0a6865a0a332331aab4c0e4626dd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wrists": {
+      "src": "assets/speech/clips/5d5e689f662083645881aebd.mp3",
+      "text": "wrists",
+      "spokenText": "wrists",
+      "duration": 0.708,
+      "sha256": "01beef3f4f26ea36bb7aef9846a708dc2aa9d791618f3008efe16c581abb9fb6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.speech-work/
+.speech-venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+
+.course-work/

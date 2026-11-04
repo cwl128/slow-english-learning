@@ -1,0 +1,1422 @@
+{
+  "id": "b26f-numbers3",
+  "number": 3,
+  "title": "第3课 · 数字1—20",
+  "name": "数字1—20",
+  "titleEn": "Numbers 1–20",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 23,
+  "itemCount": 59,
+  "data": "courses/b26f-numbers3.json",
+  "download": "docs/b26f-numbers3.pptx",
+  "downloadBytes": 3646390,
+  "sourceUrl": "https://docs.google.com/presentation/d/1ZRpWOJQfAV--4wf2wtHYGENCCal5P86IA7zPQSYNZDQ/edit",
+  "sourceSha256": "960505d9507961b5423a8bd23a585554abd58da5d0dbd80d807c4022b824f3b4",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "6e8abb12c4ce3811b158327eade186a7c07709edaf0eab5fcf6bd2c3764f276c",
+  "items": [
+    {
+      "en": "One",
+      "zh": "一",
+      "kind": "vocabulary",
+      "sourcePage": 2,
+      "hint": "万",
+      "py": "yī"
+    },
+    {
+      "en": "There is one apple.",
+      "zh": "有一个苹果。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 2,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Two",
+      "zh": "二",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "hint": "吐",
+      "py": "èr"
+    },
+    {
+      "en": "There are two boys.",
+      "zh": "有两个男孩。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 3,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Three",
+      "zh": "三",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "hint": "思瑞",
+      "py": "sān"
+    },
+    {
+      "en": "There are three cats.",
+      "zh": "有三只猫。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 4,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Four",
+      "zh": "四",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "hint": "佛儿",
+      "py": "sì"
+    },
+    {
+      "en": "There are four dogs.",
+      "zh": "有四只狗。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 5,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Five",
+      "zh": "五",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "hint": "发艾五",
+      "py": "wǔ"
+    },
+    {
+      "en": "There are five eggs.",
+      "zh": "有五个鸡蛋。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 6,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Six",
+      "zh": "六",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "hint": "赛克斯",
+      "py": "liù"
+    },
+    {
+      "en": "There are six fish.",
+      "zh": "有六条鱼。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 7,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Seven",
+      "zh": "七",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "hint": "赛文",
+      "py": "qī"
+    },
+    {
+      "en": "There are seven girls.",
+      "zh": "有七个女孩。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 8,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Eight",
+      "zh": "八",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "hint": "诶特",
+      "py": "bā"
+    },
+    {
+      "en": "There are eight hats.",
+      "zh": "有八顶帽子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 9,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Nine",
+      "zh": "九",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "hint": "耐恩",
+      "py": "jiǔ"
+    },
+    {
+      "en": "There are nine ice cubes.",
+      "zh": "有九块冰块。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 10,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Ten",
+      "zh": "十",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "hint": "天",
+      "py": "shí"
+    },
+    {
+      "en": "There are ten glasses of juice.",
+      "zh": "有十杯果汁。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 11,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Eleven",
+      "zh": "十一",
+      "kind": "vocabulary",
+      "sourcePage": 12,
+      "hint": "伊莱文",
+      "py": "shí yī"
+    },
+    {
+      "en": "There are eleven keys.",
+      "zh": "有十一把钥匙。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 12,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Twelve",
+      "zh": "十二",
+      "kind": "vocabulary",
+      "sourcePage": 13,
+      "hint": "特外奥夫",
+      "py": "shí èr"
+    },
+    {
+      "en": "This zoo has twelve lions.",
+      "zh": "这个动物园有十二头狮子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 13,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Thirteen",
+      "zh": "十三",
+      "kind": "vocabulary",
+      "sourcePage": 14,
+      "hint": "瑟听",
+      "py": "shí sān"
+    },
+    {
+      "en": "There are thirteen vans in the parking lot.",
+      "zh": "停车场里有十三辆面包车。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 14,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Fourteen",
+      "zh": "十四",
+      "kind": "vocabulary",
+      "sourcePage": 15,
+      "hint": "佛听",
+      "py": "shí sì"
+    },
+    {
+      "en": "This zoo had fourteen zebras.",
+      "zh": "这个动物园曾有十四匹斑马。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 15,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Fifteen",
+      "zh": "十五",
+      "kind": "vocabulary",
+      "sourcePage": 16,
+      "hint": "非夫听",
+      "py": "shí wǔ"
+    },
+    {
+      "en": "There are fifteen oranges.",
+      "zh": "有十五个橙子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 16,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Sixteen",
+      "zh": "十六",
+      "kind": "vocabulary",
+      "sourcePage": 17,
+      "hint": "赛克斯听",
+      "py": "shí liù"
+    },
+    {
+      "en": "Seventeen",
+      "zh": "十七",
+      "kind": "vocabulary",
+      "sourcePage": 18,
+      "hint": "赛文听",
+      "py": "shí qī"
+    },
+    {
+      "en": "she became the queen when she was seventeen.",
+      "zh": "她十七岁时成为了女王。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 18,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Eighteen",
+      "zh": "十八",
+      "kind": "vocabulary",
+      "sourcePage": 19,
+      "hint": "诶听",
+      "py": "shí bā"
+    },
+    {
+      "en": "There are eighteen glasses of water.",
+      "zh": "有十八杯水。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 19,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Nineteen",
+      "zh": "十九",
+      "kind": "vocabulary",
+      "sourcePage": 20,
+      "hint": "耐恩听",
+      "py": "shí jiǔ"
+    },
+    {
+      "en": "He has 19 umbrellas.",
+      "zh": "他有十九把雨伞。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 20,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "Twenty",
+      "zh": "二十",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "hint": "团提",
+      "py": "èr shí"
+    },
+    {
+      "en": "Here are 20 cups of tea.",
+      "zh": "这里有二十杯茶。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "thirty",
+      "zh": "三十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "forty",
+      "zh": "四十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "fifty",
+      "zh": "五十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "sixty",
+      "zh": "六十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "seventy",
+      "zh": "七十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "eighty",
+      "zh": "八十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "ninety",
+      "zh": "九十",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "one hundred",
+      "zh": "一百",
+      "translationNote": "网页补充译文",
+      "kind": "vocabulary",
+      "sourcePage": 21,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have eight hats",
+      "zh": "我有八顶帽子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I drank nineteen cups of tea",
+      "zh": "我喝了十九杯茶。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "The zoo has sixteen lions",
+      "zh": "动物园有十六头狮子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have fifteen oranges",
+      "zh": "我有十五个橙子。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I drank four glasses of juice",
+      "zh": "我喝了四杯果汁。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I caught three fish",
+      "zh": "我捉了三条鱼。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I boiled seven eggs",
+      "zh": "我煮了七个鸡蛋。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have twenty one pens",
+      "zh": "我有二十一支笔。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have eight ice cubes",
+      "zh": "我有八块冰块。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I ate fourteen apples",
+      "zh": "我吃了十四个苹果。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have five cats",
+      "zh": "我有五只猫。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    },
+    {
+      "en": "I have sixteen dogs",
+      "zh": "我有十六只狗。",
+      "kind": "example",
+      "translationNote": "网页补充译文",
+      "sourcePage": 22,
+      "note": "网页补充译文"
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Numbers 1–20",
+        "zh": "初级班 · 第3课 · 数字1—20"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "秋季初级班第三课",
+          "py": ""
+        },
+        {
+          "en": "Numbers",
+          "zh": "数字：1-20主讲老师：Jonathan",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "秋季初级班第三课",
+        "Numbers数字：1-20",
+        "主讲老师：Jonathan"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0ff16f85d0557c5ae054948d.webp",
+          "alt": "初级班数字1—20：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "word",
+      "head": {
+        "en": "One",
+        "zh": "一",
+        "py": "yī",
+        "hint": "万"
+      },
+      "lines": [
+        {
+          "en": "There is one apple.",
+          "zh": "有一个苹果。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "One",
+        "一",
+        " yī",
+        "Pronounce: 万",
+        "There is one apple."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-69ed168b4c3ffb56e46624f1.webp",
+          "alt": "初级班数字1—20：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Two",
+        "zh": "二",
+        "py": "èr",
+        "hint": "吐"
+      },
+      "lines": [
+        {
+          "en": "There are two boys.",
+          "zh": "有两个男孩。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Two",
+        "二",
+        "èr",
+        "Pronounce: 吐",
+        "There are two boys."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d940b571c532bb12e34b0b15.webp",
+          "alt": "初级班数字1—20：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Three",
+        "zh": "三",
+        "py": "sān",
+        "hint": "思瑞"
+      },
+      "lines": [
+        {
+          "en": "There are three cats.",
+          "zh": "有三只猫。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Three",
+        "三",
+        " sān ",
+        "Pronounce: 思瑞",
+        "There are three cats."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-67f5532c9c3e6064ffbc81ea.webp",
+          "alt": "初级班数字1—20：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Four",
+        "zh": "四",
+        "py": "sì",
+        "hint": "佛儿"
+      },
+      "lines": [
+        {
+          "en": "There are four dogs.",
+          "zh": "有四只狗。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Four",
+        "四",
+        " sì ",
+        "Pronounce: 佛儿",
+        "There are four dogs."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0252530abe8bf2437693fe4f.webp",
+          "alt": "初级班数字1—20：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Five",
+        "zh": "五",
+        "py": "wǔ",
+        "hint": "发艾五"
+      },
+      "lines": [
+        {
+          "en": "There are five eggs.",
+          "zh": "有五个鸡蛋。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Five",
+        "五",
+        "wǔ",
+        "Pronounce: 发艾五",
+        "There are five eggs."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-168bb2434768ba2edf3086bd.webp",
+          "alt": "初级班数字1—20：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Six",
+        "zh": "六",
+        "py": "liù",
+        "hint": "赛克斯"
+      },
+      "lines": [
+        {
+          "en": "There are six fish.",
+          "zh": "有六条鱼。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Six",
+        "六",
+        "liù",
+        "Pronounce: 赛克斯",
+        "There are six fish. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b9df65170dbcc731b69de829.webp",
+          "alt": "初级班数字1—20：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "Seven",
+        "zh": "七",
+        "py": "qī",
+        "hint": "赛文"
+      },
+      "lines": [
+        {
+          "en": "There are seven girls.",
+          "zh": "有七个女孩。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Seven",
+        "七",
+        "qī",
+        "Pronounce: 赛文",
+        "There are seven girls.  "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-10482e7d2a1bd3045342c73f.webp",
+          "alt": "初级班数字1—20：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Eight",
+        "zh": "八",
+        "py": "bā",
+        "hint": "诶特"
+      },
+      "lines": [
+        {
+          "en": "There are eight hats.",
+          "zh": "有八顶帽子。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Eight",
+        "八",
+        "bā",
+        "Pronounce: 诶特",
+        "There are eight hats."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-232129a96419b42b031be7bc.webp",
+          "alt": "初级班数字1—20：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Nine",
+        "zh": "九",
+        "py": "jiǔ",
+        "hint": "耐恩"
+      },
+      "lines": [
+        {
+          "en": "There are nine ice cubes.",
+          "zh": "有九块冰块。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Nine",
+        "九",
+        "jiǔ",
+        "Pronounce: 耐恩",
+        "There are nine ice cubes."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-86936dee069078af2c06a873.webp",
+          "alt": "初级班数字1—20：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Ten",
+        "zh": "十",
+        "py": "shí",
+        "hint": "天"
+      },
+      "lines": [
+        {
+          "en": "There are ten glasses of juice.",
+          "zh": "有十杯果汁。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Ten",
+        "十",
+        "shí",
+        "Pronounce: 天",
+        "There are ten glasses of juice."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-584706c5a16b4ab5d476a6f8.webp",
+          "alt": "初级班数字1—20：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "Eleven",
+        "zh": "十一",
+        "py": "shí yī",
+        "hint": "伊莱文"
+      },
+      "lines": [
+        {
+          "en": "There are eleven keys.",
+          "zh": "有十一把钥匙。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Eleven",
+        "十一",
+        "shí yī",
+        "Pronounce: 伊莱文",
+        "There are eleven keys."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2ce1464d9c23f955eedae05e.webp",
+          "alt": "初级班数字1—20：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "Twelve",
+        "zh": "十二",
+        "py": "shí èr",
+        "hint": "特外奥夫"
+      },
+      "lines": [
+        {
+          "en": "This zoo has twelve lions.",
+          "zh": "这个动物园有十二头狮子。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Twelve",
+        "十二",
+        "shí èr",
+        "Pronounce: 特外奥夫",
+        "This zoo has twelve lions. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-902a9cccda7f863a8839bf4e.webp",
+          "alt": "初级班数字1—20：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "Thirteen",
+        "zh": "十三",
+        "py": "shí sān",
+        "hint": "瑟听"
+      },
+      "lines": [
+        {
+          "en": "There are thirteen vans in the parking lot.",
+          "zh": "停车场里有十三辆面包车。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Thirteen",
+        "十三",
+        "shí sān",
+        "Pronounce: 瑟听",
+        "There are thirteen vans in the parking lot."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e77a0a2a7b606e247cfce44e.webp",
+          "alt": "初级班数字1—20：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "Fourteen",
+        "zh": "十四",
+        "py": "shí sì",
+        "hint": "佛听"
+      },
+      "lines": [
+        {
+          "en": "This zoo had fourteen zebras.",
+          "zh": "这个动物园曾有十四匹斑马。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Fourteen",
+        "十四",
+        "shí sì",
+        "Pronounce: 佛听",
+        "This zoo had fourteen zebras. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ee91a8fb714a1d6eb0daeb67.webp",
+          "alt": "初级班数字1—20：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "Fifteen",
+        "zh": "十五",
+        "py": "shí wǔ",
+        "hint": "非夫听"
+      },
+      "lines": [
+        {
+          "en": "There are fifteen oranges.",
+          "zh": "有十五个橙子。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Fifteen",
+        "十五",
+        "shí wǔ",
+        "Pronounce: 非夫听",
+        "There are fifteen oranges."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ca89a8b42d79eaadad2debc6.webp",
+          "alt": "初级班数字1—20：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "word",
+      "head": {
+        "en": "Sixteen",
+        "zh": "十六",
+        "py": "shí liù",
+        "hint": "赛克斯听"
+      },
+      "lines": [
+        {
+          "en": "I have 16 pens. pencils",
+          "zh": "原页同时出现 pens（笔）和 pencils（铅笔），待核对。",
+          "kind": "example",
+          "translationNote": "网页补充译文",
+          "readEn": "",
+          "practice": false,
+          "note": "待核对：原页同时出现 pens 与 pencils；保留原文，不作为跟读示范。"
+        }
+      ],
+      "sourceTexts": [
+        "Sixteen",
+        "十六",
+        "  shí liù",
+        "Pronounce: 赛克斯听",
+        "I have 16 pens. pencils"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fc466b37f614c41fd449f600.webp",
+          "alt": "初级班数字1—20：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "待核对：原页同时出现 pens 与 pencils，保留原文，不作为跟读示范。"
+    },
+    {
+      "page": 18,
+      "kind": "word",
+      "head": {
+        "en": "Seventeen",
+        "zh": "十七",
+        "py": "shí qī",
+        "hint": "赛文听"
+      },
+      "lines": [
+        {
+          "en": "she became the queen when she was seventeen.",
+          "zh": "她十七岁时成为了女王。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Seventeen",
+        "十七",
+        "shí qī",
+        "Pronounce: 赛文听",
+        "she became the queen when she was seventeen."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bf31f6e5a9120db4563a40b5.webp",
+          "alt": "初级班数字1—20：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "word",
+      "head": {
+        "en": "Eighteen",
+        "zh": "十八",
+        "py": "shí bā",
+        "hint": "诶听"
+      },
+      "lines": [
+        {
+          "en": "There are eighteen glasses of water.",
+          "zh": "有十八杯水。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Eighteen",
+        "十八",
+        "shí bā",
+        "Pronounce: 诶听",
+        "There are eighteen glasses of water. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5b7a133561a69266ffe85dac.webp",
+          "alt": "初级班数字1—20：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "word",
+      "head": {
+        "en": "Nineteen",
+        "zh": "十九",
+        "py": "shí jiǔ",
+        "hint": "耐恩听"
+      },
+      "lines": [
+        {
+          "en": "He has 19 umbrellas.",
+          "zh": "他有十九把雨伞。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Nineteen",
+        "十九",
+        "shí jiǔ",
+        "Pronounce: 耐恩听",
+        "He has 19 umbrellas. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-932d94a420c2d1387bd0290e.webp",
+          "alt": "初级班数字1—20：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "word",
+      "head": {
+        "en": "Twenty",
+        "zh": "二十",
+        "py": "èr shí",
+        "hint": "团提"
+      },
+      "lines": [
+        {
+          "en": "Here are 20 cups of tea.",
+          "zh": "这里有二十杯茶。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "thirty",
+          "zh": "三十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "forty",
+          "zh": "四十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "fifty",
+          "zh": "五十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "sixty",
+          "zh": "六十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "seventy",
+          "zh": "七十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "eighty",
+          "zh": "八十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "ninety",
+          "zh": "九十",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "one hundred",
+          "zh": "一百",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Twenty",
+        "二十",
+        "èr shí",
+        "Pronounce: 团提",
+        "Here are 20 cups of tea. ",
+        "Twenty-20\nthirty-30\nforty-40\nfifty-50\nsixty-60\nseventy-70\neighty-80\nninety-90\none hundred-100 one hundred \n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bda755f12c9e21d5b936ab70.webp",
+          "alt": "初级班数字1—20：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "word",
+      "head": {
+        "en": "I have eight hats",
+        "zh": "我有八顶帽子。",
+        "kind": "example",
+        "translationNote": "网页补充译文"
+      },
+      "lines": [
+        {
+          "en": "I drank nineteen cups of tea",
+          "zh": "我喝了十九杯茶。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "The zoo has sixteen lions",
+          "zh": "动物园有十六头狮子。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have fifteen oranges",
+          "zh": "我有十五个橙子。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I drank four glasses of juice",
+          "zh": "我喝了四杯果汁。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I caught three fish",
+          "zh": "我捉了三条鱼。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I boiled seven eggs",
+          "zh": "我煮了七个鸡蛋。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have twenty one pens",
+          "zh": "我有二十一支笔。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have eight ice cubes",
+          "zh": "我有八块冰块。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I ate fourteen apples",
+          "zh": "我吃了十四个苹果。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have five cats",
+          "zh": "我有五只猫。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        },
+        {
+          "en": "I have sixteen dogs",
+          "zh": "我有十六只狗。",
+          "kind": "example",
+          "translationNote": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "I have eight hats\nI drank nineteen cups of tea\nThe zoo has sixteen lions\nI have fifteen oranges\nI drank four glasses of juice\nI caught three fish\nI boiled seven eggs\nI have twenty one pens \nI have eight ice cubes\nI ate fourteen apples\nI have five cats\nI have sixteen dogs\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1302f24093668f08c6591096.webp",
+          "alt": "初级班数字1—20：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "感谢您的参加！"
+      },
+      "lines": [
+        {
+          "en": "Thank you for attending!",
+          "zh": "感谢您的参加！",
+          "py": ""
+        },
+        {
+          "en": "See you next class!",
+          "zh": "下次课见！",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Thank you for attending!",
+        "感谢您的参加！",
+        "See you next class! \u000b 下次课见！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a7e3f358e390aaa9caa7f30c.webp",
+          "alt": "初级班数字1—20：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

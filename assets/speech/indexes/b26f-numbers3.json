@@ -1,0 +1,1033 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "19": {
+      "src": "assets/speech/clips/9400f1b21cb527d7fa3d3eab.mp3",
+      "text": "19",
+      "spokenText": "nineteen",
+      "duration": 0.759,
+      "sha256": "bca6fd8b88a4a2c7d509ad0ae245296c663601999cde53586ab24967286080dd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "20": {
+      "src": "assets/speech/clips/f5ca38f748a1d6eaf726b8a4.mp3",
+      "text": "20",
+      "spokenText": "twenty",
+      "duration": 0.78,
+      "sha256": "b0e3f03244a296ab02ef175376ed347db04f4054b8446bade200229b59b6eb8a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "apple": {
+      "src": "assets/speech/clips/3a7bd3e2360a3d29eea436fc.mp3",
+      "text": "Apple",
+      "spokenText": "Apple",
+      "duration": 0.634,
+      "sha256": "778814e9e00db575985b3f10ab3be15a3f60d4e0bfcb9a676e097fd2240d7039",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "apples": {
+      "src": "assets/speech/clips/f5903f51e341a783e69ffc2d.mp3",
+      "text": "apples",
+      "spokenText": "apples",
+      "duration": 0.727,
+      "sha256": "8f447f5afcb50bbde217ea90892328bc3cb5fbdf3345ab0bf6c4a551c4c1cd1d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ate": {
+      "src": "assets/speech/clips/6983e434cc382a05f656841a.mp3",
+      "text": "ate",
+      "spokenText": "ate",
+      "duration": 0.48,
+      "sha256": "20012964898757c6678f1aad0c8311fd3ff388588f503197204c236d8fdf86af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "became": {
+      "src": "assets/speech/clips/3f5c81b45da7f1f27fbcfc7c.mp3",
+      "text": "became",
+      "spokenText": "became",
+      "duration": 0.731,
+      "sha256": "b8dbd5e14c6aa17fcdc8aa264208c086744253577f0f19982a5702c2d37c496a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "boiled": {
+      "src": "assets/speech/clips/2d2c23d3ee8df94ad80f4263.mp3",
+      "text": "boiled",
+      "spokenText": "boiled",
+      "duration": 0.489,
+      "sha256": "f680493f169fc13236ca6fca51c2cb46483bb6c60b32ceea53acfcd3b213d23c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "boys": {
+      "src": "assets/speech/clips/6e0b5b262cf4b523f12e075a.mp3",
+      "text": "boys",
+      "spokenText": "boys",
+      "duration": 0.577,
+      "sha256": "e74f3fab08d8372aca243bc670fc4b4f62d990471b267ff7072c6e96bf240287",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cats": {
+      "src": "assets/speech/clips/d936608baaacc6b762c14b0c.mp3",
+      "text": "cats",
+      "spokenText": "cats",
+      "duration": 0.579,
+      "sha256": "7149fca910e34fdbfe0b2679c2ad0fa18b7fb58d80aced69c4c7276472559972",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "caught": {
+      "src": "assets/speech/clips/a47a2e1872852966caf818c6.mp3",
+      "text": "caught",
+      "spokenText": "caught",
+      "duration": 0.643,
+      "sha256": "a8bc314eea12ad84892a7656455d15aa0b961ae7ee3d9d0d6cd31090a2c86dc9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cubes": {
+      "src": "assets/speech/clips/e4cbd03b625f40e1391ea62f.mp3",
+      "text": "cubes",
+      "spokenText": "cubes",
+      "duration": 0.64,
+      "sha256": "038eac06b6a04a8f2f83b4d4172a3b1c1717a1b4343db32676590842890afaeb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cups": {
+      "src": "assets/speech/clips/43b69e82bee632b30b91215b.mp3",
+      "text": "cups",
+      "spokenText": "cups",
+      "duration": 0.505,
+      "sha256": "400ef311ee34a947cfe5222e68bc31ec1d3e768333d33338b5e165efb9019c0f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "dogs": {
+      "src": "assets/speech/clips/23bcd2d83d4c0f270640ec65.mp3",
+      "text": "dogs",
+      "spokenText": "dogs",
+      "duration": 0.67,
+      "sha256": "1e3c22fc589bc15b4e7a9ee534e32316c22be8e5ca1b490050850c5a502f58f6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drank": {
+      "src": "assets/speech/clips/0dcf3c465e3e58de6eb15bd3.mp3",
+      "text": "drank",
+      "spokenText": "drank",
+      "duration": 0.638,
+      "sha256": "d06a19ca5039bd144585453ccb68eaef67d339a272c24edc208b2066352cc931",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eggs": {
+      "src": "assets/speech/clips/46da674b5b0987431bdb496e.mp3",
+      "text": "eggs",
+      "spokenText": "eggs",
+      "duration": 0.496,
+      "sha256": "41dfee48e1f33ce8eef59f6ae67f96b86368cf740330ebedaff22675c1401890",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eight": {
+      "src": "assets/speech/clips/c195d2d8756234367242ba76.mp3",
+      "text": "Eight",
+      "spokenText": "Eight",
+      "duration": 0.553,
+      "sha256": "5d4dbd824cfa126b48adebf1458c9e854b959d1abbc69f14f5d656b3ab943988",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eighteen": {
+      "src": "assets/speech/clips/34357b18abddea1874221b1f.mp3",
+      "text": "Eighteen",
+      "spokenText": "Eighteen",
+      "duration": 0.72,
+      "sha256": "7626e231ca6ff9207c05cf517bc1d7cbe68841865d1d37717904784a30c6fbeb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eighty": {
+      "src": "assets/speech/clips/0dbc3407a7080e3d39871b66.mp3",
+      "text": "eighty",
+      "spokenText": "eighty",
+      "duration": 0.586,
+      "sha256": "ad37e64e42c9ea0f11967af46ed261c28cd0772ea847d6856f2b7a88fece1c8b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eleven": {
+      "src": "assets/speech/clips/e979074ebd5633a7263aa48c.mp3",
+      "text": "Eleven",
+      "spokenText": "Eleven",
+      "duration": 0.828,
+      "sha256": "f66a59411db0779498ebad2ed0a584366ce43a1d456916e2b2bd38b03148409f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fifteen": {
+      "src": "assets/speech/clips/c463967e5708cab7f980855e.mp3",
+      "text": "Fifteen",
+      "spokenText": "Fifteen",
+      "duration": 0.882,
+      "sha256": "d5605fdb2560b3ed6019a4879680a7f20107e805e33a01be3bb87900212a0286",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fifty": {
+      "src": "assets/speech/clips/f8d807ee15e983f8d185132f.mp3",
+      "text": "fifty",
+      "spokenText": "fifty",
+      "duration": 0.664,
+      "sha256": "fbd8201fecdd1c1e6db1092159fe09929df90c6fc09e7797769e99d6370def4c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fish": {
+      "src": "assets/speech/clips/b474a99a2705e23cf905a484.mp3",
+      "text": "Fish",
+      "spokenText": "Fish",
+      "duration": 0.666,
+      "sha256": "9c582d714f01fb3d716f6e25db57cb0e6cbe8a86e2c6f083cebc66e6df6cac53",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "five": {
+      "src": "assets/speech/clips/222b0bd51fcef7e65c2e62db.mp3",
+      "text": "Five",
+      "spokenText": "Five",
+      "duration": 0.758,
+      "sha256": "5a0e350ff64847dae85a15d13e669b47df40ae0970a02b782571974f0cca7588",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "forty": {
+      "src": "assets/speech/clips/9cee2304bd633d42c35db17c.mp3",
+      "text": "forty",
+      "spokenText": "forty",
+      "duration": 0.689,
+      "sha256": "31c79957919cb427123d946ac00544b956bfdd3d9e572c4f967a1b091492dcd1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "four": {
+      "src": "assets/speech/clips/04efaf080f5a3e74e1c29d1c.mp3",
+      "text": "Four",
+      "spokenText": "Four",
+      "duration": 0.734,
+      "sha256": "23bcf02ccb8552c0aa045c4c740ab58dc7e9192b8c8d085ad4e9462ad74dad1a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fourteen": {
+      "src": "assets/speech/clips/fef8f41cdcd2038663b027a0.mp3",
+      "text": "Fourteen",
+      "spokenText": "Fourteen",
+      "duration": 0.778,
+      "sha256": "6175a28c94ec072d67db2c55c2f9411603010d6be6eefc4d63fa697f46c28558",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "girls": {
+      "src": "assets/speech/clips/ab0f4de8e463ff02f4ae9985.mp3",
+      "text": "girls",
+      "spokenText": "girls",
+      "duration": 0.642,
+      "sha256": "ff78d5f19941c0f56c0d977a7d00f347470db3a81cfdd81c5ece3e781b603c6d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "glasses": {
+      "src": "assets/speech/clips/266550babbb7bd394ab653e1.mp3",
+      "text": "glasses",
+      "spokenText": "glasses",
+      "duration": 0.936,
+      "sha256": "a032a58c81b5c1caecd599c0e2d9bfde229a133032b5c2a663b3ba2d59adefd8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "had": {
+      "src": "assets/speech/clips/e02a753f0c060173d1facd7b.mp3",
+      "text": "had",
+      "spokenText": "had",
+      "duration": 0.442,
+      "sha256": "cb145d27b35578e4c310c6c4abbaea8a0a8463bb1351b225b96bb5a2cea8e8a9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "has": {
+      "src": "assets/speech/clips/9150c74c5f92d51a92857f4b.mp3",
+      "text": "has",
+      "spokenText": "has",
+      "duration": 0.506,
+      "sha256": "74e7679ba6425b30da688f209ef9a5947b3f8e863ea555f8c9e9a8b08adc06f1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hats": {
+      "src": "assets/speech/clips/9ddff15a11f2865a254fdfcf.mp3",
+      "text": "hats",
+      "spokenText": "hats",
+      "duration": 0.682,
+      "sha256": "448d3444deddb2bb5baf7d3c730659d03b808b30c91e4bf279312f5e64dce936",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "he": {
+      "src": "assets/speech/clips/372f7e2fd2d01ce2a1d71dc0.mp3",
+      "text": "He",
+      "spokenText": "He",
+      "duration": 0.449,
+      "sha256": "6b73f0dde54d2a203fbf5a140cbcdaea476b92ceb6e279e473d8d8ae4682c2ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "he has 19 umbrellas.": {
+      "src": "assets/speech/clips/275eeb411cf3b37444b30609.mp3",
+      "text": "He has 19 umbrellas.",
+      "spokenText": "He has nineteen umbrellas.",
+      "duration": 2.046,
+      "sha256": "b20cfb00c1a53d12a2d28f582a8961ba6626ff86d3244bd6e3d784d3d7cb8b4e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "here": {
+      "src": "assets/speech/clips/fcec91509759ad995c2cd14b.mp3",
+      "text": "Here",
+      "spokenText": "Here",
+      "duration": 0.624,
+      "sha256": "e8bfcdee92e1d3d3a8c64deb9b4ac1382f85662f1da5ccd35eaa99d61b40463e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "here are 20 cups of tea.": {
+      "src": "assets/speech/clips/7a7adf3a8e26322bc114bc01.mp3",
+      "text": "Here are 20 cups of tea.",
+      "spokenText": "Here are twenty cups of tea.",
+      "duration": 2.059,
+      "sha256": "b8e1cc9ae8de550bcb226607a594843f80530406a8e905a0be1075e317b013bc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hundred": {
+      "src": "assets/speech/clips/97fe8a374906993133a2a9f4.mp3",
+      "text": "hundred",
+      "spokenText": "hundred",
+      "duration": 0.663,
+      "sha256": "c2253e6e8f35229e14b7d9c26bf29ac5f3a5389aa579b12e9994f3d10c1a8b4c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i ate fourteen apples": {
+      "src": "assets/speech/clips/d2e36cfe6bf1cc121a6cd185.mp3",
+      "text": "I ate fourteen apples",
+      "spokenText": "I ate fourteen apples",
+      "duration": 1.915,
+      "sha256": "1e8d3e17207709e3ca07058da48c67bd1380944e19c135c74c1ab7ac77716f43",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i boiled seven eggs": {
+      "src": "assets/speech/clips/390d87c97248ff4ea38950b4.mp3",
+      "text": "I boiled seven eggs",
+      "spokenText": "I boiled seven eggs",
+      "duration": 2.051,
+      "sha256": "a508c96319cce97f41f2848bac6b8283993e12baad6d8de58526c426952a396f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i caught three fish": {
+      "src": "assets/speech/clips/efb5d8caf86eb0ff9063b694.mp3",
+      "text": "I caught three fish",
+      "spokenText": "I caught three fish",
+      "duration": 1.448,
+      "sha256": "cdefca9d136fc81e35cd1c3462740d4df49e05df5089fa56b25636011248a341",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i drank four glasses of juice": {
+      "src": "assets/speech/clips/4a1da706f02b9c9ec3cd10f6.mp3",
+      "text": "I drank four glasses of juice",
+      "spokenText": "I drank four glasses of juice",
+      "duration": 2.303,
+      "sha256": "bebb526f2518171f86a79c5b12f8b728b3dffa1c869951e99050aaf08149320a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i drank nineteen cups of tea": {
+      "src": "assets/speech/clips/2c6fcb6521c958fb2103df2d.mp3",
+      "text": "I drank nineteen cups of tea",
+      "spokenText": "I drank nineteen cups of tea",
+      "duration": 2.552,
+      "sha256": "cad1312258ef1af4d5c1f59737fd3fb9f4f6dc26e54e7a78b67108773bdb3a60",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have eight hats": {
+      "src": "assets/speech/clips/a6e9b9998fccf7a301eed69f.mp3",
+      "text": "I have eight hats",
+      "spokenText": "I have eight hats",
+      "duration": 1.374,
+      "sha256": "e0d5de741e5d3ebbeec72a6221320c718c451fb47219aac3245619f037d0fc39",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have eight ice cubes": {
+      "src": "assets/speech/clips/88fd399bb3b4fb41dd5e96a8.mp3",
+      "text": "I have eight ice cubes",
+      "spokenText": "I have eight ice cubes",
+      "duration": 1.829,
+      "sha256": "c581557118723a67bf03287287fd831a76d38b73b582b0b5273b06873132c43b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have fifteen oranges": {
+      "src": "assets/speech/clips/191e274d580e0c5383ee0287.mp3",
+      "text": "I have fifteen oranges",
+      "spokenText": "I have fifteen oranges",
+      "duration": 1.765,
+      "sha256": "b1dc494eb3f67850ccd20741df9b5cd7622a1ffb8f4ec15e8cf1b403c8311f73",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have five cats": {
+      "src": "assets/speech/clips/bb5b0222d8df0378b0616dff.mp3",
+      "text": "I have five cats",
+      "spokenText": "I have five cats",
+      "duration": 1.346,
+      "sha256": "53d5af270939174fff65a245f9e0ac33d6b5eda351a195c3abbf599aedb430dc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have sixteen dogs": {
+      "src": "assets/speech/clips/c155379325a622d384d8e5ee.mp3",
+      "text": "I have sixteen dogs",
+      "spokenText": "I have sixteen dogs",
+      "duration": 1.673,
+      "sha256": "dd710884d934b99fb6105a588efb8e04d60d765e2a8f7cb8c1a8e65d1f544cb6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have twenty one pens": {
+      "src": "assets/speech/clips/2900b51c8b322ea71a3ead57.mp3",
+      "text": "I have twenty one pens",
+      "spokenText": "I have twenty one pens",
+      "duration": 1.601,
+      "sha256": "37983c5075453d39ebdcab5d28b734cd2cc2578a774055a6d149a6f269d5c8c0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ice": {
+      "src": "assets/speech/clips/4cb0b250c6250d528f3e61d0.mp3",
+      "text": "Ice",
+      "spokenText": "Ice",
+      "duration": 0.482,
+      "sha256": "e13bcba9d90ab30bc14ce6613eca0646c9bbc64baae37a4a7b3c8cc65e3bb2a6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "in": {
+      "src": "assets/speech/clips/582967534d0f909d196b97f9.mp3",
+      "text": "in",
+      "spokenText": "in",
+      "duration": 0.357,
+      "sha256": "0e483e7fa2cc312b50772b609dc7fb021816fea5cd34b16c064d0799b4f67fe3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "juice": {
+      "src": "assets/speech/clips/a5ad895656074bb129303743.mp3",
+      "text": "Juice",
+      "spokenText": "Juice",
+      "duration": 0.708,
+      "sha256": "9f5fc279c53e17fc9810efeafc6da08f0c43c48faad5728777afe78228325e3f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "keys": {
+      "src": "assets/speech/clips/48a53f0774c8ceff574a1fdc.mp3",
+      "text": "keys",
+      "spokenText": "keys",
+      "duration": 0.69,
+      "sha256": "5e4f671ab984d1aaf817c383d4f3c5a61c8c3b8bc629bd97439fc9ffd2d52bd8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lions": {
+      "src": "assets/speech/clips/95077276ff3dc739e2d07f23.mp3",
+      "text": "lions",
+      "spokenText": "lions",
+      "duration": 0.732,
+      "sha256": "63f83cf9648295da98b3ca4bfe0fe0db7fc7ef71c1a5f45d3c7ff2cc7037e21a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lot": {
+      "src": "assets/speech/clips/b7b30d6e4f8c864714bf46cb.mp3",
+      "text": "lot",
+      "spokenText": "lot",
+      "duration": 0.622,
+      "sha256": "5557ff619da803d216078b3e294c8b65b4f485040ab0b04b50a06281d3fd6bb5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nine": {
+      "src": "assets/speech/clips/edcd8e701a2df0cd66a39bae.mp3",
+      "text": "Nine",
+      "spokenText": "Nine",
+      "duration": 0.735,
+      "sha256": "d98d3d8fe13d6f6edec1c98cf974e3e23692354c1a316cadd77a0d52c7ae637a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nineteen": {
+      "src": "assets/speech/clips/cde4e100efd26f5b02fb484e.mp3",
+      "text": "Nineteen",
+      "spokenText": "Nineteen",
+      "duration": 0.821,
+      "sha256": "7fb375f5050f149065c2671f04b8f2d14f9f8afad02d538102ce41eab080cb73",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ninety": {
+      "src": "assets/speech/clips/521c74a4d5824aba60ce4aba.mp3",
+      "text": "ninety",
+      "spokenText": "ninety",
+      "duration": 0.735,
+      "sha256": "5e63d3bfa11f57d356b54580b11dad435a35cdff316f9990fc87582ad7dbd586",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "numbers": {
+      "src": "assets/speech/clips/f3c7807d475073ba009bf480.mp3",
+      "text": "Numbers",
+      "spokenText": "Numbers",
+      "duration": 0.844,
+      "sha256": "463a09c9d0c5f73302b51eacdaf95fcd7bf7755278618915fab48aab59273edf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "numbers 1-20": {
+      "src": "assets/speech/clips/450ecc6ec02786b2c583f463.mp3",
+      "text": "Numbers 1–20",
+      "spokenText": "Numbers one to twenty",
+      "duration": 1.685,
+      "sha256": "9556d6e3c77a8df6916175b4a17b327d24d5c9a0addc7e1ca4afde8118134eec",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "of": {
+      "src": "assets/speech/clips/28391d3bc64ec15cbb090426.mp3",
+      "text": "of",
+      "spokenText": "of",
+      "duration": 0.323,
+      "sha256": "c9f5bf2ed7b9c9272c490d37e98b7494ba6adec291e0a22ac0314e0a3d8b0220",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "one": {
+      "src": "assets/speech/clips/7692c3ad3540bb803c020b3a.mp3",
+      "text": "One",
+      "spokenText": "One",
+      "duration": 0.521,
+      "sha256": "2a4f1eeff11d9cdae8263ca22712fd7b35ca70a3e11c76b400be69f061d72d61",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "one hundred": {
+      "src": "assets/speech/clips/a86a6a017586300cf9c2bc4f.mp3",
+      "text": "one hundred",
+      "spokenText": "one hundred",
+      "duration": 0.956,
+      "sha256": "526625247c8bacc37167b5f5c740b1d4219e86435f9dc6dbe99210327cdc63b3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "oranges": {
+      "src": "assets/speech/clips/0c7aae56ebe5d422f7f0f5b9.mp3",
+      "text": "oranges",
+      "spokenText": "oranges",
+      "duration": 0.842,
+      "sha256": "e712c98e53cf06c590cc13da4e1764f43d7be7e61b147788fff5055648939142",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "parking": {
+      "src": "assets/speech/clips/9f32cc1692eac8fc391f7288.mp3",
+      "text": "parking",
+      "spokenText": "parking",
+      "duration": 0.804,
+      "sha256": "877f2d59a12bd6cf008465fe09b2d22c63ec8ae2207810740d0010eeeca97e9b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pens": {
+      "src": "assets/speech/clips/55015dcc0231800fb4072efb.mp3",
+      "text": "pens",
+      "spokenText": "pens",
+      "duration": 0.594,
+      "sha256": "5afff9ae9e98ab507e1f7494ceafa11890412db8d78535f89dd74464232209f2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "queen": {
+      "src": "assets/speech/clips/a9c3c1f7674502331a5ad3e5.mp3",
+      "text": "Queen",
+      "spokenText": "Queen",
+      "duration": 0.75,
+      "sha256": "38942985067cea7807e05ed5696b30c275d3892fe5bd6f2626bf3af3e4447178",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see you next class!": {
+      "src": "assets/speech/clips/188e9b4d58f8dc3898eda252.mp3",
+      "text": "See you next class!",
+      "spokenText": "See you next class!",
+      "duration": 1.402,
+      "sha256": "8aea4b24b5d1cac8cf6134bbc5d18914fc61e0d1116bb264750951aa501c8711",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "seven": {
+      "src": "assets/speech/clips/3ba8d02b16fd2a01c1a8ba1a.mp3",
+      "text": "Seven",
+      "spokenText": "Seven",
+      "duration": 0.757,
+      "sha256": "51550dd1f81128b617db2dc45ffe6c4e161c25b831b427139076d20e82efcd19",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "seventeen": {
+      "src": "assets/speech/clips/2c5abdef2a0eacb49f511599.mp3",
+      "text": "Seventeen",
+      "spokenText": "Seventeen",
+      "duration": 1.036,
+      "sha256": "1d9de593471d037f9db149d7daf77f419913d70cbaf188523f245bfe21293c5b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "seventy": {
+      "src": "assets/speech/clips/ab0e4b1a7839571e0278fdb4.mp3",
+      "text": "seventy",
+      "spokenText": "seventy",
+      "duration": 0.94,
+      "sha256": "2d81002b523932fc10f3712a9b13e73e97bfb4aa76ed002510ca757e4afdc170",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she": {
+      "src": "assets/speech/clips/2cda85e504e155f30a40f1f1.mp3",
+      "text": "she",
+      "spokenText": "she",
+      "duration": 0.591,
+      "sha256": "cbc9c0278417f070e342d9a3eca0a45a8ca439a500aa9caaba6d72444e0bbaa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she became the queen when she was seventeen.": {
+      "src": "assets/speech/clips/40e9f3e1531ebf0dd4f293e2.mp3",
+      "text": "she became the queen when she was seventeen.",
+      "spokenText": "she became the queen when she was seventeen.",
+      "duration": 3.077,
+      "sha256": "5573789b15f9570fd9810e256829f35dc271edbf6151b7c6f22f6b88230505d7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "six": {
+      "src": "assets/speech/clips/44778d82365e4af681c40d5f.mp3",
+      "text": "Six",
+      "spokenText": "Six",
+      "duration": 0.682,
+      "sha256": "ae475c72b6fb879c1d200714ea82e12baf6f7d4409f108324d437a52733cb4c8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sixteen": {
+      "src": "assets/speech/clips/f2ce341fdaa67727bbdc88e3.mp3",
+      "text": "Sixteen",
+      "spokenText": "Sixteen",
+      "duration": 1.033,
+      "sha256": "155ef186edbd57c98985884a7c27aef907bff0ad287366ad5a4f645be1eea346",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sixty": {
+      "src": "assets/speech/clips/df41164e151227b31ca29bb1.mp3",
+      "text": "sixty",
+      "spokenText": "sixty",
+      "duration": 0.842,
+      "sha256": "6350b16fba2f107e0a6faab66021508aab543c6d01e4fbcf884ab18c4f9eb3c4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tea": {
+      "src": "assets/speech/clips/a9f74d1ec36ebdeb2da3f6e5.mp3",
+      "text": "tea",
+      "spokenText": "tea",
+      "duration": 0.508,
+      "sha256": "c9f929ec95f8a7090c9e5642eb76bfaa93c45c10a410bb41e9c8ebb4add889b2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ten": {
+      "src": "assets/speech/clips/e4432baa90819aaef51d2a7f.mp3",
+      "text": "Ten",
+      "spokenText": "Ten",
+      "duration": 0.483,
+      "sha256": "6d903a8e2c0865f31d2add03e91fc6a65e6b366d83850b4326773fc6e05791a0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you for attending!": {
+      "src": "assets/speech/clips/7cacc09176ad57e8ae07a167.mp3",
+      "text": "Thank you for attending!",
+      "spokenText": "Thank you for attending!",
+      "duration": 1.484,
+      "sha256": "c0ee8fee5635baa7fba9d3daf310f7d8d2f33b3514dd4c83bb315aa5880ff204",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the zoo has sixteen lions": {
+      "src": "assets/speech/clips/826c627fba3e27181b3c8c4a.mp3",
+      "text": "The zoo has sixteen lions",
+      "spokenText": "The zoo has sixteen lions",
+      "duration": 2.122,
+      "sha256": "5a4ddbca777d1816d3517a1ebf8765583bab9e7b742d9ea47d323e235dcb0928",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there": {
+      "src": "assets/speech/clips/e244f187f696561d5fd7e00f.mp3",
+      "text": "there",
+      "spokenText": "there",
+      "duration": 0.481,
+      "sha256": "02608f0e12bd6171d5130cf4f86db2b659aa6d4b99bec18792a1ca405d05dadb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are eight hats.": {
+      "src": "assets/speech/clips/ea83f3afa16c97af6ad04808.mp3",
+      "text": "There are eight hats.",
+      "spokenText": "There are eight hats.",
+      "duration": 1.475,
+      "sha256": "a6f09691ff28437b13772c738c860052d4da41facff5a3715eee7c8e0ddc3568",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are eighteen glasses of water.": {
+      "src": "assets/speech/clips/ef758c650517880ad3f04081.mp3",
+      "text": "There are eighteen glasses of water.",
+      "spokenText": "There are eighteen glasses of water.",
+      "duration": 2.267,
+      "sha256": "47685d2b5e10823bc5e430d975d54f99e0b0cbe4df3769de2f21acc1efe74a9f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are eleven keys.": {
+      "src": "assets/speech/clips/335500d824702b2e2fbf91c4.mp3",
+      "text": "There are eleven keys.",
+      "spokenText": "There are eleven keys.",
+      "duration": 1.63,
+      "sha256": "9adfea3b95887d8b287fd2e216b1446cf192a55fbe18c43b247d92c743aed3ed",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are fifteen oranges.": {
+      "src": "assets/speech/clips/cd1a26bd3c3abe9067cbbcc6.mp3",
+      "text": "There are fifteen oranges.",
+      "spokenText": "There are fifteen oranges.",
+      "duration": 1.716,
+      "sha256": "7387fb1f7e0934d52fe68797485cce33b4bcbd5bd4806d1f70a1ae6218b50116",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are five eggs.": {
+      "src": "assets/speech/clips/d53132bef87910aa447aa809.mp3",
+      "text": "There are five eggs.",
+      "spokenText": "There are five eggs.",
+      "duration": 1.442,
+      "sha256": "71c13380e40ec13348bd815f524ad179f5dc3270f34b8c0bfa7ef825386047d4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are four dogs.": {
+      "src": "assets/speech/clips/24b6c3f7e9161163faa4da15.mp3",
+      "text": "There are four dogs.",
+      "spokenText": "There are four dogs.",
+      "duration": 1.392,
+      "sha256": "f3922f1e1847bd224e69635291892e5aea954788921f617bedbe89faefb3f83d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are nine ice cubes.": {
+      "src": "assets/speech/clips/47e30eebd0467413adbed5bf.mp3",
+      "text": "There are nine ice cubes.",
+      "spokenText": "There are nine ice cubes.",
+      "duration": 1.763,
+      "sha256": "8102b260253914cbd02433e62f7050db622a65b54b3495342efcb1b7c41bc517",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are seven girls.": {
+      "src": "assets/speech/clips/d14153da38efb706e10dcb01.mp3",
+      "text": "There are seven girls.",
+      "spokenText": "There are seven girls.",
+      "duration": 1.443,
+      "sha256": "8635a8ed412be1384db3bf027202ba62aa74d7938c00094c64000b8a22d28da8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are six fish.": {
+      "src": "assets/speech/clips/e3eccee72df8ce8a103141b3.mp3",
+      "text": "There are six fish.",
+      "spokenText": "There are six fish.",
+      "duration": 1.317,
+      "sha256": "1d7350d2887ed1b9125dc0b8366394a69d2e7c6ddc2b10e674b7d8b8f557fefd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are ten glasses of juice.": {
+      "src": "assets/speech/clips/74b57486b489a733ef9dbed1.mp3",
+      "text": "There are ten glasses of juice.",
+      "spokenText": "There are ten glasses of juice.",
+      "duration": 2.027,
+      "sha256": "b31c5fc31707e4efafb616822b81f370d08a6418805713a7be4e8836b4562e4b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are thirteen vans in the parking lot.": {
+      "src": "assets/speech/clips/d9f74300523ee6b3fc37ebea.mp3",
+      "text": "There are thirteen vans in the parking lot.",
+      "spokenText": "There are thirteen vans in the parking lot.",
+      "duration": 2.675,
+      "sha256": "8a053096a39df0afd69a1166ac4625de227a00c0f6c3f4bc51849b985f8f85ef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are three cats.": {
+      "src": "assets/speech/clips/65622d97608987e4412b8428.mp3",
+      "text": "There are three cats.",
+      "spokenText": "There are three cats.",
+      "duration": 1.553,
+      "sha256": "24d72b1f050eee7af8d9cffb4e7aa1f5af12103f1afdcf578db4857d7263698f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there are two boys.": {
+      "src": "assets/speech/clips/2557034d06581c8626c5635a.mp3",
+      "text": "There are two boys.",
+      "spokenText": "There are two boys.",
+      "duration": 1.279,
+      "sha256": "1052f890a6ba2531eeabe64c4ddab32a28f1099ba4692e885f60923f97f74e7e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there is one apple.": {
+      "src": "assets/speech/clips/f58e4bb618bdebad971afa1d.mp3",
+      "text": "There is one apple.",
+      "spokenText": "There is one apple.",
+      "duration": 1.199,
+      "sha256": "58e99b33c7b704d7a94aa81841210f8f4e4827c2463b1b2049802a7420800ee4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thirteen": {
+      "src": "assets/speech/clips/9ecc81f0a4b6dfb0c30e7837.mp3",
+      "text": "Thirteen",
+      "spokenText": "Thirteen",
+      "duration": 0.898,
+      "sha256": "9d01d319d58f7449449b1b5d3a68e8734464b29b1a50adb6846105c1dff6b335",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thirty": {
+      "src": "assets/speech/clips/aca5fb59db69e5dffeda36ff.mp3",
+      "text": "thirty",
+      "spokenText": "thirty",
+      "duration": 0.692,
+      "sha256": "2894d8c6abd3588dde161a8f62a88241e8784dccf1ccbf69fde198001527bd9a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this zoo had fourteen zebras.": {
+      "src": "assets/speech/clips/461e414c8035f54ac63492db.mp3",
+      "text": "This zoo had fourteen zebras.",
+      "spokenText": "This zoo had fourteen zebras.",
+      "duration": 2.27,
+      "sha256": "54927c58a4ad6ee43d2a348f53537fa632af50219db2258402cb1fc7e5faa0b7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this zoo has twelve lions.": {
+      "src": "assets/speech/clips/05531e1255d0a082ecb468f4.mp3",
+      "text": "This zoo has twelve lions.",
+      "spokenText": "This zoo has twelve lions.",
+      "duration": 2.408,
+      "sha256": "81a97be60d035740da2e0525e5a7e5cee13392ec2cf0ff3f1da4865a188c8874",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "three": {
+      "src": "assets/speech/clips/8b5b9db0c13db24256c829aa.mp3",
+      "text": "Three",
+      "spokenText": "Three",
+      "duration": 0.714,
+      "sha256": "aa9f1f2343e630f8a5c3ab84eae770c69477995119c50bdaf7fc84c32703522b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "twelve": {
+      "src": "assets/speech/clips/d1a749ad879b6c07e1f356b2.mp3",
+      "text": "Twelve",
+      "spokenText": "Twelve",
+      "duration": 0.729,
+      "sha256": "c2715d9a5cdc546f17ac18896c97f63eaa5006957a2a0225bc0e5fb6fe7eb501",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "twenty": {
+      "src": "assets/speech/clips/7c2c4df740f720b0c861920d.mp3",
+      "text": "Twenty",
+      "spokenText": "Twenty",
+      "duration": 0.765,
+      "sha256": "543516a449526623c96f8b5d74e5f3efe9bd185ba4f16fe4ed9161a83133af7b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "two": {
+      "src": "assets/speech/clips/3fc4ccfe745870e2c0d99f71.mp3",
+      "text": "Two",
+      "spokenText": "Two",
+      "duration": 0.566,
+      "sha256": "6272f0a2ef089fd4754e1932a8fb37e0e665c4ca5258120c5d7e39d65c23b789",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "umbrellas": {
+      "src": "assets/speech/clips/29cce61d1ddb7e15741cb0ef.mp3",
+      "text": "umbrellas",
+      "spokenText": "umbrellas",
+      "duration": 0.851,
+      "sha256": "eac34a72b3e91ebb3534472fcd6d38d883c967ca9c97073fd0f7d5fb5a179fbe",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vans": {
+      "src": "assets/speech/clips/16ec9e273c66753b4c6b20be.mp3",
+      "text": "vans",
+      "spokenText": "vans",
+      "duration": 0.808,
+      "sha256": "daf9257838954bfd82b461b29543e05a43a6fc087891bfb18839f8b0ec27ff25",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "was": {
+      "src": "assets/speech/clips/b63b99f6383ba713b57ddfc7.mp3",
+      "text": "was",
+      "spokenText": "was",
+      "duration": 0.543,
+      "sha256": "3a11e8d1d1ca6bf85def90494c1229e6e382685e93a09a11940a50c67b6b5aee",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "water": {
+      "src": "assets/speech/clips/0f4168490e38b8447e11ba4b.mp3",
+      "text": "Water",
+      "spokenText": "Water",
+      "duration": 0.532,
+      "sha256": "951139b5301c44b8a90aa2f845e4b46d0e67c547732a168f23b13ab7ec5f0c4d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "when": {
+      "src": "assets/speech/clips/15eaa75240aed625be3e1422.mp3",
+      "text": "when",
+      "spokenText": "when",
+      "duration": 0.3,
+      "sha256": "e725c75ee7895ad25ff01fc3a97f561557f489251e458dccd9af76a31f274237",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "zebras": {
+      "src": "assets/speech/clips/d182cfabaf2db480a38316ea.mp3",
+      "text": "zebras",
+      "spokenText": "zebras",
+      "duration": 0.804,
+      "sha256": "efa5bf4c827c21ee79073ac111921d8e0f52ec503ed932b02bdc6b87e375451d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "zoo": {
+      "src": "assets/speech/clips/24fe93c9e17cb80452e5d86f.mp3",
+      "text": "zoo",
+      "spokenText": "zoo",
+      "duration": 0.803,
+      "sha256": "78c3f6ef2a7f9171a03e94c678cf31f0ec1a2509e66f6ee2b5e8496135ffa8a9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

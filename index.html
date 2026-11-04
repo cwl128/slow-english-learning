@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>银龄英语 · 开口说</title>
-  <meta name="description" content="八课中级班课后复习：大字、慢读，每次练5句。听一听，跟着读，下次接着学。">
+  <meta name="description" content="初级班与中级班课后复习：大字、慢读，每次练5句。听一听，跟着读，下次接着学。">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=20261003-courses1">
+  <link rel="stylesheet" href="css/styles.css?v=20261103-beginner2">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到学习内容</a>
@@ -21,7 +21,7 @@
   <main id="main" class="container" tabindex="-1">
     <section class="screen" id="screen-home" aria-labelledby="home-title">
       <div class="home-hero">
-        <p class="eyebrow" id="home-course-label">中级班 · 课后复习</p>
+        <p class="eyebrow" id="home-course-label">英语课程 · 课后复习</p>
         <h1 id="home-title" tabindex="-1">用英语问候</h1>
         <p class="hero-sub">听一听，跟着读。<br>每次练 5 句，按自己的节奏来。</p>
         <button class="btn btn-primary btn-xl" id="btn-start-practice">开始复习 →</button>
@@ -29,7 +29,7 @@
         <p class="storage-note" id="storage-note">学习位置只保存在这台设备上。</p>
       </div>
       <div id="wechat-guide" class="notice" hidden><b>在微信里打开的？</b><p>若听不到声音或无法录音，请点右上角“…” → 选择“在浏览器中打开”。苹果手机选 Safari，安卓手机选系统浏览器或 Chrome。没有这个选项时，可复制链接到浏览器。您也可以先看句子、自己跟读。</p></div>
-      <p id="course-status" class="notice" role="status"></p><h2>中级班 · 八课课程</h2><p>点课程切换，每课的复习位置分别保存。</p><div id="course-catalog" class="course-catalog" aria-label="中级班课程列表"></div><h2>这课可以这样复习</h2>
+      <p id="course-status" class="notice" role="status"></p><h2>选择适合自己的课程</h2><p>初级班从字母、数字开始。每课的复习位置分别保存。</p><div id="course-catalog" aria-label="初级班与中级班课程列表"></div><h2>这课可以这样复习</h2>
       <div class="menu-cards">
         <button class="menu-card" id="btn-open-ppt"><span class="menu-icon" aria-hidden="true">📖</span><span><b>看课堂课件</b><small>回顾老师上课讲的内容</small></span><span aria-hidden="true">→</span></button>
         <button class="menu-card" id="btn-open-practice"><span class="menu-icon" aria-hidden="true">👋</span><span><b>选一句练习</b><small id="practice-menu-note">想练哪条就选哪条</small></span><span aria-hidden="true">→</span></button>
@@ -60,11 +60,13 @@
         <h2 id="record-title">② 跟着读一遍</h2><p>大声读出来就好。录音是可选的。</p>
         <div id="record-idle"><button class="btn btn-record" id="btn-record">🎤 录下我读的声音</button></div>
         <div id="record-live" hidden><p id="record-status" role="status">正在录音，读完点“结束录音”。</p><button class="btn btn-record" id="btn-stop">■ 结束录音</button><p id="rec-timer"></p></div>
-        <div id="record-processing" role="status" hidden><p>正在整理录音，请稍等…</p></div>
-        <div id="record-result" hidden aria-live="polite"><p class="recognized-label">电脑听到的内容：</p><p class="recognized-text" id="recognized-text" lang="en"></p><p class="feedback-msg" id="feedback-msg"></p><div class="feedback-words" id="feedback-words"></div><div class="result-actions"><button class="btn btn-soft" id="btn-play-mine">听我读的</button><button class="btn btn-outline" id="btn-retry">再录一次</button></div></div>
+        <div id="record-processing" role="status" hidden><p>正在整理录音，请稍等…</p><button class="btn btn-outline" id="btn-cancel-assessment" disabled>取消评测，保留录音</button></div>
+        <div id="record-result" hidden aria-live="polite"><p id="assessment-test-note" class="notice" hidden>界面测试数据：不是 Azure 的真实评测结果。</p><p class="recognized-label">电脑听到的内容：</p><p class="recognized-text" id="recognized-text" lang="en"></p><p class="feedback-msg" id="feedback-msg"></p><div class="feedback-words" id="feedback-words"></div><details id="assessment-details" hidden></details><div class="result-actions"><button class="btn btn-soft" id="btn-play-mine">听我读的</button><button class="btn btn-outline" id="btn-retry">再录一次</button></div></div>
         <p id="support-note" class="support-note" role="status"></p>
-        <label class="recognition-choice"><input type="checkbox" id="chk-recognition" checked> 显示电脑听到的内容</label>
-        <p class="privacy-note">开启时，浏览器可能把声音交给其在线识别服务。本站不上传或保存录音；关闭后只录音回放。</p>
+        <label class="setting-row" for="sel-analysis-mode">录音反馈<select id="sel-analysis-mode" class="big-select"><option value="azure">英语发音评测（本机服务）</option><option value="browser">仅浏览器文字识别</option></select></label>
+        <p id="assessment-status" class="notice" role="status">正在检查本机评测配置…</p>
+        <label class="recognition-choice"><input type="checkbox" id="chk-recognition" checked> 开启录音分析（可选）</label>
+        <p class="privacy-note" id="record-privacy">关闭录音分析后，只录音回放。发音评测需要配置本机服务。</p>
       </article>
       <div class="next-bar"><p>③ 自己跟读后，就可以继续</p><div class="next-actions"><button class="btn btn-outline" id="btn-prev">上一句</button><button class="btn btn-primary" id="btn-next">我练过了，下一句 →</button></div><p class="support-note">不需要录音，也可以完成复习。</p></div>
     </section>
@@ -79,21 +81,22 @@
       <p class="eyebrow">先练耳朵，再练嘴</p><h1 id="sound-title" tabindex="-1">辨音练习</h1><p>听示范音，再选出您听到的词。</p>
       <div id="sound-groups" class="sound-groups" role="group" aria-label="选择易混音组"></div>
       <article class="practice-card"><div class="practice-top"><p id="sound-progress"></p><p id="sound-score"></p></div><button class="btn btn-primary" id="sound-play">🔊 听一听</button><p class="sound-question">您听到的是哪一个词？</p><div id="sound-options" class="sound-options"></div><p id="sound-feedback" class="feedback-msg" role="status"></p><div class="result-actions"><button class="btn btn-soft" id="sound-replay">再听一遍</button><button class="btn btn-primary" id="sound-next">下一题 →</button><button class="btn btn-outline stop-audio">停止朗读</button></div><p id="sound-audio-note" class="audio-note" role="status"></p></article>
-      <article class="practice-card"><h2>跟我读一读</h2><p id="sound-tip"></p><div id="sound-pair" class="sound-options"></div><button class="btn btn-record" id="sound-rec">🎤 录下我读的声音</button><p id="sound-rec-status" role="status"></p><button class="btn btn-soft" id="sound-play-mine" hidden>听我读的</button><p class="privacy-note">辨音录音只供本次回放，不使用在线识别。读完再次点击结束，也会在 20 秒后停止。</p></article>
+      <article class="practice-card"><h2>跟我读一读</h2><p id="sound-tip"></p><div id="sound-pair" class="sound-options"></div><button class="btn btn-record" id="sound-rec">🎤 录下我读的声音</button><p id="sound-rec-status" role="status"></p><button class="btn btn-soft" id="sound-play-mine" hidden>听我读的</button><label class="setting-row" for="sound-assessment-word">这次跟读哪个词<select id="sound-assessment-word" class="big-select"></select></label><label class="recognition-choice"><input type="checkbox" id="sound-enable-assessment"> 可选：使用 Azure 英语发音评测</label><p id="sound-assessment-status" class="notice"></p><button class="btn btn-outline" id="sound-cancel-assessment" hidden>取消评测，保留录音</button><div id="sound-record-result" hidden aria-live="polite"><p id="sound-assessment-test-note" class="notice" hidden>界面测试数据：不是 Azure 的真实评测结果。</p><p>电脑听到的内容：</p><p id="sound-recognized-text" lang="en"></p><p id="sound-feedback-msg"></p><div id="sound-feedback-words" class="feedback-words"></div><details id="sound-assessment-details" hidden></details></div><p class="privacy-note">读完再次点击结束，最多录音20秒。仅在勾选发音评测且本机配置就绪后发送至 Azure；否则只供本次回放。本机不持久保存录音。</p></article>
     </section>
   </main>
 
   <dialog id="dialog-settings" aria-labelledby="settings-title"><div class="sheet-head"><h2 id="settings-title">字号与语速</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="setting-group">
     <label class="setting-row" for="sel-fontsize">文字大小<select id="sel-fontsize" class="big-select"><option value="1">大字</option><option value="1.14">更大</option><option value="1.28">特大</option></select></label>
     <label class="setting-row" for="sel-speed">朗读速度<select id="sel-speed" class="big-select"><option value="0.65">很慢</option><option value="0.8">慢速（推荐）</option><option value="0.95">常速</option></select></label>
+    <label class="setting-row" for="sel-audio-source">示范音来源<select id="sel-audio-source" class="big-select"><option value="qwen">千问 · 美式英语女教师</option><option value="browser">浏览器声音</option></select></label>
     <label class="setting-row" for="sel-voice">示范声音<select id="sel-voice" class="big-select"></select></label>
     <label class="setting-row">进入下一句时自动朗读<input id="chk-autospeak" type="checkbox"></label>
     <button class="btn btn-primary" id="btn-test-voice">🔊 试听声音</button><button class="btn btn-outline stop-audio">停止朗读</button><p id="settings-audio-note" class="audio-note" role="status"></p>
   </div></dialog>
-  <dialog id="dialog-help" aria-labelledby="help-title"><div class="sheet-head"><h2 id="help-title">怎么复习</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="help-body"><p><b>① 听一遍：</b>点“听一遍”，听英语怎么说。也可以展开逐词慢读。</p><p><b>② 跟着读：</b>自己说一遍。想听自己的声音时，再点录音，读完点结束。</p><p><b>③ 继续：</b>点“我练过了，下一句”。每组 5 句，练完可以休息。</p><p>电脑显示的是识别出的文字，可能听错，不能判断发音是否标准。不用追求分数，多听、多开口就好。</p><p>微信内无法播放或录音时，点右上角“…”选择“在浏览器中打开”。也可复制链接到 Safari、Chrome 或系统浏览器。</p><p>没有声音？先检查设备音量和静音开关，再点试听。仍然无声时，可换浏览器；句子和中文仍可阅读。</p></div></dialog>
+  <dialog id="dialog-help" aria-labelledby="help-title"><div class="sheet-head"><h2 id="help-title">怎么复习</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="help-body"><p><b>① 听一遍：</b>点“听一遍”，听英语怎么说。也可以展开逐词慢读。</p><p><b>② 跟着读：</b>自己说一遍。想听自己的声音时，再点录音，读完点结束。</p><p><b>③ 继续：</b>点“我练过了，下一句”。每组 5 句，练完可以休息。</p><p>本机配置 Azure 后，可查看英语单词与音素的发音疑点；结果可能受录音条件影响，不显示总分。选择“仅浏览器文字识别”时，只显示听到的文字，不能据此判断发音。不用录音也能完成复习。</p><p>微信内无法播放或录音时，点右上角“…”选择“在浏览器中打开”。也可复制链接到 Safari、Chrome 或系统浏览器。</p><p>没有声音？先检查设备音量和静音开关，再点试听。仍然无声时，可换浏览器；句子和中文仍可阅读。</p></div></dialog>
   <dialog id="dialog-done" aria-labelledby="done-heading"><div class="sheet-head"><h2 id="done-heading">这一组练完啦！</h2><button class="btn btn-outline" id="btn-close-done">关闭并返回首页</button></div><div id="done-body"></div><div class="done-actions"><button class="btn btn-primary" id="btn-done-continue">继续下一组</button><button class="btn btn-outline" id="btn-done-again">再练这一组</button><button class="btn btn-soft" id="btn-done-rest">休息，回首页</button></div></dialog>
   <dialog id="dialog-image" aria-labelledby="image-title"><div class="sheet-head"><h2 id="image-title">放大课件图片</h2><button class="btn btn-outline close-dialog">关闭</button></div><p id="image-description"></p><div class="image-scroll"><img id="expanded-image" alt=""></div><p>手机可用两指缩放；图片较宽时可左右移动查看。</p></dialog>
   <noscript><p class="notice">请在浏览器中开启 JavaScript，才能听读和练习。</p></noscript>
-  <script src="js/data.js?v=20261003-courses1"></script><script src="js/app.js?v=20261003-courses1"></script><script src="js/course.js?v=20261003-courses1"></script><script src="js/sound.js?v=20261003-courses1"></script>
+  <script src="js/data.js?v=20261103-beginner2"></script><script src="js/speech-services.js?v=20261103-beginner2"></script><script src="js/english-feedback.js?v=20261103-beginner2"></script><script src="js/app.js?v=20261103-beginner2"></script><script src="js/course.js?v=20261103-beginner2"></script><script src="js/sound.js?v=20261103-beginner2"></script>
 </body>
 </html>

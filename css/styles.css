@@ -692,6 +692,12 @@ dialog::backdrop {
 
 
 /* Eight-course catalog and source illustrations. */
+.feedback-suggestion {padding:16px;border:1px solid #c1c9b6;border-radius:12px;background:#f0f4e9;flex:1 1 260px;min-width:0}
+.feedback-suggestion p {margin:0 0 12px;overflow-wrap:anywhere}
+#assessment-details {margin:18px 0;padding:16px;border:1px solid #c1c9b6;border-radius:12px;overflow-wrap:anywhere}
+#assessment-details summary {cursor:pointer;min-height:44px;font-weight:600}
+.phoneme-row {padding:12px 0;border-bottom:1px solid #d4d8cc;overflow-wrap:anywhere}
+#sel-analysis-mode,#sel-audio-source {max-width:100%}
 .course-catalog {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 32px}
 .course-choice {text-align:left;border:2px solid var(--line);border-radius:18px;background:#fffdf8;padding:22px;min-height:140px;color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere}
 .course-choice[aria-pressed="true"] {border-color:var(--brand-deep);background:#f0f4e9}

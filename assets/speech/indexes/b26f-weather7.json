@@ -1,0 +1,772 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "afraid": {
+      "src": "assets/speech/clips/180366dd3b2cc124570a8ebf.mp3",
+      "text": "afraid",
+      "spokenText": "afraid",
+      "duration": 0.761,
+      "sha256": "572514f3c4d1be54727dfdfb20c1b70d0400be15dd2b61ef3a1d8ac2fbc1d6b6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "after": {
+      "src": "assets/speech/clips/f39592393ef0859cb196a526.mp3",
+      "text": "after",
+      "spokenText": "after",
+      "duration": 0.645,
+      "sha256": "ec609d382ab47d13f6bcc7e53a7250675064f7f34584be749c174df7d869aee3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "always": {
+      "src": "assets/speech/clips/9cdc6c47aa193ae7fdab6c57.mp3",
+      "text": "always",
+      "spokenText": "always",
+      "duration": 0.791,
+      "sha256": "e0c89cbec4dacb90ef78b412d5a7c7ac4e4249045db00ca7b2d4718783f058d3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "and": {
+      "src": "assets/speech/clips/6201111b83a0cb5b0922cb37.mp3",
+      "text": "and",
+      "spokenText": "and",
+      "duration": 0.32,
+      "sha256": "5247b19395dd6bbcb5c553c6386380f686544d216094f77f84dd502cf0e4ce6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "be": {
+      "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
+      "text": "be",
+      "spokenText": "be",
+      "duration": 0.5,
+      "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "because": {
+      "src": "assets/speech/clips/a511aeeeb8a119931a67038a.mp3",
+      "text": "because",
+      "spokenText": "because",
+      "duration": 0.708,
+      "sha256": "c5d86294375032e4023c2da1922693aa53f4b0c8d7bbbbbd0767ea8d47bfa013",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cloudy": {
+      "src": "assets/speech/clips/5e9562c786d9ca040985788b.mp3",
+      "text": "Cloudy",
+      "spokenText": "Cloudy",
+      "duration": 0.747,
+      "sha256": "c7a0d84cc7826adaf18309bbb9ec16b99e3dfddba137c175bc2ba7b175d0a517",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cloudy day": {
+      "src": "assets/speech/clips/8a04a362f6a065ed41d91709.mp3",
+      "text": "Cloudy day",
+      "spokenText": "Cloudy day",
+      "duration": 1.055,
+      "sha256": "775e41bb63b0997a552dddc36210a486b82aae23e499f0bdf36c329fa61a03bf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cold": {
+      "src": "assets/speech/clips/e272deecde720ffc773d7a6a.mp3",
+      "text": "Cold",
+      "spokenText": "Cold",
+      "duration": 0.717,
+      "sha256": "e1ea889b064598347d96182c38a45d5bb2352bc02f9ccb4614ab648bcc99b7d6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "day": {
+      "src": "assets/speech/clips/944c27e5b97ab7793e4b6e9f.mp3",
+      "text": "day",
+      "spokenText": "day",
+      "duration": 0.557,
+      "sha256": "7ebd52f8e9272be51ecac10697cbc1dc8faccb3e53e88a0658e85d6170ecf5d7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "downpour": {
+      "src": "assets/speech/clips/c551e04110f16364847b0617.mp3",
+      "text": "Downpour",
+      "spokenText": "Downpour",
+      "duration": 1.042,
+      "sha256": "1b1fec04bb234f70fd14a4ae9b2c6695472d7100984edeaa5de55b065a27e743",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drizzle": {
+      "src": "assets/speech/clips/424f22be65be224660c3d8a0.mp3",
+      "text": "Drizzle",
+      "spokenText": "Drizzle",
+      "duration": 0.712,
+      "sha256": "431e1e54b9038b71b0780a5d018c47e788eefeb5734daced7f6ec47f4baf5ed4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "during": {
+      "src": "assets/speech/clips/76678e40cf8bdb8a83501170.mp3",
+      "text": "during",
+      "spokenText": "during",
+      "duration": 0.568,
+      "sha256": "2d338e933f078cf43b3b6c0551008944f3cc8fb035ca3653667ad296abea0586",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fall": {
+      "src": "assets/speech/clips/2dc46af1b78c32dfe99dedfb.mp3",
+      "text": "fall",
+      "spokenText": "fall",
+      "duration": 0.683,
+      "sha256": "f9df3e65a3765bc0939480fe0c47b17ac78514e909cbe750c21c36650dbc4fd2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "foggy": {
+      "src": "assets/speech/clips/22f44dee8d6e393f6a4679c2.mp3",
+      "text": "Foggy",
+      "spokenText": "Foggy",
+      "duration": 0.807,
+      "sha256": "6515d265036c62dbb251046cd94765bf61f36183e8816514a7ac029cf2bfd8af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ground": {
+      "src": "assets/speech/clips/dbb3b50e59c7326b2ff7d661.mp3",
+      "text": "ground",
+      "spokenText": "ground",
+      "duration": 0.844,
+      "sha256": "c800fab58574c25dabdcf6a94efb6bfad24c7881a712fdd8d17e706580152860",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hot": {
+      "src": "assets/speech/clips/7f5d1618e7d28cc7bf327886.mp3",
+      "text": "Hot",
+      "spokenText": "Hot",
+      "duration": 0.591,
+      "sha256": "143dc6a442e6b37de95e78805d75b5770b956da6af272c8a23d68562b43f5e65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i like winter because it's cold.": {
+      "src": "assets/speech/clips/462114748993649bd19c8611.mp3",
+      "text": "I like winter because it’s cold.",
+      "spokenText": "I like winter because it's cold.",
+      "duration": 2.152,
+      "sha256": "1f35362b3e2b0123dcaa52b21702032c5181284e84fdd32808ed0d93bcc33489",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "in": {
+      "src": "assets/speech/clips/582967534d0f909d196b97f9.mp3",
+      "text": "in",
+      "spokenText": "in",
+      "duration": 0.357,
+      "sha256": "0e483e7fa2cc312b50772b609dc7fb021816fea5cd34b16c064d0799b4f67fe3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it": {
+      "src": "assets/speech/clips/2ad8a7049d7c5511ac254f5f.mp3",
+      "text": "it",
+      "spokenText": "it",
+      "duration": 0.317,
+      "sha256": "ee250954d17a7e51fd6550352ca12c7693ea49875dbc3488ddc75cea701addaf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is often rainy in london": {
+      "src": "assets/speech/clips/74176e2a24f4e229358f17da.mp3",
+      "text": "It is often rainy in London",
+      "spokenText": "It is often rainy in London",
+      "duration": 1.875,
+      "sha256": "ce9e19d5749843b64a547b1f8435cce034450c9d5dd76ef86cf11ead6f5a9332",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is sunny outside.": {
+      "src": "assets/speech/clips/3aa6651bc8bea130d407fe39.mp3",
+      "text": "It is sunny outside.",
+      "spokenText": "It is sunny outside.",
+      "duration": 1.476,
+      "sha256": "07397876eb530627054238ecdc993a280004287ab62de469e16aed9a320be314",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is super windy.": {
+      "src": "assets/speech/clips/8765498a3e031d3266d45726.mp3",
+      "text": "It is super windy.",
+      "spokenText": "It is super windy.",
+      "duration": 1.577,
+      "sha256": "1bbbe266f5b0855edb0edb2ce14ce301cf280965ca7a484405c1dd7c062ecb8b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it showered outside just then.": {
+      "src": "assets/speech/clips/390f38944244ec8f90076502.mp3",
+      "text": "It showered outside just then.",
+      "spokenText": "It showered outside just then.",
+      "duration": 2.18,
+      "sha256": "e16c195c506d735ee9eca3b3c816bf5028338f1df9f6a87293a899764f83aebc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it will be a cloudy day tomorrow": {
+      "src": "assets/speech/clips/70bd46b0d79edc93567531cc.mp3",
+      "text": "It will be a cloudy day tomorrow",
+      "spokenText": "It will be a cloudy day tomorrow",
+      "duration": 2.213,
+      "sha256": "ec8a9db7aeb532d0006f1d2aedf97e7b9db56ffa33ebe284e74c5de0a5cb98fe",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's": {
+      "src": "assets/speech/clips/24ceef1cb6b0cbc0b3321021.mp3",
+      "text": "it’s",
+      "spokenText": "it's",
+      "duration": 0.355,
+      "sha256": "460c10677f6097f28713e42697fe9e57a71600b25ef7654810abdbca6c5e4bc2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's cloudy outside": {
+      "src": "assets/speech/clips/5bb846adfe0624e80ba9cbdc.mp3",
+      "text": "It’s cloudy outside",
+      "spokenText": "It's cloudy outside",
+      "duration": 1.549,
+      "sha256": "93ec55e6e9626815d9146475b0f2a3b2815e3bd250ed06d948f81cef7b52e335",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's only a drizzle": {
+      "src": "assets/speech/clips/cc6d1aad1ce7cb717039e06f.mp3",
+      "text": "It's only a drizzle",
+      "spokenText": "It's only a drizzle",
+      "duration": 1.291,
+      "sha256": "f9729a03de100cdf31b07413132bdc48807459718f22280737ba19228c98fdbe",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's really hot in the summer.": {
+      "src": "assets/speech/clips/f22b791f463636ec1579f208.mp3",
+      "text": "It’s really hot in the summer.",
+      "spokenText": "It's really hot in the summer.",
+      "duration": 1.828,
+      "sha256": "66ee7070b4ad93ea4f22a53dd9096a50b8030985b18a904fa24ee26b8adc0223",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's snowing outside": {
+      "src": "assets/speech/clips/f15d63a1c99935e10b5632c6.mp3",
+      "text": "It’s snowing outside",
+      "spokenText": "It's snowing outside",
+      "duration": 1.678,
+      "sha256": "054a2734796a1d2750327692df7fa89ad05cf99ed3967fd2549e89d3d8bf6cc7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it's usually foggy in the morning.": {
+      "src": "assets/speech/clips/377e278bc65c263407464191.mp3",
+      "text": "It’s usually foggy in the morning.",
+      "spokenText": "It's usually foggy in the morning.",
+      "duration": 2.204,
+      "sha256": "219ede49fd1b1c314f1188d9c208b06316841f06c0c8c0f70efd6f45820d04f4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "just": {
+      "src": "assets/speech/clips/b2c66dfd45dd07f58d2246b6.mp3",
+      "text": "just",
+      "spokenText": "just",
+      "duration": 0.58,
+      "sha256": "f8cd00c79526ac45aeb49496a4e0fa2820acf1dacd36bab96b3918e16b651f36",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lightning": {
+      "src": "assets/speech/clips/01db71ab8048f74a4b92c26b.mp3",
+      "text": "Lightning",
+      "spokenText": "Lightning",
+      "duration": 0.823,
+      "sha256": "e5b8c0925185bf09022f837c0e2cb2d5f7788254a6dc019391081676cfe483ff",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "london": {
+      "src": "assets/speech/clips/6089854c94ca5454b76be675.mp3",
+      "text": "London",
+      "spokenText": "London",
+      "duration": 0.734,
+      "sha256": "8cc4e83e7b9de714cad514fec75b766f9ea3c0be5fd5d418ed0419b37e0f0af4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "mild": {
+      "src": "assets/speech/clips/8290c583738717f6ceea216b.mp3",
+      "text": "Mild",
+      "spokenText": "Mild",
+      "duration": 0.667,
+      "sha256": "62e3d8e9998354fa4f6b6afc326be28c5fec4089ed8d96a00f5f0052d52e9ec0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "morning": {
+      "src": "assets/speech/clips/c23b31a0179b550f8a18fb06.mp3",
+      "text": "morning",
+      "spokenText": "morning",
+      "duration": 0.808,
+      "sha256": "856dc40e246c94a5c83a39841d708c4352887812375433b27d4accbc5a53af39",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my pets are afraid of thunderstorms": {
+      "src": "assets/speech/clips/f8c4e75dda61ec47c3594a98.mp3",
+      "text": "My pets are afraid of thunderstorms",
+      "spokenText": "My pets are afraid of thunderstorms",
+      "duration": 2.526,
+      "sha256": "2adad9134fff50c66478843f19a4344dd2e40a53b22ebc285fa265f2d2ddd036",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "of": {
+      "src": "assets/speech/clips/28391d3bc64ec15cbb090426.mp3",
+      "text": "of",
+      "spokenText": "of",
+      "duration": 0.323,
+      "sha256": "c9f5bf2ed7b9c9272c490d37e98b7494ba6adec291e0a22ac0314e0a3d8b0220",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "often": {
+      "src": "assets/speech/clips/93c68148f4acfe0d728451ad.mp3",
+      "text": "often",
+      "spokenText": "often",
+      "duration": 0.796,
+      "sha256": "92ef8c275087a8bdcee1009bc1b8f4822eca1a3739314118ee30a3207b753f52",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "on": {
+      "src": "assets/speech/clips/b8d31e852725afb1e26d53ba.mp3",
+      "text": "on",
+      "spokenText": "on",
+      "duration": 0.572,
+      "sha256": "33d6bae1cab30b5568725e20750ace5cb69337a59e3a262982e6422512b09e48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "only": {
+      "src": "assets/speech/clips/f905b19542ed08c9a9c26543.mp3",
+      "text": "only",
+      "spokenText": "only",
+      "duration": 0.953,
+      "sha256": "99aa38b8fa7753f97a98154feeff99b40e5a0bde98176067d94c9428e3bd0b7b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "outside": {
+      "src": "assets/speech/clips/31207a2065f46a5b948fce6f.mp3",
+      "text": "outside",
+      "spokenText": "outside",
+      "duration": 0.867,
+      "sha256": "c71118a1de4cbb6d7e0f1ac9832f240144f580ab4a998085b443d4f1583053c6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pets": {
+      "src": "assets/speech/clips/3be1d422a46085e17f4a19d3.mp3",
+      "text": "pets",
+      "spokenText": "pets",
+      "duration": 0.48,
+      "sha256": "105a8e8a7ae678dec506f99bcf960d3eea124424c237790d734022099e353e43",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rain": {
+      "src": "assets/speech/clips/319b44c570a417ff3444896c.mp3",
+      "text": "Rain",
+      "spokenText": "Rain",
+      "duration": 0.998,
+      "sha256": "4cfab38fbeee409e5fd16ad903124aa9e5cb0f08fa0882158f11a5548a919ea6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rainbow": {
+      "src": "assets/speech/clips/8fced00b6ce281456d69daef.mp3",
+      "text": "Rainbow",
+      "spokenText": "Rainbow",
+      "duration": 0.899,
+      "sha256": "5c5a7f85cd9ec81f902042a5c8f3c7dc62305ce0fbd3aba229d3a144add444c5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "raining": {
+      "src": "assets/speech/clips/51652912b8f311dc4d47b6c5.mp3",
+      "text": "Raining",
+      "spokenText": "Raining",
+      "duration": 0.79,
+      "sha256": "43db81ae17e9124ef23ec8a57cfedb1228f35c0e1b387f22d6628c59ab6e0c2e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rainy": {
+      "src": "assets/speech/clips/7b9e10dfed0288d691f7de74.mp3",
+      "text": "Rainy",
+      "spokenText": "Rainy",
+      "duration": 0.698,
+      "sha256": "bac2472b4c63d74d42be91eaa82899b0655c021d0ebd17feabf306d8afc618cf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "really": {
+      "src": "assets/speech/clips/db8ffbe1cd19708b8ffbec1d.mp3",
+      "text": "really",
+      "spokenText": "really",
+      "duration": 0.781,
+      "sha256": "460902bcc2f9e84aec9a71b29100ed3f767c2d97e6094f034cff589b2b65b78a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shower": {
+      "src": "assets/speech/clips/528159b45697166be9a6bc3c.mp3",
+      "text": "Shower",
+      "spokenText": "Shower",
+      "duration": 0.829,
+      "sha256": "15a3a74eb2c070fa807beabc2c042676f0b9b79a19eaebe45d9d4a08300958f7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "showered": {
+      "src": "assets/speech/clips/ccb9542ebcdf9915c2345b4e.mp3",
+      "text": "showered",
+      "spokenText": "showered",
+      "duration": 0.765,
+      "sha256": "6cc9c44943a804db6cf381182b3e11881ca48c6a5a4e919dfff0e2a1bc9c9d8f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "snow": {
+      "src": "assets/speech/clips/a746222f09d85605c52d4e63.mp3",
+      "text": "Snow",
+      "spokenText": "Snow",
+      "duration": 0.844,
+      "sha256": "281d5fe3457655b92e04248fcd98ba88384d5d57625a85a4327bc82e99adabc4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "snowing": {
+      "src": "assets/speech/clips/adbb073df6f02b0d26e50173.mp3",
+      "text": "Snowing",
+      "spokenText": "Snowing",
+      "duration": 0.926,
+      "sha256": "1c2f2300af9883169886fdc7f2b5ed5698ec3c192935f52fb8c6d6858fa40865",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "snowy": {
+      "src": "assets/speech/clips/99f72d7e511685bae6517db8.mp3",
+      "text": "Snowy",
+      "spokenText": "Snowy",
+      "duration": 0.872,
+      "sha256": "fc529d62c1e2a3317dc171e75a312eef8c37a9eb49390d88dfefbd783c4b5d44",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "summer": {
+      "src": "assets/speech/clips/e83664255c6963e962bb20f9.mp3",
+      "text": "summer",
+      "spokenText": "summer",
+      "duration": 0.815,
+      "sha256": "53467ceb60f300a216a3a375cda499e95487968cff8362797b9fe0ca49217483",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sunny": {
+      "src": "assets/speech/clips/c2333a7e3a607935c67c1e6f.mp3",
+      "text": "Sunny",
+      "spokenText": "Sunny",
+      "duration": 0.732,
+      "sha256": "152758bcfe7a2ac37292655a7f6402594f34a02954b7f9b389fc7311ae13c854",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sunny day": {
+      "src": "assets/speech/clips/d92a2d0d6438bec2230d7415.mp3",
+      "text": "Sunny day",
+      "spokenText": "Sunny day",
+      "duration": 1.106,
+      "sha256": "f90323e876fcfb88917ba6582e06d70126558fca197d77ff5d32f0e93646e19d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "super": {
+      "src": "assets/speech/clips/73d1b1b1bc1dabfb97f216d8.mp3",
+      "text": "super",
+      "spokenText": "super",
+      "duration": 1.235,
+      "sha256": "83472cf80bc98b13e3ad43f32d36a97da0ad29ffbcb03898fe77aeb0cc796a02",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you": {
+      "src": "assets/speech/clips/844347e54f00c4b97fe47369.mp3",
+      "text": "Thank you",
+      "spokenText": "Thank you",
+      "duration": 0.913,
+      "sha256": "b54e9233ef37474f6e3eaf91d5c09fd28dad68845f9ae813e565760df1086750",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the weather is always mild in fall.": {
+      "src": "assets/speech/clips/148d7570034f2cb0514156ba.mp3",
+      "text": "The weather is always mild in fall.",
+      "spokenText": "The weather is always mild in fall.",
+      "duration": 2.755,
+      "sha256": "0993a019c5f1ed7e21af7042fcbb653fb1d17c896fd75e6580e99dadeb6e63a0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "then": {
+      "src": "assets/speech/clips/21af6f1260f927f5b9b3ff5c.mp3",
+      "text": "then",
+      "spokenText": "then",
+      "duration": 0.592,
+      "sha256": "cfa336c8ba45dbbe9540b77819d31191ac10548f5975f3fcb0255d23e383f527",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there": {
+      "src": "assets/speech/clips/e244f187f696561d5fd7e00f.mp3",
+      "text": "there",
+      "spokenText": "there",
+      "duration": 0.481,
+      "sha256": "02608f0e12bd6171d5130cf4f86db2b659aa6d4b99bec18792a1ca405d05dadb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there is lightning and thunder during a thunderstorm.": {
+      "src": "assets/speech/clips/24d1a22bcf1a750a40778ee8.mp3",
+      "text": "There is lightning and thunder during a thunderstorm.",
+      "spokenText": "There is lightning and thunder during a thunderstorm.",
+      "duration": 3.119,
+      "sha256": "9c7416462c215d3e629e1afba8fcda8bb238aa79bf6fad4c9a47d0223e03edb5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there is snow on the ground": {
+      "src": "assets/speech/clips/3c46f7c35c2d601fe1e675f5.mp3",
+      "text": "There is snow on the ground",
+      "spokenText": "There is snow on the ground",
+      "duration": 1.791,
+      "sha256": "93020bc3fa3fc835b8a9e2bfe3fe9ca6c32f91343c6d1b7d805959bab9201b5c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there will always be a rainbow after rain": {
+      "src": "assets/speech/clips/cc3ecef6358407b53b5eeccd.mp3",
+      "text": "There will always be a rainbow after rain",
+      "spokenText": "There will always be a rainbow after rain",
+      "duration": 2.696,
+      "sha256": "c187fd04e0e8d245e9d22923dbc1f9025a32c1a4e64ffb139a23ce4511245832",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there will be a downpour today.": {
+      "src": "assets/speech/clips/47a0a0828ef02713cb47e0c6.mp3",
+      "text": "There will be a downpour today.",
+      "spokenText": "There will be a downpour today.",
+      "duration": 1.961,
+      "sha256": "bb043afc1ba1b108501c91bd2a5de2fed5d69716d48a619ade2e037e1e693a4b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thunder": {
+      "src": "assets/speech/clips/49eff747f7b66f70133bfe00.mp3",
+      "text": "Thunder",
+      "spokenText": "Thunder",
+      "duration": 0.86,
+      "sha256": "ec21daa57dd4ef5d6b7f703308e5720adbe66fe70b7ba22f11b5f8a507baacea",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thunderstorm": {
+      "src": "assets/speech/clips/e3dd6fdb8a071c394f7d6e1e.mp3",
+      "text": "Thunderstorm",
+      "spokenText": "Thunderstorm",
+      "duration": 1.111,
+      "sha256": "64c24e87243cf3771acfacc38c1d80ab5a0a2c66fafc105887bdc2c1ecba1cd9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thunderstorms": {
+      "src": "assets/speech/clips/48f700818b791eba3d082a74.mp3",
+      "text": "thunderstorms",
+      "spokenText": "thunderstorms",
+      "duration": 1.158,
+      "sha256": "52c13115d540de088551c2362d5b6d0496d01f677ce4d77d63eeb3f4b62fc0bf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "today": {
+      "src": "assets/speech/clips/e0f4f767ac88a9303e731784.mp3",
+      "text": "today",
+      "spokenText": "today",
+      "duration": 0.742,
+      "sha256": "a0f9560c1f49fa0ae3625d218691e7d4cd7150af02c0b7870119525fbfce3464",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "today is a sunny day": {
+      "src": "assets/speech/clips/2f42339caedbac5be9564264.mp3",
+      "text": "Today is a sunny day",
+      "spokenText": "Today is a sunny day",
+      "duration": 1.694,
+      "sha256": "477e49bd000825577e18b13334706ae0cb1d05caf1fc45ec91521af30af66fb6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tomorrow": {
+      "src": "assets/speech/clips/bafd151a86f9a573b153e76e.mp3",
+      "text": "Tomorrow",
+      "spokenText": "Tomorrow",
+      "duration": 0.781,
+      "sha256": "86b9bf2e65198d4adbc60331a9374d4337873e11a0fa170ff108e3b3b0bf12a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "translate practice": {
+      "src": "assets/speech/clips/cea2dd53c91e6520829fecfb.mp3",
+      "text": "Translate Practice",
+      "spokenText": "Translate Practice",
+      "duration": 1.37,
+      "sha256": "6cd5056fd0283ca572c374d619c427af9e9ea09ed56e38f1c516b3f51aea6614",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "usually": {
+      "src": "assets/speech/clips/ceb1e2514a1f1b4530979dc2.mp3",
+      "text": "usually",
+      "spokenText": "usually",
+      "duration": 0.816,
+      "sha256": "1d1dbb701b97508d5875c11a5aaebf79dca43883d491deea9aa23ba5847bb5b5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vocabulary": {
+      "src": "assets/speech/clips/0c7e0de28a70f3c4f8d98ff2.mp3",
+      "text": "Vocabulary",
+      "spokenText": "Vocabulary",
+      "duration": 1.003,
+      "sha256": "65eb3eeed1d6655cb4903552e9909f7134c24716564cacfe4549094af662e3a9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "weather": {
+      "src": "assets/speech/clips/e5e72beb4e3c6926d3dc9e3e.mp3",
+      "text": "Weather",
+      "spokenText": "Weather",
+      "duration": 0.718,
+      "sha256": "ebaa82b183f96902cce356dbe37cafb7ad879e1f04ad227e772569d7c5b56ab1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "will": {
+      "src": "assets/speech/clips/bc16f5825a9dafc8c245dc7c.mp3",
+      "text": "will",
+      "spokenText": "will",
+      "duration": 0.397,
+      "sha256": "ba21d5f5c49d8b0745d2f13765d5b7a7494f25ecbfebe1e621eafe6337145d48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "windy": {
+      "src": "assets/speech/clips/87480c5a4819536e47c0b0f7.mp3",
+      "text": "Windy",
+      "spokenText": "Windy",
+      "duration": 0.691,
+      "sha256": "cf3b1f2cdd6f1a11521a86926a3a453aa57348bdc662aa6297efc13e1b87c986",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "winter": {
+      "src": "assets/speech/clips/30c5461fc27b84f1f1ad0a83.mp3",
+      "text": "winter",
+      "spokenText": "winter",
+      "duration": 0.761,
+      "sha256": "2aef971c45ad23773eec6ef70df129f3f8838ea0afe39eed049b6d89f5ee623a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

@@ -1,0 +1,899 @@
+{
+  "id": "b26f-colors5",
+  "number": 5,
+  "title": "第5课 · 颜色",
+  "name": "颜色",
+  "titleEn": "Learning the Colors!",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 19,
+  "itemCount": 36,
+  "data": "courses/b26f-colors5.json",
+  "download": "docs/b26f-colors5.pptx",
+  "downloadBytes": 19547279,
+  "sourceUrl": "https://docs.google.com/presentation/d/1bwaWUrLcotnf3Y_hpMLyMecMsRvQQYQdsVL2BnKIXRM/edit",
+  "sourceSha256": "0bb67ed4718f790b0b994868cbe4c9ed39f8fdaf713d057c5a58dfd4d47a9151",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "bd19bc6d6def4c0d93fb48b45833bf21693ea4c31553c4df5ee1ad06f5838f04",
+  "items": [
+    {
+      "en": "Red",
+      "zh": "红色",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "hint": "瑞德"
+    },
+    {
+      "en": "This apple is red",
+      "zh": "这个苹果是红色的。",
+      "kind": "example",
+      "sourcePage": 3
+    },
+    {
+      "en": "Orange",
+      "zh": "橘色",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "hint": "奥润吉"
+    },
+    {
+      "en": "This orange is orange.",
+      "zh": "这个橘子是橘色的。",
+      "kind": "example",
+      "sourcePage": 4
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "hint": "耶楼"
+    },
+    {
+      "en": "This banana is yellow.",
+      "zh": "这个香蕉是黄色的。",
+      "kind": "example",
+      "sourcePage": 5
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "hint": "格林"
+    },
+    {
+      "en": "This tree is green.",
+      "zh": "这棵树是绿色的。",
+      "kind": "example",
+      "sourcePage": 6
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "hint": "布鲁"
+    },
+    {
+      "en": "The sky is blue.",
+      "zh": "天是蓝色的。",
+      "kind": "example",
+      "sourcePage": 7
+    },
+    {
+      "en": "purple",
+      "zh": "紫色",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "hint": "珀坡"
+    },
+    {
+      "en": "The shirt is purple.",
+      "zh": "这件衣服是紫色的。",
+      "kind": "example",
+      "sourcePage": 8
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "hint": "拼克"
+    },
+    {
+      "en": "The flowers are pink.",
+      "zh": "这些花是粉色的。",
+      "kind": "example",
+      "sourcePage": 9
+    },
+    {
+      "en": "Black",
+      "zh": "黑色",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "hint": "布莱克"
+    },
+    {
+      "en": "The smoke is black.",
+      "zh": "烟是黑色的。",
+      "kind": "example",
+      "sourcePage": 10
+    },
+    {
+      "en": "Grey",
+      "zh": "灰色",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "hint": "格瑞"
+    },
+    {
+      "en": "The cat is grey.",
+      "zh": "这只猫是灰色的。",
+      "kind": "example",
+      "sourcePage": 11
+    },
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "kind": "vocabulary",
+      "sourcePage": 12,
+      "hint": "够欧德"
+    },
+    {
+      "en": "My favorite bracelet is gold.",
+      "zh": "我最喜欢的手链是金色的。",
+      "kind": "example",
+      "sourcePage": 12
+    },
+    {
+      "en": "Silver",
+      "zh": "银色",
+      "kind": "vocabulary",
+      "sourcePage": 13,
+      "hint": "西欧沃儿"
+    },
+    {
+      "en": "The moon is silver.",
+      "zh": "月亮是银色的。",
+      "kind": "example",
+      "sourcePage": 13
+    },
+    {
+      "en": "Bright",
+      "zh": "亮",
+      "kind": "vocabulary",
+      "sourcePage": 14,
+      "hint": "布赖特"
+    },
+    {
+      "en": "This color is very bright.",
+      "zh": "这个颜色很亮。",
+      "kind": "example",
+      "sourcePage": 14
+    },
+    {
+      "en": "Dull",
+      "zh": "暗",
+      "kind": "vocabulary",
+      "sourcePage": 15,
+      "hint": "达欧"
+    },
+    {
+      "en": "The silver is dull.",
+      "zh": "银色是暗的。",
+      "kind": "example",
+      "sourcePage": 15
+    },
+    {
+      "en": "My favorite color is …",
+      "zh": "我最喜欢的颜色是……",
+      "kind": "example",
+      "sourcePage": 16
+    },
+    {
+      "en": "Light",
+      "zh": "浅色",
+      "kind": "vocabulary",
+      "sourcePage": 17
+    },
+    {
+      "en": "Your clothes are a light color.",
+      "zh": "你的衣服是浅色的。",
+      "kind": "example",
+      "sourcePage": 17
+    },
+    {
+      "en": "Dark",
+      "zh": "深色",
+      "kind": "vocabulary",
+      "sourcePage": 17
+    },
+    {
+      "en": "Your clothes are a dark color.",
+      "zh": "你的衣服颜色很深。",
+      "kind": "example",
+      "sourcePage": 17
+    },
+    {
+      "en": "Why is that your favorite color?",
+      "zh": "为什么这是你最喜欢的颜色？",
+      "kind": "example",
+      "sourcePage": 18
+    },
+    {
+      "en": "It is pretty",
+      "zh": "很漂亮。",
+      "kind": "example",
+      "sourcePage": 18
+    },
+    {
+      "en": "It brings fortune",
+      "zh": "它能带来好运。",
+      "kind": "example",
+      "sourcePage": 18
+    },
+    {
+      "en": "It reminds me of…",
+      "zh": "让我想起来……",
+      "kind": "example",
+      "sourcePage": 18
+    },
+    {
+      "en": "It looks good on me",
+      "zh": "我穿上很漂亮。",
+      "kind": "example",
+      "sourcePage": 18
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Learning the Colors!",
+        "zh": "初级班 · 第5课 · 颜色"
+      },
+      "lines": [
+        {
+          "en": "Learning the Colors!",
+          "zh": "学习颜色",
+          "py": ""
+        },
+        {
+          "en": "By: Emma",
+          "zh": "张怡旖",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Learning the Colors!\n学习颜色",
+        "By: Emma\n张怡旖\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5a00d2d924b982388743185a.webp",
+          "alt": "初级班颜色：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "内容"
+      },
+      "lines": [
+        {
+          "en": "Contents–",
+          "zh": "内容",
+          "py": ""
+        },
+        {
+          "en": "Learn colors–",
+          "zh": "学习颜色",
+          "py": ""
+        },
+        {
+          "en": "Learn simple phrases–",
+          "zh": "学习简单的句子",
+          "py": ""
+        },
+        {
+          "en": "Split up into small groups–",
+          "zh": "分成小组",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Contents– 内容 ",
+        "Learn colors– 学习颜色 \nLearn simple phrases– 学习简单的句子 \nSplit up into small groups– 分成小组"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-36865c07cf6426649c366165.webp",
+          "alt": "初级班颜色：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Red",
+        "zh": "红色",
+        "hint": "瑞德"
+      },
+      "lines": [
+        {
+          "en": "This apple is red",
+          "zh": "这个苹果是红色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "听起来像：瑞德",
+        "Red– 红色\n这个 苹果 是红色的 。\nThis apple is red "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5f143ccac5bb94232d45d92a.webp",
+          "alt": "初级班颜色：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Orange",
+        "zh": "橘色",
+        "hint": "奥润吉"
+      },
+      "lines": [
+        {
+          "en": "This orange is orange.",
+          "zh": "这个橘子是橘色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "听起来像：奥润吉\n\n\n",
+        "Orange – 橘色\n\n这个 橘子 是 橘色的 。\nThis orange is orange. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2f0e10b053dff135ac7a8220.webp",
+          "alt": "初级班颜色：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Yellow",
+        "zh": "黄色",
+        "hint": "耶楼"
+      },
+      "lines": [
+        {
+          "en": "This banana is yellow.",
+          "zh": "这个香蕉是黄色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "这个香蕉是黄色的 。\nThis banana is yellow.",
+        "Yellow– 黄色 ",
+        "听起来像：耶楼"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-3f8eb78d296b9b519717d29e.webp",
+          "alt": "初级班颜色：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Green",
+        "zh": "绿色",
+        "hint": "格林"
+      },
+      "lines": [
+        {
+          "en": "This tree is green.",
+          "zh": "这棵树是绿色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "这棵树是绿色的 。\nThis tree is green.",
+        "Green - 绿色 ",
+        "听起来像：格林"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-74cb404d43ac1f1c3d586960.webp",
+          "alt": "初级班颜色：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Blue",
+        "zh": "蓝色",
+        "hint": "布鲁"
+      },
+      "lines": [
+        {
+          "en": "The sky is blue.",
+          "zh": "天是蓝色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "天 是蓝色的 。\nThe sky is blue.",
+        "Blue -蓝色 ",
+        "听起来像：布鲁"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a6a5547b4d8726ff57f6bb88.webp",
+          "alt": "初级班颜色：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "purple",
+        "zh": "紫色",
+        "hint": "珀坡"
+      },
+      "lines": [
+        {
+          "en": "The shirt is purple.",
+          "zh": "这件衣服是紫色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "这件衣服 是紫色的 。\nThe shirt is purple.",
+        "purple -紫色 ",
+        "听起来像：珀坡"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ff65b333621b5acdd21c1c28.webp",
+          "alt": "初级班颜色：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Pink",
+        "zh": "粉色",
+        "hint": "拼克"
+      },
+      "lines": [
+        {
+          "en": "The flowers are pink.",
+          "zh": "这些花是粉色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "这些 花是粉色的 。\nThe flowers are pink。\n",
+        "Pink- 粉色 \n",
+        "听起来像：拼克"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-68cb8cb40703216cb32a53d3.webp",
+          "alt": "初级班颜色：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Black",
+        "zh": "黑色",
+        "hint": "布莱克"
+      },
+      "lines": [
+        {
+          "en": "The smoke is black.",
+          "zh": "烟是黑色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "\nThe smoke is black.\n烟是黑色的。\n",
+        "Black - 黑色 ",
+        "听起来像：布莱克"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6f68850c0ddf637584c43b1a.webp",
+          "alt": "初级班颜色：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Grey",
+        "zh": "灰色",
+        "hint": "格瑞"
+      },
+      "lines": [
+        {
+          "en": "The cat is grey.",
+          "zh": "这只猫是灰色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "The cat is grey。\n这只猫是灰色的 。",
+        "Grey - 灰色  ",
+        "听起来像：格瑞"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b828301d1b463eba1f120baa.webp",
+          "alt": "初级班颜色：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "Gold",
+        "zh": "金色",
+        "hint": "够欧德"
+      },
+      "lines": [
+        {
+          "en": "My favorite bracelet is gold.",
+          "zh": "我最喜欢的手链是金色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "我最喜欢的 手链 是 金色的 。\nMy favorite bracelet is gold.  ",
+        "Gold- 金色   Gold",
+        "听起来像：够欧德"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-973b14657b89a90a8fc7df43.webp",
+          "alt": "初级班颜色：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "Silver",
+        "zh": "银色",
+        "hint": "西欧沃儿"
+      },
+      "lines": [
+        {
+          "en": "The moon is silver.",
+          "zh": "月亮是银色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "月亮是银色的 。\nThe moon is silver.",
+        "Silver- 银色 ",
+        "听起来像：西欧沃儿"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-61e1320eecc9e639286d0a4b.webp",
+          "alt": "初级班颜色：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "Bright",
+        "zh": "亮",
+        "hint": "布赖特"
+      },
+      "lines": [
+        {
+          "en": "This color is very bright.",
+          "zh": "这个颜色很亮。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "这个颜色很亮 。\nThis color is very bright。",
+        "Bright -  亮       Bright  ",
+        "听起来像：布赖特"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-cb6a030b4857a6ee1285819d.webp",
+          "alt": "初级班颜色：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "Dull",
+        "zh": "暗",
+        "hint": "达欧"
+      },
+      "lines": [
+        {
+          "en": "The silver is dull.",
+          "zh": "银色是暗的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "The silver is dull.\n银色是暗的",
+        "Dull  dull -暗\n\n\n ",
+        "听起来像：达欧"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-74d0e842c5bed71b16963e2b.webp",
+          "alt": "初级班颜色：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "Everyone answer this question!",
+        "zh": "大家回答。",
+        "kind": "instruction",
+        "practice": false
+      },
+      "lines": [
+        {
+          "en": "My favorite color is …",
+          "zh": "我最喜欢的颜色是……",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Everyone answer this question!\n大家回答 。",
+        "My favorite color is …\n我最喜欢的颜色是 。。。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-def9ecd5213fac1b71cd6b43.webp",
+          "alt": "初级班颜色：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "word",
+      "head": {
+        "en": "Light VS. Dark",
+        "zh": "浅色与深色",
+        "kind": "instruction",
+        "practice": false,
+        "hint": "赖特；达克"
+      },
+      "lines": [
+        {
+          "en": "Light",
+          "zh": "浅色"
+        },
+        {
+          "en": "Your clothes are a light color.",
+          "zh": "你的衣服是浅色的。",
+          "kind": "example"
+        },
+        {
+          "en": "Dark",
+          "zh": "深色"
+        },
+        {
+          "en": "Your clothes are a dark color.",
+          "zh": "你的衣服颜色很深。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Light - 浅色 \n你的衣服是浅色的 。\nYour clothes are a light color. \nDark - 深色 \n你的衣服颜色很深 。\nYour clothes are a dark color.",
+        "Light VS. Dark",
+        "听起来像：赖特",
+        "听起来像：达克"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fe0bbac583d0319c9e9e38dd.webp",
+          "alt": "初级班颜色：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "word",
+      "head": {
+        "en": "Why is that your favorite color?",
+        "zh": "为什么这是你最喜欢的颜色？",
+        "kind": "example"
+      },
+      "lines": [
+        {
+          "en": "It is pretty",
+          "zh": "很漂亮。",
+          "kind": "example"
+        },
+        {
+          "en": "It brings fortune",
+          "zh": "它能带来好运。",
+          "kind": "example"
+        },
+        {
+          "en": "It reminds me of…",
+          "zh": "让我想起来……",
+          "kind": "example"
+        },
+        {
+          "en": "It looks good on me",
+          "zh": "我穿上很漂亮。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "It is pretty (很漂亮 。）\nIt brings fortune （它能带来好运。）\nIt reminds me of… （让我想起来 。。。）\nIt looks good on me (我穿上很漂亮 。）",
+        "Why is that your favorite color?\n为什么这是你最喜欢的颜色？\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-222c447628f44b32f05ef94b.webp",
+          "alt": "初级班颜色：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "谢谢 ！"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "谢谢 ！",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "谢谢 ！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-f36dcb9eb44806d409771368.webp",
+          "alt": "初级班颜色：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

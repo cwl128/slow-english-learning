@@ -1,0 +1,1834 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "1. vocabulary": {
+      "src": "assets/speech/clips/a759beb6bb4111e24299118e.mp3",
+      "text": "1. Vocabulary",
+      "spokenText": "one. Vocabulary",
+      "duration": 1.956,
+      "sha256": "59d4303b246750aadf3f5340be1837413cc01174eff4bad08da08fdd35f41b11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "2. translate to english": {
+      "src": "assets/speech/clips/b363c67c811598a449855f3f.mp3",
+      "text": "2. Translate to English",
+      "spokenText": "two. Translate to English",
+      "duration": 2.491,
+      "sha256": "685ffb39b27c43947aba468252bb7222a2b6911c593346ffc2ca551bc4e7642d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "3. reading": {
+      "src": "assets/speech/clips/8d051a8358d5ba2f29f98f52.mp3",
+      "text": "3. Reading",
+      "spokenText": "three. Reading",
+      "duration": 1.193,
+      "sha256": "5260ef1b989980899b49f283c39f71b6a8b942a1889e82af6c09f028654a5d5c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "4": {
+      "src": "assets/speech/clips/4b227777d4dd1fc61c6f884f.mp3",
+      "text": "4",
+      "spokenText": "four",
+      "duration": 0.755,
+      "sha256": "75f1bcaba4d085a5c2efa142a88e57ded19a808e3f22d422bba442c24ef164b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "active": {
+      "src": "assets/speech/clips/96879611650f80a81392a52e.mp3",
+      "text": "active",
+      "spokenText": "active",
+      "duration": 0.751,
+      "sha256": "2aff07a5c28b3356ed6a92daf430398482afd69fe5a0a6691f6ceaa2f1ba1b54",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "activity": {
+      "src": "assets/speech/clips/0651863bf5d902262b17c462.mp3",
+      "text": "activity",
+      "spokenText": "activity",
+      "duration": 0.809,
+      "sha256": "45b02d779f86b85609d91748f5f096ac7279bd69a3ff2ceab99c55e038b53997",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "agree": {
+      "src": "assets/speech/clips/94d5c9d96025716090f176f7.mp3",
+      "text": "agree",
+      "spokenText": "agree",
+      "duration": 0.791,
+      "sha256": "78464879d8c0372e904b655f348205f0fe0058555ebbe154b3c494ce67bc5d1a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "an": {
+      "src": "assets/speech/clips/ea325d761f98c6b73320e442.mp3",
+      "text": "an",
+      "spokenText": "an",
+      "duration": 0.397,
+      "sha256": "bdcfe6c6f2c85acb9399c53314e2ad0360bfab60c0b254a0843db278c72b9a41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "and": {
+      "src": "assets/speech/clips/6201111b83a0cb5b0922cb37.mp3",
+      "text": "and",
+      "spokenText": "and",
+      "duration": 0.32,
+      "sha256": "5247b19395dd6bbcb5c553c6386380f686544d216094f77f84dd502cf0e4ce6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are you ready to go?": {
+      "src": "assets/speech/clips/d39a0782b8129780c02e7d72.mp3",
+      "text": "Are you ready to go?",
+      "spokenText": "Are you ready to go?",
+      "duration": 1.018,
+      "sha256": "bcf8a50239ad865a82bad99c749da074139f6711c168aef46fd82d66b17ffa1a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "around": {
+      "src": "assets/speech/clips/a4a00c840fc355991927407e.mp3",
+      "text": "around",
+      "spokenText": "around",
+      "duration": 0.831,
+      "sha256": "6c37b0f52f7040aa3be38ff39e43c7ba132f856307f44ff57d771ce283caa00d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "at": {
+      "src": "assets/speech/clips/b1d6b91b67c2afa5e322988d.mp3",
+      "text": "at",
+      "spokenText": "at",
+      "duration": 0.32,
+      "sha256": "22b6f75e5b93f135e252c86f73d87a40eb843cd02e8fc2c9b0c4ed07bab61425",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "attending": {
+      "src": "assets/speech/clips/e9cae641e9fdde3a42b8b9f7.mp3",
+      "text": "Attending",
+      "spokenText": "Attending",
+      "duration": 0.872,
+      "sha256": "0e7ff532730390beeba544af40f0d3557131f984782716dd4c6730188942938a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "attending outdoor concerts and music festivals is a common way to spend summer days.": {
+      "src": "assets/speech/clips/8fb6950a7732dd6766276147.mp3",
+      "text": "Attending outdoor concerts and music festivals is a common way to spend summer days.",
+      "spokenText": "Attending outdoor concerts and music festivals is a common way to spend summer days.",
+      "duration": 5.841,
+      "sha256": "f2b9cc30447c7d7acc622356ffb51be0b633b78b2c107e13eece074ce39c98a5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "backyard": {
+      "src": "assets/speech/clips/c5583c53d3ee8e29cfee2e59.mp3",
+      "text": "backyard",
+      "spokenText": "backyard",
+      "duration": 0.811,
+      "sha256": "f400dab53cdb643aea7144f0ee2ab5922d25b2245ed4f812016bf9703cedfc46",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "barbecue": {
+      "src": "assets/speech/clips/ab5c95d2cc5bf9000e8dee30.mp3",
+      "text": "barbecue",
+      "spokenText": "barbecue",
+      "duration": 0.832,
+      "sha256": "08fec027d09bc17935c6080202322eec87ee0299d2ed09dd602e84421524a5aa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "barbecuing": {
+      "src": "assets/speech/clips/19dcbb52464227bf2e6e8f6b.mp3",
+      "text": "Barbecuing",
+      "spokenText": "Barbecuing",
+      "duration": 0.999,
+      "sha256": "9533b2edd51b8cb10756e8fab7e0237053696b66feaa7a8f92edee0e88d02f5a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "be": {
+      "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
+      "text": "be",
+      "spokenText": "be",
+      "duration": 0.5,
+      "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "beach": {
+      "src": "assets/speech/clips/ab36e84344729d2bc762ee67.mp3",
+      "text": "beach",
+      "spokenText": "beach",
+      "duration": 0.738,
+      "sha256": "4e233d9e9922a1e3a5c3a57955487d5585cb268e4ac49bf2aee14706af655794",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "begin": {
+      "src": "assets/speech/clips/e6f07d43b5c21db0fbb9a31f.mp3",
+      "text": "begin",
+      "spokenText": "begin",
+      "duration": 0.559,
+      "sha256": "bfba5c7ff0c819b297bbd05931fc7af0191aa1dde60fc5526fd60dd1a976b562",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ben": {
+      "src": "assets/speech/clips/6700869c8ff7480e34a70a70.mp3",
+      "text": "Ben",
+      "spokenText": "Ben",
+      "duration": 0.51,
+      "sha256": "38b83fe2cb7fdf79d87c29075e8ba3805d6aaa49c04e893068f5d2f9fb7fa39a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "best": {
+      "src": "assets/speech/clips/8f4375ec65c2c4092a1cc21e.mp3",
+      "text": "best",
+      "spokenText": "best",
+      "duration": 0.503,
+      "sha256": "fb8d0496f0c43d1c566cb9015678afe1df10f3fe786d194876e897cfb26afd70",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "big": {
+      "src": "assets/speech/clips/2a21fe6d592a19b7de898b50.mp3",
+      "text": "Big",
+      "spokenText": "Big",
+      "duration": 0.477,
+      "sha256": "b6784f4f4a11720054251eff96d7ca8772960b21981ec45df9e4b570db52c69a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bike": {
+      "src": "assets/speech/clips/163c18e0068f0a59fdca66b6.mp3",
+      "text": "Bike",
+      "spokenText": "Bike",
+      "duration": 0.486,
+      "sha256": "e13bea7d39ee9de6f10f35561aca47fab6fa6724a3ec464f406c50b557893fb8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bike riding": {
+      "src": "assets/speech/clips/df7d0a7ce27603aeaeec5fc2.mp3",
+      "text": "Bike riding",
+      "spokenText": "Bike riding",
+      "duration": 1.097,
+      "sha256": "af40f5b97f2293bf62a4d69dcd131a5ce48a41472b7bf14577a9cf58280155b1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "blueberries": {
+      "src": "assets/speech/clips/550b8ce3d164393f314eb1ba.mp3",
+      "text": "blueberries",
+      "spokenText": "blueberries",
+      "duration": 0.888,
+      "sha256": "a28aff68acbf9bc1887cb15e4d2ad40ac2ed80b0e41c8b9b274006fe68eb8d48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "boat": {
+      "src": "assets/speech/clips/25cdb46d8d2115a24eb15c3c.mp3",
+      "text": "Boat",
+      "spokenText": "Boat",
+      "duration": 0.614,
+      "sha256": "2fc9f779830f3fd8638f4b16b188f3ac117a5011e4e4a2f11646d1954c0d29dc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bridge": {
+      "src": "assets/speech/clips/17f29b073143d8cd97b5bbe4.mp3",
+      "text": "Bridge",
+      "spokenText": "Bridge",
+      "duration": 0.485,
+      "sha256": "5aa20577672e774e82f455758a33e15664fd1097b650f3174ab15856001b37c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "brother": {
+      "src": "assets/speech/clips/0b4bd77cec705cf5df016344.mp3",
+      "text": "brother",
+      "spokenText": "brother",
+      "duration": 0.654,
+      "sha256": "fbf415a12b20a45fbd03ae574d900eb31b611a3b5556177b3e9c633f8fd43571",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "burgers": {
+      "src": "assets/speech/clips/123067cba2d3fb594e6fc998.mp3",
+      "text": "burgers",
+      "spokenText": "burgers",
+      "duration": 0.803,
+      "sha256": "aae5d4124bbf373adc602a2f214d5d90fc6aa62022ef20974d8be48f41e5176b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "camping": {
+      "src": "assets/speech/clips/349cffd6623246e155a03228.mp3",
+      "text": "Camping",
+      "spokenText": "Camping",
+      "duration": 0.753,
+      "sha256": "d187014050a4c0c3b3fc4bd510fb415870c72e2e9991c7d3f2b52ff141702569",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "can": {
+      "src": "assets/speech/clips/9f584196e7fe6de85d3898bc.mp3",
+      "text": "can",
+      "spokenText": "can",
+      "duration": 0.755,
+      "sha256": "1b15c6b79a9f3d2a37fb40834ecd796b5cc9fd9e31f0b8fcfeb77df5b1d00014",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "car": {
+      "src": "assets/speech/clips/2b2961a431b23c9007efe270.mp3",
+      "text": "Car",
+      "spokenText": "Car",
+      "duration": 0.722,
+      "sha256": "863a57edd2ec922e15a06f2b0b4397ff1f6f389ccd3c820cf22af5698cce54a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "catching": {
+      "src": "assets/speech/clips/a673476adbc620e357e153c9.mp3",
+      "text": "catching",
+      "spokenText": "catching",
+      "duration": 0.675,
+      "sha256": "976c4d08fcfe1f69ab01164e69bbe0f49526e5eb7f9cccb039ce028af68c3d96",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "celebrate": {
+      "src": "assets/speech/clips/9c457a4c48c5fe751b463a93.mp3",
+      "text": "celebrate",
+      "spokenText": "celebrate",
+      "duration": 0.798,
+      "sha256": "eaf6c7619e5e83cfddf030bf348521006d5fbf0eedde61c890f6bae24b97d3bb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "close": {
+      "src": "assets/speech/clips/310ff200149b44a32f124023.mp3",
+      "text": "Close",
+      "spokenText": "Close",
+      "duration": 0.671,
+      "sha256": "988da7486d87a80bb191ca25920e08f0c3f75cef3c1acc3ffbbae244139979a3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cold": {
+      "src": "assets/speech/clips/e272deecde720ffc773d7a6a.mp3",
+      "text": "Cold",
+      "spokenText": "Cold",
+      "duration": 0.717,
+      "sha256": "e1ea889b064598347d96182c38a45d5bb2352bc02f9ccb4614ab648bcc99b7d6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "colorful": {
+      "src": "assets/speech/clips/22040cde5778d72e2ab800aa.mp3",
+      "text": "colorful",
+      "spokenText": "colorful",
+      "duration": 1.494,
+      "sha256": "df997f337fcefeace53b7ec0852e1be5143853123fb1b4ba046b6e2286e8ac25",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "common": {
+      "src": "assets/speech/clips/92a5dc04bd6f9fb8f29f8066.mp3",
+      "text": "common",
+      "spokenText": "common",
+      "duration": 0.67,
+      "sha256": "dccbf94dc547ac0ec35203797f9ad355a5157f869616b91dd232ace838063a59",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "concerts": {
+      "src": "assets/speech/clips/2309bdf8c368423929916d1c.mp3",
+      "text": "concerts",
+      "spokenText": "concerts",
+      "duration": 0.879,
+      "sha256": "434b42643900c9d00d0016cbec0910b7c18680b10350b76c4ec8a4300b936d33",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "coral": {
+      "src": "assets/speech/clips/f39fd9073457c8ee45820dac.mp3",
+      "text": "coral",
+      "spokenText": "coral",
+      "duration": 0.682,
+      "sha256": "a39e1d6492b17b8add2b463c457219bf406077ecf4920915cbbe9ee3fe8b40f1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "days": {
+      "src": "assets/speech/clips/ab51004e9d71a485f160f655.mp3",
+      "text": "days",
+      "spokenText": "days",
+      "duration": 0.637,
+      "sha256": "db6ca11d891785bc00e6fa8be2979754c737d7bc4e695ddf7fe5a57d3e111875",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do": {
+      "src": "assets/speech/clips/ac0b52a2ae6ef99999bc08fb.mp3",
+      "text": "Do",
+      "spokenText": "Do",
+      "duration": 0.608,
+      "sha256": "6aacd20ff40978ed5f0dd258260c15d84a7cb77bfea4890f71eb6633d6952b7c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do you want to do something in the water? like snorkeling, kayaking, or surfing?": {
+      "src": "assets/speech/clips/7842fb489da54c350ae9f500.mp3",
+      "text": "Do you want to do something in the water? Like snorkeling, kayaking, or surfing?",
+      "spokenText": "Do you want to do something in the water? Like snorkeling, kayaking, or surfing?",
+      "duration": 5.549,
+      "sha256": "bff38363beb945aa4b1fbeb6916cccddb5dc6bf5dbe4de48163d6f8629ebe4d5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "done": {
+      "src": "assets/speech/clips/a4c3ed04a95a3da14a9d235c.mp3",
+      "text": "done",
+      "spokenText": "done",
+      "duration": 0.604,
+      "sha256": "b822eb35c4afdf16e04c469c040bbb785a88516089454a1ef0bd5c8d5db8345e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drive": {
+      "src": "assets/speech/clips/7062520c5a0ea9deac825278.mp3",
+      "text": "drive",
+      "spokenText": "drive",
+      "duration": 0.751,
+      "sha256": "891657191c96f520b8c1054179389b4ccb04a91494829adbeb0d4ced5f86246a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "during": {
+      "src": "assets/speech/clips/76678e40cf8bdb8a83501170.mp3",
+      "text": "during",
+      "spokenText": "during",
+      "duration": 0.568,
+      "sha256": "2d338e933f078cf43b3b6c0551008944f3cc8fb035ca3653667ad296abea0586",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "easy": {
+      "src": "assets/speech/clips/97c10efe01d5c9c88704a12d.mp3",
+      "text": "easy",
+      "spokenText": "easy",
+      "duration": 0.646,
+      "sha256": "9ce9d4c3cbb57fabb8e760110f2778c923f28e0227abd05e8c7968a6dfb82e32",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "enjoy": {
+      "src": "assets/speech/clips/75fba329cb6ee8907a1f009b.mp3",
+      "text": "enjoy",
+      "spokenText": "enjoy",
+      "duration": 0.844,
+      "sha256": "28c3568b0e5a9368a369c65696be257866187920e0d103d7f928b8bf422b7f2a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "enjoyable": {
+      "src": "assets/speech/clips/f77470ce4f1959e593487d61.mp3",
+      "text": "enjoyable",
+      "spokenText": "enjoyable",
+      "duration": 1.002,
+      "sha256": "7a600aa3c921903f7faa46528557ddd36e4c2c40b1f783ccd38cb3702826d11c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "every": {
+      "src": "assets/speech/clips/66a424a9a958b152c1c3ba65.mp3",
+      "text": "every",
+      "spokenText": "every",
+      "duration": 0.429,
+      "sha256": "af1655deffc99ca676dda9f1b8b286ca7f974072d0cd33c4914ce12eba1d9bf5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "experience": {
+      "src": "assets/speech/clips/53e5e7c5a884893739c4cf64.mp3",
+      "text": "experience",
+      "spokenText": "experience",
+      "duration": 0.956,
+      "sha256": "7cd6d2b9922aa77453fa1d81b5c7151fbe774e288aa8a19291effecddc54361a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "exploring": {
+      "src": "assets/speech/clips/1b3ad7a9a8d2bb3d74dec00f.mp3",
+      "text": "Exploring",
+      "spokenText": "Exploring",
+      "duration": 0.88,
+      "sha256": "176ea20568346a51c8875c0655f4f3544d75e12aac03c2e308fec1c144541aa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "exploring the local trails and hiking through the woods is a great way to stay active during the summer.": {
+      "src": "assets/speech/clips/fbd0acd906c5bb6de9a187b2.mp3",
+      "text": "Exploring the local trails and hiking through the woods is a great way to stay active during the summer.",
+      "spokenText": "Exploring the local trails and hiking through the woods is a great way to stay active during the summer.",
+      "duration": 6.256,
+      "sha256": "6caf1d9e7a9cf028fa3914f44085cb68f783becc217c044f470d7da21c227b44",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "family": {
+      "src": "assets/speech/clips/d34a569ab7aaa54dacd715ae.mp3",
+      "text": "family",
+      "spokenText": "family",
+      "duration": 0.856,
+      "sha256": "72f01fc54aa1956afd686f472ef54890c6b7267f1981680650523b828e975eb6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "festivals": {
+      "src": "assets/speech/clips/40f2741cfe5f31bbc04ac5c2.mp3",
+      "text": "festivals",
+      "spokenText": "festivals",
+      "duration": 1.11,
+      "sha256": "eb4985b6b4df9b5ada4b2787430a9a9aa9ec2097d7e50e18f9e15e0b1371c433",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "finally": {
+      "src": "assets/speech/clips/205c3e16c66ff0b845700155.mp3",
+      "text": "finally",
+      "spokenText": "finally",
+      "duration": 0.804,
+      "sha256": "ebfaa0fa1c84ee61aa77a708534357e7ea5b8b037d837f150904e4cffde9ff08",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fish": {
+      "src": "assets/speech/clips/b474a99a2705e23cf905a484.mp3",
+      "text": "Fish",
+      "spokenText": "Fish",
+      "duration": 0.666,
+      "sha256": "9c582d714f01fb3d716f6e25db57cb0e6cbe8a86e2c6f083cebc66e6df6cac53",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "flowers": {
+      "src": "assets/speech/clips/846d124b6785689c70bc65cf.mp3",
+      "text": "flowers",
+      "spokenText": "flowers",
+      "duration": 0.732,
+      "sha256": "b097d03f37e1d045a4b6246243dc2078a0612b5e88a4f51f85da2eac1ce1405c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "for": {
+      "src": "assets/speech/clips/10c22bcf4c768b515be4e94b.mp3",
+      "text": "for",
+      "spokenText": "for",
+      "duration": 0.718,
+      "sha256": "cd8ab8d29294457794b08d21ed359e07bda08ebb72bdd9a8b45f180849d26356",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "friends": {
+      "src": "assets/speech/clips/2e4b9cc2428beb7bff6a56c1.mp3",
+      "text": "friends",
+      "spokenText": "friends",
+      "duration": 0.698,
+      "sha256": "f4050f10eb6f1b388a986b506b8782d18ed1afd2b83f6e89060868f4125a34f6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fruit": {
+      "src": "assets/speech/clips/9209526aaa61b0709dbb838e.mp3",
+      "text": "Fruit",
+      "spokenText": "Fruit",
+      "duration": 0.693,
+      "sha256": "437181fe6994369001eaeaf6f17d12aebf9de3b59b964e804e76f5e4d5a83908",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fruit picking": {
+      "src": "assets/speech/clips/ab2c6b812d099e3da31951ea.mp3",
+      "text": "Fruit picking",
+      "spokenText": "Fruit picking",
+      "duration": 1.128,
+      "sha256": "779e302b2600abbe66b41aa0d08cf9329be56eedc70946bbf330bb4055441922",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fruits": {
+      "src": "assets/speech/clips/d3dc88ae24a3be59843285c3.mp3",
+      "text": "fruits",
+      "spokenText": "fruits",
+      "duration": 0.632,
+      "sha256": "59584cc1aec6afcf1e783616ee1aeda4faba37dbfb75d551ccabee15c30cb5cb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fun": {
+      "src": "assets/speech/clips/00c4285274fcc5d6fba2ee58.mp3",
+      "text": "fun",
+      "spokenText": "fun",
+      "duration": 0.559,
+      "sha256": "e13d2007c04adfbb7f570cf12957042ae1e38b4dbf5cb6c790866fcc295e8d3d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "gardening": {
+      "src": "assets/speech/clips/7e59a2d07356bb9198280616.mp3",
+      "text": "Gardening",
+      "spokenText": "Gardening",
+      "duration": 0.669,
+      "sha256": "61f090b9b0e45b9383fe003e0a368b42c131db2630a994d0502064e533f5eb46",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "go": {
+      "src": "assets/speech/clips/4cd0e21a9a0795a14ec9aa5f.mp3",
+      "text": "go",
+      "spokenText": "go",
+      "duration": 0.509,
+      "sha256": "9729e74e5106f4e5bb8c86072ab5f6ac307f62a6bcab9652ad94e6a75f972d51",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "going": {
+      "src": "assets/speech/clips/c44d8605913ba4addb9f522e.mp3",
+      "text": "going",
+      "spokenText": "going",
+      "duration": 0.516,
+      "sha256": "49d068d984e2be298a38750127ccab37e431220163515ca96f183a7b5cf7cb15",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.": {
+      "src": "assets/speech/clips/589c3a66550304addb347363.mp3",
+      "text": "Going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.",
+      "spokenText": "Going to a nearby orchard to pick fruits like strawberries, blueberries, or peaches is an enjoyable summer activity for the whole family.",
+      "duration": 7.605,
+      "sha256": "47f26ea8dc044e50c76c8d671b5d1fbd75c73d25b80cb0a9772c4d37eca22a4a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "golden": {
+      "src": "assets/speech/clips/dd56de4137951d9c92681b03.mp3",
+      "text": "Golden",
+      "spokenText": "Golden",
+      "duration": 0.768,
+      "sha256": "905faefe9e4a6efd25fc49bbc26bd8412aea2c471428463ebb42a54183a170dc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "great": {
+      "src": "assets/speech/clips/87765da6ccf0668238c1d27c.mp3",
+      "text": "great",
+      "spokenText": "great",
+      "duration": 0.661,
+      "sha256": "06beb4fce5029ac34a29621276a60ce26d89a58106f905f841b3961fec1fe255",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "great, we can take my car to see the statue of liberty": {
+      "src": "assets/speech/clips/8cf5336059fd85879c0ef442.mp3",
+      "text": "Great, we can take my car to see the Statue of Liberty",
+      "spokenText": "Great, we can take my car to see the Statue of Liberty",
+      "duration": 3.631,
+      "sha256": "f4593b02c249f7ede8da28706b814922eeee4e6133e2d2d10b498371ef6bd622",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "grill": {
+      "src": "assets/speech/clips/2d6c1f3fa3c69d96c4b1ce5d.mp3",
+      "text": "grill",
+      "spokenText": "grill",
+      "duration": 0.768,
+      "sha256": "50bef393f79d3f6abe1cc8d6f5f1446b9017846b9e58f1015d025fb911c2e739",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have a great summer vacation!": {
+      "src": "assets/speech/clips/aa121d54e1c0abd4370c1e87.mp3",
+      "text": "Have a great Summer Vacation!",
+      "spokenText": "Have a great Summer Vacation!",
+      "duration": 2.947,
+      "sha256": "ffef5e5b5a1a5453053865763cd18cc42c9ce7d1e8377eda0ff76d479172025c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hiking": {
+      "src": "assets/speech/clips/fc31ac92775f34f0410ac880.mp3",
+      "text": "Hiking",
+      "spokenText": "Hiking",
+      "duration": 0.702,
+      "sha256": "910a1a509619c8a5c40690c2c074c82a96e79b17d35b32a68a72e4f244fe9965",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hours": {
+      "src": "assets/speech/clips/404314b1f4bd8fa2ff42a84c.mp3",
+      "text": "hours",
+      "spokenText": "hours",
+      "duration": 0.729,
+      "sha256": "115648639deb91ef7844ed0c16d5e42d34ec60e8fb4bbde1fbff33f97eac7741",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i love spending my summer days at the beach swimming in the ocean.": {
+      "src": "assets/speech/clips/372b9be1ea46e9b6addf85e9.mp3",
+      "text": "I love spending my summer days at the beach swimming in the ocean.",
+      "spokenText": "I love spending my summer days at the beach swimming in the ocean.",
+      "duration": 4.134,
+      "sha256": "7c72d33219928117e7a85dfb5d776759eaedb0698a54424d362239c3d554e038",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i think new york is close. it takes 4 hours to drive there.": {
+      "src": "assets/speech/clips/7dad6c8855e6b46b902486c4.mp3",
+      "text": "I think New York is close. It takes 4 hours to drive there.",
+      "spokenText": "I think New York is close. It takes four hours to drive there.",
+      "duration": 4.655,
+      "sha256": "d3530d02c95347d5e4fbe4ddce47eeef4225ab4425d74afd784697a6e4c70612",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i think the water will be too cold for that.": {
+      "src": "assets/speech/clips/0c0184c89e38914358c80bd2.mp3",
+      "text": "I think the water will be too cold for that.",
+      "spokenText": "I think the water will be too cold for that.",
+      "duration": 2.616,
+      "sha256": "be69a48911534b8b3c646aaa723265f0f5be2494017826010a65b6ab8c874214",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i will be traveling around the world to go sightseeing. i will visit museums and statues.": {
+      "src": "assets/speech/clips/4020b4ef62a93962372e5d02.mp3",
+      "text": "I will be traveling around the world to go sightseeing. I will visit museums and statues.",
+      "spokenText": "I will be traveling around the world to go sightseeing. I will visit museums and statues.",
+      "duration": 5.994,
+      "sha256": "1ea9ebfb2fef08c803b942e456caf71d2ee1e9b381d11919bfca1f0b21746e92",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "in": {
+      "src": "assets/speech/clips/582967534d0f909d196b97f9.mp3",
+      "text": "in",
+      "spokenText": "in",
+      "duration": 0.357,
+      "sha256": "0e483e7fa2cc312b50772b609dc7fb021816fea5cd34b16c064d0799b4f67fe3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "invite": {
+      "src": "assets/speech/clips/5014f9af3a684fdd64a775c1.mp3",
+      "text": "invite",
+      "spokenText": "invite",
+      "duration": 0.862,
+      "sha256": "df1eb122fe491570068379c4640758ade00eb6be31850c28063a1d9ea62a95fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it": {
+      "src": "assets/speech/clips/2ad8a7049d7c5511ac254f5f.mp3",
+      "text": "it",
+      "spokenText": "it",
+      "duration": 0.317,
+      "sha256": "ee250954d17a7e51fd6550352ca12c7693ea49875dbc3488ddc75cea701addaf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "kayaking": {
+      "src": "assets/speech/clips/b60fc8cea67f6b80ecbbd53b.mp3",
+      "text": "Kayaking",
+      "spokenText": "Kayaking",
+      "duration": 1.02,
+      "sha256": "82f696b29c8cef016c1e6766684b9618c917877b29a5a65189445293e606a86b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.": {
+      "src": "assets/speech/clips/0d544a3636e1097ed5cfbef7.mp3",
+      "text": "Kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.",
+      "spokenText": "Kayaking is a fun and easy water activity where you paddle a small boat on rivers or lakes.",
+      "duration": 6.542,
+      "sha256": "6a70fba6b0aea6166fe847dee850632a4aea91cc6e0da82033c60729608a54d5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lakes": {
+      "src": "assets/speech/clips/43a485720e033b469315feee.mp3",
+      "text": "lakes",
+      "spokenText": "lakes",
+      "duration": 0.667,
+      "sha256": "db905bc171a70f458a19db40dbcd7f928096c497cee8b5c6623ec975123c8160",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let's": {
+      "src": "assets/speech/clips/f9754b61f2b7ffbddab0f38f.mp3",
+      "text": "let’s",
+      "spokenText": "let's",
+      "duration": 0.542,
+      "sha256": "3454fa27b29ba22542ee4184b2570e567b5e30f16db97ecbe97debd4c0daac5a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let's translate!": {
+      "src": "assets/speech/clips/a3d61e57e92829854b6418eb.mp3",
+      "text": "Let’s translate!",
+      "spokenText": "Let's translate!",
+      "duration": 1.196,
+      "sha256": "5e601052bf7f6106171917f62504be8e730d3a1142aa1a1feb8198401fa14d96",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "liberty": {
+      "src": "assets/speech/clips/f41f2c785e15ca0c3fa87768.mp3",
+      "text": "Liberty",
+      "spokenText": "Liberty",
+      "duration": 0.773,
+      "sha256": "580ef09f7da3bb2ec7603ffc3de1ced2e6087f39b19120762fd524ffaab6b350",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "local": {
+      "src": "assets/speech/clips/25bf8e1a2393f1108d37029b.mp3",
+      "text": "local",
+      "spokenText": "local",
+      "duration": 0.752,
+      "sha256": "081423edb2cc743c8f75a8df6f0890253a377194d3b16bdeb3176cb7ca735328",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "love": {
+      "src": "assets/speech/clips/686f746a95b6f836d7d70567.mp3",
+      "text": "love",
+      "spokenText": "love",
+      "duration": 0.583,
+      "sha256": "a62591fd184053a2b87b61771311a776ca8448856e7da39543d33f76929db99c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "loves": {
+      "src": "assets/speech/clips/4ef3e3cbab91de8726beaea3.mp3",
+      "text": "loves",
+      "spokenText": "loves",
+      "duration": 0.722,
+      "sha256": "4c77211a85192594960168b97fc5a268cface6d525137c4b64d09593acb136c9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "massachusetts": {
+      "src": "assets/speech/clips/8818439acbcf3df08a17b89b.mp3",
+      "text": "Massachusetts",
+      "spokenText": "Massachusetts",
+      "duration": 1.417,
+      "sha256": "5c56619cd5c1e33a8f9eccfff3710791b7eb383856902c5f7ee591723f5eb931",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "mountains": {
+      "src": "assets/speech/clips/5e23d5356b6462d0b2362c28.mp3",
+      "text": "mountains",
+      "spokenText": "mountains",
+      "duration": 0.829,
+      "sha256": "8c627aedac53e3fcadd8ff058164f505b970a1d18ef7a5df1d8f12d7bef7263b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "museums": {
+      "src": "assets/speech/clips/0f87cbda09f66f18f76cf8d1.mp3",
+      "text": "museums",
+      "spokenText": "museums",
+      "duration": 1.053,
+      "sha256": "674be7c888d62357d318d90ecdcd637a2f5a847f25f4a5778cdcec0e244256d9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "music": {
+      "src": "assets/speech/clips/80f189984e5ca70287d13342.mp3",
+      "text": "music",
+      "spokenText": "music",
+      "duration": 0.829,
+      "sha256": "17c2739cf158be5b989d8ee3a13c4f8851ff5fdd326db2eabdabec670d264f75",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my brother loves surfing and spends every summer catching waves at the beach.": {
+      "src": "assets/speech/clips/a426f699501099b570427c4c.mp3",
+      "text": "My brother loves surfing and spends every summer catching waves at the beach.",
+      "spokenText": "My brother loves surfing and spends every summer catching waves at the beach.",
+      "duration": 4.741,
+      "sha256": "1866436f5314412a3b083460474ada3213332da761d82bb6fa67db820b9a2987",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nature": {
+      "src": "assets/speech/clips/5697abca7a318e6871d9519d.mp3",
+      "text": "nature",
+      "spokenText": "nature",
+      "duration": 0.801,
+      "sha256": "971da4166548efd367cd35f6bdb39bd6d6c31059f60e2bb55e1c6dd3caeb851e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nearby": {
+      "src": "assets/speech/clips/71ed8bd8993d761cd00dcd1d.mp3",
+      "text": "nearby",
+      "spokenText": "nearby",
+      "duration": 0.866,
+      "sha256": "78fca37d84f9cc4ed5b68a7e49f428f4d5b7fed08aefd18bc926b038c5d42699",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "neighborhood": {
+      "src": "assets/speech/clips/5b361dfe3a8fc504c9820b47.mp3",
+      "text": "neighborhood",
+      "spokenText": "neighborhood",
+      "duration": 0.932,
+      "sha256": "f80821662d3b5e1ef65ebc833082d37d0605e99d2ade8848104129c1273aff04",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "new": {
+      "src": "assets/speech/clips/11507a0e2f5e69d5dfa40a62.mp3",
+      "text": "new",
+      "spokenText": "new",
+      "duration": 0.719,
+      "sha256": "52515db6633e296beb83752259b7ec021bb55384a4a3fca3d79a1ce1c2cd9784",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "now": {
+      "src": "assets/speech/clips/ed5eb9a37e2d8231af338831.mp3",
+      "text": "now",
+      "spokenText": "now",
+      "duration": 0.517,
+      "sha256": "7d2655f4092180429c12864f96567b4cd798ee025394fa4015527bd1792d6101",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "observing": {
+      "src": "assets/speech/clips/a08c21fc7b1d10ef3cbe5ec0.mp3",
+      "text": "Observing",
+      "spokenText": "Observing",
+      "duration": 0.922,
+      "sha256": "3736c2adcc8d4c5899549228064dcebe198bc5c27570404b8d602bacb6f8efaa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "observing colorful fish and coral reefs while snorkeling in water is a fun experience.": {
+      "src": "assets/speech/clips/b4644e251bcf372ab3bb5cd3.mp3",
+      "text": "Observing colorful fish and coral reefs while snorkeling in water is a fun experience.",
+      "spokenText": "Observing colorful fish and coral reefs while snorkeling in water is a fun experience.",
+      "duration": 6.082,
+      "sha256": "d50e0ba3fa9cfa9bd355f345d4606126129fc78c1b2d615cc1b8ec8c37aa9f69",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ocean": {
+      "src": "assets/speech/clips/47afad612b1f9cc8fd0ab7ba.mp3",
+      "text": "ocean",
+      "spokenText": "ocean",
+      "duration": 0.761,
+      "sha256": "61a6e99fb0d24581626d1a4c880460ad60250da4d56cd291e2aa9424b8c9e478",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "of": {
+      "src": "assets/speech/clips/28391d3bc64ec15cbb090426.mp3",
+      "text": "of",
+      "spokenText": "of",
+      "duration": 0.323,
+      "sha256": "c9f5bf2ed7b9c9272c490d37e98b7494ba6adec291e0a22ac0314e0a3d8b0220",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "okay": {
+      "src": "assets/speech/clips/6a581ee901185606598bbd53.mp3",
+      "text": "Okay",
+      "spokenText": "Okay",
+      "duration": 0.496,
+      "sha256": "e4691ef5baf1139102b83549f7587c456076eb51cb17a3fb9c88924bf213a972",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "okay, then we should travel somewhere.": {
+      "src": "assets/speech/clips/51c2704d8afc1cfd501ad419.mp3",
+      "text": "Okay, then we should travel somewhere.",
+      "spokenText": "Okay, then we should travel somewhere.",
+      "duration": 2.873,
+      "sha256": "530f5e8dbb142f0ad7221ce86849ca37ecf563ed59768a6a4650f64a62170781",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "okay, what should we do?": {
+      "src": "assets/speech/clips/b54e7e0a434db6012d08ed80.mp3",
+      "text": "Okay, what should we do?",
+      "spokenText": "Okay, what should we do?",
+      "duration": 2.03,
+      "sha256": "4e7ed78207128b54248f7fc9d120df8a06f5b570df55ccabebdb42063907864f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "on": {
+      "src": "assets/speech/clips/b8d31e852725afb1e26d53ba.mp3",
+      "text": "on",
+      "spokenText": "on",
+      "duration": 0.572,
+      "sha256": "33d6bae1cab30b5568725e20750ace5cb69337a59e3a262982e6422512b09e48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "or": {
+      "src": "assets/speech/clips/7175517a370b5cd2e664e3fd.mp3",
+      "text": "or",
+      "spokenText": "or",
+      "duration": 0.578,
+      "sha256": "1c380b736179cc1775db0e64f21e138e2ff3932fc051787ce4e7df7ab1c28ca0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "orchard": {
+      "src": "assets/speech/clips/68566dc699f6bb9ea6330371.mp3",
+      "text": "orchard",
+      "spokenText": "orchard",
+      "duration": 0.789,
+      "sha256": "295cfef3496880b8b4d3160eedac08bb6f27b47626a6317d69423cb42aa10242",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "outdoor": {
+      "src": "assets/speech/clips/7f472b2f2983102a207fb18b.mp3",
+      "text": "Outdoor",
+      "spokenText": "Outdoor",
+      "duration": 0.784,
+      "sha256": "a4d8a6b42efaa02f9c1b869f382a1d89e78e3b043dc09c7037454285f2ddcd87",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "outdoor concerts": {
+      "src": "assets/speech/clips/865213af22f2639e540f02a5.mp3",
+      "text": "Outdoor concerts",
+      "spokenText": "Outdoor concerts",
+      "duration": 2.069,
+      "sha256": "5862fe17ef213b1b3d78204cc1648ae05547408f419be4c7c00de740b021fa3b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "over": {
+      "src": "assets/speech/clips/5fb6a47e368e12e5d8b19280.mp3",
+      "text": "over",
+      "spokenText": "over",
+      "duration": 0.704,
+      "sha256": "de1ee8cd0e3401866b73ec60ee18e9a3b029c06de7a484e34f33627b4a56056a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "paddle": {
+      "src": "assets/speech/clips/a2afeec49a4a4c3d4cbc8c4b.mp3",
+      "text": "paddle",
+      "spokenText": "paddle",
+      "duration": 0.646,
+      "sha256": "6bf0865e89fea53ed7eba3ab0498d2d73a698d2d48d2c6e0b7a20d462ec67fb9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "peaches": {
+      "src": "assets/speech/clips/826d351f4fc913a4377c90a6.mp3",
+      "text": "peaches",
+      "spokenText": "peaches",
+      "duration": 0.751,
+      "sha256": "f71f4b85e6ec5dd5046790d5c73a6bd21ff912b27a842b6d295ad229be736444",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pick": {
+      "src": "assets/speech/clips/8ce33c6c86e991f7b4993479.mp3",
+      "text": "pick",
+      "spokenText": "pick",
+      "duration": 0.324,
+      "sha256": "87ab0605c5554ccb4555fd6360d77a98316b67c47105ae961bfd175610f2151b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "picking": {
+      "src": "assets/speech/clips/6ac8a2e6b822add3112d670f.mp3",
+      "text": "picking",
+      "spokenText": "picking",
+      "duration": 0.608,
+      "sha256": "28f2597648062f83e208a167d41c921cd8db5512989b53c73a3c46f5ca8d6c6b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "plan": {
+      "src": "assets/speech/clips/64879f7d6b960a01909762d9.mp3",
+      "text": "plan",
+      "spokenText": "plan",
+      "duration": 0.669,
+      "sha256": "b700ba2af2f1afaf18eca47a9bee86ce950a84d2be9a5555dd3813374b21efc7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "planting": {
+      "src": "assets/speech/clips/943875245831f05dbce4cf75.mp3",
+      "text": "planting",
+      "spokenText": "planting",
+      "duration": 0.743,
+      "sha256": "1636069284cc1da41ad6b1747fbc3c0b73484d945b257c4d13e380ca648080ef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "practice": {
+      "src": "assets/speech/clips/ada750e3f8464e9e1fd6a882.mp3",
+      "text": "practice",
+      "spokenText": "practice",
+      "duration": 0.721,
+      "sha256": "940bd0c32c81cae5b39a87d9264a28ca784cfde91c1427f4f6379a47a892ff64",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ready": {
+      "src": "assets/speech/clips/b24d6d33736ecd5604a4b17b.mp3",
+      "text": "ready",
+      "spokenText": "ready",
+      "duration": 0.504,
+      "sha256": "ba83297615da354d38d6b6336311b0555f951d5657ab59689015c339e8a9b5e7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "reefs": {
+      "src": "assets/speech/clips/b4eba69b091ec8a69267dd57.mp3",
+      "text": "reefs",
+      "spokenText": "reefs",
+      "duration": 0.622,
+      "sha256": "d4d5bc427469202eecb15ef416b4e5de698e3c2a81726118a68c211bf69c3505",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "riding": {
+      "src": "assets/speech/clips/c1e6de2c54a06869a6154313.mp3",
+      "text": "riding",
+      "spokenText": "riding",
+      "duration": 0.614,
+      "sha256": "6ab67fd865c14372342d496fa9458635c16f180e6f192de35fc170146a45a71b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "riding my bike around the neighborhood with friends is a great way to have fun.": {
+      "src": "assets/speech/clips/2110f9af624246b5ac33de74.mp3",
+      "text": "Riding my bike around the neighborhood with friends is a great way to have fun.",
+      "spokenText": "Riding my bike around the neighborhood with friends is a great way to have fun.",
+      "duration": 4.199,
+      "sha256": "d3fefcabf150529e34c551f1fe2e6f00911d22c641064b218328639614ce3a95",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rivers": {
+      "src": "assets/speech/clips/cfa5b483895333db22f123af.mp3",
+      "text": "rivers",
+      "spokenText": "rivers",
+      "duration": 0.652,
+      "sha256": "e6f261914e3009964adee189e57f160730a552a7628a78bc7b3df01970a3d2eb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "road": {
+      "src": "assets/speech/clips/362a284952d3a7250e4bdd72.mp3",
+      "text": "road",
+      "spokenText": "road",
+      "duration": 0.517,
+      "sha256": "d7e678ef1219428246a008904cf9b3a6faed1aafb36b8830763c3de966f91047",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "school": {
+      "src": "assets/speech/clips/d64debd942d7dc26a8512315.mp3",
+      "text": "school",
+      "spokenText": "school",
+      "duration": 0.762,
+      "sha256": "743b7a1fc98b550132185a0fc567b8c3c2e421307e960abfda689fead6a099da",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "school is finally done!": {
+      "src": "assets/speech/clips/e4b84ab45d09721d263b21bd.mp3",
+      "text": "School is finally done!",
+      "spokenText": "School is finally done!",
+      "duration": 1.846,
+      "sha256": "459a6c047890072d85b5a5a521a53f39fc2e25cfcecd4a60d90df95246fa99db",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see": {
+      "src": "assets/speech/clips/aa9e9b5c907d50feb410f2a8.mp3",
+      "text": "see",
+      "spokenText": "see",
+      "duration": 0.742,
+      "sha256": "eedcacc77914eeeac6631b8465b585fd86027b9143e5f63a4049302002cba70d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "should": {
+      "src": "assets/speech/clips/f86b1f62a8554232b940f4fd.mp3",
+      "text": "should",
+      "spokenText": "should",
+      "duration": 0.404,
+      "sha256": "c85d2dd5d75adbcbd21cfb433c2f64a29fc8145fe156313e2d61b349e2a4f4a7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sightseeing": {
+      "src": "assets/speech/clips/8ae0c105f08a7783d95f9180.mp3",
+      "text": "Sightseeing",
+      "spokenText": "Sightseeing",
+      "duration": 1.018,
+      "sha256": "11d6e52f1aa4287722d3bd08c5d21c4a87d514f48089d0679f14fc6dec843d45",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "small": {
+      "src": "assets/speech/clips/81db8ebbbbc69c6c6ad4a6aa.mp3",
+      "text": "small",
+      "spokenText": "small",
+      "duration": 0.749,
+      "sha256": "48ddcbc6c1c9b045080060da6e1ee0c2b121a19e700efb7fb744335ae06b7825",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "snorkeling": {
+      "src": "assets/speech/clips/46b1a7894af6288290e782ae.mp3",
+      "text": "Snorkeling",
+      "spokenText": "Snorkeling",
+      "duration": 1.085,
+      "sha256": "a57e3776fc36873546d2a38b72805dcbfdf6b0307451e800e22996531e778217",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "so": {
+      "src": "assets/speech/clips/a1d9890884c1b4b960c279cf.mp3",
+      "text": "so",
+      "spokenText": "so",
+      "duration": 0.717,
+      "sha256": "952a7632d054e14162ca6c09684dac6436e4b07ab8a97a1951e1c9d139782c95",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "something": {
+      "src": "assets/speech/clips/3fc9b689459d738f8c88a3a4.mp3",
+      "text": "something",
+      "spokenText": "something",
+      "duration": 0.658,
+      "sha256": "43fcfdebcc2ad51ff4e252eb62add667bebe9c24217cf861b0c70ab291b28c77",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "somewhere": {
+      "src": "assets/speech/clips/92b6359c721fcf6f815f21bc.mp3",
+      "text": "somewhere",
+      "spokenText": "somewhere",
+      "duration": 0.938,
+      "sha256": "1fba19d6da28e0380f7857a3ff220a023b9337ac66d984007d4ff30715bb8df5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "spend": {
+      "src": "assets/speech/clips/f64a33ff88c38111769d86b2.mp3",
+      "text": "spend",
+      "spokenText": "spend",
+      "duration": 0.753,
+      "sha256": "5dd027784a6d02ce305a341ac7541abb9192df4e7f3e5c0e172fd3a40bef0504",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "spending": {
+      "src": "assets/speech/clips/262cd7e8d3156b5b97113a37.mp3",
+      "text": "spending",
+      "spokenText": "spending",
+      "duration": 0.776,
+      "sha256": "5608fe278f5ef459458181b8d928a52678cacd275b1a81cdda2e8e6299652e4a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "spends": {
+      "src": "assets/speech/clips/1e599277046ca10081311acb.mp3",
+      "text": "spends",
+      "spokenText": "spends",
+      "duration": 0.799,
+      "sha256": "8252cae72b2eeca6fdf8009a1ffe4b0761a354ca86dc9b1f37568a2edd14072d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "statue": {
+      "src": "assets/speech/clips/c12b7c138c5e2c1396721132.mp3",
+      "text": "Statue",
+      "spokenText": "Statue",
+      "duration": 0.922,
+      "sha256": "8a25d3bc712577e439ae22c5182cbacb1ba06a40011a62a843ded44cc2b3ea8a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "statues": {
+      "src": "assets/speech/clips/b7093d2bf694e1d39a3e42ee.mp3",
+      "text": "statues",
+      "spokenText": "statues",
+      "duration": 0.889,
+      "sha256": "3b27d5dc918d2fb4cf17e878c2df05db9b9815bc3741a7a34882d49e298989d7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stay": {
+      "src": "assets/speech/clips/39be15289c7942a8e7765d75.mp3",
+      "text": "stay",
+      "spokenText": "stay",
+      "duration": 0.813,
+      "sha256": "64f540c8b55e23cd6c4e27db2d8d9e643b9195621e108ebe2000dce0eb0d78cc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "strawberries": {
+      "src": "assets/speech/clips/1ff0938846474bffb82fe6f1.mp3",
+      "text": "strawberries",
+      "spokenText": "strawberries",
+      "duration": 1.077,
+      "sha256": "e7145550a863b868dce588b6e0aa629caf473b94649dbc638df53a50fc8bfdc2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "summer": {
+      "src": "assets/speech/clips/e83664255c6963e962bb20f9.mp3",
+      "text": "summer",
+      "spokenText": "summer",
+      "duration": 0.815,
+      "sha256": "53467ceb60f300a216a3a375cda499e95487968cff8362797b9fe0ca49217483",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "summer activities": {
+      "src": "assets/speech/clips/9488e7962918c9491001e421.mp3",
+      "text": "Summer Activities",
+      "spokenText": "Summer Activities",
+      "duration": 1.423,
+      "sha256": "c832c4948836fed0617a991a3182288461d1115172535c02ef432b3c266e464e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.": {
+      "src": "assets/speech/clips/8440707afec7fc1c692eff58.mp3",
+      "text": "Summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.",
+      "spokenText": "Summer is the best time to practice my gardening and begin planting for fruits, flowers, and vegetables.",
+      "duration": 6.808,
+      "sha256": "35bf7fa0f1006819d6d9072330c42c72a1816fd7a139776ef84fd351c97e5c51",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "surfing": {
+      "src": "assets/speech/clips/6bbed1b598cd62c008c238f0.mp3",
+      "text": "Surfing",
+      "spokenText": "Surfing",
+      "duration": 0.877,
+      "sha256": "ee4618d89a2feb5a13fa13f258f49c282140c31a07ae12ca9bffac6dbcf1f26a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "swimming": {
+      "src": "assets/speech/clips/7aab06cd90b6efabfbc58192.mp3",
+      "text": "Swimming",
+      "spokenText": "Swimming",
+      "duration": 0.919,
+      "sha256": "805b8855cc5442b3df616258f77fba00b90f5bc6b43d9253b1ea83f5e8a69205",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "take": {
+      "src": "assets/speech/clips/d1905cf90af29a5ac3f99e10.mp3",
+      "text": "take",
+      "spokenText": "take",
+      "duration": 0.377,
+      "sha256": "00a8fff9ff15b16889bc0914bd7ca3debdf6ce18165442b1f8655ed2760b455e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "takes": {
+      "src": "assets/speech/clips/4e2b5722651bde0038babd2f.mp3",
+      "text": "takes",
+      "spokenText": "takes",
+      "duration": 0.49,
+      "sha256": "b070ae871f3a16a7d8e24ecebd29a9936993ba036e86e39edf018399854a48f4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "that": {
+      "src": "assets/speech/clips/8e7fc0236af43df9340685fc.mp3",
+      "text": "that",
+      "spokenText": "that",
+      "duration": 0.394,
+      "sha256": "14f4a5bd2ce4f3b3759fb6eb0779d253623bbaa0c4acca31af79eeaadac30561",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "then": {
+      "src": "assets/speech/clips/21af6f1260f927f5b9b3ff5c.mp3",
+      "text": "then",
+      "spokenText": "then",
+      "duration": 0.592,
+      "sha256": "cfa336c8ba45dbbe9540b77819d31191ac10548f5975f3fcb0255d23e383f527",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there": {
+      "src": "assets/speech/clips/e244f187f696561d5fd7e00f.mp3",
+      "text": "there",
+      "spokenText": "there",
+      "duration": 0.481,
+      "sha256": "02608f0e12bd6171d5130cf4f86db2b659aa6d4b99bec18792a1ca405d05dadb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "think": {
+      "src": "assets/speech/clips/dc2fc19d8fce376c47641cf1.mp3",
+      "text": "think",
+      "spokenText": "think",
+      "duration": 0.52,
+      "sha256": "816e5bc4f56f5ea56c1d360670f9663ffea4833828e008a253c8c56954009f92",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "through": {
+      "src": "assets/speech/clips/9c6725dc269a48ce4b5bc78b.mp3",
+      "text": "through",
+      "spokenText": "through",
+      "duration": 0.64,
+      "sha256": "0a78b16bafa763d00e0ee029341eac240e8fe28511584dc67c9a609181a83af9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "time": {
+      "src": "assets/speech/clips/336074805fc853987abe6f7f.mp3",
+      "text": "time",
+      "spokenText": "time",
+      "duration": 0.682,
+      "sha256": "7a71b131751ca868ac3c80d869a2a7ed73f552f00dffae4fa628105ee1f7a1c0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "to": {
+      "src": "assets/speech/clips/663ea1bfffe5038f3f0cf667.mp3",
+      "text": "to",
+      "spokenText": "to",
+      "duration": 0.629,
+      "sha256": "a92046e83865aae276aad89d4bc0a55780807fc12db773ba5fb8451b894f72fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "today is our last class. i hope you all have a wonderful summer! remember to keep studying english, and i'll see you next year!": {
+      "src": "assets/speech/clips/ad7e6c53d7878fabea67ed95.mp3",
+      "text": "Today is our last class. I hope you all have a wonderful summer! Remember to keep studying English, and I'll see you next year!",
+      "spokenText": "Today is our last class. I hope you all have a wonderful summer! Remember to keep studying English, and I'll see you next year!",
+      "duration": 8.354,
+      "sha256": "e70e7ad031ffa796936c9da3113a98a5f1baa6083d01c8df0bd81754031aaa8f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "too": {
+      "src": "assets/speech/clips/94c05f1c45a1d1a913e04174.mp3",
+      "text": "too",
+      "spokenText": "too",
+      "duration": 0.582,
+      "sha256": "d11e20aa6b8bda7291f36ed25a8547d636b173274a2ac3aeaaa243433e1b7582",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "trails": {
+      "src": "assets/speech/clips/653e37319172d8fc62534e9e.mp3",
+      "text": "trails",
+      "spokenText": "trails",
+      "duration": 0.891,
+      "sha256": "f0ba504a523c0025123defc451f719fca43f79762ae160ceda2b34820a40d095",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "travel": {
+      "src": "assets/speech/clips/0209442e115ad7bc79fd281d.mp3",
+      "text": "travel",
+      "spokenText": "travel",
+      "duration": 0.706,
+      "sha256": "96158a5249c109dd4939f49c96fda0a1c2782669cf7c1a0dd255d71de7a208a8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "traveling": {
+      "src": "assets/speech/clips/0ccab61f677d1994d8b61db3.mp3",
+      "text": "traveling",
+      "spokenText": "traveling",
+      "duration": 0.897,
+      "sha256": "0ad4d0280af0801a19fcdda479e613ce965720203afc9f7dcb7e58d024c99bc7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "trip": {
+      "src": "assets/speech/clips/34a389d790fc2bdd8458e5f1.mp3",
+      "text": "trip",
+      "spokenText": "trip",
+      "duration": 0.418,
+      "sha256": "4cc67852404bc0b7413babd2774e12f4322f56ec6e282f8ecf0c180c60206224",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vegetables": {
+      "src": "assets/speech/clips/1a6c1efa28d5d11d63976575.mp3",
+      "text": "vegetables",
+      "spokenText": "vegetables",
+      "duration": 1.031,
+      "sha256": "6a76b800cc1cf7ca328dd4af9c25ede85a17292da7cb340835d7c67767dee669",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "visit": {
+      "src": "assets/speech/clips/f0e68ac26df2184062ae2a94.mp3",
+      "text": "visit",
+      "spokenText": "visit",
+      "duration": 0.772,
+      "sha256": "30c69c150ea91fb935ff7390c571d8509d1eaaab0f7ef23a358b8ad2934c24f0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "want": {
+      "src": "assets/speech/clips/8656aa55d393b032b7f05fd4.mp3",
+      "text": "want",
+      "spokenText": "want",
+      "duration": 0.485,
+      "sha256": "ac11801e4ecd9f246d70b8a0c8de08f169b008dda4d9a09c2423254a8fe1ed24",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "warm": {
+      "src": "assets/speech/clips/0f0aa408c1832abefd06bced.mp3",
+      "text": "warm",
+      "spokenText": "warm",
+      "duration": 0.582,
+      "sha256": "38ce327d8d5b471587adaad9d6a7d0b126eb30045c8b0d964472e38893566e99",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "water": {
+      "src": "assets/speech/clips/0f4168490e38b8447e11ba4b.mp3",
+      "text": "Water",
+      "spokenText": "Water",
+      "duration": 0.532,
+      "sha256": "951139b5301c44b8a90aa2f845e4b46d0e67c547732a168f23b13ab7ec5f0c4d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "waves": {
+      "src": "assets/speech/clips/eb81ba5ff779ca24d480493b.mp3",
+      "text": "waves",
+      "spokenText": "waves",
+      "duration": 0.731,
+      "sha256": "ae9b499d1dd7bc6f1fc273ee55c04610fb9e835f117bfc93f6c5f32225effa6e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "way": {
+      "src": "assets/speech/clips/44c5e7071f3a75a22457bc5f.mp3",
+      "text": "way",
+      "spokenText": "way",
+      "duration": 0.657,
+      "sha256": "94777e86ede5436303aba475ec1331c2c282dbfe8473dd8f35d1e609ef557035",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we": {
+      "src": "assets/speech/clips/dc7c811b9561739d9b75bb3e.mp3",
+      "text": "we",
+      "spokenText": "we",
+      "duration": 0.552,
+      "sha256": "4241a7dad83d63c79a588d36e9d12f61c42e041bee55e73222f72ea22489993f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we can visit the statue of liberty, the golden bridge, or the big ben.": {
+      "src": "assets/speech/clips/a2fdf35e265ea419c3b3aee4.mp3",
+      "text": "We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.",
+      "spokenText": "We can visit the Statue of Liberty, the Golden Bridge, or the Big Ben.",
+      "duration": 4.603,
+      "sha256": "76b9879c180a7684f1c5b9a1aaf8bb8c781c1256967dba6e01eee465cd907002",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we plan to go camping in the mountains and enjoy nature.": {
+      "src": "assets/speech/clips/7990d5b4fbe6fb9ca339c88d.mp3",
+      "text": "We plan to go camping in the mountains and enjoy nature.",
+      "spokenText": "We plan to go camping in the mountains and enjoy nature.",
+      "duration": 3.571,
+      "sha256": "c725bcdd69e420c9def1244c88908674c2a61b31e352a9b9643939543af5d264",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we should do a fun summer activity.": {
+      "src": "assets/speech/clips/84c9c9a3e721eed183b19945.mp3",
+      "text": "We should do a fun summer activity.",
+      "spokenText": "We should do a fun summer activity.",
+      "duration": 2.305,
+      "sha256": "a517d610fca3f2bda5fa5c69533711ccc1a90c33060387fea61626a58135d94c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we should go somewhere that is close to massachusetts.": {
+      "src": "assets/speech/clips/b071ec140df4d9ad978f44a6.mp3",
+      "text": "We should go somewhere that is close to Massachusetts.",
+      "spokenText": "We should go somewhere that is close to Massachusetts.",
+      "duration": 3.145,
+      "sha256": "75e1c6d8acf7774b4ac8d118e8f51dadc9ec596d227b12af59f6f6f02ee2dd26",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.": {
+      "src": "assets/speech/clips/d86ce29ed968a98864c9b1b9.mp3",
+      "text": "We will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.",
+      "spokenText": "We will invite friends over for a backyard barbecue so we can grill burgers and enjoy the warm weather.",
+      "duration": 6.528,
+      "sha256": "dd6a4a1e840c27c070e73b91893ddddc03a86b655876853828ae98dc91afe730",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "weather": {
+      "src": "assets/speech/clips/e5e72beb4e3c6926d3dc9e3e.mp3",
+      "text": "Weather",
+      "spokenText": "Weather",
+      "duration": 0.718,
+      "sha256": "ebaa82b183f96902cce356dbe37cafb7ad879e1f04ad227e772569d7c5b56ab1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what": {
+      "src": "assets/speech/clips/749ab2c0d06c42ae3b841b79.mp3",
+      "text": "What",
+      "spokenText": "What",
+      "duration": 0.418,
+      "sha256": "c27f7e12a7553cc006378eedfae63bc0ecfade02e6f310c6cd29f77a02adf0af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where": {
+      "src": "assets/speech/clips/b48111c10c65fc119368edaf.mp3",
+      "text": "where",
+      "spokenText": "where",
+      "duration": 0.564,
+      "sha256": "3723a6ac22b97846c6dc3bef7b30b2fc2f9083681f541af9419e29bf0ce37589",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "while": {
+      "src": "assets/speech/clips/07a8750738828ffd36a9bbfc.mp3",
+      "text": "while",
+      "spokenText": "while",
+      "duration": 0.699,
+      "sha256": "794f0810e8b5ad6f37d9859fc6fa113147244160aba1778885afee4246ff4224",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "whole": {
+      "src": "assets/speech/clips/5d5766cf2d78701614200418.mp3",
+      "text": "whole",
+      "spokenText": "whole",
+      "duration": 0.66,
+      "sha256": "4d5ff36eb4d64f02f62411171ef9b62c0e8f16b3125897db6b9fa72ec0c9feda",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "will": {
+      "src": "assets/speech/clips/bc16f5825a9dafc8c245dc7c.mp3",
+      "text": "will",
+      "spokenText": "will",
+      "duration": 0.397,
+      "sha256": "ba21d5f5c49d8b0745d2f13765d5b7a7494f25ecbfebe1e621eafe6337145d48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "with": {
+      "src": "assets/speech/clips/0695b563acde461fc2f8d9ae.mp3",
+      "text": "with",
+      "spokenText": "with",
+      "duration": 0.398,
+      "sha256": "fcdc3ee267ad1a4b674e185fb7e2cf3918757bff29b120c7f16b495836276cc1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "woods": {
+      "src": "assets/speech/clips/d97b2a20a6daca8842a9e744.mp3",
+      "text": "woods",
+      "spokenText": "woods",
+      "duration": 0.689,
+      "sha256": "8164dda0de0c9a3c49fac583bbf31f2bfe5549e751bffd44997c4a502c633346",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "world": {
+      "src": "assets/speech/clips/486ea46224d1bb4fb680f34f.mp3",
+      "text": "world",
+      "spokenText": "world",
+      "duration": 0.642,
+      "sha256": "a2df1925cf9a6a1412c4e572e9343542ae41a3ec9ffd348ae7f1864421568522",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes": {
+      "src": "assets/speech/clips/8a798890fe93817163b10b5f.mp3",
+      "text": "Yes",
+      "spokenText": "Yes",
+      "duration": 0.718,
+      "sha256": "2dc65daef347fe34ab764f20a13156bc0884743cb8df5555363923dd2155f5d3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes, i agree.": {
+      "src": "assets/speech/clips/935af6a5d918d5dd96f39f9c.mp3",
+      "text": "Yes, I agree.",
+      "spokenText": "Yes, I agree.",
+      "duration": 1.766,
+      "sha256": "a17afa8035429d901d406a4a7b2755670b7ab28fc0d8fd366f3d9ccb30c2003b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes, let's drive to new york now.": {
+      "src": "assets/speech/clips/361bce4bd405c00ce5be91cf.mp3",
+      "text": "Yes, let’s drive to New York now.",
+      "spokenText": "Yes, let's drive to New York now.",
+      "duration": 3.138,
+      "sha256": "a8038255e8982d0713d6646beff3d534a522c31c513d750c02d056f33ece512b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes, the road trip will be fun.": {
+      "src": "assets/speech/clips/730fdce610d494b9a2b00b12.mp3",
+      "text": "Yes, the road trip will be fun.",
+      "spokenText": "Yes, the road trip will be fun.",
+      "duration": 2.838,
+      "sha256": "416622b9d1135cd2cc3e13f7f09a075d2f66958705b2ad808939173494fdd1a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes, we should do something to celebrate.": {
+      "src": "assets/speech/clips/4f205ba12c48cba306d0f2da.mp3",
+      "text": "Yes, we should do something to celebrate.",
+      "spokenText": "Yes, we should do something to celebrate.",
+      "duration": 2.595,
+      "sha256": "0229f8b9ee3b2087d7947a878bb1651ebcda3495bc0ba277b065d46b32179f73",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yes, we should go sightseeing": {
+      "src": "assets/speech/clips/5d59247e2a4a4b5645b40f7d.mp3",
+      "text": "Yes, we should go sightseeing",
+      "spokenText": "Yes, we should go sightseeing",
+      "duration": 2.104,
+      "sha256": "609ee73210369801c5020e69836154c0c988fa03e222804d0c6523b2fc2b2205",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "york": {
+      "src": "assets/speech/clips/ada53d84a823cfa580628388.mp3",
+      "text": "York",
+      "spokenText": "York",
+      "duration": 0.584,
+      "sha256": "f17695da4d880d0b17bbaf197eee07bc7403580c48379ba9cc7af780ee1c9920",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

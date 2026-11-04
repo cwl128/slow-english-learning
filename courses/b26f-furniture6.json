@@ -1,0 +1,1170 @@
+{
+  "id": "b26f-furniture6",
+  "number": 6,
+  "title": "第6课 · 家具",
+  "name": "家具",
+  "titleEn": "Furniture",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 34,
+  "itemCount": 23,
+  "data": "courses/b26f-furniture6.json",
+  "download": "docs/b26f-furniture6.pptx",
+  "downloadBytes": 17699513,
+  "sourceUrl": "https://docs.google.com/presentation/d/1oZp4Pag8K42LDxKAvNn2E8Iq0PbXAqti/edit",
+  "sourceSha256": "ea877c31e32fcc0ffe1157d1729193529951afbaed44ed1617111f5f620c5d3a",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "110a69bf7b04b8826730bc56d7a178208d54b2945102ea49d4db47b89c4af821",
+  "items": [
+    {
+      "en": "Bed",
+      "zh": "床",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "hint": "拜德",
+      "py": "chuáng"
+    },
+    {
+      "en": "The bed is grey.",
+      "zh": "床是灰色的。",
+      "kind": "example",
+      "sourcePage": 3
+    },
+    {
+      "en": "Lamp",
+      "zh": "台灯",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "hint": "兰普",
+      "py": "tái dēng"
+    },
+    {
+      "en": "The lamp is black.",
+      "zh": "台灯是黑色的。",
+      "kind": "example",
+      "sourcePage": 4
+    },
+    {
+      "en": "Bookshelf",
+      "zh": "书架",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "hint": "布克谢欧夫",
+      "py": "shūjià"
+    },
+    {
+      "en": "This is a white bookshelf.",
+      "zh": "这是一个白色的书架。",
+      "kind": "example",
+      "sourcePage": 5
+    },
+    {
+      "en": "Table",
+      "zh": "桌子",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "hint": "忒波；切儿",
+      "py": "Zhuō zi"
+    },
+    {
+      "en": "The table is brown.",
+      "zh": "这个桌子是棕色的。",
+      "kind": "example",
+      "sourcePage": 6
+    },
+    {
+      "en": "Chair",
+      "zh": "椅子",
+      "kind": "vocabulary",
+      "sourcePage": 6
+    },
+    {
+      "en": "The chairs are brown.",
+      "zh": "这些椅子是棕色的。",
+      "kind": "example",
+      "sourcePage": 6
+    },
+    {
+      "en": "Curtains",
+      "zh": "窗帘",
+      "kind": "vocabulary",
+      "sourcePage": 7,
+      "hint": "柯藤丝",
+      "py": "Chuānglián"
+    },
+    {
+      "en": "This curtain is pink.",
+      "zh": "这个窗帘是粉色的。",
+      "kind": "example",
+      "sourcePage": 7
+    },
+    {
+      "en": "Sofa",
+      "zh": "沙发",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "hint": "搜发 "
+    },
+    {
+      "en": "This sofa is blue",
+      "zh": "这个沙发是蓝色的。",
+      "kind": "example",
+      "sourcePage": 8
+    },
+    {
+      "en": "Door",
+      "zh": "门",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "hint": "多儿"
+    },
+    {
+      "en": "This door is green.",
+      "zh": "这个门是绿色的。",
+      "kind": "example",
+      "sourcePage": 9
+    },
+    {
+      "en": "Window",
+      "zh": "窗户",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "hint": "温豆 "
+    },
+    {
+      "en": "This window is black.",
+      "zh": "这个窗户是黑色的。",
+      "kind": "example",
+      "sourcePage": 10
+    },
+    {
+      "en": "Fridge",
+      "zh": "冰箱",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "hint": "福瑞吉",
+      "py": "Bīngxiāng"
+    },
+    {
+      "en": "The fridge is silver.",
+      "zh": "冰箱是银色的。",
+      "kind": "example",
+      "sourcePage": 11
+    },
+    {
+      "en": "TV",
+      "zh": "电视",
+      "kind": "vocabulary",
+      "sourcePage": 12
+    },
+    {
+      "en": "Television",
+      "zh": "电视",
+      "kind": "vocabulary",
+      "sourcePage": 12
+    },
+    {
+      "en": "There is a TV.",
+      "zh": "这里有一个电视。",
+      "kind": "example",
+      "sourcePage": 12
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Furniture",
+        "zh": "初级班 · 第6课 · 家具"
+      },
+      "lines": [
+        {
+          "en": "Furniture",
+          "zh": "第六课家具",
+          "py": "Jiājù"
+        }
+      ],
+      "sourceTexts": [
+        "Furniture\n第六课家具 Jiājù\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-554cfa46af9a205b8ae1c1cf.webp",
+          "alt": "初级班家具：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "词汇",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-cf72b2dcf2beabe3e65db71a.webp",
+          "alt": "初级班家具：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Bed",
+        "zh": "床",
+        "py": "chuáng",
+        "hint": "拜德"
+      },
+      "lines": [
+        {
+          "en": "The bed is grey.",
+          "zh": "床是灰色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Bed 音译：拜德\n床\nchuáng\n\nThe bed is grey.\n床是灰色的。\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-243f6475f96956be200218d4.webp",
+          "alt": "初级班家具：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Lamp",
+        "zh": "台灯",
+        "py": "tái dēng",
+        "hint": "兰普"
+      },
+      "lines": [
+        {
+          "en": "The lamp is black.",
+          "zh": "台灯是黑色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Lamp 音译：兰普\n台灯\ntái dēng\n\nThe lamp is black.\n台灯是黑色的。\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-44af8dffa9d7b8ce25f3a2c2.webp",
+          "alt": "初级班家具：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Bookshelf",
+        "zh": "书架",
+        "py": "shūjià",
+        "hint": "布克谢欧夫"
+      },
+      "lines": [
+        {
+          "en": "This is a white bookshelf.",
+          "zh": "这是一个白色的书架。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Bookshelf 音译：布克谢欧夫\n书架\nshūjià\n\nThis is a white bookshelf.\n这是一个白色的书架。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1fef445292ea467c7654bc6f.webp",
+          "alt": "初级班家具：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Table",
+        "zh": "桌子",
+        "py": "Zhuō zi",
+        "hint": "忒波；切儿"
+      },
+      "lines": [
+        {
+          "en": "The table is brown.",
+          "zh": "这个桌子是棕色的。",
+          "kind": "example"
+        },
+        {
+          "en": "Chair",
+          "zh": "椅子"
+        },
+        {
+          "en": "The chairs are brown.",
+          "zh": "这些椅子是棕色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Table 音译：忒波\n桌子\nZhuō zi\n\nThe table is brown.\n\n这个桌子是棕色的\n\n\n\n",
+        "Chair 音译：切儿\n椅子\nYi zi\n\nThe chairs are brown.\n\n这些椅子是棕色的\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5e2d2533aeeb66d84e99c83d.webp",
+          "alt": "初级班家具：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Curtains",
+        "zh": "窗帘",
+        "py": "Chuānglián",
+        "hint": "柯藤丝"
+      },
+      "lines": [
+        {
+          "en": "This curtain is pink.",
+          "zh": "这个窗帘是粉色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Curtains 音译：柯藤丝\n窗帘\nChuānglián\n\nThis curtain is pink.\n这个窗帘是粉色的\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-dedbd64cc66386a9b35dd31e.webp",
+          "alt": "初级班家具：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "Sofa",
+        "zh": "沙发",
+        "hint": "搜发 "
+      },
+      "lines": [
+        {
+          "en": "This sofa is blue",
+          "zh": "这个沙发是蓝色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Sofa 音译：搜发 \n沙发\n\n\nThis sofa is blue\n这个沙发是蓝色的。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-dfd028aa795eaa330b6ca662.webp",
+          "alt": "初级班家具：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Door",
+        "zh": "门",
+        "hint": "多儿"
+      },
+      "lines": [
+        {
+          "en": "This door is green.",
+          "zh": "这个门是绿色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Door 音译：多儿\n门\n\nThis door is green.\n这个门是绿色的。\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-534f697cf1a2f65a47623fe1.webp",
+          "alt": "初级班家具：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Window",
+        "zh": "窗户",
+        "hint": "温豆 "
+      },
+      "lines": [
+        {
+          "en": "This window is black.",
+          "zh": "这个窗户是黑色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Window 音译：温豆 \n窗户\n\nThis window is black.\n这个窗户是黑色的。\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-267353351769e163526be97c.webp",
+          "alt": "初级班家具：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Fridge",
+        "zh": "冰箱",
+        "py": "Bīngxiāng",
+        "hint": "福瑞吉"
+      },
+      "lines": [
+        {
+          "en": "The fridge is silver.",
+          "zh": "冰箱是银色的。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "Fridge 音译：福瑞吉\n冰箱\nBīngxiāng\n\n\nThe fridge is silver.\n冰箱是银色的。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-434e92033f16cad5703698bd.webp",
+          "alt": "初级班家具：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "TV",
+        "zh": "电视"
+      },
+      "lines": [
+        {
+          "en": "Television",
+          "zh": "电视"
+        },
+        {
+          "en": "There is a TV.",
+          "zh": "这里有一个电视。",
+          "kind": "example"
+        }
+      ],
+      "sourceTexts": [
+        "TV Television\n电视\n\n\n\n\nThere is a TV.\n这里有一个电视。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-9789774ca957e456d1cad473.webp",
+          "alt": "初级班家具：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén"
+        }
+      ],
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFānyì chéng yīngwén\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1abd68cfda629e4edcfb9c86.webp",
+          "alt": "初级班家具：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 冰箱"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "冰箱",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "冰箱"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d898d2b5a4579a9249c4b330.webp",
+          "alt": "初级班家具：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Fridge"
+      },
+      "lines": [
+        {
+          "en": "Fridge",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Fridge"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8b7fd7185e02a89687a53eb2.webp",
+          "alt": "初级班家具：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 床"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "床",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "床"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-98c2b525cdac5df2abb64170.webp",
+          "alt": "初级班家具：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bed"
+      },
+      "lines": [
+        {
+          "en": "Bed",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Bed"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ebbb1197a8f0730640ac31c4.webp",
+          "alt": "初级班家具：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 台灯"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "台灯",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "台灯"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b6bb264466c9e2c8074036dc.webp",
+          "alt": "初级班家具：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Lamp"
+      },
+      "lines": [
+        {
+          "en": "Lamp",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Lamp"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-37926d14ffe32d6b20bb07be.webp",
+          "alt": "初级班家具：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 窗帘"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "窗帘",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "窗帘"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-00c486d773fc58e553c7d5fa.webp",
+          "alt": "初级班家具：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Curtains"
+      },
+      "lines": [
+        {
+          "en": "Curtains",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Curtains"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5d2e2b7c7b406a945456aea7.webp",
+          "alt": "初级班家具：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 桌椅"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "桌椅",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "桌椅"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-7d8956f9baf9ed93994dd904.webp",
+          "alt": "初级班家具：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Table and Chair"
+      },
+      "lines": [
+        {
+          "en": "Table and Chair",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Table and Chair"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1b2499fb847fd8f4461a677c.webp",
+          "alt": "初级班家具：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 书架"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "书架",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "书架"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-158e27b6c3d38561384d3d4d.webp",
+          "alt": "初级班家具：原课件第24页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Bookshelf"
+      },
+      "lines": [
+        {
+          "en": "Bookshelf",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Bookshelf"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-9657080d1fa247ccfed6d860.webp",
+          "alt": "初级班家具：原课件第25页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 窗户"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "窗户",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "窗户"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-956e2b4aaa7bb3cd4d3392ad.webp",
+          "alt": "初级班家具：原课件第26页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Window"
+      },
+      "lines": [
+        {
+          "en": "Window",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Window"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d83a16dfca3394de4312b33d.webp",
+          "alt": "初级班家具：原课件第27页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 电视"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "电视",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "电视"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8be1d22bbc27d39b41e094da.webp",
+          "alt": "初级班家具：原课件第28页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · TV"
+      },
+      "lines": [
+        {
+          "en": "TV",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "TV"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-3a63d503f32d348d56996aae.webp",
+          "alt": "初级班家具：原课件第29页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 门"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "门",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "门"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-dad8bb408369f615c5217cf7.webp",
+          "alt": "初级班家具：原课件第30页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Door"
+      },
+      "lines": [
+        {
+          "en": "Door",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Door"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0d0cea714cc11803a2456240.webp",
+          "alt": "初级班家具：原课件第31页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 32,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 沙发"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "沙发",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "沙发"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-33ff75b1832c377618a5164b.webp",
+          "alt": "初级班家具：原课件第32页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 33,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Sofa"
+      },
+      "lines": [
+        {
+          "en": "Sofa",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Sofa"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-fa7722d58c632ad9b9958573.webp",
+          "alt": "初级班家具：原课件第33页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 34,
+      "kind": "activity",
+      "head": {
+        "zh": "课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ],
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-57d0923bdf0cd954c3d25486.webp",
+          "alt": "初级班家具：原课件第34页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

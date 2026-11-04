@@ -1,11 +1,11 @@
-/* Eight independent local learning records; five items per group, optional recording. */
+/* Independent local learning records; five items per group, optional recording. */
 "use strict";
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tokenize = text => text.match(/[A-Za-z]+(?:['’‘-][A-Za-z]+)*|\d+(?::\d+)?(?:[-–]\d+)?/g) || [];
 const GROUP_SIZE = 5;
-const DEFAULT_SETTINGS = {speed:"0.8", fontScale:"1", autoSpeak:true, hint:false, voiceURI:"", recognition:true};
+const DEFAULT_SETTINGS = {speed:"0.8", fontScale:"1", autoSpeak:true, hint:false, voiceURI:"", recognition:true, audioSource:"qwen", analysisMode:"azure"};
 let storageAvailable = true;
 function readStored(key) {
   try { return JSON.parse(localStorage.getItem(key) || "null"); }
@@ -19,9 +19,12 @@ for (const key of ["speed", "fontScale"]) {
 }
 for (const key of ["autoSpeak", "recognition"]) if (typeof oldSettings[key] === "boolean") settings[key] = oldSettings[key];
 if (typeof oldSettings.voiceURI === "string") settings.voiceURI = oldSettings.voiceURI;
+if (["qwen","browser"].includes(oldSettings.audioSource)) settings.audioSource=oldSettings.audioSource;
+if (["azure","browser"].includes(oldSettings.analysisMode)) settings.analysisMode=oldSettings.analysisMode;
+if (!SpeechServices.local) settings.analysisMode="browser";
 const legacyProgress = readStored("yl-en-progress-v1");
 const savedCourses = readStored("yl-en-progress-v2");
-const courseProgress = {version:2, lastCourseId:"greet1", courses:{}};
+const courseProgress = {version:2, lastCourseId:legacyProgress?.lessonId==="greet1"?"greet1":(LESSONS.find(l=>l.level==="beginner")?.id||"greet1"), courses:{}};
 if (savedCourses?.version === 2 && savedCourses.courses && typeof savedCourses.courses === "object") {
   for (const lesson of LESSONS) if (savedCourses.courses[lesson.id]) courseProgress.courses[lesson.id] = savedCourses.courses[lesson.id];
   if (LESSONS.some(l => l.id === savedCourses.lastCourseId)) courseProgress.lastCourseId = savedCourses.lastCourseId;
@@ -52,7 +55,7 @@ async function selectCourse(id) {
   try {
     let lesson = courseCache.get(id);
     if (!lesson) {
-      const response = await fetch(meta.data + "?v=20261003-courses1");
+      const response = await fetch(meta.data + "?v=20261103-beginner2");
       if (!response.ok) throw new Error("course load failed");
       lesson = await response.json();
       if (lesson.id !== id || lesson.items.length !== meta.itemCount || lesson.slides.length !== meta.pageCount) throw new Error("invalid course");
@@ -60,6 +63,7 @@ async function selectCourse(id) {
     }
     if (token !== courseLoadToken) return;
     currentLesson = lesson; totalItems = lesson.items.length;
+    void SpeechServices.loadCourse(id);
     progress = normalizeProgress(lesson); currentIndex = progress.index;
     courseProgress.lastCourseId = id; courseLoading = false; saveProgress();
     $("#course-status").textContent = "已打开「" + meta.title + "」，请选择复习方式。";
@@ -76,13 +80,18 @@ function returnHome() {
 }
 function renderCatalog() {
   const catalog = $("#course-catalog"); catalog.replaceChildren();
-  for (const meta of LESSONS) {
+  for(const level of ["beginner","intermediate"]) {
+    const group=document.createElement("section");group.className="catalog-level";
+    const title=document.createElement("h3");title.textContent=level==="beginner"?"初级班 · 秋季九课":"中级班 · 原有八课";group.append(title);
+    const grid=document.createElement("div");grid.className="course-catalog";grid.setAttribute("aria-label",level==="beginner"?"初级班课程":"中级班课程");group.append(grid);catalog.append(group);
+    for (const meta of LESSONS.filter(l=>(l.level||"intermediate")===level)) {
     const button = document.createElement("button"); button.type = "button";
     button.className = "course-choice"; button.dataset.course = meta.id;
     button.setAttribute("aria-pressed", String(meta.id === currentLesson.id));
     const record = courseProgress.courses[meta.id];
     button.innerHTML = '<b>' + escapeHtml(meta.title) + '</b><span>' + meta.pageCount + ' 页课件 · ' + meta.itemCount + ' 条跟读</span><small>' + (record?.started ? '已复习 ' + new Set(Array.isArray(record.reviewed) ? record.reviewed.filter(i => Number.isInteger(i) && i>=0 && i<meta.itemCount) : []).size + ' 条' : '从这里开始') + '</small>';
-    button.addEventListener("click", () => selectCourse(meta.id)); catalog.append(button);
+    button.addEventListener("click", () => selectCourse(meta.id)); grid.append(button);
+    }
   }
 }
 let screen = "home";
@@ -114,6 +123,20 @@ function updateStorageNote() {
 }
 function getRate() { return Number(settings.speed); }
 function getCurrentItem() { return currentLesson.items[currentIndex]; }
+function courseDisplayTitle() {return (LESSONS.find(l=>l.id===currentLesson.id)?.level==="beginner"?"初级班 · ":"中级班 · ")+currentLesson.title;}
+function teachingInput(item) {
+  const text=item.readEn??item.en??"";
+  return item.speechKey?{text,speechKey:item.speechKey,letterName:item.kind==="letter"}:text;
+}
+function practiceWords(item) {
+  if(item.kind==="letter") return [teachingInput(item)];
+  // Time abbreviations are letter names; A here must not use the article audio.
+  return (item.readEn??item.en).split(/(\b[ap]\.\s*m\.)/i).flatMap(part=>{
+    if(/^[ap]\.\s*m\.$/i.test(part)) return [part[0],"m"].map(letter=>({text:letter.toUpperCase(),speechKey:"letter-name:"+letter.toLowerCase(),letterName:true}));
+    return tokenize(part).map(word=>{const override=currentLesson.wordOverrides?.[word.toLowerCase()];return override?{text:word,speechKey:override.speechKey}:word;});
+  });
+}
+function letterPractice(){return screen==="practice"&&getCurrentItem()?.kind==="letter";}
 function groupOf(index) { return Math.floor(index / GROUP_SIZE); }
 
 /* 取消时主动结束等待，确保整课／逐词播放不会在后台继续。 */
@@ -141,7 +164,44 @@ function setAudioNote(message) {
   const note = $("dialog[open] .audio-note") || $("#screen-" + screen + " .audio-note");
   if (note) note.textContent = message;
 }
-function speakText(text, {rate = getRate()} = {}) {
+async function speakText(input, {rate = getRate()} = {}) {
+  const text=typeof input==="string"?input:input.text;
+  const speechKey=typeof input==="string"?null:input.speechKey;
+  if(settings.audioSource === "qwen") {
+    const token=speakToken;
+    const clip=await SpeechServices.clip(text,currentLesson.id,speechKey);
+    if(token!==speakToken)return false;
+    if(clip) {
+      if(clip.reviewNote)setAudioNote(clip.reviewNote);
+      const ok=await playTeachingAudio(clip,rate,token);
+      if(ok||token!==speakToken)return ok;
+    }
+    setAudioNote("这段千问声音暂时不可用，已尝试改用浏览器示范音。您仍可继续学习。");
+  }
+  return speakBrowserText(typeof input!=="string"&&input.letterName?"The letter "+text:text,{rate});
+}
+function playTeachingAudio(clip,rate,token) {
+  return new Promise(resolve=>{
+    const audio=new Audio();activeAudio=audio;
+    let settled=false;let timer;
+    const finish=ok=>{
+      if(settled)return;settled=true;clearTimeout(timer);
+      audio.onended=null;audio.onerror=null;audio.oncanplay=null;audio.onloadedmetadata=null;
+      audio.pause();audio.removeAttribute("src");audio.load();
+      if(activeAudio===audio)activeAudio=null;
+      if(pendingSpeech===finish)pendingSpeech=null;
+      if(ok&&token===speakToken)setAudioNote("已播放千问示范音 · 美式英语女教师。"+(clip.reviewNote?" "+clip.reviewNote:""));
+      resolve(ok&&token===speakToken);
+    };
+    pendingSpeech=finish;audio.preload="auto";
+    audio.playbackRate=rate;audio.preservesPitch=true;
+    audio.onended=()=>finish(true);audio.onerror=()=>finish(false);
+    timer=setTimeout(()=>finish(false),Math.max(12000,(clip.duration/rate+10)*1000));
+    audio.src=clip.src+(clip.sha256?(clip.src.includes("?")?"&":"?")+"v="+encodeURIComponent(clip.sha256):"");
+    audio.play().catch(()=>finish(false));
+  });
+}
+function speakBrowserText(text, {rate = getRate()} = {}) {
   return new Promise(resolve => {
     if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
       setAudioNote("这个浏览器暂时不能朗读。可以先看句子、自己读；也可以用 Safari、Chrome 或系统浏览器打开。");
@@ -188,12 +248,12 @@ async function playSequence(texts, button) {
   if (button) button.classList.remove("is-speaking");
   return played && token === speakToken;
 }
-function speakWholePhrase() { return playSequence([getCurrentItem().en], $("#btn-say-phrase")); }
+function speakWholePhrase() { return playSequence([teachingInput(getCurrentItem())], $("#btn-say-phrase")); }
 async function speakWordByWord() {
   if (rec) return;
   stopSpeaking(); setAudioNote("");
   const token = speakToken;
-  const words = tokenize(getCurrentItem().en);
+  const words = practiceWords(getCurrentItem());
   const chips = $$("#word-chips .word-chip");
   for (let i=0; i<words.length; i++) {
     if (token !== speakToken) break;
@@ -219,6 +279,8 @@ function releaseRecording(session) {
 }
 function stopRecSoft() {
   recVersion++;
+  if(rec?.assessmentController) {rec.assessmentController.abort();SpeechServices.cancel(rec.requestId);}
+  if(rec?.assessmentTimeout)clearTimeout(rec.assessmentTimeout);
   releaseRecording(rec); rec = null;
   recordingBlob = null; soundRecordingBlob = null;
 }
@@ -239,12 +301,12 @@ function showScreen(name) {
 function renderHome() {
   const count = progress.reviewed.length;
   $("#home-title").textContent = currentLesson.name;
-  $("#home-course-label").textContent = currentLesson.title + " · 课后复习";
+  $("#home-course-label").textContent = courseDisplayTitle() + " · 课后复习";
   $("#btn-start-practice").textContent = count === totalItems && totalItems ? "再复习一遍 →" : progress.started ? "继续上次学习 →" : "开始复习 →";
   $("#home-progress").textContent = totalItems ? progress.started ? "已复习 " + count + "／" + totalItems + " 条 · 接着练第 " + (groupOf(progress.index)+1) + " 组第 " + (progress.index%GROUP_SIZE+1) + " 条" : "共 " + totalItems + " 条 · 分成 " + Math.ceil(totalItems/GROUP_SIZE) + " 组" : "请稍等，正在准备课程。";
   for (const id of ["btn-start-practice","btn-open-ppt","btn-open-practice"]) $("#"+id).disabled = courseLoading || !totalItems;
   $("#practice-menu-note").textContent = currentLesson.itemCount + " 条跟读，想练哪条就选哪条";
-  $$(".course-label").forEach(el => el.textContent = currentLesson.title);
+  $$(".course-label").forEach(el => el.textContent = courseDisplayTitle());
   const download = $("#ppt-download"); download.href = currentLesson.download;
   download.textContent = "下载「" + currentLesson.title + "」原版 PPT（" + Math.ceil(currentLesson.downloadBytes/1048576) + " MB）";
   download.hidden = !totalItems || courseLoading;
@@ -272,7 +334,7 @@ function renderLesson() {
       row.setAttribute("aria-label", "练习第 " + (index+1) + " 句 " + item.en);
       row.addEventListener("click", () => enterPractice(index));
       const play = document.createElement("button"); play.type = "button"; play.className = "btn btn-soft"; play.textContent = "🔊 听一听";
-      play.setAttribute("aria-label", "朗读 " + item.en); play.addEventListener("click", () => playSequence([item.en],play));
+      play.setAttribute("aria-label", "朗读 " + item.en); play.addEventListener("click", () => playSequence([teachingInput(item)],play));
       li.append(row,play); ul.append(li);
     });
     section.append(ul); list.append(section);
@@ -282,19 +344,23 @@ function renderPractice() {
   const item = getCurrentItem(); const group = groupOf(currentIndex);
   $("#practice-progress").textContent = "第 " + (group+1) + " 组 · 本组第 " + (currentIndex%GROUP_SIZE+1) + "／" + Math.min(GROUP_SIZE,totalItems-group*GROUP_SIZE) + " 句";
   $("#phrase-en").textContent = item.en; $("#phrase-zh").textContent = item.zh;
-  $("#phrase-source").textContent = currentLesson.title + " · 原课件第 " + item.sourcePage + " 页" + (item.note ? " · " + item.note : "");
+  $("#phrase-source").textContent = courseDisplayTitle() + " · 原课件第 " + item.sourcePage + " 页" + (item.note ? " · " + item.note : "");
   $("#phrase-hint").textContent = item.hint || ""; $("#hint-details").hidden = !item.hint; $("#hint-details").open = false;
   $(".word-details").open = false; $("#audio-note").textContent = "";
   const chips = $("#word-chips"); chips.replaceChildren();
-  tokenize(item.en).forEach(word => {
-    const button = document.createElement("button"); button.type = "button"; button.className = "word-chip"; button.textContent = word; button.lang = "en";
-    button.setAttribute("aria-label", "听单词 " + word); button.addEventListener("click", () => playSequence([word],button)); chips.append(button);
+  practiceWords(item).forEach(word => {
+    const wordLabel=typeof word==="string"?word:word.text;
+    const button = document.createElement("button"); button.type = "button"; button.className = "word-chip"; button.textContent = wordLabel; button.lang = "en";
+    button.setAttribute("aria-label", (item.kind==="letter"?"听字母 ":"听单词 ") + wordLabel); button.addEventListener("click", () => playSequence([word],button)); chips.append(button);
   });
   $("#btn-prev").disabled = currentIndex === 0;
   $("#btn-next").textContent = (currentIndex+1)%GROUP_SIZE === 0 || currentIndex === totalItems-1 ? "我练过了，完成这一组 →" : "我练过了，下一句 →";
   resetRecordUI();
 }
 function resetRecordUI() {
+  $("#btn-cancel-assessment").disabled=true;
+  $("#assessment-details").hidden=true;$("#assessment-details").replaceChildren();
+  $("#assessment-test-note").hidden=true;
   stopRecSoft();
   for (const id of ["record-live","record-processing","record-result"]) $("#"+id).hidden = true;
   $("#record-idle").hidden = false; $("#record-title").textContent = "② 跟着读一遍";
@@ -305,9 +371,22 @@ function recordingSupported() { return !!(navigator.mediaDevices?.getUserMedia &
 function recognitionClass() { return window.SpeechRecognition || window.webkitSpeechRecognition; }
 function setSupportNote() {
   $("#btn-record").disabled = !recordingSupported();
-  $("#chk-recognition").disabled = !recognitionClass();
+  $("#chk-recognition").disabled = settings.analysisMode === "browser" && !recognitionClass();
+  $("#sel-analysis-mode").value=settings.analysisMode;
+  $("#sel-analysis-mode").disabled=letterPractice();
+  $("#recognized-text").hidden=letterPractice();$(".recognized-label").hidden=letterPractice();
+  if(letterPractice()) {
+    $("#chk-recognition").disabled=true;$("#chk-recognition").checked=false;
+    $("#assessment-status").textContent="字母名称跟读：先听字母的名称，再自己读。此条只录音回放，不进行发音评测。";
+    $("#record-privacy").textContent="此条录音只供本次回放，不发送至评测服务。";
+    $("#support-note").textContent=recordingSupported()?"录音可选。字母名称和单词里的声音有所不同，可以多听示范。":"这个浏览器不能录音，仍可听示范音、自己跟读和继续学习。";
+    return;
+  }
+  const status=$("#assessment-status");
+  status.textContent=settings.analysisMode === "azure" ? SpeechServices.health.assessment?.ready ? "英语发音评测已就绪 · 仅美式英语 · 录音将发送至 Azure。" : "发音评测尚未配置。您仍可听示范音、录音回放和继续学习。" : "当前仅使用浏览器文字识别，不能据此判断发音。";
+  $("#record-privacy").textContent=settings.analysisMode === "azure" ? "仅在开启录音分析且本机服务配置就绪后，录音才会发送至 Azure 进行英语发音评测。本机不持久保存录音；关闭后只录音回放。" : "开启录音分析时，浏览器可能使用其提供方的在线文字识别服务。识别文字不能判断发音；本站不持久保存录音。";
   const note = $("#support-note");
-  note.textContent = !recordingSupported() ? "这个浏览器暂时不能录音。您可以听示范音、自己跟读，然后点下一句。" : !recognitionClass() ? "这个浏览器暂时不能识别文字，但可以录音回放。听读和继续学习不受影响。" : "录音时请允许使用麦克风。电脑可能听错，识别文字仅供参考。";
+  note.textContent = !recordingSupported() ? "这个浏览器暂时不能录音。您可以听示范音、自己跟读，然后点下一句。" : settings.analysisMode === "browser" && !recognitionClass() ? "这个浏览器暂时不能识别文字，但可以录音回放。听读和继续学习不受影响。" : "录音时请允许使用麦克风。录音和分析都可选，不影响完成复习。";
 }
 function validSession(session) { return rec === session && session.version === recVersion && session.screen === screen; }
 async function startRecording(owner = "practice") {
@@ -319,9 +398,16 @@ async function startRecording(owner = "practice") {
     return;
   }
   stopSpeaking();
-  const session = {version:++recVersion, screen:screen, owner, chunks:[], transcript:"", error:"", stream:null, recorder:null, recognition:null, finishing:false};
+  const session = {version:++recVersion, screen:screen, owner, chunks:[], transcript:"", error:"", stream:null, recorder:null, recognition:null, finishing:false,
+    courseId:currentLesson.id,itemIndex:currentIndex,mode:settings.analysisMode,analyze:settings.recognition,requestId:typeof crypto.randomUUID==="function"?crypto.randomUUID():"rec_"+Date.now()+"_"+recVersion};
+  if(isSound && $("#sound-enable-assessment").checked) {
+    session.courseId="sound";session.itemIndex=Number($("#sound-assessment-word").value);session.mode="azure";session.analyze=true;
+    session.reference=soundAssessmentWords()[session.itemIndex];
+  }
+  if(!isSound && letterPractice())session.analyze=false;
   rec = session;
   if (isSound) {
+    $("#sound-record-result").hidden=true;$("#sound-cancel-assessment").hidden=true;
     soundRecordingBlob = null; $("#sound-play-mine").hidden = true; $("#sound-rec-status").textContent = "正在等待麦克风权限…"; $("#sound-rec").textContent = "取消录音";
   } else {
     recordingBlob = null; $("#record-idle").hidden = true; $("#record-result").hidden = true; $("#record-live").hidden = false;
@@ -335,7 +421,7 @@ async function startRecording(owner = "practice") {
     session.recorder.ondataavailable = event => { if (validSession(session) && event.data.size) session.chunks.push(event.data); };
     session.recorder.onerror = () => { if (validSession(session)) { session.error = "录音暂时失败"; finishRecording(); } };
     session.recorder.start();
-    if (!isSound && settings.recognition && recognitionClass()) {
+    if (!isSound && session.analyze && session.mode === "browser" && recognitionClass()) {
       try {
         const recognition = new (recognitionClass())(); session.recognition = recognition;
         recognition.lang = "en-US"; recognition.continuous = true; recognition.interimResults = false;
@@ -389,37 +475,105 @@ async function finishRecording() {
   });
   if (!validSession(session)) return;
   const blob = session.chunks.length ? new Blob(session.chunks, {type:session.recorder.mimeType || "audio/webm"}) : null;
-  releaseRecording(session); rec = null;
+  releaseRecording(session);
   if (session.owner === "sound") {
+    rec=null;
     soundRecordingBlob = blob;
     $("#sound-play-mine").hidden = !blob?.size;
     $("#sound-rec-status").textContent = blob?.size ? "录好了，可以回放，对照示范音。" : "没有录到声音，可以再试一次，或自己跟读。";
     $("#sound-rec").textContent = "🎤 再录一次";
+    if(session.courseId==="sound" && blob?.size) {rec=session;await assessSoundRecording(session,blob);}
   } else {
     recordingBlob = blob;
-    showFeedback(session.transcript.trim(), session.error);
+    if(session.mode === "azure" && session.analyze && blob?.size) {
+      if(!SpeechServices.health.assessment?.ready) {
+        rec=null;showFeedback("","assessment_not_configured");return;
+      }
+      session.assessmentController=new AbortController();
+      $("#btn-cancel-assessment").disabled=false;
+      session.assessmentTimeout=setTimeout(()=>{session.assessmentController.abort();SpeechServices.cancel(session.requestId);},165000);
+      $("#record-processing p").textContent="正在评测英语发音，您也可以直接继续下一句。";
+      try {
+        const result=await SpeechServices.assess(blob,session,session.assessmentController.signal);
+        if(!validSession(session))return;
+        showAssessmentFeedback(result);
+      } catch(error) {
+        if(!validSession(session))return;
+        showFeedback("","assessment_failed");
+        $("#feedback-msg").textContent=error.name==="AbortError"?"本次评测等待较久，已停止等待。可以回放录音、重试或继续学习。":error.message;
+      } finally {clearTimeout(session.assessmentTimeout);if(validSession(session))rec=null;}
+    } else {
+      rec=null;showFeedback(session.transcript.trim(),session.analyze?session.error:"record_only");
+    }
   }
 }
 function showFeedback(transcript, error) {
+  $("#assessment-details").hidden=true;$("#assessment-details").replaceChildren();$("#assessment-test-note").hidden=true;
   $("#record-processing").hidden = true; $("#record-result").hidden = false;
   $("#btn-play-mine").hidden = !recordingBlob?.size;
   $("#recognized-text").textContent = transcript || "（这次没有识别出的文字）";
   $("#record-title").textContent = "② 已经试着开口了，真好！";
   const target = tokenize(getCurrentItem().en);
-  const heard = tokenize(transcript).map(w => w.toLowerCase());
-  const unmatched = target.filter(w => !heard.includes(w.toLowerCase()));
+  const diff = EnglishFeedback.align(getCurrentItem().en,transcript);
+  const unmatched = [...new Set(diff.changes.filter(x=>x.expected).map(x=>x.expected))];
   let message;
-  if (!settings.recognition || !recognitionClass()) message = "可以回放自己的声音，与示范音对照。您也可以直接继续下一句。";
+  if(error === "assessment_cancelled") message="已取消本次评测等待，录音仍可回放。没有生成新的发音结论；已发送的录音仍可能产生服务用量。";
+  else if(error === "assessment_not_configured") message="发音评测尚未配置，本次没有上传录音，也没有生成发音结论。可以回放、听示范音，或继续学习。";
+  else if(error === "assessment_failed") message="本次未得到可用的发音结果。可以回放录音、重试或继续学习。";
+  else if(error === "record_only" || !settings.recognition || (settings.analysisMode === "browser" && !recognitionClass())) message = "可以回放自己的声音，与示范音对照。您也可以直接继续下一句。";
   else if (!transcript) message = error === "network" ? "在线识别暂时连不上。可以回放录音、再试一次，或继续学习。" : "电脑这次可能没有听清。可以再听一遍示范音、回放自己的声音，或直接继续。";
-  else if (unmatched.length) message = "电脑听到的内容与原句有些不同，可能没有听清。这些词可以再听一次，识别文字不能判断发音是否标准。";
+  else if (diff.changes.length) message = diff.reordered ? "电脑听到的词序与原句不同，可能没有听清。可以再听原句，识别文字不能判断发音。" : "电脑听到的词句与原句有些不同，可能没有听清。可以对照原句再听一次，识别文字不能判断发音。";
   else message = "电脑听到了这句话。识别文字仅供参考，您可以回放对照，或继续下一句。";
   if (!recordingBlob?.size) message += " 这次没有可回放的录音，可以重试。";
   $("#feedback-msg").textContent = message;
   const list = $("#feedback-words"); list.replaceChildren();
-  (transcript ? unmatched : target).forEach(word => {
+  if(letterPractice()) {
+    const button=document.createElement("button");button.type="button";button.className="btn btn-soft";button.textContent="再听字母 "+getCurrentItem().readEn;
+    button.addEventListener("click",()=>playSequence([teachingInput(getCurrentItem())],button));list.append(button);return;
+  }
+  (transcript ? unmatched : target).slice(0,2).forEach(word => {
     const button = document.createElement("button"); button.type = "button"; button.className = "fb-word"; button.textContent = "再听 " + word;
     button.addEventListener("click", () => playSequence([word],button)); list.append(button);
   });
+}
+function showAssessmentFeedback(result,reference=getCurrentItem().en,owner="practice") {
+  const $=selector=>document.querySelector(owner==="sound"?"#sound-"+selector.slice(1):selector);
+  if(owner==="sound") {$("#record-result").hidden=false;$("#recognized-text").textContent=result.transcript||"（这次没有识别出的文字）";}
+  else showFeedback(result.transcript,"");
+  const {suggestions,diff}=EnglishFeedback.suggestions(result,reference);
+  $("#feedback-msg").textContent=suggestions.length ? "建议再练的地方：下面是本次评测发现的疑点，可能受录音条件影响。先听示范，再慢慢试一次。" : "本次评测未返回明确的发音疑点。您仍可回放对照，或继续下一句。";
+  $("#assessment-test-note").hidden=!result.isTestFixture;
+  const list=$("#feedback-words");list.replaceChildren();
+  for(const suggestion of suggestions) {
+    const card=document.createElement("div");card.className="feedback-suggestion";
+    const description=document.createElement("p");
+    if(suggestion.kind==="sound") {const phones=(suggestion.phones||[]).filter(p=>typeof p.accuracy==="number"&&p.accuracy<60).map(p=>"/"+p.phoneme+"/").join("、");description.textContent="“"+suggestion.word+"”："+(phones?phones+" 这些音":"这个词的声音")+"可以再听一次。";}
+    else description.textContent=suggestion.type==="missing"?"文字对照：电脑可能没听到 “"+suggestion.expected+"”。":suggestion.type==="extra"?"文字对照：电脑另外听到了 “"+suggestion.heard+"”。":"文字对照：原句是 “"+suggestion.expected+"”，电脑听成了 “"+suggestion.heard+"”。";
+    card.append(description);
+    if(suggestion.kind==="sound"||suggestion.expected) {
+      const button=document.createElement("button");button.type="button";button.className="btn btn-soft";button.textContent="听这个词 · "+suggestion.word;
+      button.addEventListener("click",()=>playSequence([suggestion.word],button));card.append(button);
+    }
+    list.append(card);
+  }
+  const original=document.createElement("button");original.type="button";original.className="btn btn-soft";original.textContent="再听原句";original.addEventListener("click",()=>playSequence([reference],original));list.append(original);
+  const details=$("#assessment-details");details.replaceChildren();details.hidden=false;
+  const summary=document.createElement("summary");summary.textContent="展开查看单词与音素参考（IPA）";details.append(summary);
+  const explanation=document.createElement("p");explanation.textContent="音素来自 Azure 的声音分析；文字对照用于检查漏词、多读和词序。两者不是同一种判断。候选音不一定就是实际读音。";details.append(explanation);
+  if(diff.reordered){const p=document.createElement("p");p.textContent="文字对照提示：本次识别到的词序可能与原句不同。";details.append(p);}
+  for(const word of result.words||[]) {
+    const row=document.createElement("p");row.className="phoneme-row";
+    const label=document.createElement("b");label.textContent=word.word+" ";row.append(label);
+    const phones=word.phonemes||[];
+    const text=phones.map(p=>"/"+p.phoneme+"/"+(typeof p.accuracy==="number"&&p.accuracy<60?"（可再听一次）":"")+(p.alternatives?.length?"（候选 "+p.alternatives.map(a=>"/"+a.phoneme+"/").join("、")+"）":"")).join(" · ");
+    row.append(document.createTextNode(text||"本次未返回音素细节"));details.append(row);
+  }
+  const metrics=document.createElement("p");metrics.className="source-note";metrics.textContent="美式英语 · "+(result.metrics?.fluency!=null?"已返回流利度参考":"未返回流利度参考")+" · "+(result.metrics?.completenessSource==="local-word-alignment"?"完整度参考来自本机词句对齐，不是声音准确率":result.metrics?.completeness!=null?"已返回完整度参考":"完整度请结合原句与识别文字查看")+"。未开启重音、语调与韵律评测。";details.append(metrics);
+}
+function cancelAssessmentKeepRecording() {
+  if(!rec?.assessmentController)return;
+  const blob=recordingBlob;stopRecSoft();recordingBlob=blob;
+  showFeedback("","assessment_cancelled");
 }
 function playMyRecording(blob = recordingBlob) {
   if (!blob?.size) return;
@@ -464,12 +618,13 @@ function bindEvents() {
   $("#btn-start-practice").addEventListener("click", () => enterPractice(progress.index));
   $("#btn-open-practice").addEventListener("click", () => showScreen("lesson"));
   $("#btn-back-lesson").addEventListener("click", () => showScreen("lesson"));
-  $("#btn-play-all").addEventListener("click", () => playSequence(currentLesson.items.map(item => item.en),$("#btn-play-all")));
+  $("#btn-play-all").addEventListener("click", () => playSequence(currentLesson.items.map(teachingInput),$("#btn-play-all")));
   $("#btn-say-phrase").addEventListener("click", speakWholePhrase);
   $("#btn-say-words").addEventListener("click", speakWordByWord);
   $$(".stop-audio").forEach(button => button.addEventListener("click", stopSpeaking));
   $("#btn-record").addEventListener("click", () => startRecording());
   $("#btn-stop").addEventListener("click", finishRecording);
+  $("#btn-cancel-assessment").addEventListener("click",cancelAssessmentKeepRecording);
   $("#btn-retry").addEventListener("click", () => {resetRecordUI(); startRecording();});
   $("#btn-play-mine").addEventListener("click", () => playMyRecording());
   $("#btn-next").addEventListener("click", goNext);
@@ -481,12 +636,16 @@ function bindEvents() {
   $("#sel-fontsize").addEventListener("change", event => {settings.fontScale=event.target.value;saveSettings();updateSettingsUI();});
   $("#sel-speed").addEventListener("change", event => {settings.speed=event.target.value;saveSettings();});
   $("#sel-voice").addEventListener("change", event => {settings.voiceURI=event.target.value;saveSettings();});
+  $("#sel-audio-source").addEventListener("change",event=>{stopSpeaking();settings.audioSource=event.target.value;saveSettings();$("#sel-voice").disabled=settings.audioSource!=="browser";});
+  $("#sel-analysis-mode").addEventListener("change",event=>{stopRecSoft();settings.analysisMode=event.target.value;saveSettings();resetRecordUI();});
   $("#chk-autospeak").addEventListener("change", event => {settings.autoSpeak=event.target.checked;saveSettings();});
   $("#chk-recognition").addEventListener("change", event => {settings.recognition=event.target.checked;saveSettings();});
   $("#btn-test-voice").addEventListener("click", () => playSequence(["Hello! Nice to meet you."],$("#btn-test-voice")));
 }
 function init() {
   bindEvents(); bindCourseEvents(); bindSoundEvents(); updateSettingsUI(); refreshVoices();
+  $("#sel-audio-source").value=settings.audioSource;$("#sel-voice").disabled=settings.audioSource!=="browser";
+  document.addEventListener("speech-services-ready",setSupportNote);void SpeechServices.init();
   if(window.speechSynthesis) speechSynthesis.addEventListener("voiceschanged", refreshVoices);
   $("#wechat-guide").hidden = !/MicroMessenger/i.test(navigator.userAgent);
   showScreen("home");

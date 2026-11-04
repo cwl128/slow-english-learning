@@ -1,0 +1,1461 @@
+{
+  "id": "b26f-routine9",
+  "number": 9,
+  "title": "第9课 · 日常作息",
+  "name": "日常作息",
+  "titleEn": "Daily Routine",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 38,
+  "itemCount": 39,
+  "data": "courses/b26f-routine9.json",
+  "download": "docs/b26f-routine9.pptx",
+  "downloadBytes": 7512041,
+  "sourceUrl": "https://docs.google.com/presentation/d/1J17G3V5Gva11qJJGZvLwfdZq19cbXMdq/edit",
+  "sourceSha256": "d2e21244dfe7797f0657f77b24c7a1cf380c973f980539041d9db0bea17a0e02",
+  "snapshotDate": "2026-11-03",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "5f034d1c7a65b4b265cabe23cf84d86bcac8159cbbb23379e79673d8ff2e921c",
+  "items": [
+    {
+      "en": "Wake up",
+      "zh": "起床",
+      "kind": "vocabulary",
+      "sourcePage": 3,
+      "py": "Qǐchuáng"
+    },
+    {
+      "en": "I wake up at 7 o’clock every morning.",
+      "zh": "我每天早上七点醒来。",
+      "kind": "example",
+      "sourcePage": 3,
+      "py": "Wǒ měi tiān zǎo shang qī diǎn qǐ chuáng."
+    },
+    {
+      "en": "Shower",
+      "zh": "洗澡",
+      "kind": "vocabulary",
+      "sourcePage": 4,
+      "py": "Xǐzǎo"
+    },
+    {
+      "en": "I shower six times a week.",
+      "zh": "我每个星期洗六次澡。",
+      "kind": "example",
+      "sourcePage": 4,
+      "py": "Wǒ měi gè xīng qí xǐ liù cì zǎo."
+    },
+    {
+      "en": "Wash my face",
+      "zh": "洗脸",
+      "kind": "vocabulary",
+      "sourcePage": 5,
+      "py": "Xǐliǎn"
+    },
+    {
+      "en": "You must remember to wash your face in the morning.",
+      "zh": "早上的时候你一定要记得洗脸。",
+      "kind": "example",
+      "sourcePage": 5,
+      "py": "Zǎo shang de shí hòu nǐ yī dìng yào jì dé xǐ liǎn"
+    },
+    {
+      "en": "Breakfast",
+      "zh": "早饭",
+      "kind": "vocabulary",
+      "sourcePage": 6,
+      "py": "Zǎofàn"
+    },
+    {
+      "en": "Are we having cereal for breakfast again?",
+      "zh": "我们早上又要吃麦片吗？",
+      "kind": "example",
+      "sourcePage": 6,
+      "py": "Wǒ men zǎo shang yòu yào chī mài piàn ma?"
+    },
+    {
+      "en": "Brush my teeth",
+      "zh": "刷牙",
+      "kind": "vocabulary",
+      "sourcePage": 7
+    },
+    {
+      "en": "My dentist told me to brush my teeth",
+      "zh": "我的牙医叫我好好刷牙。",
+      "kind": "example",
+      "sourcePage": 7,
+      "py": "Wǒ de yá yī jiao wǒ hǎo hǎo shuā yá"
+    },
+    {
+      "en": "Brush my hair",
+      "zh": "梳我的头发",
+      "kind": "vocabulary",
+      "sourcePage": 8,
+      "py": "Shū wǒ de tóufǎ"
+    },
+    {
+      "en": "I was brushing my hair this morning.",
+      "zh": "我今天早上梳了我的头发。",
+      "kind": "example",
+      "sourcePage": 8,
+      "py": "wǒ jīntiān zǎo shang shūle wǒ de tóu fǎ."
+    },
+    {
+      "en": "Watch the news",
+      "zh": "看新闻",
+      "kind": "vocabulary",
+      "sourcePage": 9,
+      "py": "kàn xīnwén"
+    },
+    {
+      "en": "I was watching the news this morning",
+      "zh": "我今天早上看了新闻。",
+      "kind": "example",
+      "sourcePage": 9,
+      "py": "wǒ jīntiān zǎoshang kànle xīnwén"
+    },
+    {
+      "en": "Vacuum the floor",
+      "zh": "吸地板",
+      "kind": "vocabulary",
+      "sourcePage": 10,
+      "py": "xī dìbǎn"
+    },
+    {
+      "en": "I love to vacuum the floor on Sundays.",
+      "zh": "我很喜欢星期天的时候吸尘。",
+      "kind": "example",
+      "sourcePage": 10,
+      "py": "Wǒ hěn xǐ huān xīng qí tiān de shí hòu xī chén."
+    },
+    {
+      "en": "Washing the dishes",
+      "zh": "洗碗",
+      "kind": "vocabulary",
+      "sourcePage": 11,
+      "py": "xǐ wǎn"
+    },
+    {
+      "en": "I dislike washing the dishes.",
+      "zh": "我不喜欢洗碗。",
+      "kind": "example",
+      "sourcePage": 11,
+      "py": "Wǒ bù xǐhuān xǐ wǎn"
+    },
+    {
+      "en": "Cleaning the room",
+      "zh": "清理房间",
+      "kind": "vocabulary",
+      "sourcePage": 12,
+      "py": "qīnglǐ fángjiān"
+    },
+    {
+      "en": "The children need to clean their rooms as soon as possible.",
+      "zh": "这些孩子要尽快清理他们的房间。",
+      "kind": "example",
+      "sourcePage": 12,
+      "py": "Zhèxiē háizi yào jǐnkuài qīnglǐ tāmen de fángjiān"
+    },
+    {
+      "en": "Make dinner",
+      "zh": "做晚饭",
+      "kind": "vocabulary",
+      "sourcePage": 13,
+      "py": "zuò wǎnfàn"
+    },
+    {
+      "en": "She'll be back by the time I make dinner.",
+      "zh": "我做晚饭的时候她应该会回来的。",
+      "kind": "example",
+      "sourcePage": 13,
+      "py": "Wǒ zuò wǎnfàn de shíhòu tā yīnggāi huì huílái de"
+    },
+    {
+      "en": "Do the laundry",
+      "zh": "洗衣服",
+      "kind": "vocabulary",
+      "sourcePage": 14,
+      "py": "xǐ yīfú"
+    },
+    {
+      "en": "I will do the laundry right away.",
+      "zh": "我马上洗衣服。",
+      "kind": "example",
+      "sourcePage": 14,
+      "py": "Wǒ mǎshàng xǐ yīfú"
+    },
+    {
+      "en": "Taking out the trash",
+      "zh": "扔掉垃圾",
+      "kind": "vocabulary",
+      "sourcePage": 15,
+      "py": "Rēng diào lèsè"
+    },
+    {
+      "en": "My mother always makes me take out the trash at night.",
+      "zh": "我妈妈总是让我晚上把垃圾扔出去。",
+      "kind": "example",
+      "sourcePage": 15,
+      "py": "Wǒ māmā zǒng shì ràng wǒ wǎnshàng bǎ lèsè rēng chūqù."
+    },
+    {
+      "en": "Making my bed",
+      "zh": "整理我的床",
+      "kind": "vocabulary",
+      "sourcePage": 16,
+      "py": "zhěnglǐ wǒ de chuáng"
+    },
+    {
+      "en": "I make my bed every morning.",
+      "zh": "我每天早上都会整理我的床。",
+      "kind": "example",
+      "sourcePage": 16,
+      "py": "Wǒ měitiān zǎoshang doūhuì zhěnglǐ wǒ de chuáng"
+    },
+    {
+      "en": "Hello, how are you?",
+      "zh": "嗨，你怎么样？",
+      "readEn": "Hello, how are you?",
+      "kind": "dialogue",
+      "sourcePage": 35
+    },
+    {
+      "en": "I am doing fine. I have a lot of errands though.",
+      "zh": "还行，不过我有很多杂事要办。",
+      "readEn": "I am doing fine. I have a lot of errands though.",
+      "kind": "dialogue",
+      "sourcePage": 35
+    },
+    {
+      "en": "Really? All I need to do is wash the dishes.",
+      "zh": "真的吗？我只需要洗碗。",
+      "readEn": "Really? All I need to do is wash the dishes.",
+      "kind": "dialogue",
+      "sourcePage": 35
+    },
+    {
+      "en": "Well I have to take out the garbage, make dinner, and vacuum the floor.",
+      "zh": "我还要扔垃圾、做晚饭和吸尘。",
+      "readEn": "Well I have to take out the garbage, make dinner, and vacuum the floor.",
+      "kind": "dialogue",
+      "sourcePage": 36
+    },
+    {
+      "en": "Oh that is a lot. At least you have time to do them in the morning.",
+      "zh": "那确实挺多事的，不过好在你早上有时间。",
+      "readEn": "Oh that is a lot. At least you have time to do them in the morning.",
+      "kind": "dialogue",
+      "sourcePage": 36
+    },
+    {
+      "en": "I wish, I wake up at 8 a.m. and I have to get to school by 8:30.",
+      "zh": "但愿吧，我八点钟要起床，八点半要到学校。",
+      "readEn": "I wish, I wake up at 8 a.m. and I have to get to school by 8:30.",
+      "kind": "dialogue",
+      "sourcePage": 36
+    },
+    {
+      "en": "That is very early. I usually take a shower at 9.",
+      "zh": "那很早哎，我一般九点的时候洗澡。",
+      "readEn": "That is very early. I usually take a shower at 9.",
+      "kind": "dialogue",
+      "sourcePage": 37
+    },
+    {
+      "en": "You are very lucky.",
+      "zh": "那你好幸运。",
+      "readEn": "You are very lucky.",
+      "kind": "dialogue",
+      "sourcePage": 37
+    },
+    {
+      "en": "Do you go to school by bus?",
+      "zh": "你是坐公交车去学校吗？",
+      "readEn": "Do you go to school by bus?",
+      "kind": "dialogue",
+      "sourcePage": 37
+    },
+    {
+      "en": "No I walk.",
+      "zh": "不，我走路。",
+      "readEn": "No I walk.",
+      "kind": "dialogue",
+      "sourcePage": 37
+    },
+    {
+      "en": "Oh, my dad drives me to school.",
+      "zh": "哦，我爸爸开车送我去学校。",
+      "readEn": "Oh, my dad drives me to school.",
+      "kind": "dialogue",
+      "sourcePage": 37
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Daily Routine",
+        "zh": "初级班 · 第9课 · 日常作息"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第九课",
+          "py": ""
+        },
+        {
+          "en": "Daily Routine",
+          "zh": "日常作息",
+          "py": "Rì Chang zuò xí"
+        }
+      ],
+      "sourceTexts": [
+        "第九课",
+        "Daily Routine\n日常作息\nRì Chang zuò xí"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1bfb2454aac4f1fa2f4220f8.webp",
+          "alt": "初级班日常作息：原课件第1页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "1. Vocabulary",
+          "zh": "词汇",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "          1.\nVocabulary",
+        " 词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a9a3e2f16a9ed470ecb8d2a5.webp",
+          "alt": "初级班日常作息：原课件第2页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "word",
+      "head": {
+        "en": "Wake up",
+        "zh": "起床",
+        "py": "Qǐchuáng"
+      },
+      "lines": [
+        {
+          "en": "I wake up at 7 o’clock every morning.",
+          "zh": "我每天早上七点醒来。",
+          "kind": "example",
+          "py": "Wǒ měi tiān zǎo shang qī diǎn qǐ chuáng."
+        }
+      ],
+      "sourceTexts": [
+        "Wake up\n起床\nQǐchuáng\n\n\nI wake up at 7 o’clock every morning.\n我每天早上七点醒来。\nWǒ měi tiān zǎo shang qī diǎn qǐ chuáng.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-d879ca420401087aee521f9b.webp",
+          "alt": "初级班日常作息：原课件第3页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "word",
+      "head": {
+        "en": "Shower",
+        "zh": "洗澡",
+        "py": "Xǐzǎo"
+      },
+      "lines": [
+        {
+          "en": "I shower six times a week.",
+          "zh": "我每个星期洗六次澡。",
+          "kind": "example",
+          "py": "Wǒ měi gè xīng qí xǐ liù cì zǎo."
+        }
+      ],
+      "sourceTexts": [
+        "Shower\n洗澡\nXǐzǎo\n\n\nI shower six times a week。\n我每个星期洗六次澡。\nWǒ měi gè xīng qí xǐ liù cì zǎo.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b8cba43e182add441838f0e8.webp",
+          "alt": "初级班日常作息：原课件第4页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "word",
+      "head": {
+        "en": "Wash my face",
+        "zh": "洗脸",
+        "py": "Xǐliǎn"
+      },
+      "lines": [
+        {
+          "en": "You must remember to wash your face in the morning.",
+          "zh": "早上的时候你一定要记得洗脸。",
+          "kind": "example",
+          "py": "Zǎo shang de shí hòu nǐ yī dìng yào jì dé xǐ liǎn"
+        }
+      ],
+      "sourceTexts": [
+        "Wash my face\n洗脸\nXǐliǎn\n\nYou must remember to wash your face in the morning. \n早上的时候你一定要记得洗脸.\nZǎo shang de shí hòu nǐ yī dìng yào jì dé xǐ liǎn\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-797ea8b848f265715f31770b.webp",
+          "alt": "初级班日常作息：原课件第5页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "word",
+      "head": {
+        "en": "Breakfast",
+        "zh": "早饭",
+        "py": "Zǎofàn"
+      },
+      "lines": [
+        {
+          "en": "Are we having cereal for breakfast again?",
+          "zh": "我们早上又要吃麦片吗？",
+          "kind": "example",
+          "py": "Wǒ men zǎo shang yòu yào chī mài piàn ma?"
+        }
+      ],
+      "sourceTexts": [
+        "Breakfast\n早饭\nZǎofàn\n\nAre we having cereal for breakfast again?\n我们早上又要吃麦片吗？\nWǒ men zǎo shang yòu yào chī mài piàn ma?\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-2a94359f8d52f120d187544f.webp",
+          "alt": "初级班日常作息：原课件第6页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "word",
+      "head": {
+        "en": "Brush my teeth",
+        "zh": "刷牙"
+      },
+      "lines": [
+        {
+          "en": "My dentist told me to brush my teeth",
+          "zh": "我的牙医叫我好好刷牙。",
+          "kind": "example",
+          "py": "Wǒ de yá yī jiao wǒ hǎo hǎo shuā yá"
+        }
+      ],
+      "sourceTexts": [
+        "Brush my \nteeth\n刷牙 \n\nMy dentist told me to brush my teeth \n我的牙医叫我好好刷牙.\nWǒ de yá yī jiao wǒ hǎo hǎo shuā yá \n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-cb39096c78d9f5bbfc46fa40.webp",
+          "alt": "初级班日常作息：原课件第7页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "word",
+      "head": {
+        "en": "Brush my hair",
+        "zh": "梳我的头发",
+        "py": "Shū wǒ de tóufǎ"
+      },
+      "lines": [
+        {
+          "en": "I was brushing my hair this morning.",
+          "zh": "我今天早上梳了我的头发。",
+          "kind": "example",
+          "py": "wǒ jīntiān zǎo shang shūle wǒ de tóu fǎ."
+        }
+      ],
+      "sourceTexts": [
+        "Brush my hair\n梳我的头发\nShū wǒ de tóufǎ\n\nI was brushing my hair this morning.\n我今天早上梳了我的头发.\nwǒ jīntiān zǎo shang shūle wǒ de tóu fǎ.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-6db38c8862e14fa624a82fb5.webp",
+          "alt": "初级班日常作息：原课件第8页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "word",
+      "head": {
+        "en": "Watch the news",
+        "zh": "看新闻",
+        "py": "kàn xīnwén"
+      },
+      "lines": [
+        {
+          "en": "I was watching the news this morning",
+          "zh": "我今天早上看了新闻。",
+          "kind": "example",
+          "py": "wǒ jīntiān zǎoshang kànle xīnwén"
+        }
+      ],
+      "sourceTexts": [
+        "Watch the news \n看新闻\nkàn xīnwén\n\nI was watching the news this morning \n我今天早上看了新闻\nwǒ jīntiān zǎoshang kànle xīnwén\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-670a56b1f2af0dcec1e0f1c5.webp",
+          "alt": "初级班日常作息：原课件第9页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "word",
+      "head": {
+        "en": "Vacuum the floor",
+        "zh": "吸地板",
+        "py": "xī dìbǎn"
+      },
+      "lines": [
+        {
+          "en": "I love to vacuum the floor on Sundays.",
+          "zh": "我很喜欢星期天的时候吸尘。",
+          "kind": "example",
+          "py": "Wǒ hěn xǐ huān xīng qí tiān de shí hòu xī chén."
+        }
+      ],
+      "sourceTexts": [
+        "Vacuum the floor\n吸地板 \nxī dìbǎn\n\nI love to vacuum the floor on Sundays.\n我很喜欢星期天的时候吸尘.\nWǒ hěn xǐ huān xīng qí tiān de shí hòu xī chén.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-04e5828c2e011e2e8df4e567.webp",
+          "alt": "初级班日常作息：原课件第10页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "word",
+      "head": {
+        "en": "Washing the dishes",
+        "zh": "洗碗",
+        "py": "xǐ wǎn"
+      },
+      "lines": [
+        {
+          "en": "I dislike washing the dishes.",
+          "zh": "我不喜欢洗碗。",
+          "kind": "example",
+          "py": "Wǒ bù xǐhuān xǐ wǎn"
+        }
+      ],
+      "sourceTexts": [
+        "Washing the dishes\n洗碗\nxǐ wǎn\n\nI dislike washing the dishes. \n我不喜欢洗碗\nWǒ bù xǐhuān xǐ wǎn \n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ca1bac04356c078d2925f12c.webp",
+          "alt": "初级班日常作息：原课件第11页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "word",
+      "head": {
+        "en": "Cleaning the room",
+        "zh": "清理房间",
+        "py": "qīnglǐ fángjiān"
+      },
+      "lines": [
+        {
+          "en": "The children need to clean their rooms as soon as possible.",
+          "zh": "这些孩子要尽快清理他们的房间。",
+          "kind": "example",
+          "py": "Zhèxiē háizi yào jǐnkuài qīnglǐ tāmen de fángjiān"
+        }
+      ],
+      "sourceTexts": [
+        "Cleaning the room\n清理房间\nqīnglǐ fángjiān\n\n\nThe children need to clean their rooms as soon as possible. \n这些孩子要尽快清理他们的房间\nZhèxiē háizi yào jǐnkuài qīnglǐ tāmen de fángjiān\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-a853fe54eb29412377a09a64.webp",
+          "alt": "初级班日常作息：原课件第12页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "word",
+      "head": {
+        "en": "Make dinner",
+        "zh": "做晚饭",
+        "py": "zuò wǎnfàn"
+      },
+      "lines": [
+        {
+          "en": "She'll be back by the time I make dinner.",
+          "zh": "我做晚饭的时候她应该会回来的。",
+          "kind": "example",
+          "py": "Wǒ zuò wǎnfàn de shíhòu tā yīnggāi huì huílái de"
+        }
+      ],
+      "sourceTexts": [
+        "Make dinner\n做晚饭\nzuò wǎnfàn\n\nShe'll  be back by the time I make dinner.\n我做晚饭的时候她应该会回来的\nWǒ zuò wǎnfàn de shíhòu tā yīnggāi huì huílái de\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-ab98658a76bd86ca192aca52.webp",
+          "alt": "初级班日常作息：原课件第13页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "word",
+      "head": {
+        "en": "Do the laundry",
+        "zh": "洗衣服",
+        "py": "xǐ yīfú"
+      },
+      "lines": [
+        {
+          "en": "I will do the laundry right away.",
+          "zh": "我马上洗衣服。",
+          "kind": "example",
+          "py": "Wǒ mǎshàng xǐ yīfú"
+        }
+      ],
+      "sourceTexts": [
+        "Do the laundry\n洗衣服\nxǐ yīfú\n\nI will do the laundry right away.\n我马上洗衣服\nWǒ mǎshàng xǐ yīfú\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-177e1ed31b2703296cd76cbe.webp",
+          "alt": "初级班日常作息：原课件第14页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "word",
+      "head": {
+        "en": "Taking out the trash",
+        "zh": "扔掉垃圾",
+        "py": "Rēng diào lèsè"
+      },
+      "lines": [
+        {
+          "en": "My mother always makes me take out the trash at night.",
+          "zh": "我妈妈总是让我晚上把垃圾扔出去。",
+          "kind": "example",
+          "py": "Wǒ māmā zǒng shì ràng wǒ wǎnshàng bǎ lèsè rēng chūqù."
+        }
+      ],
+      "sourceTexts": [
+        "Taking out the trash \n扔掉垃圾\nRēng diào lèsè\n\n\nMy mother always makes me take out the trash at night.\n我妈妈总是让我晚上把垃圾扔出去.\nWǒ māmā zǒng shì ràng wǒ wǎnshàng bǎ lèsè rēng chūqù.\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8e1cc08e3b64c3bba8418a92.webp",
+          "alt": "初级班日常作息：原课件第15页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "word",
+      "head": {
+        "en": "Making my bed",
+        "zh": "整理我的床",
+        "py": "zhěnglǐ wǒ de chuáng"
+      },
+      "lines": [
+        {
+          "en": "I make my bed every morning.",
+          "zh": "我每天早上都会整理我的床。",
+          "kind": "example",
+          "py": "Wǒ měitiān zǎoshang doūhuì zhěnglǐ wǒ de chuáng"
+        }
+      ],
+      "sourceTexts": [
+        "Making my bed \n整理我的床\nzhěnglǐ wǒ de chuáng\n\n\nI make my bed every morning. 我每天早上都会整理我的床\nWǒ měitiān zǎoshang doūhuì zhěnglǐ wǒ de chuáng\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e09232748362310ee0943fb0.webp",
+          "alt": "初级班日常作息：原课件第16页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "2. Translate to English",
+          "zh": "翻译成英文",
+          "py": "Fān yì chéng yīngwén"
+        }
+      ],
+      "sourceTexts": [
+        "          2.\nTranslate to \nEnglish",
+        "翻译成英文\nFān yì chéng yīngwén\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-172b0cf015fa65de85c01dac.webp",
+          "alt": "初级班日常作息：原课件第17页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 洗澡"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "洗澡",
+          "py": "Xǐzǎo"
+        }
+      ],
+      "sourceTexts": [
+        "洗澡\nXǐzǎo"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-9e8694e47fa98c3ad823bcb6.webp",
+          "alt": "初级班日常作息：原课件第18页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Shower"
+      },
+      "lines": [
+        {
+          "en": "Shower",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Shower"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-e43a7c93ab02b11a35a01e98.webp",
+          "alt": "初级班日常作息：原课件第19页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 起床"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "起床",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "起床"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-90798a67ba56e2745e6330ca.webp",
+          "alt": "初级班日常作息：原课件第20页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Wake up"
+      },
+      "lines": [
+        {
+          "en": "Wake up",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Wake up"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-9b5e158d794599ba28c8e4fb.webp",
+          "alt": "初级班日常作息：原课件第21页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 刷牙"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "刷牙",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "刷牙\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-f0a7615e648cda371836a8e0.webp",
+          "alt": "初级班日常作息：原课件第22页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Brushing teeth"
+      },
+      "lines": [
+        {
+          "en": "Brushing teeth",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Brushing teeth"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-bc32dc5214ca22374887fc77.webp",
+          "alt": "初级班日常作息：原课件第23页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 看新闻"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "看新闻",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "看新闻"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-97d5cc42a73a923a90c8733e.webp",
+          "alt": "初级班日常作息：原课件第24页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Watch the news"
+      },
+      "lines": [
+        {
+          "en": "Watch the news",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Watch the news"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-0d6e7d25c739ae363cc2cf8d.webp",
+          "alt": "初级班日常作息：原课件第25页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 洗碗"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "洗碗",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "洗碗\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-220cad2e6b7cdab3d62c3e10.webp",
+          "alt": "初级班日常作息：原课件第26页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Washing the dishes"
+      },
+      "lines": [
+        {
+          "en": "Washing the dishes",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Washing the dishes"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-4632d41c90b958e854f7dc1c.webp",
+          "alt": "初级班日常作息：原课件第27页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 洗衣服"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "洗衣服",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "洗衣服"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-c61f86e3e61b3de22f86cb52.webp",
+          "alt": "初级班日常作息：原课件第28页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Doing Laundry"
+      },
+      "lines": [
+        {
+          "en": "Doing Laundry",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Doing Laundry"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-92ec06815bf1328078b027d8.webp",
+          "alt": "初级班日常作息：原课件第29页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 扔掉垃圾"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "扔掉垃圾",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "扔掉垃圾 "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8dd3f08d2c3e504bb8b7bf33.webp",
+          "alt": "初级班日常作息：原课件第30页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Taking out the trash"
+      },
+      "lines": [
+        {
+          "en": "Taking out the trash",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Taking out the trash"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1695d55116a58f29c2cc7245.webp",
+          "alt": "初级班日常作息：原课件第31页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 32,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · 整理我的床"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "整理我的床",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "整理我的床"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-b02099157b019f778c5f4f15.webp",
+          "alt": "初级班日常作息：原课件第32页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 33,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译练习 · Making the Bed"
+      },
+      "lines": [
+        {
+          "en": "Making the Bed",
+          "zh": "",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "Making the Bed "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-5d9f3ad2546695a5df4580d1.webp",
+          "alt": "初级班日常作息：原课件第33页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 34,
+      "kind": "activity",
+      "head": {
+        "zh": "读"
+      },
+      "lines": [
+        {
+          "en": "3. Reading",
+          "zh": "读",
+          "py": ""
+        }
+      ],
+      "sourceTexts": [
+        "          3.\nReading",
+        "读\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-323be8ec3b8baf34a9c18c89.webp",
+          "alt": "初级班日常作息：原课件第34页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 35,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: Hello, how are you?",
+          "zh": "嗨，你怎么样？",
+          "readEn": "Hello, how are you?",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 2: I am doing fine. I have a lot of errands though.",
+          "zh": "还行，不过我有很多杂事要办。",
+          "readEn": "I am doing fine. I have a lot of errands though.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 1: Really? All I need to do is wash the dishes.",
+          "zh": "真的吗？我只需要洗碗。",
+          "readEn": "Really? All I need to do is wash the dishes.",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "Person 1: Hello, how are you? \n嗨，你怎么样 Nǐ zěn me yàng?\u000b\nPerson 2: I am doing fine. I have a lot of errands though.  \n还行，我有好多家务活. Hái xíng, wǒ yǒu hǎo duō jiā wù huó.\u000b\nPerson 1: Really? All I need to do is wash the dishes. \n真的吗？我只需要洗碗. Zhēn de ma? Wǒ zhǐ xū yào xǐ wǎn\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-1dfe15fa6c841839cbfd6ff2.webp",
+          "alt": "初级班日常作息：原课件第35页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 36,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 2: Well I have to take out the garbage, make dinner, and vacuum the floor.",
+          "zh": "我还要扔垃圾、做晚饭和吸尘。",
+          "readEn": "Well I have to take out the garbage, make dinner, and vacuum the floor.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 1: Oh that is a lot. At least you have time to do them in the morning.",
+          "zh": "那确实挺多事的，不过好在你早上有时间。",
+          "readEn": "Oh that is a lot. At least you have time to do them in the morning.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 2: I wish, I wake up at 8 a.m. and I have to get to school by 8:30.",
+          "zh": "但愿吧，我八点钟要起床，八点半要到学校。",
+          "readEn": "I wish, I wake up at 8 a.m. and I have to get to school by 8:30.",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "Person 2: Well I have to take out the garbage, make dinner, and vacuum the floor. 我还要扔垃圾，做晚饭，和吸尘. Wǒ hái yào rēng lèsè, zuò wǎnfàn, hé xī chén\u000b\nPerson 1: Oh that is a lot. At least you have time to do them in the morning. \n那确实挺多事的，不过好在你早上有时间. Nà què shí tǐng duō shì de, bù guò hǎo zài nǐ zǎoshang yǒu shíjiān\u000b\nPerson 2: I wish, I wake up at 8am and I have to get to school by 8:30 \n但愿吧，我8点钟要起床，8：30 要到学校.\nDàn yuàn ba, wǒ 8 diǎn zhōng yào qǐchuáng,8:30 Yào dào xuéxiào.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-8d8e27b8710291a29654ff9b.webp",
+          "alt": "初级班日常作息：原课件第36页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 37,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Person 1: That is very early. I usually take a shower at 9.",
+          "zh": "那很早哎，我一般九点的时候洗澡。",
+          "readEn": "That is very early. I usually take a shower at 9.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 2: You are very lucky.",
+          "zh": "那你好幸运。",
+          "readEn": "You are very lucky.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 1: Do you go to school by bus?",
+          "zh": "你是坐公交车去学校吗？",
+          "readEn": "Do you go to school by bus?",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 2: No I walk.",
+          "zh": "不，我走路。",
+          "readEn": "No I walk.",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Person 1: Oh, my dad drives me to school.",
+          "zh": "哦，我爸爸开车送我去学校。",
+          "readEn": "Oh, my dad drives me to school.",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "Person 1: That is very early. I usually take a shower at 9 .那很早哎，我一般9点的时候还在洗澡.Nà hěn zǎo āi, wǒ yībān 9 diǎn de shíhòu hái zài xǐzǎo.\nPerson 2:  You are very lucky. 那你好幸运.Nà nǐ hǎo xìngyùn.\nPerson 1: Do you go to school by bus? 你是坐校车去学校吗？Nǐ shì zuò xiàochē qù xuéxiào ma?\nPerson 2: No I walk. 我走路. Wǒ zǒulù.\nPerson 1: Oh, my dad drives me to school. 哦，我爸爸开车送我去\nÓ, wǒ bàba kāichē sòng wǒ qù.\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-820a93b95c48ffba592bf2fc.webp",
+          "alt": "初级班日常作息：原课件第37页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 38,
+      "kind": "activity",
+      "head": {
+        "zh": "课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+        }
+      ],
+      "sourceTexts": [
+        "Thank you everyone!\n课程到此结束，记得复习一下材料. Kèchéng dào cǐ jiéshù, Jìdé fùxí yīxià cáiliào"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/beginner-7da9a0ed677b50b6328b43d7.webp",
+          "alt": "初级班日常作息：原课件第38页整页预览，保留教学图片与图标",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

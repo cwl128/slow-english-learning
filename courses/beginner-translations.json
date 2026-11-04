@@ -1,0 +1,863 @@
+[
+  {
+    "courseId": "b26f-numbers3",
+    "page": 2,
+    "en": "There is one apple.",
+    "zh": "有一个苹果。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 3,
+    "en": "There are two boys.",
+    "zh": "有两个男孩。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 4,
+    "en": "There are three cats.",
+    "zh": "有三只猫。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 5,
+    "en": "There are four dogs.",
+    "zh": "有四只狗。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 6,
+    "en": "There are five eggs.",
+    "zh": "有五个鸡蛋。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 7,
+    "en": "There are six fish.",
+    "zh": "有六条鱼。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 8,
+    "en": "There are seven girls.",
+    "zh": "有七个女孩。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 9,
+    "en": "There are eight hats.",
+    "zh": "有八顶帽子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 10,
+    "en": "There are nine ice cubes.",
+    "zh": "有九块冰块。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 11,
+    "en": "There are ten glasses of juice.",
+    "zh": "有十杯果汁。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 12,
+    "en": "There are eleven keys.",
+    "zh": "有十一把钥匙。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 13,
+    "en": "This zoo has twelve lions.",
+    "zh": "这个动物园有十二头狮子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 14,
+    "en": "There are thirteen vans in the parking lot.",
+    "zh": "停车场里有十三辆面包车。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 15,
+    "en": "This zoo had fourteen zebras.",
+    "zh": "这个动物园曾有十四匹斑马。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 16,
+    "en": "There are fifteen oranges.",
+    "zh": "有十五个橙子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 17,
+    "en": "I have 16 pens. pencils",
+    "zh": "原页同时出现 pens（笔）和 pencils（铅笔），待核对。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 18,
+    "en": "she became the queen when she was seventeen.",
+    "zh": "她十七岁时成为了女王。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 19,
+    "en": "There are eighteen glasses of water.",
+    "zh": "有十八杯水。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 20,
+    "en": "He has 19 umbrellas.",
+    "zh": "他有十九把雨伞。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "Here are 20 cups of tea.",
+    "zh": "这里有二十杯茶。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "thirty",
+    "zh": "三十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "forty",
+    "zh": "四十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "fifty",
+    "zh": "五十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "sixty",
+    "zh": "六十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "seventy",
+    "zh": "七十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "eighty",
+    "zh": "八十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "ninety",
+    "zh": "九十",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 21,
+    "en": "one hundred",
+    "zh": "一百",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have eight hats",
+    "zh": "我有八顶帽子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I drank nineteen cups of tea",
+    "zh": "我喝了十九杯茶。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "The zoo has sixteen lions",
+    "zh": "动物园有十六头狮子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have fifteen oranges",
+    "zh": "我有十五个橙子。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I drank four glasses of juice",
+    "zh": "我喝了四杯果汁。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I caught three fish",
+    "zh": "我捉了三条鱼。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I boiled seven eggs",
+    "zh": "我煮了七个鸡蛋。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have twenty one pens",
+    "zh": "我有二十一支笔。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have eight ice cubes",
+    "zh": "我有八块冰块。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I ate fourteen apples",
+    "zh": "我吃了十四个苹果。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have five cats",
+    "zh": "我有五只猫。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers3",
+    "page": 22,
+    "en": "I have sixteen dogs",
+    "zh": "我有十六只狗。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-one",
+    "zh": "二十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-two",
+    "zh": "二十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-three",
+    "zh": "二十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-four",
+    "zh": "二十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-five",
+    "zh": "二十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-six",
+    "zh": "二十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-seven",
+    "zh": "二十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-eight",
+    "zh": "二十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "twenty-nine",
+    "zh": "二十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 3,
+    "en": "I have twenty pencils.",
+    "zh": "我有二十支铅笔。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-one",
+    "zh": "三十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-two",
+    "zh": "三十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-three",
+    "zh": "三十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-four",
+    "zh": "三十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-five",
+    "zh": "三十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-six",
+    "zh": "三十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-seven",
+    "zh": "三十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-eight",
+    "zh": "三十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "thirty-nine",
+    "zh": "三十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 4,
+    "en": "I have read over thirty books.",
+    "zh": "我已经读过三十多本书。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-one",
+    "zh": "四十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-two",
+    "zh": "四十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-three",
+    "zh": "四十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-four",
+    "zh": "四十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-five",
+    "zh": "四十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-six",
+    "zh": "四十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-seven",
+    "zh": "四十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-eight",
+    "zh": "四十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "forty-nine",
+    "zh": "四十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 5,
+    "en": "This bag costs forty yuan.",
+    "zh": "这个包四十元。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-one",
+    "zh": "五十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-two",
+    "zh": "五十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-three",
+    "zh": "五十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-four",
+    "zh": "五十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-five",
+    "zh": "五十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-six",
+    "zh": "五十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-seven",
+    "zh": "五十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-eight",
+    "zh": "五十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "fifty-nine",
+    "zh": "五十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 6,
+    "en": "The bathroom is fifty meters away.",
+    "zh": "洗手间在五十米外。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-one",
+    "zh": "六十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-two",
+    "zh": "六十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-three",
+    "zh": "六十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-four",
+    "zh": "六十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-five",
+    "zh": "六十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-six",
+    "zh": "六十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-seven",
+    "zh": "六十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-eight",
+    "zh": "六十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "sixty-nine",
+    "zh": "六十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 7,
+    "en": "He bought more than sixty bottles of drinks.",
+    "zh": "他买了六十多瓶饮料。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-one",
+    "zh": "七十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-two",
+    "zh": "七十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-three",
+    "zh": "七十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-four",
+    "zh": "七十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-five",
+    "zh": "七十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-six",
+    "zh": "七十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-seven",
+    "zh": "七十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-eight",
+    "zh": "七十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "seventy-nine",
+    "zh": "七十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 8,
+    "en": "He is seventy years old/ but he still plays basketball /every day.",
+    "zh": "他七十岁了，但仍然每天打篮球。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-one",
+    "zh": "八十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-two",
+    "zh": "八十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-three",
+    "zh": "八十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-four",
+    "zh": "八十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-five",
+    "zh": "八十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-six",
+    "zh": "八十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-seven",
+    "zh": "八十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-eight",
+    "zh": "八十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "eighty-nine",
+    "zh": "八十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 9,
+    "en": "This box weighs about eighty kilograms.",
+    "zh": "这个箱子重约八十千克。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-one",
+    "zh": "九十一",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-two",
+    "zh": "九十二",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-three",
+    "zh": "九十三",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-four",
+    "zh": "九十四",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-five",
+    "zh": "九十五",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-six",
+    "zh": "九十六",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-seven",
+    "zh": "九十七",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-eight",
+    "zh": "九十八",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "ninety-nine",
+    "zh": "九十九",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 10,
+    "en": "This team has about ninety people.",
+    "zh": "这个团队大约有九十人。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 11,
+    "en": "He got a hundred on his English exam",
+    "zh": "他的英语考试得了一百分。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 11,
+    "en": "We bought a thousand cars.",
+    "zh": "我们买了一千辆汽车。",
+    "note": "网页补充译文"
+  },
+  {
+    "courseId": "b26f-numbers4",
+    "page": 11,
+    "en": "I employed ten-thousand people.",
+    "zh": "我雇用了一万人。",
+    "note": "网页补充译文"
+  }
+]

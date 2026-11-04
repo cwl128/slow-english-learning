@@ -1,0 +1,248 @@
+{
+  "identity": {
+    "url": "http://127.0.0.1:8010/",
+    "title": "银龄英语 · 开口说",
+    "nonblank": true
+  },
+  "groupsAndResume": [
+    {
+      "cid": "b26f-letters1",
+      "first": "第 1 组 · 本组第 2／5 句",
+      "last": "第 11 组 · 本组第 2／2 句",
+      "repeatCountStable": true,
+      "restored": "已复习 3／52 条 · 接着练第 1 组第 1 条",
+      "resumed": true
+    },
+    {
+      "cid": "b26f-greetings2",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 3 组 · 本组第 5／5 句",
+      "repeatCountStable": true,
+      "restored": "已复习 2／15 条 · 接着练第 1 组第 1 条",
+      "resumed": true
+    },
+    {
+      "cid": "b26f-numbers3",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 12 组 · 本组第 4／4 句",
+      "repeatCountStable": true,
+      "restored": "已复习 2／59 条 · 接着练第 1 组第 1 条",
+      "resumed": true
+    },
+    {
+      "cid": "b26f-numbers4",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 19 组 · 本组第 4／4 句",
+      "resumed": true,
+      "repeatCountStable": true
+    },
+    {
+      "cid": "b26f-colors5",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 8 组 · 本组第 1／1 句",
+      "resumed": true,
+      "repeatCountStable": true
+    },
+    {
+      "cid": "b26f-furniture6",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 5 组 · 本组第 3／3 句",
+      "resumed": true,
+      "repeatCountStable": true
+    },
+    {
+      "cid": "b26f-weather7",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 8 组 · 本组第 5／5 句",
+      "resumed": true,
+      "repeatCountStable": true
+    },
+    {
+      "cid": "b26f-body8",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 8 组 · 本组第 3／3 句",
+      "resumed": true,
+      "repeatCountStable": true
+    },
+    {
+      "cid": "b26f-routine9",
+      "first": "第 1 组 · 本组第 1／5 句",
+      "last": "第 8 组 · 本组第 4／4 句",
+      "resumed": true,
+      "repeatCountStable": true
+    }
+  ],
+  "pptBookmarks": [
+    {
+      "cid": "b26f-letters1",
+      "pageCount": 29,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-greetings2",
+      "pageCount": 24,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-numbers3",
+      "pageCount": 23,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-numbers4",
+      "pageCount": 11,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-colors5",
+      "pageCount": 19,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-furniture6",
+      "pageCount": 34,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-weather7",
+      "pageCount": 33,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-body8",
+      "pageCount": 30,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    },
+    {
+      "cid": "b26f-routine9",
+      "pageCount": 38,
+      "image": {
+        "complete": true,
+        "width": 1600
+      },
+      "restored": true
+    }
+  ],
+  "responsive": [
+    {
+      "screen": "home",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "long-list",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "long-practice",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "settings",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "long-practice",
+      "overflow": [],
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "screen": "long-practice",
+      "overflow": [],
+      "scrollWidth": 1440,
+      "width": 1440
+    },
+    {
+      "screen": "long-practice",
+      "overflow": [],
+      "scrollWidth": 720,
+      "width": 720
+    },
+    {
+      "screen": "letter-name",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "numbers-ppt",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "image-modal",
+      "overflow": [],
+      "scrollWidth": 390,
+      "width": 390
+    },
+    {
+      "screen": "numbers-ppt",
+      "overflow": [],
+      "scrollWidth": 768,
+      "width": 768
+    },
+    {
+      "screen": "intermediate-greet1",
+      "overflow": [],
+      "scrollWidth": 768,
+      "width": 768
+    }
+  ],
+  "console": [],
+  "actualZoom": {
+    "browser": "Google Chrome native",
+    "percent": 200,
+    "restoredTo100": true
+  },
+  "rateControls": [
+    "很慢",
+    "慢速（推荐）",
+    "常速"
+  ],
+  "sound": {
+    "playedQwen": true,
+    "answerFeedback": true,
+    "nextQuestion": "2/8"
+  }
+}

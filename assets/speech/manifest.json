@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "language": "en-US",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-4bit",
+  "total": 1238,
+  "ready": 1238,
+  "complete": true,
+  "baseRate": 1,
+  "courses": {
+    "greet1": "assets/speech/indexes/greet1.json",
+    "weather2": "assets/speech/indexes/weather2.json",
+    "routine3": "assets/speech/indexes/routine3.json",
+    "furniture4": "assets/speech/indexes/furniture4.json",
+    "summer5": "assets/speech/indexes/summer5.json",
+    "table6": "assets/speech/indexes/table6.json",
+    "directions7": "assets/speech/indexes/directions7.json",
+    "transport8": "assets/speech/indexes/transport8.json",
+    "b26f-letters1": "assets/speech/indexes/b26f-letters1.json",
+    "b26f-greetings2": "assets/speech/indexes/b26f-greetings2.json",
+    "b26f-numbers3": "assets/speech/indexes/b26f-numbers3.json",
+    "b26f-numbers4": "assets/speech/indexes/b26f-numbers4.json",
+    "b26f-colors5": "assets/speech/indexes/b26f-colors5.json",
+    "b26f-furniture6": "assets/speech/indexes/b26f-furniture6.json",
+    "b26f-weather7": "assets/speech/indexes/b26f-weather7.json",
+    "b26f-body8": "assets/speech/indexes/b26f-body8.json",
+    "b26f-routine9": "assets/speech/indexes/b26f-routine9.json"
+  },
+  "shared": "assets/speech/indexes/shared.json",
+  "qualityStatus": "机器检查与重点复核记录见本机验证文档；不代表真人教师认证"
+}
