@@ -32,7 +32,7 @@
     },
     "apples": {
       "src": "assets/speech/clips/f5903f51e341a783e69ffc2d.mp3",
-      "text": "apples",
+      "text": "Apples",
       "spokenText": "apples",
       "duration": 0.727,
       "sha256": "8f447f5afcb50bbde217ea90892328bc3cb5fbdf3345ab0bf6c4a551c4c1cd1d",
@@ -41,7 +41,7 @@
     },
     "are": {
       "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
-      "text": "are",
+      "text": "Are",
       "spokenText": "are",
       "duration": 0.546,
       "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
@@ -140,7 +140,7 @@
     },
     "eggs": {
       "src": "assets/speech/clips/46da674b5b0987431bdb496e.mp3",
-      "text": "eggs",
+      "text": "Eggs",
       "spokenText": "eggs",
       "duration": 0.496,
       "sha256": "41dfee48e1f33ce8eef59f6ae67f96b86368cf740330ebedaff22675c1401890",
@@ -275,7 +275,7 @@
     },
     "has": {
       "src": "assets/speech/clips/9150c74c5f92d51a92857f4b.mp3",
-      "text": "has",
+      "text": "Has",
       "spokenText": "has",
       "duration": 0.506,
       "sha256": "74e7679ba6425b30da688f209ef9a5947b3f8e863ea555f8c9e9a8b08adc06f1",
@@ -293,7 +293,7 @@
     },
     "have": {
       "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
-      "text": "have",
+      "text": "Have",
       "spokenText": "have",
       "duration": 0.603,
       "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
@@ -473,7 +473,7 @@
     },
     "is": {
       "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
-      "text": "is",
+      "text": "Is",
       "spokenText": "is",
       "duration": 0.47,
       "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",

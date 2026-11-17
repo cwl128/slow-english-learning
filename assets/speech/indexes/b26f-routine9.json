@@ -30,15 +30,6 @@
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
-    "7": {
-      "src": "assets/speech/clips/7902699be42c8a8e46fbbb45.mp3",
-      "text": "7",
-      "spokenText": "seven",
-      "duration": 0.724,
-      "sha256": "bce039eab3a16c71663b196a409a1b89ddb8d71b90d5622d46054b649c734e4d",
-      "reviewStatus": "machine-checked",
-      "reviewNote": ""
-    },
     "8": {
       "src": "assets/speech/clips/2c624232cdd221771294dfbb.mp3",
       "text": "8",
@@ -104,7 +95,7 @@
     },
     "am": {
       "src": "assets/speech/clips/ab6db599234d2636659cba1a.mp3",
-      "text": "am",
+      "text": "Am",
       "spokenText": "am",
       "duration": 0.4,
       "sha256": "347101d915cd6eef7d02564c687faaea528e236f6e0221450c46faca2568a26f",
@@ -122,7 +113,7 @@
     },
     "are": {
       "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
-      "text": "are",
+      "text": "Are",
       "spokenText": "are",
       "duration": 0.546,
       "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
@@ -176,7 +167,7 @@
     },
     "be": {
       "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
-      "text": "be",
+      "text": "Be",
       "spokenText": "be",
       "duration": 0.5,
       "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
@@ -189,6 +180,15 @@
       "spokenText": "bed",
       "duration": 0.516,
       "sha256": "5c1912810f0d698bea24b93dcfd8d511dcf9582e21cd13d110672fe5e68eace6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "before": {
+      "src": "assets/speech/clips/6db7d803e74f1ffa7d8f5adc.mp3",
+      "text": "before",
+      "spokenText": "before",
+      "duration": 0.905,
+      "sha256": "c04ed67d02292167e0a27c433aee9d10fb08f302afe4eca0779af864489e5730",
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
@@ -347,7 +347,7 @@
     },
     "dishes": {
       "src": "assets/speech/clips/f9fda1f27798cc51c4611052.mp3",
-      "text": "dishes",
+      "text": "DISHES",
       "spokenText": "dishes",
       "duration": 0.597,
       "sha256": "31c17200ff5769a6d094558075e33a854f604a3db968aae11084ac4ba856e0cc",
@@ -500,7 +500,7 @@
     },
     "go": {
       "src": "assets/speech/clips/4cd0e21a9a0795a14ec9aa5f.mp3",
-      "text": "go",
+      "text": "Go",
       "spokenText": "go",
       "duration": 0.509,
       "sha256": "9729e74e5106f4e5bb8c86072ab5f6ac307f62a6bcab9652ad94e6a75f972d51",
@@ -518,7 +518,7 @@
     },
     "have": {
       "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
-      "text": "have",
+      "text": "Have",
       "spokenText": "have",
       "duration": 0.603,
       "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
@@ -615,12 +615,12 @@
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
-    "i wake up at 7 o'clock every morning.": {
-      "src": "assets/speech/clips/2484cc2da06c6fc67d6d0b7b.mp3",
-      "text": "I wake up at 7 o’clock every morning.",
-      "spokenText": "I wake up at seven o'clock every morning.",
-      "duration": 2.751,
-      "sha256": "84b600ed3055b1c21650373c3094d04f00c04dd98c0d6718a649b26120b3bc87",
+    "i wake up at a quarter before seven every morning.": {
+      "src": "assets/speech/clips/3afb316b714ff9d58846b9f1.mp3",
+      "text": "I wake up at a quarter before seven every morning.",
+      "spokenText": "I wake up at a quarter before seven every morning.",
+      "duration": 3.134,
+      "sha256": "bba0dca279c7f5b59e209effdff4bfc7aed2ce37f67b695b9469b8b94e59966e",
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
@@ -671,7 +671,7 @@
     },
     "is": {
       "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
-      "text": "is",
+      "text": "Is",
       "spokenText": "is",
       "duration": 0.47,
       "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
@@ -734,7 +734,7 @@
     },
     "make": {
       "src": "assets/speech/clips/d05aa2a15fb3c40efeeb03be.mp3",
-      "text": "Make",
+      "text": "make",
       "spokenText": "Make",
       "duration": 0.373,
       "sha256": "cafc9816ec92793a60e9119dbea038a2699e7042b2b51a7689f4fbb38a01cf4d",
@@ -815,7 +815,7 @@
     },
     "must": {
       "src": "assets/speech/clips/4137b01e139589b7a1d3b3fc.mp3",
-      "text": "must",
+      "text": "Must",
       "spokenText": "must",
       "duration": 0.5,
       "sha256": "3a3e2029bff53de2dc83e57acec96da42d86b3a59d4ce22eb24f745cb57a67b8",
@@ -894,15 +894,6 @@
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
-    "o'clock": {
-      "src": "assets/speech/clips/102ad29298b7b4424b0b43d5.mp3",
-      "text": "o’clock",
-      "spokenText": "o'clock",
-      "duration": 0.735,
-      "sha256": "6f6dcf40168ab1ebfcae71bec2cb3b797ab2f1e1f43e10f9e808334a8738bba3",
-      "reviewStatus": "machine-checked",
-      "reviewNote": ""
-    },
     "of": {
       "src": "assets/speech/clips/28391d3bc64ec15cbb090426.mp3",
       "text": "of",
@@ -966,6 +957,15 @@
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
+    "quarter": {
+      "src": "assets/speech/clips/16b60e9de6072d0e93d3b455.mp3",
+      "text": "quarter",
+      "spokenText": "quarter",
+      "duration": 0.726,
+      "sha256": "8e5bc941c7d557a7e19a11bed0ba97b33d34bdf65592ecf272bd71ec245a5b22",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
     "really": {
       "src": "assets/speech/clips/db8ffbe1cd19708b8ffbec1d.mp3",
       "text": "really",
@@ -1026,6 +1026,15 @@
       "spokenText": "school",
       "duration": 0.762,
       "sha256": "743b7a1fc98b550132185a0fc567b8c3c2e421307e960abfda689fead6a099da",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "seven": {
+      "src": "assets/speech/clips/3ba8d02b16fd2a01c1a8ba1a.mp3",
+      "text": "Seven",
+      "spokenText": "Seven",
+      "duration": 0.757,
+      "sha256": "51550dd1f81128b617db2dc45ffe6c4e161c25b831b427139076d20e82efcd19",
       "reviewStatus": "machine-checked",
       "reviewNote": ""
     },
@@ -1310,7 +1319,7 @@
     },
     "walk": {
       "src": "assets/speech/clips/7a6c4fac6c5cd7209ee2eecd.mp3",
-      "text": "walk",
+      "text": "Walk",
       "spokenText": "walk",
       "duration": 0.642,
       "sha256": "543e1902c685d6611e91eef30a12e929fc7019951efe760752bf284055070225",

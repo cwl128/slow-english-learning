@@ -1,0 +1,2352 @@
+{
+  "id": "i26f-airport1",
+  "number": 1,
+  "title": "第1课 · 在机场",
+  "name": "在机场",
+  "titleEn": "At the Airport",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 47,
+  "itemCount": 60,
+  "data": "courses/i26f-airport1.json",
+  "download": "docs/i26f-airport1.pptx",
+  "downloadBytes": 1442286,
+  "sourceUrl": "https://www.canva.com/design/DAHTWy7fOJg/I1Ix56vUSUFGWFgdVuAV1w/edit",
+  "sourceSha256": "dec5e422dbf21c1954021a2ae76dad2c31f25872c6f30463b4ba70ec95994d24",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "eaa7a2bca89fcff059cdf4152eb1407158b3eeb20a6a677fbb1aaf742a5130ce",
+  "sheetCell": "B6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Airport",
+      "zh": "机场",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I arrived at the airport early.",
+      "zh": "我很早就到了机场。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Terminal",
+      "zh": "航站楼",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Which terminal is my flight in?",
+      "zh": "我的航班在哪个航站楼？",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Check-in counter",
+      "zh": "值机柜台；办理登机柜台",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Where is the check-in counter?",
+      "zh": "值机柜台在哪里？",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Arrivals",
+      "zh": "到达区",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "The arrivals area is downstairs.",
+      "zh": "到达区在楼下。",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Departures",
+      "zh": "出发区",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "The departures area is on the second floor.",
+      "zh": "出发区在二楼。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Gate",
+      "zh": "登机口",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "My flight leaves from Gate 25.",
+      "zh": "我的航班从25号登机口出发。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "Baggage claim",
+      "zh": "行李提取处",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Where is the baggage claim?",
+      "zh": "行李提取处在哪里？",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Connecting flights",
+      "zh": "转机航班；联程航班",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "I have a connecting flight in Chicago.",
+      "zh": "我要在芝加哥转机。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "Delayed",
+      "zh": "延误的",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "My flight is delayed.",
+      "zh": "我的航班延误了。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "Cancelled",
+      "zh": "被取消的",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "The flight was cancelled because of bad weather.",
+      "zh": "航班因为天气不好而被取消了。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Security",
+      "zh": "安检；安全检查",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "We need to go through security.",
+      "zh": "我们需要通过安检。",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Customs",
+      "zh": "海关",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "We went through customs after getting our luggage.",
+      "zh": "我们拿到行李后通过了海关。",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Immigration",
+      "zh": "入境检查；移民局",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "We waited in line at immigration.",
+      "zh": "我们在入境检查处排队。",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "Good morning. May I see your passport and ticket, please?",
+      "zh": "早上好。请给我看一下您的护照和机票，好吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airline Employee",
+      "readEn": "Good morning. May I see your passport and ticket, please?",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Sure. Here you are.",
+      "zh": "当然。给您。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Sure. Here you are.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Thank you. Are you checking any luggage?",
+      "zh": "谢谢。您要托运行李吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airline Employee",
+      "readEn": "Thank you. Are you checking any luggage?",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Yes, I have one suitcase.",
+      "zh": "是的，我有一个行李箱。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Yes, I have one suitcase.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Okay. Do you have a carry-on bag?",
+      "zh": "好的。您有随身行李包吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airline Employee",
+      "readEn": "Okay. Do you have a carry-on bag?",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Yes, I do.",
+      "zh": "是的，有。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Yes, I do.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Would you like a window seat or an aisle seat?",
+      "zh": "您想要靠窗还是靠过道的座位？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airline Employee",
+      "readEn": "Would you like a window seat or an aisle seat?",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "A window seat, please.",
+      "zh": "请给我靠窗的座位。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "A window seat, please.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "No problem. Your flight leaves from Gate 24. Boarding starts at 9:30 and the flight departs at 10:15.",
+      "zh": "没问题。您的航班从24号登机口出发，9:30开始登机，10:15起飞。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airline Employee",
+      "readEn": "No problem. Your flight leaves from Gate 24. Boarding starts at 9:30 and the flight departs at 10:15.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Thank you for your help.",
+      "zh": "谢谢您的帮助。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Thank you for your help.",
+      "note": "网页补充译文",
+      "sourcePage": 44
+    },
+    {
+      "en": "Excuse me, could you help me?",
+      "zh": "打扰一下，您能帮帮我吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Excuse me, could you help me?",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Of course. What do you need?",
+      "zh": "当然。您需要什么帮助？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Of course. What do you need?",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "I'm looking for Gate 18.",
+      "zh": "我在找18号登机口。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "I'm looking for Gate 18.",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Go straight down this hallway and turn left.",
+      "zh": "沿这条走廊直走，然后左转。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Go straight down this hallway and turn left.",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Is it far from here?",
+      "zh": "离这里远吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Is it far from here?",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "No, it's about a five-minute walk.",
+      "zh": "不远，大约走五分钟。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "No, it's about a five-minute walk.",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Do I need to go upstairs?",
+      "zh": "我需要上楼吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Do I need to go upstairs?",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "No. Just stay on this floor.",
+      "zh": "不用，就在这一层。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "No. Just stay on this floor.",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Thank you very much.",
+      "zh": "非常感谢。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Thank you very much.",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "You're welcome. Have a nice flight!",
+      "zh": "不客气。祝您旅途愉快！",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "You're welcome. Have a nice flight!",
+      "note": "网页补充译文",
+      "sourcePage": 45
+    },
+    {
+      "en": "Excuse me, my suitcase didn't arrive.",
+      "zh": "打扰一下，我的行李箱没有到。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Excuse me, my suitcase didn't arrive.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "I'm sorry to hear that. What does your suitcase look like?",
+      "zh": "很抱歉听到这个消息。您的行李箱是什么样子的？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "I'm sorry to hear that. What does your suitcase look like?",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "It's a large black suitcase.",
+      "zh": "是一个黑色的大行李箱。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "It's a large black suitcase.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Do you have your baggage claim ticket?",
+      "zh": "您有行李领取凭证吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Do you have your baggage claim ticket?",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Yes, here it is.",
+      "zh": "有，在这里。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Yes, here it is.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Thank you. Could you tell me your name?",
+      "zh": "谢谢。能告诉我您的姓名吗？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Thank you. Could you tell me your name?",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "My name is Mrs. Chen.",
+      "zh": "我姓陈。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "My name is Mrs. Chen.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Let me check the system.",
+      "zh": "让我查一下系统。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Let me check the system.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Okay.",
+      "zh": "好的。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Okay.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "It looks like your suitcase is still in New York.",
+      "zh": "看起来您的行李箱还在纽约。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "It looks like your suitcase is still in New York.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Oh no! When will I get it?",
+      "zh": "糟糕！我什么时候能拿到？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Oh no! When will I get it?",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "We will deliver it to your hotel when it arrives.",
+      "zh": "行李箱到达后，我们会送到您的酒店。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "We will deliver it to your hotel when it arrives.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Thank you. What should I do now?",
+      "zh": "谢谢。我现在应该做什么？",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Passenger",
+      "readEn": "Thank you. What should I do now?",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    },
+    {
+      "en": "Please fill out this form.",
+      "zh": "请填写这张表。",
+      "kind": "dialogue",
+      "translationNote": "网页补充译文",
+      "speaker": "Airport Employee",
+      "readEn": "Please fill out this form.",
+      "note": "网页补充译文",
+      "sourcePage": 46
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "At the Airport",
+        "zh": "在机场"
+      },
+      "lines": [
+        {
+          "en": "At the Airport",
+          "zh": "中级班秋季第一课在机场",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "At the Airport",
+        "中级班秋季第一课",
+        "1",
+        "在机场",
+        "By: Emma"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f22e637a86fe19a4eccd374e.webp",
+          "alt": "在机场：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "Vocabulary",
+          "zh": "词汇",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Vocabulary",
+        "2",
+        "词汇"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3c47e1e0c76a98534f9ff9e2.webp",
+          "alt": "在机场：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "机场"
+      },
+      "lines": [
+        {
+          "en": "Airport",
+          "zh": "机场",
+          "kind": "phrase"
+        },
+        {
+          "en": "I arrived at the airport early.",
+          "zh": "我很早就到了机场。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Airport",
+        "3",
+        "机场",
+        "I arrived at the airport early.",
+        "我很早就到了机场。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0689c92d19f306570591b6b3.webp",
+          "alt": "在机场：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "航站楼"
+      },
+      "lines": [
+        {
+          "en": "Terminal",
+          "zh": "航站楼",
+          "kind": "phrase"
+        },
+        {
+          "en": "Which terminal is my flight in?",
+          "zh": "我的航班在哪个航站楼？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Ter-min-al\n",
+        "4",
+        "航站楼\n",
+        "Which terminal is my flight in?\n",
+        "我的航班在哪个航站楼？\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d292fa308b5488eabf487291.webp",
+          "alt": "在机场：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "值机柜台；办理登机柜台"
+      },
+      "lines": [
+        {
+          "en": "Check-in counter",
+          "zh": "值机柜台；办理登机柜台",
+          "kind": "phrase"
+        },
+        {
+          "en": "Where is the check-in counter?",
+          "zh": "值机柜台在哪里？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Check-in counter\n",
+        "5",
+        "值机柜台 / \n办理登机柜台\n",
+        "Where is the check-in counter?\n",
+        "值机柜台在哪里?\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a15a673e5ffe21167529cc96.webp",
+          "alt": "在机场：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "到达区"
+      },
+      "lines": [
+        {
+          "en": "Arrivals",
+          "zh": "到达区",
+          "kind": "phrase"
+        },
+        {
+          "en": "The arrivals area is downstairs.",
+          "zh": "到达区在楼下。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Arrivals\n",
+        "6",
+        "到达\n",
+        "The Arrivals area is downstairs.\n",
+        "到达区在楼下。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d10ef677a3e1baa0c42c480e.webp",
+          "alt": "在机场：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "出发区"
+      },
+      "lines": [
+        {
+          "en": "Departures",
+          "zh": "出发区",
+          "kind": "phrase"
+        },
+        {
+          "en": "The departures area is on the second floor.",
+          "zh": "出发区在二楼。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Departures\n",
+        "7",
+        "出发 / 出发区\n",
+        "The Departures area is on the second floor.\n",
+        "出发区在二楼。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a90c4aea85d21663d7b4d6d4.webp",
+          "alt": "在机场：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "登机口"
+      },
+      "lines": [
+        {
+          "en": "Gate",
+          "zh": "登机口",
+          "kind": "phrase"
+        },
+        {
+          "en": "My flight leaves from Gate 25.",
+          "zh": "我的航班从25号登机口出发。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Gate    \n",
+        "登机口\n",
+        "8",
+        "My flight leaves from Gate 25.    \n",
+        "我的航班从25号登机口出发。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-86b750829c24d9ed6766ba12.webp",
+          "alt": "在机场：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "行李提取处"
+      },
+      "lines": [
+        {
+          "en": "Baggage claim",
+          "zh": "行李提取处",
+          "kind": "phrase"
+        },
+        {
+          "en": "Where is the baggage claim?",
+          "zh": "行李提取处在哪里？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Baggage Claim\n",
+        "9",
+        "行李提取处\n",
+        "Where is the baggage Claim?\n",
+        "行李提取处在哪里？\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d859b599827fc89fa24dc5e0.webp",
+          "alt": "在机场：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "转机航班；联程航班"
+      },
+      "lines": [
+        {
+          "en": "Connecting flights",
+          "zh": "转机航班；联程航班",
+          "kind": "phrase"
+        },
+        {
+          "en": "I have a connecting flight in Chicago.",
+          "zh": "我要在芝加哥转机。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Connecting \nFlights\n",
+        "10",
+        "转机航班 / 联程航班\n\n",
+        "I  have a connecting flight in Chicago.\n",
+        "我要在芝加哥转机。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-91781565d8884ebaad4bb7e6.webp",
+          "alt": "在机场：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "延误的"
+      },
+      "lines": [
+        {
+          "en": "Delayed",
+          "zh": "延误的",
+          "kind": "phrase"
+        },
+        {
+          "en": "My flight is delayed.",
+          "zh": "我的航班延误了。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Delayed\n",
+        "11",
+        "延误的 \n",
+        "My flight is delayed.\n",
+        "我的航班延误了。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bcdc679f24c19316d798779d.webp",
+          "alt": "在机场：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "被取消的"
+      },
+      "lines": [
+        {
+          "en": "Cancelled",
+          "zh": "被取消的",
+          "kind": "phrase"
+        },
+        {
+          "en": "The flight was cancelled because of bad weather.",
+          "zh": "航班因为天气不好而被取消了。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Cancelled\n",
+        "12",
+        "被取消的\n",
+        "The flight was cancelled because of bad weather.\n",
+        "航班因为天气不好而被取消了。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-81d3f4f7209ddf544dce7f7d.webp",
+          "alt": "在机场：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "安检；安全检查"
+      },
+      "lines": [
+        {
+          "en": "Security",
+          "zh": "安检；安全检查",
+          "kind": "phrase"
+        },
+        {
+          "en": "We need to go through security.",
+          "zh": "我们需要通过安检。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Security\n",
+        "13",
+        "安检 / \n安全检查\n",
+        "We need to go through security.",
+        "我们需要通过安检。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0c0fdb7f8d27dc99c653bd4a.webp",
+          "alt": "在机场：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "海关"
+      },
+      "lines": [
+        {
+          "en": "Customs",
+          "zh": "海关",
+          "kind": "phrase"
+        },
+        {
+          "en": "We went through customs after getting our luggage.",
+          "zh": "我们拿到行李后通过了海关。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Cus-toms\n",
+        "14",
+        "海关",
+        "We went through customs after getting our luggage.",
+        "我们拿到行李后通过了海关。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4a1ffbaed76cf42215342d0c.webp",
+          "alt": "在机场：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "入境检查；移民局"
+      },
+      "lines": [
+        {
+          "en": "Immigration",
+          "zh": "入境检查；移民局",
+          "kind": "phrase"
+        },
+        {
+          "en": "We waited in line at immigration.",
+          "zh": "我们在入境检查处排队。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Immigration",
+        "15",
+        "入境检查 / \n移民局",
+        "We waited in line at immigration.",
+        "我们在入境检查处排队。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b86cf923132256cc40052f2c.webp",
+          "alt": "在机场：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Translate to English",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Translate to English",
+        "16",
+        "翻译成英文\nFānyì chéng yīngwén\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c9c8a6ec2422e7b785937a9f.webp",
+          "alt": "在机场：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "Gate"
+      },
+      "lines": [
+        {
+          "en": "Gate",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        " Gate",
+        "17"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9f04899b13a69428e5ad6fdb.webp",
+          "alt": "在机场：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "登机口"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "登机口",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "登机口",
+        "18"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-89d2bedf1c3f8320f4bba626.webp",
+          "alt": "在机场：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "Airport"
+      },
+      "lines": [
+        {
+          "en": "Airport",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Airport",
+        "19"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2fb48ede68941aaddc37675b.webp",
+          "alt": "在机场：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "机场"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "机场",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "机场",
+        "20"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-241e15c3e01fd8a1222ad2ba.webp",
+          "alt": "在机场：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "Immigration"
+      },
+      "lines": [
+        {
+          "en": "Immigration",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Immigration",
+        "21"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b8e764a5a61a443274f8c610.webp",
+          "alt": "在机场：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "入境检查 / 移民局"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "入境检查 / 移民局",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "22",
+        "入境检查 / 移民局"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-819849ee6c06c8bf40371172.webp",
+          "alt": "在机场：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "Customs"
+      },
+      "lines": [
+        {
+          "en": "Customs",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        " Customs",
+        "23"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-43003b237ae30d87fe192e15.webp",
+          "alt": "在机场：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "海关"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "海关",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "海关\n",
+        "24"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2dcc59b6dfa37a120edc9b8f.webp",
+          "alt": "在机场：原课件第24页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "Delayed"
+      },
+      "lines": [
+        {
+          "en": "Delayed",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "25",
+        "Delayed"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-311dbb947508f226342e9b48.webp",
+          "alt": "在机场：原课件第25页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "延误的"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "延误的",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "延误的\n",
+        "26"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4cae0ada59931463156c1637.webp",
+          "alt": "在机场：原课件第26页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "Baggage Claim"
+      },
+      "lines": [
+        {
+          "en": "Baggage Claim",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        " Baggage Claim",
+        "27"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7deee8bec7c51e0ca388f1ec.webp",
+          "alt": "在机场：原课件第27页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "行李提取处"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "行李提取处",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "行李提取处\n",
+        "28"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-30e2a810b42fdd08ba1b2c2a.webp",
+          "alt": "在机场：原课件第28页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "Terminal"
+      },
+      "lines": [
+        {
+          "en": "Terminal",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        " Terminal",
+        "29"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-83f5d34116aa71d4b049daba.webp",
+          "alt": "在机场：原课件第29页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "航站楼"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "航站楼",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "航站楼\n",
+        "30"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8268029e14466179b255bc73.webp",
+          "alt": "在机场：原课件第30页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "Arrivals"
+      },
+      "lines": [
+        {
+          "en": "Arrivals",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        " Arrivals",
+        "31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-009bee31a1f4285f05a5b83e.webp",
+          "alt": "在机场：原课件第31页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 32,
+      "kind": "activity",
+      "head": {
+        "zh": "到达"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "到达",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "到达",
+        "32"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-252dd0f9e8ff58da36b9e85a.webp",
+          "alt": "在机场：原课件第32页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 33,
+      "kind": "activity",
+      "head": {
+        "zh": "Check-in counter"
+      },
+      "lines": [
+        {
+          "en": "Check-in counter",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Check-in counter\n",
+        "33"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-abb297e7364693991944fe9d.webp",
+          "alt": "在机场：原课件第33页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 34,
+      "kind": "activity",
+      "head": {
+        "zh": "值机柜台 / 办理登机柜台"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "值机柜台 / 办理登机柜台",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "值机柜台 / 办理登机柜台\n",
+        "34"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a2a07941eb4b7ddcad3ca763.webp",
+          "alt": "在机场：原课件第34页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 35,
+      "kind": "activity",
+      "head": {
+        "zh": "Cancelled"
+      },
+      "lines": [
+        {
+          "en": "Cancelled",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Cancelled\n",
+        "35"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-aa4161d2053caa3be70763c5.webp",
+          "alt": "在机场：原课件第35页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 36,
+      "kind": "activity",
+      "head": {
+        "zh": "被取消的"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "被取消的",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "被取消的\n",
+        "36"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bf5eac12a148f001667898b2.webp",
+          "alt": "在机场：原课件第36页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 37,
+      "kind": "activity",
+      "head": {
+        "zh": "Departures"
+      },
+      "lines": [
+        {
+          "en": "Departures",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Departures\n",
+        "37"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c8834bc56aee79aac0706daf.webp",
+          "alt": "在机场：原课件第37页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 38,
+      "kind": "activity",
+      "head": {
+        "zh": "出发 / 出发区"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "出发 / 出发区",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "出发 / 出发区\n",
+        "38"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dc4a4f4b5594be18584be9ac.webp",
+          "alt": "在机场：原课件第38页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 39,
+      "kind": "activity",
+      "head": {
+        "zh": "Security"
+      },
+      "lines": [
+        {
+          "en": "Security",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Security\n",
+        "39"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-166c12eb17f439e9b162bc81.webp",
+          "alt": "在机场：原课件第39页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 40,
+      "kind": "activity",
+      "head": {
+        "zh": "安检 / 安全检查"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "安检 / 安全检查",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "安检 / 安全检查\n",
+        "40"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2ab3d1580c38bed33a583b60.webp",
+          "alt": "在机场：原课件第40页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 41,
+      "kind": "activity",
+      "head": {
+        "zh": "Connecting Flights"
+      },
+      "lines": [
+        {
+          "en": "Connecting Flights",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Connecting Flights\n",
+        "41"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e6c721b9dba13f02a519443c.webp",
+          "alt": "在机场：原课件第41页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 42,
+      "kind": "activity",
+      "head": {
+        "zh": "转机航班 / 联程航班"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "转机航班 / 联程航班",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "转机航班 / 联程航班\n",
+        "42"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-105b4f157ac2cdab0e2090aa.webp",
+          "alt": "在机场：原课件第42页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 43,
+      "kind": "activity",
+      "head": {
+        "zh": "读"
+      },
+      "lines": [
+        {
+          "en": "Reading",
+          "zh": "读",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Reading",
+        "43",
+        "读"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-963117a637235ed6b2131786.webp",
+          "alt": "在机场：原课件第43页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 44,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Good morning. May I see your passport and ticket, please?",
+          "zh": "早上好。请给我看一下您的护照和机票，好吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airline Employee",
+          "displayEn": "Airline Employee: Good morning. May I see your passport and ticket, please?",
+          "readEn": "Good morning. May I see your passport and ticket, please?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Sure. Here you are.",
+          "zh": "当然。给您。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Sure. Here you are.",
+          "readEn": "Sure. Here you are.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Thank you. Are you checking any luggage?",
+          "zh": "谢谢。您要托运行李吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airline Employee",
+          "displayEn": "Airline Employee: Thank you. Are you checking any luggage?",
+          "readEn": "Thank you. Are you checking any luggage?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Yes, I have one suitcase.",
+          "zh": "是的，我有一个行李箱。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Yes, I have one suitcase.",
+          "readEn": "Yes, I have one suitcase.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Okay. Do you have a carry-on bag?",
+          "zh": "好的。您有随身行李包吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airline Employee",
+          "displayEn": "Airline Employee: Okay. Do you have a carry-on bag?",
+          "readEn": "Okay. Do you have a carry-on bag?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Yes, I do.",
+          "zh": "是的，有。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Yes, I do.",
+          "readEn": "Yes, I do.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Would you like a window seat or an aisle seat?",
+          "zh": "您想要靠窗还是靠过道的座位？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airline Employee",
+          "displayEn": "Airline Employee: Would you like a window seat or an aisle seat?",
+          "readEn": "Would you like a window seat or an aisle seat?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "A window seat, please.",
+          "zh": "请给我靠窗的座位。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: A window seat, please.",
+          "readEn": "A window seat, please.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "No problem. Your flight leaves from Gate 24. Boarding starts at 9:30 and the flight departs at 10:15.",
+          "zh": "没问题。您的航班从24号登机口出发，9:30开始登机，10:15起飞。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airline Employee",
+          "displayEn": "Airline Employee: No problem. Your flight leaves from Gate 24. Boarding starts at 9:30 and the flight departs at 10:15.",
+          "readEn": "No problem. Your flight leaves from Gate 24. Boarding starts at 9:30 and the flight departs at 10:15.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Thank you for your help.",
+          "zh": "谢谢您的帮助。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Thank you for your help.",
+          "readEn": "Thank you for your help.",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Airline Employee: Good morning. May I see your passport and ticket, please?\nPassenger: Sure. Here you are.\nAirline Employee: Thank you. Are you checking any luggage?\nPassenger: Yes, I have one suitcase.\nAirline Employee: Okay. Do you have a carry-on bag?\nPassenger: Yes, I do.\nAirline Employee: Would you like a window seat or an aisle seat?\nPassenger: A window seat, please.\nAirline Employee: No problem. Your flight leaves from\n Gate 24. Boarding starts at 9:30 and  \nthe flight departs at 10:15\nPassenger: Thank you for your help.\n",
+        "44"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-041cbea48fbd6effe0c1afa3.webp",
+          "alt": "在机场：原课件第44页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 45,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Excuse me, could you help me?",
+          "zh": "打扰一下，您能帮帮我吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Excuse me, could you help me?",
+          "readEn": "Excuse me, could you help me?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Of course. What do you need?",
+          "zh": "当然。您需要什么帮助？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Of course. What do you need?",
+          "readEn": "Of course. What do you need?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I'm looking for Gate 18.",
+          "zh": "我在找18号登机口。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: I'm looking for Gate 18.",
+          "readEn": "I'm looking for Gate 18.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Go straight down this hallway and turn left.",
+          "zh": "沿这条走廊直走，然后左转。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Go straight down this hallway and turn left.",
+          "readEn": "Go straight down this hallway and turn left.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Is it far from here?",
+          "zh": "离这里远吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Is it far from here?",
+          "readEn": "Is it far from here?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "No, it's about a five-minute walk.",
+          "zh": "不远，大约走五分钟。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: No, it's about a five-minute walk.",
+          "readEn": "No, it's about a five-minute walk.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Do I need to go upstairs?",
+          "zh": "我需要上楼吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Do I need to go upstairs?",
+          "readEn": "Do I need to go upstairs?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "No. Just stay on this floor.",
+          "zh": "不用，就在这一层。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: No. Just stay on this floor.",
+          "readEn": "No. Just stay on this floor.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Thank you very much.",
+          "zh": "非常感谢。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Thank you very much.",
+          "readEn": "Thank you very much.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "You're welcome. Have a nice flight!",
+          "zh": "不客气。祝您旅途愉快！",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: You're welcome. Have a nice flight!",
+          "readEn": "You're welcome. Have a nice flight!",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Passenger: Excuse me, could you help me?\nAirport Employee: Of course. What do you need?\nPassenger: I'm looking for Gate 18.\nAirport Employee: Go straight down this hallway and turn left.\nPassenger: Is it far from here?\nAirport Employee: No, it's about a five-minute walk.\nPassenger: Do I need to go upstairs?\nAirport Employee: No. Just stay on this floor.\nPassenger: Thank you very much.\nAirport Employee: You're welcome. Have a nice flight!\n",
+        "45"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b24ad63e59696e14b2f88d4a.webp",
+          "alt": "在机场：原课件第45页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 46,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Excuse me, my suitcase didn't arrive.",
+          "zh": "打扰一下，我的行李箱没有到。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Excuse me, my suitcase didn't arrive.",
+          "readEn": "Excuse me, my suitcase didn't arrive.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I'm sorry to hear that. What does your suitcase look like?",
+          "zh": "很抱歉听到这个消息。您的行李箱是什么样子的？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: I'm sorry to hear that. What does your suitcase look like?",
+          "readEn": "I'm sorry to hear that. What does your suitcase look like?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It's a large black suitcase.",
+          "zh": "是一个黑色的大行李箱。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: It's a large black suitcase.",
+          "readEn": "It's a large black suitcase.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Do you have your baggage claim ticket?",
+          "zh": "您有行李领取凭证吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Do you have your baggage claim ticket?",
+          "readEn": "Do you have your baggage claim ticket?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Yes, here it is.",
+          "zh": "有，在这里。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Yes, here it is.",
+          "readEn": "Yes, here it is.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Thank you. Could you tell me your name?",
+          "zh": "谢谢。能告诉我您的姓名吗？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Thank you. Could you tell me your name?",
+          "readEn": "Thank you. Could you tell me your name?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My name is Mrs. Chen.",
+          "zh": "我姓陈。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: My name is Mrs. Chen.",
+          "readEn": "My name is Mrs. Chen.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Let me check the system.",
+          "zh": "让我查一下系统。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Let me check the system.",
+          "readEn": "Let me check the system.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Okay.",
+          "zh": "好的。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Okay.",
+          "readEn": "Okay.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It looks like your suitcase is still in New York.",
+          "zh": "看起来您的行李箱还在纽约。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: It looks like your suitcase is still in New York.",
+          "readEn": "It looks like your suitcase is still in New York.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Oh no! When will I get it?",
+          "zh": "糟糕！我什么时候能拿到？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Oh no! When will I get it?",
+          "readEn": "Oh no! When will I get it?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "We will deliver it to your hotel when it arrives.",
+          "zh": "行李箱到达后，我们会送到您的酒店。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: We will deliver it to your hotel when it arrives.",
+          "readEn": "We will deliver it to your hotel when it arrives.",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Thank you. What should I do now?",
+          "zh": "谢谢。我现在应该做什么？",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Passenger",
+          "displayEn": "Passenger: Thank you. What should I do now?",
+          "readEn": "Thank you. What should I do now?",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Please fill out this form.",
+          "zh": "请填写这张表。",
+          "kind": "dialogue",
+          "translationNote": "网页补充译文",
+          "speaker": "Airport Employee",
+          "displayEn": "Airport Employee: Please fill out this form.",
+          "readEn": "Please fill out this form.",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Passenger: Excuse me, my suitcase didn't arrive.\nAirport Employee: I'm sorry to hear that. What does your suitcase look like?\nPassenger: It's a large black suitcase.\nAirport Employee: Do you have your baggage claim ticket?\nPassenger: Yes, here it is.\nAirport Employee: Thank you. Could you tell me your name?\nPassenger: My name is Mrs. Chen.\nAirport Employee: Let me check the system.\nPassenger: Okay.\nAirport Employee: It looks like your suitcase is still in New York.\nPassenger: Oh no! When will I get it?\nAirport Employee: We will deliver it to your hotel when it arrives.\nPassenger: Thank you. What should I do now?\nAirport Employee: Please fill out this form.\n\n",
+        "46"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d0e179d1cd5851ebcc29fc5e.webp",
+          "alt": "在机场：原课件第46页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 47,
+      "kind": "activity",
+      "head": {
+        "zh": "课程到此结束，记得复习一下材料."
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料.",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Thank you everyone!",
+        "47",
+        "课程到此结束，记得复习一下材料."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a993f62218f8465575e5ac33.webp",
+          "alt": "在机场：原课件第47页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

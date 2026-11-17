@@ -1,0 +1,997 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "an": {
+      "src": "assets/speech/clips/ea325d761f98c6b73320e442.mp3",
+      "text": "an",
+      "spokenText": "an",
+      "duration": 0.397,
+      "sha256": "bdcfe6c6f2c85acb9399c53314e2ad0360bfab60c0b254a0843db278c72b9a41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "and": {
+      "src": "assets/speech/clips/6201111b83a0cb5b0922cb37.mp3",
+      "text": "and",
+      "spokenText": "and",
+      "duration": 0.32,
+      "sha256": "5247b19395dd6bbcb5c553c6386380f686544d216094f77f84dd502cf0e4ce6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "apple": {
+      "src": "assets/speech/clips/3a7bd3e2360a3d29eea436fc.mp3",
+      "text": "Apple",
+      "spokenText": "Apple",
+      "duration": 0.634,
+      "sha256": "778814e9e00db575985b3f10ab3be15a3f60d4e0bfcb9a676e097fd2240d7039",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "apples": {
+      "src": "assets/speech/clips/f5903f51e341a783e69ffc2d.mp3",
+      "text": "Apples",
+      "spokenText": "apples",
+      "duration": 0.727,
+      "sha256": "8f447f5afcb50bbde217ea90892328bc3cb5fbdf3345ab0bf6c4a551c4c1cd1d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "Are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "baked": {
+      "src": "assets/speech/clips/0c49b4dd29afbbf600e87958.mp3",
+      "text": "baked",
+      "spokenText": "baked",
+      "duration": 0.591,
+      "sha256": "8c457cb3088fa3c7d58e13a02ccfe83182cad87b9c72cdb31ee7aaea0f011f3e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "beans": {
+      "src": "assets/speech/clips/6eb228fb5b59ab49a45a48bd.mp3",
+      "text": "Beans",
+      "spokenText": "Beans",
+      "duration": 0.649,
+      "sha256": "d1586d7890ae15a9766739d6e603e76390ad94a5097d2e6487f9c11d763620f7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "beans are healthy.": {
+      "src": "assets/speech/clips/2ef3e5e8fb15df4b61d4599e.mp3",
+      "text": "Beans are healthy.",
+      "spokenText": "Beans are healthy.",
+      "duration": 1.205,
+      "sha256": "6cf1ec69b2859f5b0515369dc238d93f963a1210b46a7cebe79dfbc8fdbb3d50",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "beef": {
+      "src": "assets/speech/clips/aa415c4e8890cf0fec7826ae.mp3",
+      "text": "Beef",
+      "spokenText": "Beef",
+      "duration": 0.536,
+      "sha256": "eea9e5cf9e12ce28e3529171c485f720b12d60b7b80bd8acc48ac156e10a982a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bird": {
+      "src": "assets/speech/clips/7a5179eecc0fe18760ba615f.mp3",
+      "text": "bird",
+      "spokenText": "bird",
+      "duration": 0.489,
+      "sha256": "43d19fa19f72d95bb704fbc961c0229f965674dec143e16596d3fd3af306fba5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bread": {
+      "src": "assets/speech/clips/985604c2b60243122c24d4e1.mp3",
+      "text": "Bread",
+      "spokenText": "Bread",
+      "duration": 0.514,
+      "sha256": "78a9422ba74309643a25281b4925e12a5eae506c8b264efe6cb3d76a94f9c666",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "brown": {
+      "src": "assets/speech/clips/5eb67f9f8409b9c3f7397356.mp3",
+      "text": "brown",
+      "spokenText": "brown",
+      "duration": 0.723,
+      "sha256": "cb620707452cfb37f9e5f6b60d85e37a2653e6520b70fffac26892ebbfe40757",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "brown rice is healthy for you.": {
+      "src": "assets/speech/clips/1bbbc6095ac88fe74d18bea6.mp3",
+      "text": "Brown rice is healthy for you.",
+      "spokenText": "Brown rice is healthy for you.",
+      "duration": 2.09,
+      "sha256": "53a93e2b31629e6e1893138f08f453a0f11d1abec2df00a3a166d223249e4ed2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cats": {
+      "src": "assets/speech/clips/d936608baaacc6b762c14b0c.mp3",
+      "text": "cats",
+      "spokenText": "cats",
+      "duration": 0.579,
+      "sha256": "7149fca910e34fdbfe0b2679c2ad0fa18b7fb58d80aced69c4c7276472559972",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cats like eating fish.": {
+      "src": "assets/speech/clips/6e91b6f8fcd427c26b40fe5e.mp3",
+      "text": "Cats like eating fish.",
+      "spokenText": "Cats like eating fish.",
+      "duration": 1.804,
+      "sha256": "f6376bcc6b7fd3f147d3799b2272df6c39d19618bb6081f238c29cb022d86c75",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "chicken": {
+      "src": "assets/speech/clips/811eb81b9d11d65a36c53c3e.mp3",
+      "text": "Chicken",
+      "spokenText": "Chicken",
+      "duration": 0.547,
+      "sha256": "904259dce2a45160a6a18a274b12ca569cc2a1f1f94d376ba44f7952db187fa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "chickens": {
+      "src": "assets/speech/clips/02c855bcf02c2a398162b008.mp3",
+      "text": "chickens",
+      "spokenText": "chickens",
+      "duration": 0.73,
+      "sha256": "2d6bedeb2ddf3ff8914afa613ce714a83b5c6525928271ca32e2d1f7ab0d20dd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "coffee": {
+      "src": "assets/speech/clips/37290d74ac4d186e3a8e5785.mp3",
+      "text": "coffee",
+      "spokenText": "coffee",
+      "duration": 0.765,
+      "sha256": "7830e14046a9d48992b42ef241ac1070e16b2b6ccb6b4d6a5fb8ae171b0cd7ef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cold": {
+      "src": "assets/speech/clips/e272deecde720ffc773d7a6a.mp3",
+      "text": "Cold",
+      "spokenText": "Cold",
+      "duration": 0.717,
+      "sha256": "e1ea889b064598347d96182c38a45d5bb2352bc02f9ccb4614ab648bcc99b7d6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cook": {
+      "src": "assets/speech/clips/03fb94180aa0ff2c583d97bb.mp3",
+      "text": "cook",
+      "spokenText": "cook",
+      "duration": 0.446,
+      "sha256": "145e8210f07285cf8ccb47ccd4e3c4b8e5ddaf1f9567731bd4dacefd45a35117",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "corn": {
+      "src": "assets/speech/clips/63b0490d4736e740f26ea948.mp3",
+      "text": "corn",
+      "spokenText": "corn",
+      "duration": 0.665,
+      "sha256": "e5d9db71c7c3465f87f200e10b4ed9f6c19478747f6cfb46fcde20cd754a1a33",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cow": {
+      "src": "assets/speech/clips/beb134754910a4b4790c69ab.mp3",
+      "text": "cow",
+      "spokenText": "cow",
+      "duration": 0.654,
+      "sha256": "01221a5b0e4e0842c623070cf196aedef7cb60eba6594d19f1a8513aecd0b5c2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "crunchy": {
+      "src": "assets/speech/clips/0eaa452a864c304a6c96dcea.mp3",
+      "text": "crunchy",
+      "spokenText": "crunchy",
+      "duration": 0.71,
+      "sha256": "3709542d7565ac77dd2309ddbc535fac755c41eb67148f7b4b98cd2abb825c36",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "dinner": {
+      "src": "assets/speech/clips/dda209044ad44962b012ecec.mp3",
+      "text": "Dinner",
+      "spokenText": "Dinner",
+      "duration": 0.607,
+      "sha256": "9f1a8a8aea88350cf7d64a245b48ebf0cb7ca5e07dbe89cb9aaf5eaf00e3a69f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drink": {
+      "src": "assets/speech/clips/218ae6b44966c8a9913e78ef.mp3",
+      "text": "Drink",
+      "spokenText": "Drink",
+      "duration": 0.506,
+      "sha256": "91711e637d04e4268a9ca2cc9531a62c9fb3c30c9efb3ce66436e22abecbd9c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eat": {
+      "src": "assets/speech/clips/e57bd924047ef39d2a206c8b.mp3",
+      "text": "eat",
+      "spokenText": "eat",
+      "duration": 0.681,
+      "sha256": "8cda6b948f4d98f70e8c001a9810bca6937f83f7ddfd0ea504376d3e09f89471",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eating": {
+      "src": "assets/speech/clips/cca0151aa5e3da95848b714a.mp3",
+      "text": "eating",
+      "spokenText": "eating",
+      "duration": 0.652,
+      "sha256": "3c824bc3bfd26ff225f6dcf631a1e3463c391fab0e41f71dc22d47879e184ead",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eats": {
+      "src": "assets/speech/clips/bf3460bdf158e9c41cfed70b.mp3",
+      "text": "eats",
+      "spokenText": "eats",
+      "duration": 0.56,
+      "sha256": "c640a6c2f82bc861937074510b460ce5fed7f084d03b04ccfa2a5e6eadda5432",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eggs": {
+      "src": "assets/speech/clips/46da674b5b0987431bdb496e.mp3",
+      "text": "Eggs",
+      "spokenText": "eggs",
+      "duration": 0.496,
+      "sha256": "41dfee48e1f33ce8eef59f6ae67f96b86368cf740330ebedaff22675c1401890",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fish": {
+      "src": "assets/speech/clips/b474a99a2705e23cf905a484.mp3",
+      "text": "Fish",
+      "spokenText": "Fish",
+      "duration": 0.666,
+      "sha256": "9c582d714f01fb3d716f6e25db57cb0e6cbe8a86e2c6f083cebc66e6df6cac53",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "food": {
+      "src": "assets/speech/clips/c1f026582fe6e8cb620d0c85.mp3",
+      "text": "food",
+      "spokenText": "food",
+      "duration": 0.732,
+      "sha256": "aa90c3608b7b6b774aad3eaa91125da9290043cc8fe0e2e1b0ccfd7b0360a8e9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "foods": {
+      "src": "assets/speech/clips/d4392ced9dff0647fed4ed42.mp3",
+      "text": "FOODS",
+      "spokenText": "FOODS",
+      "duration": 0.677,
+      "sha256": "f1c465a6d7e729894d363f662d6a613b4a2c381fe8e991a40f824d19ccdc6b2b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "for": {
+      "src": "assets/speech/clips/10c22bcf4c768b515be4e94b.mp3",
+      "text": "for",
+      "spokenText": "for",
+      "duration": 0.718,
+      "sha256": "cd8ab8d29294457794b08d21ed359e07bda08ebb72bdd9a8b45f180849d26356",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "from": {
+      "src": "assets/speech/clips/75857a45899985be4c4d941e.mp3",
+      "text": "from",
+      "spokenText": "from",
+      "duration": 0.591,
+      "sha256": "11b776f14dad77d3664293950eeea157d9abc6fb6b05fa683faa7b342e762a8f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "good": {
+      "src": "assets/speech/clips/770e607624d689265ca6c448.mp3",
+      "text": "good",
+      "spokenText": "good",
+      "duration": 0.579,
+      "sha256": "f07b8681bb3e3164ffe181c18ecadfe5df3fce5feace301d14881f3313c0c051",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "grain": {
+      "src": "assets/speech/clips/2c2240217b64aa2d2b96eaaf.mp3",
+      "text": "grain",
+      "spokenText": "grain",
+      "duration": 0.779,
+      "sha256": "9c5606293262445ea4ce414ce6ca80b41da47b10ad0f024de8e0a10974d2ad58",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "green": {
+      "src": "assets/speech/clips/ba4788b226aa8dc2e6dc7424.mp3",
+      "text": "Green",
+      "spokenText": "Green",
+      "duration": 0.554,
+      "sha256": "2d6dda9f72b323ecd55a5bfbd8d4ad06a5e0c08824c216bb5f708cc935d38c41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "he": {
+      "src": "assets/speech/clips/372f7e2fd2d01ce2a1d71dc0.mp3",
+      "text": "He",
+      "spokenText": "He",
+      "duration": 0.449,
+      "sha256": "6b73f0dde54d2a203fbf5a140cbcdaea476b92ceb6e279e473d8d8ae4682c2ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "he likes beef.": {
+      "src": "assets/speech/clips/68ee02ecdf6129443f88509a.mp3",
+      "text": "He likes beef.",
+      "spokenText": "He likes beef.",
+      "duration": 1.237,
+      "sha256": "d9045b83ba1d0849cf43044ae2bc43ab6220e5956e2b2b4fcff68d03644c9d1b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "healthy": {
+      "src": "assets/speech/clips/87695fdac81728b9d7f2d4a1.mp3",
+      "text": "Healthy",
+      "spokenText": "Healthy",
+      "duration": 0.743,
+      "sha256": "dd6206378ec739b31b1103dd2b052e9e1a4a5cdb85e7cffe536f4e362b807d11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hot": {
+      "src": "assets/speech/clips/7f5d1618e7d28cc7bf327886.mp3",
+      "text": "Hot",
+      "spokenText": "Hot",
+      "duration": 0.591,
+      "sha256": "143dc6a442e6b37de95e78805d75b5770b956da6af272c8a23d68562b43f5e65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i cook eggs.": {
+      "src": "assets/speech/clips/892b91907473dc59f7b1fff7.mp3",
+      "text": "I cook eggs.",
+      "spokenText": "I cook eggs.",
+      "duration": 0.957,
+      "sha256": "9b680d95c790c0e1186abb04447d69d68e7bba956ad1933274811bbdac17839a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i cook fish for dinner.": {
+      "src": "assets/speech/clips/3d4ff326851cea743350bbb9.mp3",
+      "text": "I cook fish for dinner.",
+      "spokenText": "I cook fish for dinner.",
+      "duration": 1.48,
+      "sha256": "2062668be1dfa113cc64d3432cbf1c2766724b4320ac7591689b109acb4d61f0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i cook fish.": {
+      "src": "assets/speech/clips/8edb9fdc4b3a493720457ee9.mp3",
+      "text": "I cook fish.",
+      "spokenText": "I cook fish.",
+      "duration": 1.18,
+      "sha256": "241c19f2b1de4b52b56052553c8716819a36b32a304d5fdc728fdc472777087b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i drink milk.": {
+      "src": "assets/speech/clips/5a9ead54429cd31dbfda33e3.mp3",
+      "text": "I drink Milk.",
+      "spokenText": "I drink Milk.",
+      "duration": 1.183,
+      "sha256": "1d445ace2bd35ef3410d323aaa4b4903d3c7eda0399a70200c39f6185fdcc308",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat a good lunch today.": {
+      "src": "assets/speech/clips/badc2d27cefb78dfa3bb92c3.mp3",
+      "text": "I eat a good lunch today.",
+      "spokenText": "I eat a good lunch today.",
+      "duration": 1.79,
+      "sha256": "5495fe21ad3829224ee2b45f32e8e634fad169975459d3546e991c1f22f4b239",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat beans.": {
+      "src": "assets/speech/clips/662a6a3316e58305d2d72aba.mp3",
+      "text": "I eat Beans.",
+      "spokenText": "I eat Beans.",
+      "duration": 1.362,
+      "sha256": "1ff4828232ff41ab8875e264a666defd7c88c9306fa43e0771a04140397072f0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat beef.": {
+      "src": "assets/speech/clips/7be7c6d4cee1db22baf91228.mp3",
+      "text": "I eat Beef.",
+      "spokenText": "I eat Beef.",
+      "duration": 1.099,
+      "sha256": "7ac5259cfd4fc3dd3c077773e5af0f9b904e40a8ca38a3882f47449dad31bc78",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat bread.": {
+      "src": "assets/speech/clips/216dd3846cfd5f9f901ef466.mp3",
+      "text": "I eat Bread.",
+      "spokenText": "I eat Bread.",
+      "duration": 1.076,
+      "sha256": "2c2aeb10cd82d0d233fb54a3be9a496b9f45f92a18e954bf47ef29e408153cf9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat chicken.": {
+      "src": "assets/speech/clips/79f341baf36297c5b18d1e66.mp3",
+      "text": "I eat Chicken.",
+      "spokenText": "I eat Chicken.",
+      "duration": 1.149,
+      "sha256": "7c4e5abe3f99d474305e0b4e522707bc57f74dd11e479931931bc4520fba4f11",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat fish.": {
+      "src": "assets/speech/clips/2f3fa680c68e0e05c90dfaa8.mp3",
+      "text": "I eat Fish.",
+      "spokenText": "I eat Fish.",
+      "duration": 1.288,
+      "sha256": "3a28e5bdfe8846ce462b328c11664a99c07d2cc40811559ef4c3593a00c2cbab",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat red tomatoes.": {
+      "src": "assets/speech/clips/6dd5ebc31b23664ecc191d6e.mp3",
+      "text": "I eat red Tomatoes.",
+      "spokenText": "I eat red Tomatoes.",
+      "duration": 1.905,
+      "sha256": "3d627597d1358c88f1ca1bacb3311d592fcb338b985fcc0397658c851cbcb5d1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat rice.": {
+      "src": "assets/speech/clips/51b66dc1381d86066b752acf.mp3",
+      "text": "I eat Rice.",
+      "spokenText": "I eat Rice.",
+      "duration": 1.116,
+      "sha256": "c858de6b1948795cb1328e1ea3f547db6e7396da9af7bc2e4b9db0d5e71662a7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat sweet apples.": {
+      "src": "assets/speech/clips/94d47ea688d68b0d9acc8491.mp3",
+      "text": "I eat sweet Apples.",
+      "spokenText": "I eat sweet Apples.",
+      "duration": 1.738,
+      "sha256": "a185387b408c4b67a18992b82e1562d226aa8fa9449775174a4d16b80acb0773",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i eat two eggs.": {
+      "src": "assets/speech/clips/60b4884c47ffa9f8de16c2ae.mp3",
+      "text": "I eat two Eggs.",
+      "spokenText": "I eat two Eggs.",
+      "duration": 1.363,
+      "sha256": "ce9787de036b671319d1610b5ee423f45c0d2e74e8321c719e55b82a027d60e6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i like bread.": {
+      "src": "assets/speech/clips/3bacdde1388274a098453238.mp3",
+      "text": "I like bread.",
+      "spokenText": "I like bread.",
+      "duration": 1.039,
+      "sha256": "53ecfe338f2e7a0f703bbbcd7dd090caf4f5239e1a0eb4b460cc6a27fd0ae78c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i like coffee with milk.": {
+      "src": "assets/speech/clips/73142efbd17d5451aa61861b.mp3",
+      "text": "I like coffee with milk.",
+      "spokenText": "I like coffee with milk.",
+      "duration": 1.565,
+      "sha256": "50ac4265fa18424ab4d397f72f5fef46fa8abaf1427b2ae1fa9c33a8662afd75",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i like rice with sweet potatoes.": {
+      "src": "assets/speech/clips/93862d1140ba2b8f899b4cd8.mp3",
+      "text": "I like rice with sweet potatoes.",
+      "spokenText": "I like rice with sweet potatoes.",
+      "duration": 2.339,
+      "sha256": "d6b3c57ec18972e0a0c36d6847719949bee8470660d429f28e9642b20ee9a278",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i love my food!": {
+      "src": "assets/speech/clips/983fe3ba2bc39ccea9577358.mp3",
+      "text": "I love my food!",
+      "spokenText": "I love my food!",
+      "duration": 1.341,
+      "sha256": "aee594ee140a2bdbe5e0f6d50687e36517e07535c8c069c7d741ff75ee2c3628",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "Is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it": {
+      "src": "assets/speech/clips/2ad8a7049d7c5511ac254f5f.mp3",
+      "text": "it",
+      "spokenText": "it",
+      "duration": 0.317,
+      "sha256": "ee250954d17a7e51fd6550352ca12c7693ea49875dbc3488ddc75cea701addaf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is a small white grain.": {
+      "src": "assets/speech/clips/bf91b676db2dc82a8e94e64d.mp3",
+      "text": "It is a small white grain.",
+      "spokenText": "It is a small white grain.",
+      "duration": 1.785,
+      "sha256": "41023405856cb8723bb4577fa4d13fcbed15733c6628d46b83779939388102c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is a white liquid.": {
+      "src": "assets/speech/clips/3af5dda58c66b1fb13633316.mp3",
+      "text": "It is a white liquid.",
+      "spokenText": "It is a white liquid.",
+      "duration": 1.241,
+      "sha256": "67c6dc0f5e55cc50c04de7d35c91bc4ae2b7acded2e3b1aca9899847cbadd89b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is bird meat.": {
+      "src": "assets/speech/clips/cdb300dbf0be79965c0e94db.mp3",
+      "text": "It is bird meat.",
+      "spokenText": "It is bird meat.",
+      "duration": 1.321,
+      "sha256": "2f538234c229855f26af5c796668fc248fe5b0b858d8378f24ebddaa0859c53e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is meat from the water.": {
+      "src": "assets/speech/clips/93f141b1630c13dc38e4cad1.mp3",
+      "text": "It is meat from the water.",
+      "spokenText": "It is meat from the water.",
+      "duration": 1.79,
+      "sha256": "588023ac337d51b4253589cf3c07cdf05401e79eba1d5254e83c07aec4b01344",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is red meat from a cow.": {
+      "src": "assets/speech/clips/fb3013ba3df4d0204e340aee.mp3",
+      "text": "It is red meat from a cow.",
+      "spokenText": "It is red meat from a cow.",
+      "duration": 2.001,
+      "sha256": "3776e0f8de6afffe892045c18572c54456f59f9bada7b67058b14416240171ad",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it is soft and baked.": {
+      "src": "assets/speech/clips/df998c80613c72a8a1697fea.mp3",
+      "text": "It is soft and baked.",
+      "spokenText": "It is soft and baked.",
+      "duration": 1.496,
+      "sha256": "0b0da32a995cb363b092e029e3f830dcef47d17606db02e62d8d1e1e24b820a5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "juicy": {
+      "src": "assets/speech/clips/5c17109d20746ad75bc1bb9d.mp3",
+      "text": "juicy",
+      "spokenText": "juicy",
+      "duration": 0.751,
+      "sha256": "edafbcf1d5df7369de725a62c10d6fe6af59334e80d1ce543de2138a95cd614b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lettuce": {
+      "src": "assets/speech/clips/48695422fbc25ad01b6371ed.mp3",
+      "text": "lettuce",
+      "spokenText": "lettuce",
+      "duration": 0.722,
+      "sha256": "c741ff6f3c864064e07a56c629ad429ed3ded4caf8d772abb107e48b4c0cc662",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "likes": {
+      "src": "assets/speech/clips/b0aa8a6c35b4deec55bc1f31.mp3",
+      "text": "likes",
+      "spokenText": "likes",
+      "duration": 1.055,
+      "sha256": "303d754816ed0349f092ee2121d52e0b3891d68640d2b79645ecc79329eb4c64",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "liquid": {
+      "src": "assets/speech/clips/42110162e06395fd53647c77.mp3",
+      "text": "liquid",
+      "spokenText": "liquid",
+      "duration": 0.731,
+      "sha256": "7983d2f0ef44ebcf457f5c47b1edfcb4f3423a1080c1338a143d06a7bc119d20",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "love": {
+      "src": "assets/speech/clips/686f746a95b6f836d7d70567.mp3",
+      "text": "love",
+      "spokenText": "love",
+      "duration": 0.583,
+      "sha256": "a62591fd184053a2b87b61771311a776ca8448856e7da39543d33f76929db99c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lunch": {
+      "src": "assets/speech/clips/f3bb79e48a7a8af1d028f6ac.mp3",
+      "text": "lunch",
+      "spokenText": "lunch",
+      "duration": 0.703,
+      "sha256": "51ca4b4400f347cc537dabfc4bf7c8cdfac5aa4affe90beb4a68cd6c29791e85",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "meat": {
+      "src": "assets/speech/clips/59d6d61431fce7d91388d0c6.mp3",
+      "text": "meat",
+      "spokenText": "meat",
+      "duration": 0.599,
+      "sha256": "14ce7cb0824be90a7b3b2b45ec06679144cce5a488b78ed35cf592118ac91623",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "milk": {
+      "src": "assets/speech/clips/8825e76530f87ff5c737b325.mp3",
+      "text": "Milk",
+      "spokenText": "Milk",
+      "duration": 0.479,
+      "sha256": "549af85407c01e871afbcbf0a5e26c52665ac248cccc5ca01d0596c044725cea",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "milk is cold.": {
+      "src": "assets/speech/clips/f3c2ccbeb3c1e5f2d91d3aea.mp3",
+      "text": "Milk is cold.",
+      "spokenText": "Milk is cold.",
+      "duration": 1.401,
+      "sha256": "3014411540f64912c802f08301e23b8d58f4d6cce6a88599d68da934ced7e6a6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nachos": {
+      "src": "assets/speech/clips/910128f3861592c6a39fc7e9.mp3",
+      "text": "Nachos",
+      "spokenText": "Nachos",
+      "duration": 0.841,
+      "sha256": "9e7380d1184ef20e9456de53c8a843d740dc3538c327c6082640bc938ff9372a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "oval": {
+      "src": "assets/speech/clips/3fb847f1d0c26c90eefa279d.mp3",
+      "text": "oval",
+      "spokenText": "oval",
+      "duration": 0.783,
+      "sha256": "8e2cdc5810bf3e63739d945e2e9314bae4c02d4f8c62c63ae4fa7bd4154e9b4c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "potatoes": {
+      "src": "assets/speech/clips/292bdd381b06dfb9fee4a0be.mp3",
+      "text": "potatoes",
+      "spokenText": "potatoes",
+      "duration": 0.993,
+      "sha256": "e93405d1b58e6119e87b43a76c46a49ffd28e238ea2c1fc3272c318744308e5b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "red": {
+      "src": "assets/speech/clips/b1f51a511f1da0cd348b8f85.mp3",
+      "text": "Red",
+      "spokenText": "Red",
+      "duration": 0.41,
+      "sha256": "16fe254843d8d156244efb275017cc47e7a5cbe2d2c56ee6bc81529d2ed5192a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rice": {
+      "src": "assets/speech/clips/209f76418ece7c936b65ff47.mp3",
+      "text": "Rice",
+      "spokenText": "Rice",
+      "duration": 0.522,
+      "sha256": "4d2a903a52b1f11804c96aa2ce2f5b45b75d5733ad6c18872b28a57480414979",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "rice, beans, corn, lettuce, tomatoes": {
+      "src": "assets/speech/clips/41ab4524d2b2fce1191e5355.mp3",
+      "text": "Rice, beans, corn, lettuce, tomatoes",
+      "spokenText": "Rice, beans, corn, lettuce, tomatoes",
+      "duration": 3.353,
+      "sha256": "74df07edb0b4bc42716873f1b279e167d4205be71a4cfbe008846c59118bc7c9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "round": {
+      "src": "assets/speech/clips/a97b0931730e83fbf9284ff0.mp3",
+      "text": "round",
+      "spokenText": "round",
+      "duration": 0.542,
+      "sha256": "968c5f69b8d8ced5c2e5480e83750a1ad23efe2aad088623ec5896cd84c12e6b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she": {
+      "src": "assets/speech/clips/2cda85e504e155f30a40f1f1.mp3",
+      "text": "she",
+      "spokenText": "she",
+      "duration": 0.591,
+      "sha256": "cbc9c0278417f070e342d9a3eca0a45a8ca439a500aa9caaba6d72444e0bbaa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she eats an apple.": {
+      "src": "assets/speech/clips/56c3ad022662517a989ecf70.mp3",
+      "text": "She eats an apple.",
+      "spokenText": "She eats an apple.",
+      "duration": 1.263,
+      "sha256": "f382db40ba9fad5363c65e11e1782402b8b45b2f26faddd3651ffd3024671970",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "small": {
+      "src": "assets/speech/clips/81db8ebbbbc69c6c6ad4a6aa.mp3",
+      "text": "small",
+      "spokenText": "small",
+      "duration": 0.749,
+      "sha256": "48ddcbc6c1c9b045080060da6e1ee0c2b121a19e700efb7fb744335ae06b7825",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "soft": {
+      "src": "assets/speech/clips/f5f445528f4a0134354c891f.mp3",
+      "text": "soft",
+      "spokenText": "soft",
+      "duration": 0.593,
+      "sha256": "d098301095b254e1cca4574b1e5d269915ec60778d53c1fd80e283c52842456c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sweet": {
+      "src": "assets/speech/clips/b9043c16af362f30807deaf6.mp3",
+      "text": "sweet",
+      "spokenText": "sweet",
+      "duration": 0.682,
+      "sha256": "934b7f34714442dbba8421bdb81f693f7800feadb5a40ac8ecb75f4bdc12f722",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the rice is hot.": {
+      "src": "assets/speech/clips/45491934ce7140121b1b8d77.mp3",
+      "text": "The rice is hot.",
+      "spokenText": "The rice is hot.",
+      "duration": 1.318,
+      "sha256": "c6ddbe3060ee04c6a389bdfc6ec3e9108d5246d8055ec16ac3ccf87142b90ce6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the tomatoes are red.": {
+      "src": "assets/speech/clips/14021b479e985eb30e04734b.mp3",
+      "text": "The tomatoes are red.",
+      "spokenText": "The tomatoes are red.",
+      "duration": 1.301,
+      "sha256": "e180bfaad0b25124b60df914802470ccac9752c34f61305a89ce86148d7e1007",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "they": {
+      "src": "assets/speech/clips/151e58a831306903b282edb4.mp3",
+      "text": "They",
+      "spokenText": "They",
+      "duration": 0.543,
+      "sha256": "54b4d49ca11aefc25240bfcd0d30ca57204b95d604a495e27a493d078f5a4801",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "they are crunchy and round.": {
+      "src": "assets/speech/clips/9a2815ad204aa4d47dac015b.mp3",
+      "text": "They are crunchy and round.",
+      "spokenText": "They are crunchy and round.",
+      "duration": 1.842,
+      "sha256": "3c00194f2d73f6ce4c8fe7d5b85e9ed9e86757c78e8f0ace2ff9861e502d7779",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "they are oval and from chickens.": {
+      "src": "assets/speech/clips/5203c8bda56b4ed88fc50bd1.mp3",
+      "text": "They are oval and from chickens.",
+      "spokenText": "They are oval and from chickens.",
+      "duration": 2.082,
+      "sha256": "3f9a5ec7fe755ef154b7c808043926ae20cc3c83936f8d0f2bdec7fcba639a89",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "they are round and juicy.": {
+      "src": "assets/speech/clips/9ca2d7e102ef6c77dbeecae8.mp3",
+      "text": "They are round and juicy.",
+      "spokenText": "They are round and juicy.",
+      "duration": 1.757,
+      "sha256": "09ba46c714dd115f5b8bebd02d4a2b04f02f2b6a07cc7afcd8d2739535e05c31",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "they are small and green.": {
+      "src": "assets/speech/clips/df585833979f69203f42a25c.mp3",
+      "text": "They are small and green.",
+      "spokenText": "They are small and green.",
+      "duration": 1.728,
+      "sha256": "7c7c5d2c127d589638af611ff3dcb51b4ddf8a8efe524726dce9456ff264fded",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "today": {
+      "src": "assets/speech/clips/e0f4f767ac88a9303e731784.mp3",
+      "text": "today",
+      "spokenText": "today",
+      "duration": 0.742,
+      "sha256": "a0f9560c1f49fa0ae3625d218691e7d4cd7150af02c0b7870119525fbfce3464",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tomatoes": {
+      "src": "assets/speech/clips/20c526012014489e3ab8d33e.mp3",
+      "text": "Tomatoes",
+      "spokenText": "Tomatoes",
+      "duration": 0.831,
+      "sha256": "f9f987b0c3a69d7cebffc8fb17df34c82c1184cf0bf421a1f76cdf12326b8306",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "two": {
+      "src": "assets/speech/clips/3fc4ccfe745870e2c0d99f71.mp3",
+      "text": "Two",
+      "spokenText": "Two",
+      "duration": 0.566,
+      "sha256": "6272f0a2ef089fd4754e1932a8fb37e0e665c4ca5258120c5d7e39d65c23b789",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "water": {
+      "src": "assets/speech/clips/0f4168490e38b8447e11ba4b.mp3",
+      "text": "Water",
+      "spokenText": "Water",
+      "duration": 0.532,
+      "sha256": "951139b5301c44b8a90aa2f845e4b46d0e67c547732a168f23b13ab7ec5f0c4d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we": {
+      "src": "assets/speech/clips/dc7c811b9561739d9b75bb3e.mp3",
+      "text": "we",
+      "spokenText": "we",
+      "duration": 0.552,
+      "sha256": "4241a7dad83d63c79a588d36e9d12f61c42e041bee55e73222f72ea22489993f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we eat chicken.": {
+      "src": "assets/speech/clips/f5e5a37efe5d9bd1ae55dfcb.mp3",
+      "text": "We eat chicken.",
+      "spokenText": "We eat chicken.",
+      "duration": 1.285,
+      "sha256": "e3d7321cbc984ae0662f793dba0a542859750ac3c7b2eff9149eaea02276611d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "white": {
+      "src": "assets/speech/clips/018fa96a44715c90bf93be14.mp3",
+      "text": "white",
+      "spokenText": "white",
+      "duration": 0.696,
+      "sha256": "e6a2d8cc7955634176cce3a88e5c5520cf430ae872787cd27bd0ed30f47105e1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "with": {
+      "src": "assets/speech/clips/0695b563acde461fc2f8d9ae.mp3",
+      "text": "With",
+      "spokenText": "with",
+      "duration": 0.398,
+      "sha256": "fcdc3ee267ad1a4b674e185fb7e2cf3918757bff29b120c7f16b495836276cc1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you thank": {
+      "src": "assets/speech/clips/fe9b00038e321b2201459847.mp3",
+      "text": "YOU THANK",
+      "spokenText": "YOU THANK",
+      "duration": 0.918,
+      "sha256": "7e27fbb34768d32a00947d1e3043ab4a90d19c4752238a00edbea7ddd378aded",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

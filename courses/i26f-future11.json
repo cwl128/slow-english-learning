@@ -1,0 +1,744 @@
+{
+  "id": "i26f-future11",
+  "number": 11,
+  "title": "第11课 · 一般将来时",
+  "name": "一般将来时",
+  "titleEn": "The Future Tense",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 14,
+  "itemCount": 21,
+  "data": "courses/i26f-future11.json",
+  "download": "docs/i26f-future11.pptx",
+  "downloadBytes": 505917,
+  "sourceUrl": "https://www.canva.com/design/DAHaHfL8AHM/2cceQ62vF4PpJiRP7Qczxg/edit",
+  "sourceSha256": "aeca397bcd850b8f2a4578502176667a597baaec169ca3ab23b01130fab9554f",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "4272e09e7ff035fcf8b95d019e4cb6150f628abda61f9515a72ec9fa85ec8334",
+  "sheetCell": "L6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "The simple future tense is used to express things which are anticipated to happen or make predictions.",
+      "zh": "一般将来时用于表达预期会发生的事情，或进行预测。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "He will go to Paris next week.",
+      "zh": "他下周将去巴黎。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "He is going to Paris next week.",
+      "zh": "他下周将去巴黎。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "My teacher will retire in a year.",
+      "zh": "我的老师一年后将退休。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "My teacher is going to retire in a year.",
+      "zh": "我的老师一年后将退休。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "They will have a party tomorrow.",
+      "zh": "他们明天将举办聚会。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "They are going to have a party tomorrow.",
+      "zh": "他们明天将举办聚会。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "I will turn 18 soon.",
+      "zh": "我很快就要满18岁了。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "I am going to turn 18 soon.",
+      "zh": "我很快就要满18岁了。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "I will finish my homework before 10 p.m. today.",
+      "zh": "我今天晚上十点前会完成作业。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "My mom will make pasta for dinner today.",
+      "zh": "我妈妈今天晚饭会做意大利面。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "I am going to go to the gym today.",
+      "zh": "我今天打算去健身房。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "My friends are graduating this year.",
+      "zh": "我的朋友们今年毕业。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "I am",
+      "zh": "我是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "You are",
+      "zh": "你是；你们是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "He is",
+      "zh": "他是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "She is",
+      "zh": "她是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "It is",
+      "zh": "它是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "We are",
+      "zh": "我们是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "They are",
+      "zh": "他们是",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "The shop is not going to open on Saturday.",
+      "zh": "这家商店周六不打算营业。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "The Future Tense",
+        "zh": "一般将来时"
+      },
+      "lines": [
+        {
+          "en": "The future tense",
+          "zh": "一般将来时",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "The future tense",
+        "一般将来时"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-474e7315f25de09e638a55d9.webp",
+          "alt": "一般将来时：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "一般将来时用于表达预期会发生的事情，或进行预测。"
+      },
+      "lines": [
+        {
+          "en": "The simple future tense is used to express things which are anticipated to happen or make predictions.",
+          "zh": "一般将来时用于表达预期会发生的事情，或进行预测。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "What is it",
+        "The simple future tense is used to express things which iare anticipated to happen or make predictions\n\n\n一般将来时用于表达预期会发生的事情，或进行预测。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6bf2a04a444c3300002fabbb.webp",
+          "alt": "一般将来时：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "他下周将去巴黎。"
+      },
+      "lines": [
+        {
+          "en": "He will go to Paris next week.",
+          "zh": "他下周将去巴黎。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He is going to Paris next week.",
+          "zh": "他下周将去巴黎。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My teacher will retire in a year.",
+          "zh": "我的老师一年后将退休。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My teacher is going to retire in a year.",
+          "zh": "我的老师一年后将退休。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "They will have a party tomorrow.",
+          "zh": "他们明天将举办聚会。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "They are going to have a party tomorrow.",
+          "zh": "他们明天将举办聚会。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I will turn 18 soon.",
+          "zh": "我很快就要满18岁了。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I am going to turn 18 soon.",
+          "zh": "我很快就要满18岁了。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Signal words\n\n信号词",
+        "How do we know when to use the future tense?",
+        "next+时间\n -e.g:  He will/is going to Paris next week. \nin+时间\n-e.g:  My teacher will/is going to retire in a year.\n特定词汇\n-e.g: \nThey will/are going to have a party tomorrow.\nI will/am going to turn 18 soon.\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-88892dc38687b9b79b85cf62.webp",
+          "alt": "一般将来时：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "将要做某事"
+      },
+      "lines": [
+        {
+          "en": "Will do sth Be going to do sth Basic expressions",
+          "zh": "将要做某事",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        " Will do sth\n\n\nBe going to do sth",
+        "Basic expressions",
+        "将要做某事"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4eb1899216944ff1a881dd96.webp",
+          "alt": "一般将来时：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "我今天晚上十点前会完成作业。"
+      },
+      "lines": [
+        {
+          "en": "I will finish my homework before 10 p.m. today.",
+          "zh": "我今天晚上十点前会完成作业。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My mom will make pasta for dinner today.",
+          "zh": "我妈妈今天晚饭会做意大利面。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "will do sth",
+        "E.g: \n\n-I will finish my homework before 10 p.m. today\n\n-My mom will make pasta for dinner today",
+        "加动词原形！！！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dd50589e07fe7de0b21d133f.webp",
+          "alt": "一般将来时：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "我今天打算去健身房。"
+      },
+      "lines": [
+        {
+          "en": "I am going to go to the gym today.",
+          "zh": "我今天打算去健身房。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My friends are graduating this year.",
+          "zh": "我的朋友们今年毕业。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Be going to do sth\n            加动词原形！！！",
+        "E.g：\n\n-I am going to go to the gym today.\n\n-my friends are graduating this year."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f4a7e840e4e1d32558b31751.webp",
+          "alt": "一般将来时：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "原例句“My friends are graduating this year.”用现在进行时表示已安排的将来；保留此用法。"
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "我是"
+      },
+      "lines": [
+        {
+          "en": "I am",
+          "zh": "我是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "You are",
+          "zh": "你是；你们是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He is",
+          "zh": "他是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She is",
+          "zh": "她是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It is",
+          "zh": "它是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "We are",
+          "zh": "我们是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "They are",
+          "zh": "他们是",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Be动词",
+        "What do we use for different pronouns?",
+        "I am \nYou are\nHe/She/It is \nWe are\nYou are\nThey are\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0c5ec0d2d6ccabf6f7df9da2.webp",
+          "alt": "一般将来时：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "Practice!(will) Look at those dark clouds! It __________ (rain) soon. Somebody is at "
+      },
+      "lines": [
+        {
+          "en": "Practice!(will) Look at those dark clouds! It __________ (rain) soon. Somebody is at the front door. I __________ (check) who it is. According to the train timetable, the express train __________ (leave) at 5:15 PM. I __________ (meet) my manager for lunch tomorrow—it is already written in my calendar. I promise I __________ (not tell) your secret to anyone.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "Practice!(will)",
+        "Look at those dark clouds! It __________ (rain) soon.\nSomebody is at the front door. I __________ (check) who it is.\nAccording to the train timetable, the express train __________ (leave) at 5:15 PM.\nI __________ (meet) my manager for lunch tomorrow—it is already written in my calendar.\nBy next year, they __________ (live) in this city for ten years.\nI promise I __________ (not tell) your secret to anyone.\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0d5ee0a1bd2c114c9f536768.webp",
+          "alt": "一般将来时：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "原练习含时间表、已安排事项和持续到将来的情况，可能涉及不同将来表达；未给出唯一答案，网页不补写。"
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "Practice(be going to) I ______ (visit) my grandmother tomorrow. She ______ (study) En"
+      },
+      "lines": [
+        {
+          "en": "Practice(be going to) I ______ (visit) my grandmother tomorrow. She ______ (study) English tonight. They ______ (play) soccer next weekend. He ______ (buy) a new phone. We ______ (travel) to France next summer. You ______ (watch) a movie tonight. My brother ______ (cook) dinner tomorrow. The students ______ (learn) English next week.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "Practice(be going to)",
+        "I ______ (visit) my grandmother tomorrow.\n\nShe ______ (study) English tonight.\n\nThey ______ (play) soccer next weekend.\n\nHe ______ (buy) a new phone.\n\nWe ______ (travel) to France next summer.\n\nYou ______ (watch) a movie tonight.\n\nMy brother ______ (cook) dinner tomorrow.\n\nThe students ______ (learn) English next week.\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6af90293495fd7d809a4bb02.webp",
+          "alt": "一般将来时：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "这家商店周六不打算营业。"
+      },
+      "lines": [
+        {
+          "en": "The shop is not going to open on Saturday.",
+          "zh": "这家商店周六不打算营业。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Negation\n\n否定形式\n\nwill not(won’t) do sth\n\nI will not catch the bus if I sleep over.\n\nBe not going to do sth\n\nThe shop is not going to open on Saturday"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9e3a797077f80770a39da4db.webp",
+          "alt": "一般将来时：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "待核对：sleep over通常指留宿；若原意为睡过头，应为oversleep。此句保留原图，不列为跟读示范。"
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "She ___________ (come) to the party later. We ___________ (wait) for them any longer."
+      },
+      "lines": [
+        {
+          "en": "She ___________ (come) to the party later. We ___________ (wait) for them any longer. I ___________ (forget) your birthday. The train ___________ (arrive) on time. They ___________ (sell) their house. Practice! (will) Fill these blanks with negating simple future tense",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "She ___________ (come) to the party later.\n\nWe ___________ (wait) for them any longer.\n\nI ___________ (forget) your birthday.\n\nThe train ___________ (arrive) on time.\n\nThey ___________ (sell) their house.\n\n",
+        "Practice! (will)",
+        "Fill these blanks with negating simple future tense"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-46bb80981b559d316d318eb7.webp",
+          "alt": "一般将来时：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "I ______ (not / cook) dinner tonight. She ______ (not / travel) next summer. They ___"
+      },
+      "lines": [
+        {
+          "en": "I ______ (not / cook) dinner tonight. She ______ (not / travel) next summer. They ______ (not / play) soccer tomorrow. He ______ (not / buy) a new car. We ______ (not / watch) a movie tonight. You ______ (not / visit) the museum. My parents ______ (not / go) shopping tomorrow. The children ______ (not / eat) candy. Practice!(be going to)",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "I ______ (not / cook) dinner tonight.\nShe ______ (not / travel) next summer.\nThey ______ (not / play) soccer tomorrow.\nHe ______ (not / buy) a new car.\nWe ______ (not / watch) a movie tonight.\nYou ______ (not / visit) the museum.\nMy parents ______ (not / go) shopping tomorrow.\nThe children ______ (not / eat) candy.\n",
+        "Practice!(be going to)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3f75afeceeecdbda283251a4.webp",
+          "alt": "一般将来时：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "两种表达形式："
+      },
+      "lines": [
+        {
+          "en": "Summary :",
+          "zh": "两种表达形式：",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        },
+        {
+          "en": "will do sth be going to do sth the simple future tense in these forms are always followed by the base form of a verb",
+          "zh": "不同人称的Be动词",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        },
+        {
+          "en": "I am You are He/She/It is We are You are They are",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "Summary :",
+        "两种表达形式：\nwill do sth\nbe going to do sth\nthe simple past tense in these forms are always followed by the base form of a verb\n不同人称的Be动词\nI am \nYou are\nHe/She/It is\nWe are\nYou are\nThey are"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5327e8ff976fbc00baf209d6.webp",
+          "alt": "一般将来时：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "THANK YOU!"
+      },
+      "lines": [
+        {
+          "en": "THANK YOU!",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "THANK\nYOU!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3c99c84f7438d23d4afbb236.webp",
+          "alt": "一般将来时：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

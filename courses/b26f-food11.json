@@ -1,0 +1,1223 @@
+{
+  "id": "b26f-food11",
+  "number": 11,
+  "title": "第11课 · 食物",
+  "name": "食物",
+  "titleEn": "Food",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 19,
+  "itemCount": 52,
+  "data": "courses/b26f-food11.json",
+  "download": "docs/b26f-food11.pptx",
+  "downloadBytes": 13447871,
+  "sourceUrl": "https://www.canva.com/design/DAHapBeQuNI/53btgwSuhYQn4fXPrH5ylg/edit",
+  "sourceSha256": "17404cebcaf9d31e3f21fbaff4ec94804a1048e1197e0372bedc9fed9151e265",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "feb4c6a6bffc475ebbc2ecf78d1a40420d9f4a303ea0ad909389546347811ccc",
+  "sheetCell": "M18",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Bread",
+      "zh": "面包",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Rice",
+      "zh": "米饭",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Eggs",
+      "zh": "鸡蛋",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Milk",
+      "zh": "牛奶",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Chicken",
+      "zh": "鸡肉",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Beef",
+      "zh": "牛肉",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Tomatoes",
+      "zh": "西红柿",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Apples",
+      "zh": "苹果",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Beans",
+      "zh": "豆子",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "Fish",
+      "zh": "鱼",
+      "kind": "vocabulary",
+      "sourcePage": 2
+    },
+    {
+      "en": "I like bread.",
+      "zh": "我喜欢面包。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "The rice is hot.",
+      "zh": "米饭是热的。",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I cook eggs.",
+      "zh": "我煮鸡蛋。",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Milk is cold.",
+      "zh": "牛奶是凉的。",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "We eat chicken.",
+      "zh": "我们吃鸡肉。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "He likes beef.",
+      "zh": "他喜欢牛肉。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "The tomatoes are red.",
+      "zh": "西红柿是红色的。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Apple",
+      "zh": "苹果",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "She eats an apple.",
+      "zh": "她吃一个苹果。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "Beans are healthy.",
+      "zh": "豆子有益健康。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I cook fish.",
+      "zh": "我做鱼。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Cats like eating fish.",
+      "zh": "猫喜欢吃鱼。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "I cook fish for dinner.",
+      "zh": "我晚饭做鱼。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Drink",
+      "zh": "喝；饮料",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "I like coffee with milk.",
+      "zh": "我喜欢加牛奶的咖啡。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "With",
+      "zh": "和；带有",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "I like rice with sweet potatoes.",
+      "zh": "我喜欢米饭配红薯。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Brown rice is healthy for you.",
+      "zh": "糙米对你的健康有益。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Rice, beans, corn, lettuce, tomatoes",
+      "zh": "米饭、豆子、玉米、生菜、西红柿",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Nachos",
+      "zh": "墨西哥玉米片",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "I eat a good lunch today.",
+      "zh": "我今天吃了一顿丰盛的午餐。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Bread.",
+      "zh": "我吃了面包。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is soft and baked.",
+      "zh": "它松软且是烤过的。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat two Eggs.",
+      "zh": "我吃了两个鸡蛋。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "They are oval and from chickens.",
+      "zh": "它们是椭圆形的，来自鸡。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I drink Milk.",
+      "zh": "我喝了牛奶。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is a white liquid.",
+      "zh": "它是一种白色液体。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Rice.",
+      "zh": "我吃了米饭。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is a small white grain.",
+      "zh": "它是白色的小颗粒谷物。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Chicken.",
+      "zh": "我吃了鸡肉。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is bird meat.",
+      "zh": "它是禽肉。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Beef.",
+      "zh": "我吃了牛肉。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is red meat from a cow.",
+      "zh": "它是红色的牛肉。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Fish.",
+      "zh": "我吃了鱼。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "It is meat from the water.",
+      "zh": "它是来自水中的肉。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat Beans.",
+      "zh": "我吃了豆子。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "They are small and green.",
+      "zh": "它们小巧且是绿色的。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat red Tomatoes.",
+      "zh": "我吃了红色的西红柿。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "They are round and juicy.",
+      "zh": "它们圆圆的、多汁。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I eat sweet Apples.",
+      "zh": "我吃了甜甜的苹果。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "They are crunchy and round.",
+      "zh": "它们脆脆的、圆圆的。",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I love my food!",
+      "zh": "我爱我的食物！",
+      "kind": "phrase",
+      "sourcePage": 19
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Food",
+        "zh": "食物"
+      },
+      "lines": [
+        {
+          "en": "FOODS",
+          "zh": "食品第十一课",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "FOODS\n食品",
+        "第十一课\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-87220a70a57862a02cce3b31.webp",
+          "alt": "食物：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "面包"
+      },
+      "lines": [
+        {
+          "en": "Bread",
+          "zh": "面包",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Rice",
+          "zh": "米饭",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Eggs",
+          "zh": "鸡蛋",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Milk",
+          "zh": "牛奶",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Chicken",
+          "zh": "鸡肉",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Beef",
+          "zh": "牛肉",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Tomatoes",
+          "zh": "西红柿",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Apples",
+          "zh": "苹果",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Beans",
+          "zh": "豆子",
+          "kind": "vocabulary"
+        },
+        {
+          "en": "Fish",
+          "zh": "鱼",
+          "kind": "vocabulary"
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY 词汇",
+        "Bread - 面包\nRice - 米饭\nEggs - 鸡蛋\nMilk - 牛奶\nChicken - 鸡肉",
+        "Beef - 牛肉\nTomatoes - 西红柿\nApples - 苹果\nBeans - 豆子\nFish - 鱼"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8432027a85696c4c2c23b631.webp",
+          "alt": "食物：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "面包"
+      },
+      "lines": [
+        {
+          "en": "Bread",
+          "zh": "面包",
+          "kind": "phrase"
+        },
+        {
+          "en": "I like bread.",
+          "zh": "我喜欢面包。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "BREAD \n面包",
+        "I like bread. 我喜欢面包。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-58f2a6b251eea2e38187e26a.webp",
+          "alt": "食物：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "米饭"
+      },
+      "lines": [
+        {
+          "en": "Rice",
+          "zh": "米饭",
+          "kind": "phrase"
+        },
+        {
+          "en": "The rice is hot.",
+          "zh": "米饭是热的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "RICE - 米饭",
+        "米饭是热的。\n\n",
+        "The rice is hot.",
+        "01",
+        "02",
+        "03"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d8214e17aa8793de37e76a2a.webp",
+          "alt": "食物：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "鸡蛋"
+      },
+      "lines": [
+        {
+          "en": "Eggs",
+          "zh": "鸡蛋",
+          "kind": "phrase"
+        },
+        {
+          "en": "I cook eggs.",
+          "zh": "我煮鸡蛋。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "EGGS\n鸡蛋",
+        "I cook eggs \n我煮鸡蛋"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8e45a5b1e7762e6e03080f23.webp",
+          "alt": "食物：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "牛奶"
+      },
+      "lines": [
+        {
+          "en": "Milk",
+          "zh": "牛奶",
+          "kind": "phrase"
+        },
+        {
+          "en": "Milk is cold.",
+          "zh": "牛奶是凉的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "MILK - 牛奶",
+        "Milk is cold \n牛奶是凉的  "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1e12d9f54f679c006052c21c.webp",
+          "alt": "食物：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "鸡肉"
+      },
+      "lines": [
+        {
+          "en": "Chicken",
+          "zh": "鸡肉",
+          "kind": "phrase"
+        },
+        {
+          "en": "We eat chicken.",
+          "zh": "我们吃鸡肉。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "We eat chicken \n我们吃鸡肉",
+        " CHICKEN \n\n 鸡肉"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bcd372282578e52ee5fd50ae.webp",
+          "alt": "食物：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "牛肉"
+      },
+      "lines": [
+        {
+          "en": "Beef",
+          "zh": "牛肉",
+          "kind": "phrase"
+        },
+        {
+          "en": "He likes beef.",
+          "zh": "他喜欢牛肉。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "BEEF - 牛肉 ",
+        "He likes beef\n他喜欢牛肉"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e4a153ff2add93045ae70373.webp",
+          "alt": "食物：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "西红柿"
+      },
+      "lines": [
+        {
+          "en": "Tomatoes",
+          "zh": "西红柿",
+          "kind": "phrase"
+        },
+        {
+          "en": "The tomatoes are red.",
+          "zh": "西红柿是红色的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "The tomatoes are red\n 西红柿是红色的",
+        "TOMATOES   - 西红柿 ",
+        "/TƏˈMEꞮTOƱ/"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6fbd3b98a00d6111b1b07265.webp",
+          "alt": "食物：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "苹果"
+      },
+      "lines": [
+        {
+          "en": "Apple",
+          "zh": "苹果",
+          "kind": "phrase"
+        },
+        {
+          "en": "She eats an apple.",
+          "zh": "她吃一个苹果。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "APPLE - 苹果",
+        "She eats an apple\n 她吃一个苹果"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-17cae61669517cfbc408dc13.webp",
+          "alt": "食物：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "豆子"
+      },
+      "lines": [
+        {
+          "en": "Beans",
+          "zh": "豆子",
+          "kind": "phrase"
+        },
+        {
+          "en": "Beans are healthy.",
+          "zh": "豆子有益健康。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "BEANS - 豆子",
+        "Beans are healthy\n豆子很健康",
+        "/BIːN/"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dbdbe2b92b844abd6ff10d73.webp",
+          "alt": "食物：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "鱼"
+      },
+      "lines": [
+        {
+          "en": "Fish",
+          "zh": "鱼",
+          "kind": "phrase"
+        },
+        {
+          "en": "I cook fish.",
+          "zh": "我做鱼。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "FISH - 鱼",
+        "I cook fish \n我做鱼"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7faeb1b01ab36b6e551d3d47.webp",
+          "alt": "食物：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "面包"
+      },
+      "lines": [
+        {
+          "en": "Bread",
+          "zh": "面包",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Milk",
+          "zh": "牛奶",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Rice",
+          "zh": "米饭",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        }
+      ],
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-215811a7b8738848cd4c2fa6.webp",
+          "alt": "食物：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "西红柿"
+      },
+      "lines": [
+        {
+          "en": "Tomatoes",
+          "zh": "西红柿",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Eggs",
+          "zh": "鸡蛋",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        }
+      ],
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c996781ec200604186ead203.webp",
+          "alt": "食物：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "豆子"
+      },
+      "lines": [
+        {
+          "en": "Beans",
+          "zh": "豆子",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Beef",
+          "zh": "牛肉",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        }
+      ],
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-188def19817eebae8f07a285.webp",
+          "alt": "食物：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "苹果"
+      },
+      "lines": [
+        {
+          "en": "Apples",
+          "zh": "苹果",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Chicken",
+          "zh": "鸡肉",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        },
+        {
+          "en": "Fish",
+          "zh": "鱼",
+          "kind": "phrase",
+          "practice": false,
+          "translationNote": "网页图片说明",
+          "note": "网页图片说明"
+        }
+      ],
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-fb6bbbf6ad5e4b37244a7b8a.webp",
+          "alt": "食物：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "猫喜欢吃鱼。"
+      },
+      "lines": [
+        {
+          "en": "Cats like eating fish.",
+          "zh": "猫喜欢吃鱼。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I cook fish for dinner.",
+          "zh": "我晚饭做鱼。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Drink",
+          "zh": "喝；饮料",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I like coffee with milk.",
+          "zh": "我喜欢加牛奶的咖啡。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "With",
+          "zh": "和；带有",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I like rice with sweet potatoes.",
+          "zh": "我喜欢米饭配红薯。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Brown rice is healthy for you.",
+          "zh": "糙米对你的健康有益。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Rice, beans, corn, lettuce, tomatoes",
+          "zh": "米饭、豆子、玉米、生菜、西红柿",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Nachos",
+          "zh": "墨西哥玉米片",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Cats like eating fish \nI cook fish for dinner\nDrink \nI add milk to coffee minus /take away /I like coffee with milk/\nRice\nWith\nI like rice with sweet potatoes\nBrown rice is healthy for you \nChipotle \nRice, beans, corn, lettuce, tomatoes Nachos\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-55d209abd5e8f014184c3bd0.webp",
+          "alt": "食物：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "本页含随堂英文片段。网页只将明确的完整例句和词汇列为跟读，其余笔记保留于原图和原文。"
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "谢谢"
+      },
+      "lines": [
+        {
+          "en": "YOU THANK",
+          "zh": "谢谢",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "YOU",
+        "THANK",
+        "Presented by Charles Yang 杨思源",
+        "谢谢"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-88d9262a5722bbf2d07e2d3f.webp",
+          "alt": "食物：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "我今天吃了一顿丰盛的午餐。"
+      },
+      "lines": [
+        {
+          "en": "I eat a good lunch today.",
+          "zh": "我今天吃了一顿丰盛的午餐。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Bread.",
+          "zh": "我吃了面包。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is soft and baked.",
+          "zh": "它松软且是烤过的。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat two Eggs.",
+          "zh": "我吃了两个鸡蛋。",
+          "kind": "phrase"
+        },
+        {
+          "en": "They are oval and from chickens.",
+          "zh": "它们是椭圆形的，来自鸡。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I drink Milk.",
+          "zh": "我喝了牛奶。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is a white liquid.",
+          "zh": "它是一种白色液体。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Rice.",
+          "zh": "我吃了米饭。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is a small white grain.",
+          "zh": "它是白色的小颗粒谷物。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Chicken.",
+          "zh": "我吃了鸡肉。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is bird meat.",
+          "zh": "它是禽肉。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Beef.",
+          "zh": "我吃了牛肉。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is red meat from a cow.",
+          "zh": "它是红色的牛肉。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Fish.",
+          "zh": "我吃了鱼。",
+          "kind": "phrase"
+        },
+        {
+          "en": "It is meat from the water.",
+          "zh": "它是来自水中的肉。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat Beans.",
+          "zh": "我吃了豆子。",
+          "kind": "phrase"
+        },
+        {
+          "en": "They are small and green.",
+          "zh": "它们小巧且是绿色的。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat red Tomatoes.",
+          "zh": "我吃了红色的西红柿。",
+          "kind": "phrase"
+        },
+        {
+          "en": "They are round and juicy.",
+          "zh": "它们圆圆的、多汁。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I eat sweet Apples.",
+          "zh": "我吃了甜甜的苹果。",
+          "kind": "phrase"
+        },
+        {
+          "en": "They are crunchy and round.",
+          "zh": "它们脆脆的、圆圆的。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I love my food!",
+          "zh": "我爱我的食物！",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "I eat a good lunch today. I eat Bread. It is soft and baked. I eat two Eggs. They are oval and from chickens. I drink Milk. It is a white liquid./ˈlɪkwɪd/ I eat Rice. It is a small white grain. I eat Chicken. It is bird /bɝːd/ meat. I eat Beef. It is red cow /kaʊ/ meat. I eat Fish. It is meat from the water. I eat Beans. They are small and green. I eat red Tomatoes. They are round /raʊnd/ and juicy/ˈdʒuː.si/. I eat sweet Apples. They are crunchy /ˈkrʌn.tʃi/ and round. I love my food!",
+        "我今天吃了一顿丰盛的午餐。我吃了面包。它松软且是烤过的。我吃了两个鸡蛋。它们是椭圆形的，来自鸡。我喝了牛奶。它是一种白色液体。我吃了米饭。它是白色的小颗粒谷物。我吃了鸡肉。它是禽肉。我吃了牛肉。它是红色的牛肉。我吃了鱼。它是来自水中的肉。我吃了豆子。它们小巧且是绿色的。我吃了红色的西红柿。它们圆圆的、多汁。我吃了甜甜的苹果。它们脆脆的、圆圆的。我爱我的食物！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-19cd6f1fe1ae05ac9e252c6b.webp",
+          "alt": "食物：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

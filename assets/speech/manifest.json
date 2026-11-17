@@ -4,8 +4,8 @@
   "label": "千问 · 美式英语女教师",
   "language": "en-US",
   "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-4bit",
-  "total": 1238,
-  "ready": 1238,
+  "total": 2048,
+  "ready": 2048,
   "complete": true,
   "baseRate": 1,
   "courses": {
@@ -25,7 +25,18 @@
     "b26f-furniture6": "assets/speech/indexes/b26f-furniture6.json",
     "b26f-weather7": "assets/speech/indexes/b26f-weather7.json",
     "b26f-body8": "assets/speech/indexes/b26f-body8.json",
-    "b26f-routine9": "assets/speech/indexes/b26f-routine9.json"
+    "b26f-routine9": "assets/speech/indexes/b26f-routine9.json",
+    "i26f-airport1": "assets/speech/indexes/i26f-airport1.json",
+    "i26f-shopping2": "assets/speech/indexes/i26f-shopping2.json",
+    "i26f-restaurant3": "assets/speech/indexes/i26f-restaurant3.json",
+    "i26f-transport4": "assets/speech/indexes/i26f-transport4.json",
+    "i26f-doctor5": "assets/speech/indexes/i26f-doctor5.json",
+    "i26f-hobbies8": "assets/speech/indexes/i26f-hobbies8.json",
+    "i26f-present9": "assets/speech/indexes/i26f-present9.json",
+    "i26f-past10": "assets/speech/indexes/i26f-past10.json",
+    "i26f-future11": "assets/speech/indexes/i26f-future11.json",
+    "b26f-holidays10": "assets/speech/indexes/b26f-holidays10.json",
+    "b26f-food11": "assets/speech/indexes/b26f-food11.json"
   },
   "shared": "assets/speech/indexes/shared.json",
   "qualityStatus": "机器检查与重点复核记录见本机验证文档；不代表真人教师认证"

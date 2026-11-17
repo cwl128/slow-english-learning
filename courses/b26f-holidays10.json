@@ -1,0 +1,1754 @@
+{
+  "id": "b26f-holidays10",
+  "number": 10,
+  "title": "第10课 · 度假",
+  "name": "度假",
+  "titleEn": "Vacation",
+  "level": "beginner",
+  "term": "2026-fall",
+  "pageCount": 49,
+  "itemCount": 30,
+  "data": "courses/b26f-holidays10.json",
+  "download": "docs/b26f-holidays10.pptx",
+  "downloadBytes": 12062943,
+  "sourceUrl": "https://www.canva.com/design/DAHZb3zsmLc/LtqaYXy_3ZOsco4qTCgM5Q/edit",
+  "sourceSha256": "34a977343957a09fc7b827c2dfe46c12ee27dd97769445ff793733ba9637652b",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "5d4c0b8da53dc1831a1cf7a52f6e20546b4435a81ece6417fdf26c5c93e4340f",
+  "sheetCell": "L18",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Airplane",
+      "zh": "飞机",
+      "kind": "phrase",
+      "py": "fēijī",
+      "sourcePage": 3
+    },
+    {
+      "en": "I see an airplane.",
+      "zh": "我看到一架飞机。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Suitcase",
+      "zh": "行李箱",
+      "kind": "phrase",
+      "py": "xínglǐxiāng",
+      "sourcePage": 4
+    },
+    {
+      "en": "My suitcase is heavy.",
+      "zh": "我的行李箱很重。",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Beach",
+      "zh": "海滩",
+      "kind": "phrase",
+      "py": "hǎitān",
+      "sourcePage": 5
+    },
+    {
+      "en": "We play at the beach.",
+      "zh": "我们在海滩上玩。",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Camera",
+      "zh": "相机",
+      "kind": "phrase",
+      "py": "xiàngjī",
+      "sourcePage": 6
+    },
+    {
+      "en": "I have a camera.",
+      "zh": "我有一台相机。",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Hotel",
+      "zh": "酒店",
+      "kind": "phrase",
+      "py": "jiǔdiàn",
+      "sourcePage": 7
+    },
+    {
+      "en": "This hotel is big.",
+      "zh": "这个酒店很大。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Sunglasses",
+      "zh": "太阳镜",
+      "kind": "phrase",
+      "py": "tàiyángjìng",
+      "sourcePage": 8
+    },
+    {
+      "en": "I wear sunglasses.",
+      "zh": "我戴太阳镜。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "Map",
+      "zh": "地图",
+      "kind": "phrase",
+      "py": "dìtú",
+      "sourcePage": 9
+    },
+    {
+      "en": "Look at the map.",
+      "zh": "看这张地图。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Souvenir",
+      "zh": "纪念品",
+      "kind": "phrase",
+      "py": "jìniànpǐn",
+      "sourcePage": 10
+    },
+    {
+      "en": "I buy a souvenir.",
+      "zh": "我买了一个纪念品。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "Passport",
+      "zh": "护照",
+      "kind": "phrase",
+      "py": "hùzhào",
+      "sourcePage": 11
+    },
+    {
+      "en": "This is my passport.",
+      "zh": "这是我的护照。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "Ticket",
+      "zh": "票",
+      "kind": "phrase",
+      "py": "piào",
+      "sourcePage": 12
+    },
+    {
+      "en": "I have a ticket.",
+      "zh": "我有一张票。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Swimsuit",
+      "zh": "泳衣",
+      "kind": "phrase",
+      "py": "yǒngyī",
+      "sourcePage": 13
+    },
+    {
+      "en": "My swimsuit is new.",
+      "zh": "我的泳衣是新的。",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Ice cream",
+      "zh": "冰淇淋",
+      "kind": "phrase",
+      "py": "bīngqílín",
+      "sourcePage": 14
+    },
+    {
+      "en": "I like ice cream.",
+      "zh": "我喜欢冰淇淋。",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Hat",
+      "zh": "帽子",
+      "kind": "phrase",
+      "py": "màozi",
+      "sourcePage": 15
+    },
+    {
+      "en": "This hat is red.",
+      "zh": "这顶帽子是红色的。",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "Sandals",
+      "zh": "凉鞋",
+      "kind": "phrase",
+      "py": "liángxié",
+      "sourcePage": 16
+    },
+    {
+      "en": "I wear sandals.",
+      "zh": "我穿凉鞋。",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Gift",
+      "zh": "礼物",
+      "kind": "phrase",
+      "py": "lǐwù",
+      "sourcePage": 17
+    },
+    {
+      "en": "This gift is for you.",
+      "zh": "这个礼物是给你的。",
+      "kind": "phrase",
+      "sourcePage": 17
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Vacation",
+        "zh": "度假"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "第十课",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "VACATION",
+          "zh": "度假",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "第十课\nVACATION\n度假"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dcc75fd19974a96c3ab6afd1.webp",
+          "alt": "度假：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "课程表主题为Holidays，课件正文为Vacation（度假），网页按正文命名。"
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "词汇"
+      },
+      "lines": [
+        {
+          "en": "Vocabulary",
+          "zh": "词汇",
+          "py": "Cíhuì",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Vocabulary",
+        "词汇  Cíhuì"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ad84da030b7d55563ae6f0a3.webp",
+          "alt": "度假：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "飞机"
+      },
+      "lines": [
+        {
+          "en": "Airplane",
+          "zh": "飞机",
+          "kind": "phrase",
+          "py": "fēijī"
+        },
+        {
+          "en": "I see an airplane.",
+          "zh": "我看到一架飞机。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "飞机 fēijī",
+        "Airplane",
+        "I see an airplane.\n我看到一架飞机。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d3e613ce4d6caa632d33bff0.webp",
+          "alt": "度假：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "行李箱"
+      },
+      "lines": [
+        {
+          "en": "Suitcase",
+          "zh": "行李箱",
+          "kind": "phrase",
+          "py": "xínglǐxiāng"
+        },
+        {
+          "en": "My suitcase is heavy.",
+          "zh": "我的行李箱很重。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "行李箱 xínglǐxiāng",
+        "Suitcase",
+        "My suitcase is heavy.\n\n我的行李箱很重。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8a808d628b16f66daf8f8f28.webp",
+          "alt": "度假：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "海滩"
+      },
+      "lines": [
+        {
+          "en": "Beach",
+          "zh": "海滩",
+          "kind": "phrase",
+          "py": "hǎitān"
+        },
+        {
+          "en": "We play at the beach.",
+          "zh": "我们在海滩上玩。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "海滩 hǎitān",
+        "Beach",
+        "We play at the beach.\n我们在海滩上玩。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-012f92c8a19cb6ae9c66ffc4.webp",
+          "alt": "度假：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "相机"
+      },
+      "lines": [
+        {
+          "en": "Camera",
+          "zh": "相机",
+          "kind": "phrase",
+          "py": "xiàngjī"
+        },
+        {
+          "en": "I have a camera.",
+          "zh": "我有一台相机。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "相机 xiàngjī",
+        "Camera",
+        "I have a camera.\n我有一台相机。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-cb58b5820a187d9b77b151f3.webp",
+          "alt": "度假：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "酒店"
+      },
+      "lines": [
+        {
+          "en": "Hotel",
+          "zh": "酒店",
+          "kind": "phrase",
+          "py": "jiǔdiàn"
+        },
+        {
+          "en": "This hotel is big.",
+          "zh": "这个酒店很大。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "酒店 jiǔdiàn",
+        "Hotel",
+        "This hotel is big.\n这个酒店很大。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4a8b2619aec8bb49ac40e3b6.webp",
+          "alt": "度假：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "太阳镜"
+      },
+      "lines": [
+        {
+          "en": "Sunglasses",
+          "zh": "太阳镜",
+          "kind": "phrase",
+          "py": "tàiyángjìng"
+        },
+        {
+          "en": "I wear sunglasses.",
+          "zh": "我戴太阳镜。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "太阳镜 tàiyángjìng",
+        "Sunglasses",
+        "I wear sunglasses.\n我戴太阳镜。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-02f7d1503364fec4869aabae.webp",
+          "alt": "度假：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "地图"
+      },
+      "lines": [
+        {
+          "en": "Map",
+          "zh": "地图",
+          "kind": "phrase",
+          "py": "dìtú"
+        },
+        {
+          "en": "Look at the map.",
+          "zh": "看这张地图。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "地图 dìtú",
+        "Map",
+        "Look at the map.\n看这张地图。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-470d732ecd09523c459d17e2.webp",
+          "alt": "度假：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "纪念品"
+      },
+      "lines": [
+        {
+          "en": "Souvenir",
+          "zh": "纪念品",
+          "kind": "phrase",
+          "py": "jìniànpǐn"
+        },
+        {
+          "en": "I buy a souvenir.",
+          "zh": "我买了一个纪念品。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "纪念品 jìniànpǐn",
+        "Souvenir",
+        "I buy a souvenir.\n我买了一个纪念品。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b17b16d9de355f0c33cbdf81.webp",
+          "alt": "度假：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "护照"
+      },
+      "lines": [
+        {
+          "en": "Passport",
+          "zh": "护照",
+          "kind": "phrase",
+          "py": "hùzhào"
+        },
+        {
+          "en": "This is my passport.",
+          "zh": "这是我的护照。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "护照 hùzhào",
+        "Passport",
+        "This is my passport.\n这是我的护照。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7eb988651844f3ebfcdd3f54.webp",
+          "alt": "度假：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "票"
+      },
+      "lines": [
+        {
+          "en": "Ticket",
+          "zh": "票",
+          "kind": "phrase",
+          "py": "piào"
+        },
+        {
+          "en": "I have a ticket.",
+          "zh": "我有一张票。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "票 piào",
+        "Ticket",
+        "I have a ticket.\n我有一张票。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c50217ea46635d390b5f0f9c.webp",
+          "alt": "度假：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "泳衣"
+      },
+      "lines": [
+        {
+          "en": "Swimsuit",
+          "zh": "泳衣",
+          "kind": "phrase",
+          "py": "yǒngyī"
+        },
+        {
+          "en": "My swimsuit is new.",
+          "zh": "我的泳衣是新的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "泳衣 yǒngyī",
+        "Swimsuit",
+        "My swimsuit is new.\n我的泳衣是新的。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c41ae7c44c9340cf64598c5f.webp",
+          "alt": "度假：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "冰淇淋"
+      },
+      "lines": [
+        {
+          "en": "Ice cream",
+          "zh": "冰淇淋",
+          "kind": "phrase",
+          "py": "bīngqílín"
+        },
+        {
+          "en": "I like ice cream.",
+          "zh": "我喜欢冰淇淋。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "冰淇淋 bīngqílín",
+        "Ice cream",
+        "I like ice cream.\n我喜欢冰淇淋。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b3b15d18726292cc74250bd.webp",
+          "alt": "度假：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "帽子"
+      },
+      "lines": [
+        {
+          "en": "Hat",
+          "zh": "帽子",
+          "kind": "phrase",
+          "py": "màozi"
+        },
+        {
+          "en": "This hat is red.",
+          "zh": "这顶帽子是红色的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "帽子 màozi",
+        "Hat",
+        "This hat is red.\n这顶帽子是红色的。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8ceddd7c502d2c045d18d531.webp",
+          "alt": "度假：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "凉鞋"
+      },
+      "lines": [
+        {
+          "en": "Sandals",
+          "zh": "凉鞋",
+          "kind": "phrase",
+          "py": "liángxié"
+        },
+        {
+          "en": "I wear sandals.",
+          "zh": "我穿凉鞋。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "凉鞋 liángxié",
+        "Sandals",
+        "I wear sandals.\n我穿凉鞋。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-fef78f3e67399f13b1a8230f.webp",
+          "alt": "度假：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "礼物"
+      },
+      "lines": [
+        {
+          "en": "Gift",
+          "zh": "礼物",
+          "kind": "phrase",
+          "py": "lǐwù"
+        },
+        {
+          "en": "This gift is for you.",
+          "zh": "这个礼物是给你的。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "礼物 lǐwù",
+        "Gift",
+        "This gift is for you.\n这个礼物是给你的。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-62d9b589fc493891fc4741ee.webp",
+          "alt": "度假：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "Translate to English",
+          "zh": "翻译成英文",
+          "py": "Fānyì chéng yīngwén",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Translate to English",
+        "翻译成英文",
+        "Fānyì chéng yīngwén"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b17730a3f089f614aad599b8.webp",
+          "alt": "度假：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "飞机"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "飞机",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "飞机"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f9b2bc3c66b548252e948dfd.webp",
+          "alt": "度假：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "airplane"
+      },
+      "lines": [
+        {
+          "en": "airplane",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "airplane"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b4b61035a2196ca3725e7ac6.webp",
+          "alt": "度假：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "行李箱"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "行李箱",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "行李箱"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4bc2ae9e54c7bab388f89883.webp",
+          "alt": "度假：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "Suitcase"
+      },
+      "lines": [
+        {
+          "en": "Suitcase",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Suitcase"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0a30d90ced2a64917e04d565.webp",
+          "alt": "度假：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "海滩"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "海滩",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "海滩"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d2d180299d5e7d3c04419446.webp",
+          "alt": "度假：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "Beach"
+      },
+      "lines": [
+        {
+          "en": "Beach",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Beach"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5aa209d8b27a76735900bcc4.webp",
+          "alt": "度假：原课件第24页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "相机"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "相机",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "相机"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e483e616f0bb00851dfaf594.webp",
+          "alt": "度假：原课件第25页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "Camera"
+      },
+      "lines": [
+        {
+          "en": "Camera",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Camera"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c23681e1ba60efc728d182ec.webp",
+          "alt": "度假：原课件第26页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "酒店"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "酒店",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "酒店"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6a3b08a4c62f85aa64758263.webp",
+          "alt": "度假：原课件第27页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "Hotel"
+      },
+      "lines": [
+        {
+          "en": "Hotel",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Hotel"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f8b78ab0e43a5afed67b392a.webp",
+          "alt": "度假：原课件第28页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "太阳镜"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "太阳镜",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "太阳镜"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-211a5397af1c81ab1293d404.webp",
+          "alt": "度假：原课件第29页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "Sunglasses"
+      },
+      "lines": [
+        {
+          "en": "Sunglasses",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Sunglasses"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e61f812f3f6e384b1cad94bf.webp",
+          "alt": "度假：原课件第30页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "地图"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "地图",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "地图"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-01630a98cd045ef7d06cc5bd.webp",
+          "alt": "度假：原课件第31页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 32,
+      "kind": "activity",
+      "head": {
+        "zh": "Map"
+      },
+      "lines": [
+        {
+          "en": "Map",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Map"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b9fd68428c09a15b39896fc.webp",
+          "alt": "度假：原课件第32页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 33,
+      "kind": "activity",
+      "head": {
+        "zh": "纪念品"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "纪念品",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "纪念品"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ad16b79f890d956545473b34.webp",
+          "alt": "度假：原课件第33页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 34,
+      "kind": "activity",
+      "head": {
+        "zh": "Souvenir"
+      },
+      "lines": [
+        {
+          "en": "Souvenir",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Souvenir"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-47e4a4434ba7ea5d9ad5137a.webp",
+          "alt": "度假：原课件第34页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 35,
+      "kind": "activity",
+      "head": {
+        "zh": "护照"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "护照",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "护照"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f76cd86e5a26891591b81998.webp",
+          "alt": "度假：原课件第35页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 36,
+      "kind": "activity",
+      "head": {
+        "zh": "Passport"
+      },
+      "lines": [
+        {
+          "en": "Passport",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Passport"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0e23b1fa3f5b2d0b36961179.webp",
+          "alt": "度假：原课件第36页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 37,
+      "kind": "activity",
+      "head": {
+        "zh": "票"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "票",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "票"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6d83fb2d313bccf7f00fc303.webp",
+          "alt": "度假：原课件第37页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 38,
+      "kind": "activity",
+      "head": {
+        "zh": "Ticket"
+      },
+      "lines": [
+        {
+          "en": "Ticket",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Ticket"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-96300d854c49f3d5b05501cd.webp",
+          "alt": "度假：原课件第38页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 39,
+      "kind": "activity",
+      "head": {
+        "zh": "泳衣"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "泳衣",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "泳衣"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5fa40c7f5dc2e5280e006a71.webp",
+          "alt": "度假：原课件第39页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 40,
+      "kind": "activity",
+      "head": {
+        "zh": "Swimsuit"
+      },
+      "lines": [
+        {
+          "en": "Swimsuit",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Swimsuit"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-477d0d689b9e84a23ddeed46.webp",
+          "alt": "度假：原课件第40页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 41,
+      "kind": "activity",
+      "head": {
+        "zh": "冰激淋"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "冰激淋",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "冰激淋"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7e734053eca53f4158d34d35.webp",
+          "alt": "度假：原课件第41页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 42,
+      "kind": "activity",
+      "head": {
+        "zh": "Ice cream"
+      },
+      "lines": [
+        {
+          "en": "Ice cream",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Ice cream "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3b16945efe8a4db49b87e107.webp",
+          "alt": "度假：原课件第42页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 43,
+      "kind": "activity",
+      "head": {
+        "zh": "帽子"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "帽子",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "帽子"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3eab4da4295670a85e581edb.webp",
+          "alt": "度假：原课件第43页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 44,
+      "kind": "activity",
+      "head": {
+        "zh": "Hat"
+      },
+      "lines": [
+        {
+          "en": "Hat",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Hat"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c9db2547facf8981aa6b0b79.webp",
+          "alt": "度假：原课件第44页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 45,
+      "kind": "activity",
+      "head": {
+        "zh": "凉鞋"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "凉鞋",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "凉鞋"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d9774b256a82f72d763426d5.webp",
+          "alt": "度假：原课件第45页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 46,
+      "kind": "activity",
+      "head": {
+        "zh": "Sandals"
+      },
+      "lines": [
+        {
+          "en": "Sandals",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Sandals"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a96bc5748b9879d519256435.webp",
+          "alt": "度假：原课件第46页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 47,
+      "kind": "activity",
+      "head": {
+        "zh": "礼物"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "礼物",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "礼物"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b769ff5342c6e2aa5e0b91d6.webp",
+          "alt": "度假：原课件第47页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 48,
+      "kind": "activity",
+      "head": {
+        "zh": "Gift"
+      },
+      "lines": [
+        {
+          "en": "Gift",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Gift"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-da58dc34b036d19af7bf321e.webp",
+          "alt": "度假：原课件第48页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 49,
+      "kind": "activity",
+      "head": {
+        "zh": "课程到此结束，记得复习一下材料。"
+      },
+      "lines": [
+        {
+          "en": "Thank you everyone!",
+          "zh": "课程到此结束，记得复习一下材料。",
+          "practice": false,
+          "note": "原页文字位于图片中，已人工核对。"
+        }
+      ],
+      "sourceTexts": [],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-573f93d49ff93f8843054670.webp",
+          "alt": "度假：原课件第49页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

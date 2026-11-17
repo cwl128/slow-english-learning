@@ -1,0 +1,529 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "airplane": {
+      "src": "assets/speech/clips/0f48868342614a8b80d760eb.mp3",
+      "text": "Airplane",
+      "spokenText": "Airplane",
+      "duration": 0.904,
+      "sha256": "d5746669abde5b50dc5f9b008736058190e482fc7751158c6a7e7ef6e214bc14",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "an": {
+      "src": "assets/speech/clips/ea325d761f98c6b73320e442.mp3",
+      "text": "an",
+      "spokenText": "an",
+      "duration": 0.397,
+      "sha256": "bdcfe6c6f2c85acb9399c53314e2ad0360bfab60c0b254a0843db278c72b9a41",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "at": {
+      "src": "assets/speech/clips/b1d6b91b67c2afa5e322988d.mp3",
+      "text": "at",
+      "spokenText": "at",
+      "duration": 0.32,
+      "sha256": "22b6f75e5b93f135e252c86f73d87a40eb843cd02e8fc2c9b0c4ed07bab61425",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "beach": {
+      "src": "assets/speech/clips/ab36e84344729d2bc762ee67.mp3",
+      "text": "Beach",
+      "spokenText": "beach",
+      "duration": 0.738,
+      "sha256": "4e233d9e9922a1e3a5c3a57955487d5585cb268e4ac49bf2aee14706af655794",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "big": {
+      "src": "assets/speech/clips/2a21fe6d592a19b7de898b50.mp3",
+      "text": "Big",
+      "spokenText": "Big",
+      "duration": 0.477,
+      "sha256": "b6784f4f4a11720054251eff96d7ca8772960b21981ec45df9e4b570db52c69a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "buy": {
+      "src": "assets/speech/clips/e8197b20f8e71e429645f83c.mp3",
+      "text": "Buy",
+      "spokenText": "buy",
+      "duration": 0.632,
+      "sha256": "d3271fa1aa092923abe2823cc7df3b3827ffd162b7eaf7dd02da9a27400bbbd5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "camera": {
+      "src": "assets/speech/clips/89e8b9518d92279489bbdee2.mp3",
+      "text": "Camera",
+      "spokenText": "Camera",
+      "duration": 0.697,
+      "sha256": "a324615568ca2e59714585cdc143c857a222c306f22f4166ebc80f8c51abcef0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cream": {
+      "src": "assets/speech/clips/f3a22c1ce8e0a5a963937038.mp3",
+      "text": "cream",
+      "spokenText": "cream",
+      "duration": 0.682,
+      "sha256": "d7955c5456a1e64612c13ba262250a53e647dce7e0d59b9d306caa9131c9eb44",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "for": {
+      "src": "assets/speech/clips/10c22bcf4c768b515be4e94b.mp3",
+      "text": "for",
+      "spokenText": "for",
+      "duration": 0.718,
+      "sha256": "cd8ab8d29294457794b08d21ed359e07bda08ebb72bdd9a8b45f180849d26356",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "gift": {
+      "src": "assets/speech/clips/a1954b15a7459a2f7f6c03d8.mp3",
+      "text": "Gift",
+      "spokenText": "Gift",
+      "duration": 0.59,
+      "sha256": "87ee95df5e91751f06fdcc54a7127ba4aa9f7eea71f63b4a8695deedd8c40dd6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hat": {
+      "src": "assets/speech/clips/18e1dd392168f601d0e56861.mp3",
+      "text": "Hat",
+      "spokenText": "Hat",
+      "duration": 0.648,
+      "sha256": "7bfe5de6f0214249e69516c9fa2a62e55280fc93b9ffbffbd35eebeb1bfb188c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "Have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "heavy": {
+      "src": "assets/speech/clips/22d5925ed64680ab5f3f6de7.mp3",
+      "text": "heavy",
+      "spokenText": "heavy",
+      "duration": 0.654,
+      "sha256": "fc7124b8333f7cfa12d312aa14d9215beac0fe4dc309d2d9ec13a427f959bd7d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hotel": {
+      "src": "assets/speech/clips/8d53a3e3672946bd802cd203.mp3",
+      "text": "Hotel",
+      "spokenText": "Hotel",
+      "duration": 0.807,
+      "sha256": "24c93f5b59a9889fd4b5bb81b41174cccc7b6b0f6d6e5ac17c7a0cfa112331c4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i buy a souvenir.": {
+      "src": "assets/speech/clips/bd82b5394bf96c29cd7adc09.mp3",
+      "text": "I buy a souvenir.",
+      "spokenText": "I buy a souvenir.",
+      "duration": 1.606,
+      "sha256": "d7a7471db2f19bf3032d6d36ff153407d78a3d2a22f1e44bb7600de35f78f1d5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have a camera.": {
+      "src": "assets/speech/clips/a0f302624fba52b814fbad8f.mp3",
+      "text": "I have a camera.",
+      "spokenText": "I have a camera.",
+      "duration": 1.346,
+      "sha256": "461dba90a96fd27f2a65d5414efdd01f9320ee1371a64dc520bef6ed5a2d59b8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have a ticket.": {
+      "src": "assets/speech/clips/605b1a9379048c543fd8c216.mp3",
+      "text": "I have a ticket.",
+      "spokenText": "I have a ticket.",
+      "duration": 1.766,
+      "sha256": "7f6fb74d981a98a69621da2aba5cc6b6323e3fe6d874e641f0e6a5589943821f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i like ice cream.": {
+      "src": "assets/speech/clips/7e8a4f76ddf2b497e14cfe3f.mp3",
+      "text": "I like ice cream.",
+      "spokenText": "I like ice cream.",
+      "duration": 1.485,
+      "sha256": "57ff12249c07fa212cb6a32341b26b35bc75a0cbed51409d842e3a3112be9d0a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i see an airplane.": {
+      "src": "assets/speech/clips/17041151f012c6a40cf8322a.mp3",
+      "text": "I see an airplane.",
+      "spokenText": "I see an airplane.",
+      "duration": 1.396,
+      "sha256": "49631362cbd4a498a1bdbbde9995c2d7079a8afb0d78cc23390e19bb7c58de19",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i wear sandals.": {
+      "src": "assets/speech/clips/7f0c17ed342b44b7d33b52a8.mp3",
+      "text": "I wear sandals.",
+      "spokenText": "I wear sandals.",
+      "duration": 1.225,
+      "sha256": "7651997a9a31fa4e31b610127186eb647152d11d6922a5ff56eb11d1fddc2ac1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i wear sunglasses.": {
+      "src": "assets/speech/clips/a23ddb637dae499851e81975.mp3",
+      "text": "I wear sunglasses.",
+      "spokenText": "I wear sunglasses.",
+      "duration": 1.821,
+      "sha256": "34e2499812d4e2fde56aadfee3302d6ce331457577adee0af5c2986213b993ee",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ice": {
+      "src": "assets/speech/clips/4cb0b250c6250d528f3e61d0.mp3",
+      "text": "Ice",
+      "spokenText": "Ice",
+      "duration": 0.482,
+      "sha256": "e13bcba9d90ab30bc14ce6613eca0646c9bbc64baae37a4a7b3c8cc65e3bb2a6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ice cream": {
+      "src": "assets/speech/clips/e971c330aab8741082ab062c.mp3",
+      "text": "Ice cream",
+      "spokenText": "Ice cream",
+      "duration": 0.923,
+      "sha256": "a58c92bbe88e2e80b8a8cf6449add043c2c12dce13acac037e253737e045c4f2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "Is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "look": {
+      "src": "assets/speech/clips/3c01eba119e00d79c82b6f65.mp3",
+      "text": "look",
+      "spokenText": "look",
+      "duration": 0.537,
+      "sha256": "1b7eefbec1e8986a5187f81cf40bdf3b6a6462dc6729a4a5a0d2c188feeb8a9b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "look at the map.": {
+      "src": "assets/speech/clips/80c59ab05d1b13891d9132cc.mp3",
+      "text": "Look at the map.",
+      "spokenText": "Look at the map.",
+      "duration": 1.032,
+      "sha256": "79d3fdb9b0e3e6dd1153d96d0ed30c98f2953d89ffae0a3df519b3f3977c2f33",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "map": {
+      "src": "assets/speech/clips/60be9861750facbfad875825.mp3",
+      "text": "Map",
+      "spokenText": "Map",
+      "duration": 0.487,
+      "sha256": "d1f654bb0ea1cc3e0252ab52e426850f379d2768712bb1b76b4e34ff9de667af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my suitcase is heavy.": {
+      "src": "assets/speech/clips/456261749c058889d2019193.mp3",
+      "text": "My suitcase is heavy.",
+      "spokenText": "My suitcase is heavy.",
+      "duration": 2.499,
+      "sha256": "afec225649d82ee926e889ba7209016da6e81583cc5cf205a9aebba6f7097490",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my swimsuit is new.": {
+      "src": "assets/speech/clips/d02cf17bf8b3bd44d916f0ce.mp3",
+      "text": "My swimsuit is new.",
+      "spokenText": "My swimsuit is new.",
+      "duration": 1.89,
+      "sha256": "9c12172fcced065cfc2b68cbb6f069bac00681dbe5c5754e04b55aa560b2fe3f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "new": {
+      "src": "assets/speech/clips/11507a0e2f5e69d5dfa40a62.mp3",
+      "text": "new",
+      "spokenText": "new",
+      "duration": 0.719,
+      "sha256": "52515db6633e296beb83752259b7ec021bb55384a4a3fca3d79a1ce1c2cd9784",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "passport": {
+      "src": "assets/speech/clips/cbc471ca60092bbe6c631f02.mp3",
+      "text": "Passport",
+      "spokenText": "Passport",
+      "duration": 0.991,
+      "sha256": "8203309cdb6735664e874c2a99eef0d9b5c86787b312df81ae4e7df9b7e8794b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "play": {
+      "src": "assets/speech/clips/aba4cc9b8af82df5d4efaade.mp3",
+      "text": "play",
+      "spokenText": "play",
+      "duration": 0.706,
+      "sha256": "38147a8e46785186f489a2f33a312d11f35e93d54d9fe1318ba604832cab1df5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "red": {
+      "src": "assets/speech/clips/b1f51a511f1da0cd348b8f85.mp3",
+      "text": "Red",
+      "spokenText": "Red",
+      "duration": 0.41,
+      "sha256": "16fe254843d8d156244efb275017cc47e7a5cbe2d2c56ee6bc81529d2ed5192a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sandals": {
+      "src": "assets/speech/clips/5beac27ce6911e4d3db76fcd.mp3",
+      "text": "Sandals",
+      "spokenText": "Sandals",
+      "duration": 0.983,
+      "sha256": "61d83bb00c8be96251c4927aa5e4aa68ec46d992b0af9d90faa0e39762bfa56d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see": {
+      "src": "assets/speech/clips/aa9e9b5c907d50feb410f2a8.mp3",
+      "text": "see",
+      "spokenText": "see",
+      "duration": 0.742,
+      "sha256": "eedcacc77914eeeac6631b8465b585fd86027b9143e5f63a4049302002cba70d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "souvenir": {
+      "src": "assets/speech/clips/15dacf6574831a1792937d7d.mp3",
+      "text": "Souvenir",
+      "spokenText": "Souvenir",
+      "duration": 1.114,
+      "sha256": "da0e989ed9851c1596c5b8708536ec632b6acd65f263843ffedb74bbd1ce82ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "suitcase": {
+      "src": "assets/speech/clips/9817a64167e5ea6c638fedbd.mp3",
+      "text": "Suitcase",
+      "spokenText": "Suitcase",
+      "duration": 0.914,
+      "sha256": "c18251462aabbe33e5dbd5fbf5ee5ec5d2ee449aa0f80bc01198292570229ec6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sunglasses": {
+      "src": "assets/speech/clips/754ee0c9fc2cd559bc425b8c.mp3",
+      "text": "Sunglasses",
+      "spokenText": "Sunglasses",
+      "duration": 1.168,
+      "sha256": "ab87c84d31024b2176a9e22a287b3214190b59fa0a37a7cb8ee80ea1eda26d2d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "swimsuit": {
+      "src": "assets/speech/clips/d6c0822cf8ac0a05a7b7c2fc.mp3",
+      "text": "Swimsuit",
+      "spokenText": "Swimsuit",
+      "duration": 1.123,
+      "sha256": "c97aca256a94deb88183893a79b210edc9cf3e93e20bb72e02dc032287efe513",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you everyone!": {
+      "src": "assets/speech/clips/a78be29a21486bf5d81a00ad.mp3",
+      "text": "Thank you everyone!",
+      "spokenText": "Thank you everyone!",
+      "duration": 1.164,
+      "sha256": "4d708c1cb26eed41c260df5a6c5b5612416e1729e92e54e20609d14d98df2573",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this gift is for you.": {
+      "src": "assets/speech/clips/c4aefaf3076f7cd11a536a40.mp3",
+      "text": "This gift is for you.",
+      "spokenText": "This gift is for you.",
+      "duration": 1.444,
+      "sha256": "777fce58a7f42dc3af37db98bac146259095871125b9b0455b11d3ac91aa1250",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this hat is red.": {
+      "src": "assets/speech/clips/288a29cbb44b90cc19c7e912.mp3",
+      "text": "This hat is red.",
+      "spokenText": "This hat is red.",
+      "duration": 1.314,
+      "sha256": "fef24af3abe9c3ac68b26899e5126bd65d9cc714ff348c0248d11e433b72f18d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this hotel is big.": {
+      "src": "assets/speech/clips/1ab579670bdd25b0fa6000e9.mp3",
+      "text": "This hotel is big.",
+      "spokenText": "This hotel is big.",
+      "duration": 1.36,
+      "sha256": "0263d4bac9cc1de3d15fd6b837615268f18d047d3af3ac6bde0d77c926681e3f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this is my passport.": {
+      "src": "assets/speech/clips/6a5f1199cf27640965813de7.mp3",
+      "text": "This is my passport.",
+      "spokenText": "This is my passport.",
+      "duration": 1.452,
+      "sha256": "2472fca650f55c9d755b44a4c55db866ea6a416b2287d5a30223cd8db7de8069",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ticket": {
+      "src": "assets/speech/clips/14069429150abcbf244c4c2f.mp3",
+      "text": "Ticket",
+      "spokenText": "Ticket",
+      "duration": 0.576,
+      "sha256": "98f954071780780a9a19e6b88873bfd34f81e1e3dfba8a2d36424d5a6656a105",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "translate to english": {
+      "src": "assets/speech/clips/2551d9081719018a2f8d817f.mp3",
+      "text": "TRANSLATE TO ENGLISH",
+      "spokenText": "TRANSLATE TO ENGLISH",
+      "duration": 1.858,
+      "sha256": "44165dfb25f7b6ba0604e24531f47fef9acc585a8653c09fa97f6d87394df0c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vacation": {
+      "src": "assets/speech/clips/1b24e0c17e952e4c7caec5bf.mp3",
+      "text": "Vacation",
+      "spokenText": "Vacation",
+      "duration": 0.969,
+      "sha256": "c01c8aab5690e9318eacc917ebbbf8c833cc2dd48ccc0f883f15140470634a77",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vocabulary": {
+      "src": "assets/speech/clips/0c7e0de28a70f3c4f8d98ff2.mp3",
+      "text": "Vocabulary",
+      "spokenText": "Vocabulary",
+      "duration": 1.003,
+      "sha256": "65eb3eeed1d6655cb4903552e9909f7134c24716564cacfe4549094af662e3a9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we": {
+      "src": "assets/speech/clips/dc7c811b9561739d9b75bb3e.mp3",
+      "text": "we",
+      "spokenText": "we",
+      "duration": 0.552,
+      "sha256": "4241a7dad83d63c79a588d36e9d12f61c42e041bee55e73222f72ea22489993f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "we play at the beach.": {
+      "src": "assets/speech/clips/49d43e1c53b353c922731664.mp3",
+      "text": "We play at the beach.",
+      "spokenText": "We play at the beach.",
+      "duration": 1.376,
+      "sha256": "b504fed69e41786263a90ed315d601dab99d78dc805bb547b0e20ac6db6c5e80",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wear": {
+      "src": "assets/speech/clips/c47fbc5d87a1298121ddf52b.mp3",
+      "text": "wear",
+      "spokenText": "wear",
+      "duration": 0.424,
+      "sha256": "ff170930b70ad6893fe25b845f554555ebb6a1ba5cedf7c950fef77684a41eb7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

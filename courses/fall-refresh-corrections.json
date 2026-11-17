@@ -1,0 +1,149 @@
+[
+  {
+    "courseId": "i26f-airport1",
+    "page": 4,
+    "original": "Ter-min-al",
+    "revised": "Terminal",
+    "reason": "正常拼写；原音节拆分保留在原文"
+  },
+  {
+    "courseId": "i26f-airport1",
+    "page": 14,
+    "original": "Cus-toms",
+    "revised": "Customs",
+    "reason": "正常拼写；原音节拆分保留在原文"
+  },
+  {
+    "courseId": "i26f-restaurant3",
+    "page": 9,
+    "original": "Would you like your drink with alcohol or non-alcohol?",
+    "revised": "Would you like your drink with or without alcohol?",
+    "reason": "修正不完整的对比表达"
+  },
+  {
+    "courseId": "i26f-restaurant3",
+    "page": 12,
+    "original": "Would you like sparkiling or still?",
+    "revised": "Would you like sparkling or still water?",
+    "reason": "修正拼写并明确原中文所指的水"
+  },
+  {
+    "courseId": "i26f-present9",
+    "page": 4,
+    "original": "She goes to the park（他去公园。）",
+    "revised": "She goes to the park.（她去公园。）",
+    "reason": "修正人称翻译"
+  },
+  {
+    "courseId": "i26f-present9",
+    "page": 5,
+    "original": "Success---successes（第三人称动词变化）",
+    "revised": "success为名词，successes为名词复数",
+    "reason": "原例句保留；注明不能用作动词第三人称规则"
+  },
+  {
+    "courseId": "i26f-present9",
+    "page": 7,
+    "original": "He studies english everyday",
+    "revised": "He studies English every day.",
+    "reason": "语言名大写；every day表示每天"
+  },
+  {
+    "courseId": "i26f-present9",
+    "page": 9,
+    "original": "She enjoys reading books（他喜欢读书。）",
+    "revised": "She enjoys reading books.（她喜欢读书。）",
+    "reason": "修正人称翻译"
+  },
+  {
+    "courseId": "i26f-past10",
+    "page": 2,
+    "original": "cooked (cookt), wash (washt), watch (watcht)",
+    "revised": "cooked, washed, watched",
+    "reason": "正常拼写与发音记忆写法分开"
+  },
+  {
+    "courseId": "i26f-past10",
+    "page": 3,
+    "original": "play(playd), clean(cleand), call(calld)",
+    "revised": "played, cleaned, called",
+    "reason": "正常过去式与发音记忆写法分开"
+  },
+  {
+    "courseId": "i26f-past10",
+    "page": 4,
+    "original": "want(wanttd), start(starttd), visit(visittd)；过去式读td",
+    "revised": "wanted, started, visited；词尾/t/或/d/后读/ɪd/",
+    "reason": "修正过去式拼写和发音标记"
+  },
+  {
+    "courseId": "i26f-past10",
+    "page": 5,
+    "original": "need(needdid)；过去式读did",
+    "revised": "needed；-ed读/ɪd/",
+    "reason": "修正过去式拼写和发音标记"
+  },
+  {
+    "courseId": "i26f-past10",
+    "page": 12,
+    "original": "I studied until the midnight.",
+    "revised": "I studied until midnight.",
+    "reason": "midnight前不加定冠词"
+  },
+  {
+    "courseId": "i26f-future11",
+    "page": 2,
+    "original": "things which iare anticipated",
+    "revised": "things which are anticipated",
+    "reason": "修正iare拼写"
+  },
+  {
+    "courseId": "i26f-future11",
+    "page": 3,
+    "original": "He will/is going to Paris next week.",
+    "revised": "He will go to Paris next week. / He is going to Paris next week.",
+    "reason": "原will分支缺少实义动词"
+  },
+  {
+    "courseId": "i26f-future11",
+    "page": 13,
+    "original": "the simple past tense in these forms",
+    "revised": "the simple future tense in these forms",
+    "reason": "当前课主题是将来时"
+  },
+  {
+    "courseId": "i26f-doctor5",
+    "page": 7,
+    "original": "pharmacist          Pharmacist",
+    "revised": "Pharmacist",
+    "reason": "去除重复显示"
+  },
+  {
+    "courseId": "i26f-doctor5",
+    "page": 16,
+    "original": "The doctor gave me a thorough examination. Thur rou thorough thur o examination exam ination examination",
+    "revised": "The doctor gave me a thorough examination.",
+    "reason": "发音笔记保留在原文，不混入英文朗读"
+  },
+  {
+    "courseId": "i26f-doctor5",
+    "page": 19,
+    "original": "3 speaking practice activities",
+    "revised": "2 speaking practice activities",
+    "reason": "正文只有两段对话练习"
+  },
+  {
+    "courseId": "b26f-food11",
+    "page": 19,
+    "original": "It is red cow meat.",
+    "revised": "It is red meat from a cow.",
+    "reason": "明确原中文所指：牛肉是红肉"
+  },
+  {
+    "courseId": "b26f-routine9",
+    "page": 3,
+    "original": "I wake up at 7 o’clock every morning. / 我每天早上七点醒来。",
+    "revised": "I wake up at a quarter before seven every morning. / 我每天早上六点四十五分醒来。",
+    "reason": "同步源课件新英文，并修正仍为七点的旧中文"
+  }
+]

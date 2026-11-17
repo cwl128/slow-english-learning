@@ -1,0 +1,2272 @@
+{
+  "id": "i26f-hobbies8",
+  "number": 8,
+  "title": "第8课 · 兴趣爱好与休闲",
+  "name": "兴趣爱好与休闲",
+  "titleEn": "Hobbies and Free Time",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 28,
+  "itemCount": 87,
+  "data": "courses/i26f-hobbies8.json",
+  "download": "docs/i26f-hobbies8.pptx",
+  "downloadBytes": 126256,
+  "sourceUrl": "https://docs.google.com/presentation/d/1XT7Q9NcKk__MA5FetCWKn1_QfYXD2vII/edit",
+  "sourceSha256": "c9f753873cf1aa92f64211f4026665af02e12e9e6938dedee083c7a2c9a24e4b",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "0e61f2e6ed42ee7d9c63ed0174ed019d5c4f69cb9d2b7a9fbcafbe6263f6aa35",
+  "sheetCell": "I6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "What do you do for fun?",
+      "zh": "你平时喜欢做什么？",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "I like gardening.",
+      "zh": "我喜欢园艺。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "I grow flowers and vegetables.",
+      "zh": "我种花和蔬菜。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 2
+    },
+    {
+      "en": "I enjoy walking.",
+      "zh": "我喜欢散步。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "I walk in the park every morning.",
+      "zh": "我每天早上在公园散步。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 2
+    },
+    {
+      "en": "Reading",
+      "zh": "阅读",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I read novels.",
+      "zh": "我读小说。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Cooking",
+      "zh": "烹饪",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I try new recipes.",
+      "zh": "我尝试新的食谱。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Baking",
+      "zh": "烘焙",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I bake bread.",
+      "zh": "我烤面包。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Watching movies",
+      "zh": "看电影",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I watch comedies.",
+      "zh": "我看喜剧片。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Painting",
+      "zh": "绘画",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I paint landscapes.",
+      "zh": "我画风景画。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Photography",
+      "zh": "摄影",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I take photos.",
+      "zh": "我拍照。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Knitting",
+      "zh": "编织",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I knit scarves.",
+      "zh": "我织围巾。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Playing music",
+      "zh": "演奏音乐",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I play the piano.",
+      "zh": "我弹钢琴。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Gardening",
+      "zh": "园艺",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I grow flowers.",
+      "zh": "我种花。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Walking",
+      "zh": "散步",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I walk every day.",
+      "zh": "我每天散步。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Hiking",
+      "zh": "徒步",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I hike on weekends.",
+      "zh": "我周末去徒步。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Birdwatching",
+      "zh": "观鸟",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I watch birds.",
+      "zh": "我观鸟。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Dancing",
+      "zh": "跳舞",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "I love dancing.",
+      "zh": "我非常喜欢跳舞。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Traveling",
+      "zh": "旅行",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "I enjoy traveling.",
+      "zh": "我喜欢旅行。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Swimming",
+      "zh": "游泳",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "I swim twice a week.",
+      "zh": "我每周游泳两次。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Playing cards",
+      "zh": "打牌",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "We play cards together.",
+      "zh": "我们一起打牌。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "I like reading.",
+      "zh": "我喜欢阅读。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "I enjoy cooking.",
+      "zh": "我喜欢做饭。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "I’m interested in photography.",
+      "zh": "我对摄影感兴趣。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I’m good at baking.",
+      "zh": "我擅长烘焙。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "I prefer tea to coffee.",
+      "zh": "比起咖啡，我更喜欢茶。",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "I love traveling.",
+      "zh": "我非常喜欢旅行。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 14
+    },
+    {
+      "en": "I like painting.",
+      "zh": "我喜欢绘画。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 16
+    },
+    {
+      "en": "What are your hobbies?",
+      "zh": "你的爱好是什么？",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "I enjoy gardening.",
+      "zh": "我喜欢园艺。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 16
+    },
+    {
+      "en": "How often do you do it?",
+      "zh": "你多久做一次？",
+      "kind": "phrase",
+      "sourcePage": 17
+    },
+    {
+      "en": "Twice a week.",
+      "zh": "每周两次。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Who do you do it with?",
+      "zh": "你和谁一起？",
+      "kind": "phrase",
+      "sourcePage": 17
+    },
+    {
+      "en": "With my friends.",
+      "zh": "和我的朋友们一起。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "When did you start?",
+      "zh": "你什么时候开始的？",
+      "kind": "phrase",
+      "sourcePage": 18
+    },
+    {
+      "en": "About five years ago.",
+      "zh": "大约五年前。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 18
+    },
+    {
+      "en": "Why do you like it?",
+      "zh": "你为什么喜欢？",
+      "kind": "phrase",
+      "sourcePage": 18
+    },
+    {
+      "en": "It helps me relax.",
+      "zh": "它能帮助我放松。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 18
+    },
+    {
+      "en": "Every day",
+      "zh": "每天",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "Once a week",
+      "zh": "每周一次",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I swim once a week.",
+      "zh": "我每周游泳一次。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "I dance twice a week.",
+      "zh": "我每周跳舞两次。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "On weekends",
+      "zh": "周末",
+      "kind": "phrase",
+      "sourcePage": 19
+    },
+    {
+      "en": "I garden on weekends.",
+      "zh": "我周末做园艺。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "Relaxing",
+      "zh": "让人放松的",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "Fun",
+      "zh": "有趣的",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "It is fun.",
+      "zh": "这很有趣。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "Healthy",
+      "zh": "有益健康的",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "It keeps me active.",
+      "zh": "它让我保持活力。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "Social",
+      "zh": "社交的",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "I meet new friends.",
+      "zh": "我认识新朋友。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 20
+    },
+    {
+      "en": "What do you do for fun?",
+      "zh": "你平时喜欢做什么？",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "What do you do for fun?",
+      "sourcePage": 21
+    },
+    {
+      "en": "I enjoy gardening.",
+      "zh": "我喜欢园艺。",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "I enjoy gardening.",
+      "sourcePage": 21
+    },
+    {
+      "en": "That sounds nice!",
+      "zh": "听起来不错！",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "That sounds nice!",
+      "sourcePage": 21
+    },
+    {
+      "en": "How about you?",
+      "zh": "你呢？",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "How about you?",
+      "sourcePage": 21
+    },
+    {
+      "en": "I like taking photos.",
+      "zh": "我喜欢拍照。",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "I like taking photos.",
+      "sourcePage": 21
+    },
+    {
+      "en": "Do you like walking?",
+      "zh": "你喜欢散步吗？",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "Do you like walking?",
+      "sourcePage": 22
+    },
+    {
+      "en": "Yes, I do.",
+      "zh": "是的。",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "Yes, I do.",
+      "sourcePage": 22
+    },
+    {
+      "en": "How often do you walk?",
+      "zh": "你多久散步一次？",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "How often do you walk?",
+      "sourcePage": 22
+    },
+    {
+      "en": "Every morning.",
+      "zh": "每天早上。",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "Every morning.",
+      "sourcePage": 22
+    },
+    {
+      "en": "That sounds healthy!",
+      "zh": "听起来很健康！",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "That sounds healthy!",
+      "sourcePage": 22
+    },
+    {
+      "en": "Would you like to join me?",
+      "zh": "你想和我一起吗？",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "Would you like to join me?",
+      "sourcePage": 23
+    },
+    {
+      "en": "What are you doing?",
+      "zh": "你在做什么？",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "What are you doing?",
+      "sourcePage": 23
+    },
+    {
+      "en": "I’m going to the park.",
+      "zh": "我要去公园。",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "I’m going to the park.",
+      "sourcePage": 23
+    },
+    {
+      "en": "Sure! What time?",
+      "zh": "好呀！几点？",
+      "kind": "dialogue",
+      "speaker": "B",
+      "readEn": "Sure! What time?",
+      "sourcePage": 23
+    },
+    {
+      "en": "At ten o’clock.",
+      "zh": "十点。",
+      "kind": "dialogue",
+      "speaker": "A",
+      "readEn": "At ten o’clock.",
+      "sourcePage": 23
+    },
+    {
+      "en": "Do you like cooking?",
+      "zh": "你喜欢做饭吗？",
+      "kind": "phrase",
+      "sourcePage": 24
+    },
+    {
+      "en": "What do you like to cook?",
+      "zh": "你喜欢做什么菜？",
+      "kind": "phrase",
+      "sourcePage": 24
+    },
+    {
+      "en": "I like making soup.",
+      "zh": "我喜欢做汤。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 24
+    },
+    {
+      "en": "I enjoy swimming.",
+      "zh": "我喜欢游泳。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 25
+    },
+    {
+      "en": "She likes dancing.",
+      "zh": "她喜欢跳舞。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 25
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Hobbies and Free Time",
+        "zh": "兴趣爱好与休闲"
+      },
+      "lines": [
+        {
+          "en": "Hobbies & Free Time",
+          "zh": "兴趣爱好与休闲生活",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "Vocabulary • Conversation • Speaking Practice",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "INTERMEDIATE ENGLISH",
+        "Hobbies &\nFree Time",
+        "兴趣爱好与休闲生活",
+        "Vocabulary  •  Conversation  •  Speaking Practice"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f6f107cc0ffab01a5e5e1fb1.webp",
+          "alt": "兴趣爱好与休闲：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "你平时喜欢做什么？"
+      },
+      "lines": [
+        {
+          "en": "What do you do for fun?",
+          "zh": "你平时喜欢做什么？",
+          "kind": "phrase"
+        },
+        {
+          "en": "I like gardening.",
+          "zh": "我喜欢园艺。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I grow flowers and vegetables.",
+          "zh": "我种花和蔬菜。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I enjoy walking.",
+          "zh": "我喜欢散步。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I walk in the park every morning.",
+          "zh": "我每天早上在公园散步。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "WARM-UP",
+        "What do you do for fun?",
+        "你平时喜欢做什么？",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "03",
+        "I like gardening.",
+        "I grow flowers and vegetables.",
+        "我喜欢园艺。",
+        "I enjoy walking.",
+        "I walk in the park every morning.",
+        "我喜欢散步。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-fb9c44fedb6bd882b5e88ab8.webp",
+          "alt": "兴趣爱好与休闲：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "阅读"
+      },
+      "lines": [
+        {
+          "en": "Reading",
+          "zh": "阅读",
+          "kind": "phrase"
+        },
+        {
+          "en": "I read novels.",
+          "zh": "我读小说。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Cooking",
+          "zh": "烹饪",
+          "kind": "phrase"
+        },
+        {
+          "en": "I try new recipes.",
+          "zh": "我尝试新的食谱。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Baking",
+          "zh": "烘焙",
+          "kind": "phrase"
+        },
+        {
+          "en": "I bake bread.",
+          "zh": "我烤面包。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Watching movies",
+          "zh": "看电影",
+          "kind": "phrase"
+        },
+        {
+          "en": "I watch comedies.",
+          "zh": "我看喜剧片。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY",
+        "At home",
+        "Read each word aloud. Then say the example sentence.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "04",
+        "Reading",
+        "I read novels.",
+        "阅读",
+        "Cooking",
+        "I try new recipes.",
+        "烹饪",
+        "Baking",
+        "I bake bread.",
+        "烘焙",
+        "Watching movies",
+        "I watch comedies.",
+        "看电影"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9f54e6ca11553143406339a9.webp",
+          "alt": "兴趣爱好与休闲：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "绘画"
+      },
+      "lines": [
+        {
+          "en": "Painting",
+          "zh": "绘画",
+          "kind": "phrase"
+        },
+        {
+          "en": "I paint landscapes.",
+          "zh": "我画风景画。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Photography",
+          "zh": "摄影",
+          "kind": "phrase"
+        },
+        {
+          "en": "I take photos.",
+          "zh": "我拍照。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Knitting",
+          "zh": "编织",
+          "kind": "phrase"
+        },
+        {
+          "en": "I knit scarves.",
+          "zh": "我织围巾。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Playing music",
+          "zh": "演奏音乐",
+          "kind": "phrase"
+        },
+        {
+          "en": "I play the piano.",
+          "zh": "我弹钢琴。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY",
+        "Creative hobbies",
+        "Read each word aloud. Then say the example sentence.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "05",
+        "Painting",
+        "I paint landscapes.",
+        "绘画",
+        "Photography",
+        "I take photos.",
+        "摄影",
+        "Knitting",
+        "I knit scarves.",
+        "编织",
+        "Playing music",
+        "I play the piano.",
+        "演奏音乐"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3e0fba830ffb9d2c1660efb0.webp",
+          "alt": "兴趣爱好与休闲：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "园艺"
+      },
+      "lines": [
+        {
+          "en": "Gardening",
+          "zh": "园艺",
+          "kind": "phrase"
+        },
+        {
+          "en": "I grow flowers.",
+          "zh": "我种花。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Walking",
+          "zh": "散步",
+          "kind": "phrase"
+        },
+        {
+          "en": "I walk every day.",
+          "zh": "我每天散步。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Hiking",
+          "zh": "徒步",
+          "kind": "phrase"
+        },
+        {
+          "en": "I hike on weekends.",
+          "zh": "我周末去徒步。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Birdwatching",
+          "zh": "观鸟",
+          "kind": "phrase"
+        },
+        {
+          "en": "I watch birds.",
+          "zh": "我观鸟。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY",
+        "Outdoors",
+        "Read each word aloud. Then say the example sentence.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "06",
+        "Gardening",
+        "I grow flowers.",
+        "园艺",
+        "Walking",
+        "I walk every day.",
+        "散步",
+        "Hiking",
+        "I hike on weekends.",
+        "徒步",
+        "Birdwatching",
+        "I watch birds.",
+        "观鸟"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-460de14d142bda9d9ca34376.webp",
+          "alt": "兴趣爱好与休闲：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "跳舞"
+      },
+      "lines": [
+        {
+          "en": "Dancing",
+          "zh": "跳舞",
+          "kind": "phrase"
+        },
+        {
+          "en": "I love dancing.",
+          "zh": "我非常喜欢跳舞。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Traveling",
+          "zh": "旅行",
+          "kind": "phrase"
+        },
+        {
+          "en": "I enjoy traveling.",
+          "zh": "我喜欢旅行。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Swimming",
+          "zh": "游泳",
+          "kind": "phrase"
+        },
+        {
+          "en": "I swim twice a week.",
+          "zh": "我每周游泳两次。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Playing cards",
+          "zh": "打牌",
+          "kind": "phrase"
+        },
+        {
+          "en": "We play cards together.",
+          "zh": "我们一起打牌。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY",
+        "Social & active",
+        "Read each word aloud. Then say the example sentence.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "07",
+        "Dancing",
+        "I love dancing.",
+        "跳舞",
+        "Traveling",
+        "I enjoy traveling.",
+        "旅行",
+        "Swimming",
+        "I swim twice a week.",
+        "游泳",
+        "Playing cards",
+        "We play cards together.",
+        "打牌"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4d6f6973ec9f9568ab925b30.webp",
+          "alt": "兴趣爱好与休闲：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "看中文，说英文园艺 摄影 徒步 烘焙跳舞 编织 游泳 旅行"
+      },
+      "lines": [
+        {
+          "en": "VOCABULARY Which hobbies do you remember?",
+          "zh": "看中文，说英文园艺 摄影 徒步 烘焙跳舞 编织 游泳 旅行",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "VOCABULARY",
+        "Which hobbies do you remember?",
+        "看中文，说英文",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "08",
+        "园艺     摄影     徒步     烘焙",
+        "跳舞     编织     游泳     旅行"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8388e9fc1233095b94e45e6c.webp",
+          "alt": "兴趣爱好与休闲：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "我喜欢阅读。"
+      },
+      "lines": [
+        {
+          "en": "I like reading.",
+          "zh": "我喜欢阅读。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I like + -ing",
+        "我喜欢阅读。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "09",
+        "I like reading.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bae676a458bd969f694bed98.webp",
+          "alt": "兴趣爱好与休闲：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "我喜欢做饭。"
+      },
+      "lines": [
+        {
+          "en": "I enjoy cooking.",
+          "zh": "我喜欢做饭。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I enjoy + -ing",
+        "我喜欢做饭。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "10",
+        "I enjoy cooking.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1159c78b6a91d06e6bed71c1.webp",
+          "alt": "兴趣爱好与休闲：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "我非常喜欢跳舞。"
+      },
+      "lines": [
+        {
+          "en": "I love dancing.",
+          "zh": "我非常喜欢跳舞。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I love + -ing",
+        "我非常喜欢跳舞。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "11",
+        "I love dancing.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b7a43d8e794685ac2b98f8ff.webp",
+          "alt": "兴趣爱好与休闲：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "我对摄影感兴趣。"
+      },
+      "lines": [
+        {
+          "en": "I’m interested in photography.",
+          "zh": "我对摄影感兴趣。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I’m interested in + noun / -ing",
+        "我对摄影感兴趣。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "12",
+        "I’m interested in photography.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5e9e15bb801b44680050e036.webp",
+          "alt": "兴趣爱好与休闲：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "我擅长烘焙。"
+      },
+      "lines": [
+        {
+          "en": "I’m good at baking.",
+          "zh": "我擅长烘焙。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I’m good at + -ing",
+        "我擅长烘焙。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "13",
+        "I’m good at baking.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3b0fa4deba1e74d01abd9a3b.webp",
+          "alt": "兴趣爱好与休闲：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "比起咖啡，我更喜欢茶。"
+      },
+      "lines": [
+        {
+          "en": "I prefer tea to coffee.",
+          "zh": "比起咖啡，我更喜欢茶。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL EXPRESSIONS",
+        "I prefer A to B",
+        "比起咖啡，我更喜欢茶。",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "14",
+        "I prefer tea to coffee.",
+        "Say it three times. Then change the activity.",
+        "换一个爱好，再说一遍。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-730e2bd05f40205b003759c6.webp",
+          "alt": "兴趣爱好与休闲：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "我喜欢阅读。"
+      },
+      "lines": [
+        {
+          "en": "I like reading.",
+          "zh": "我喜欢阅读。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I enjoy cooking.",
+          "zh": "我喜欢做饭。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I love traveling.",
+          "zh": "我非常喜欢旅行。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "GRAMMAR IN CONTEXT",
+        "Like / Enjoy / Love",
+        "After these verbs, use the -ing form to talk about hobbies.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "15",
+        "I like reading.",
+        "like + verb-ing",
+        "喜欢",
+        "I enjoy cooking.",
+        "enjoy + verb-ing",
+        "享受",
+        "I love traveling.",
+        "love + verb-ing",
+        "非常喜欢"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e79ee6385d545d741e20481a.webp",
+          "alt": "兴趣爱好与休闲：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "园艺"
+      },
+      "lines": [
+        {
+          "en": "GRAMMAR IN CONTEXT Try it yourself Complete the sentences aloud. I enjoy ______. garden → gardening",
+          "zh": "园艺",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        },
+        {
+          "en": "She likes ______. dance → dancing",
+          "zh": "跳舞",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        },
+        {
+          "en": "We love ______. travel → traveling",
+          "zh": "旅行",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "GRAMMAR IN CONTEXT",
+        "Try it yourself",
+        "Complete the sentences aloud.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "16",
+        "I enjoy ______.",
+        "garden → gardening",
+        "园艺",
+        "She likes ______.",
+        "dance → dancing",
+        "跳舞",
+        "We love ______.",
+        "travel → traveling",
+        "旅行"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1af102f6d2a5fd38f432f78a.webp",
+          "alt": "兴趣爱好与休闲：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "你平时喜欢做什么？"
+      },
+      "lines": [
+        {
+          "en": "What do you do for fun?",
+          "zh": "你平时喜欢做什么？",
+          "kind": "phrase"
+        },
+        {
+          "en": "I like painting.",
+          "zh": "我喜欢绘画。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "What are your hobbies?",
+          "zh": "你的爱好是什么？",
+          "kind": "phrase"
+        },
+        {
+          "en": "I enjoy gardening.",
+          "zh": "我喜欢园艺。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "ASK & ANSWER",
+        "Keep the conversation going",
+        "Ask your partner. Listen and answer.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "17",
+        "What do you do for fun?",
+        "I like painting.",
+        "你平时喜欢做什么？",
+        "What are your hobbies?",
+        "I enjoy gardening.",
+        "你的爱好是什么？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ee6c91253decd0eb055bba09.webp",
+          "alt": "兴趣爱好与休闲：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "你多久做一次？"
+      },
+      "lines": [
+        {
+          "en": "How often do you do it?",
+          "zh": "你多久做一次？",
+          "kind": "phrase"
+        },
+        {
+          "en": "Twice a week.",
+          "zh": "每周两次。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Who do you do it with?",
+          "zh": "你和谁一起？",
+          "kind": "phrase"
+        },
+        {
+          "en": "With my friends.",
+          "zh": "和我的朋友们一起。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "ASK & ANSWER",
+        "Keep the conversation going",
+        "Ask your partner. Listen and answer.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "18",
+        "How often do you do it?",
+        " Twice a week.",
+        "你多久做一次？",
+        "Who do you do it with?",
+        "With my friends.",
+        "你和谁一起？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-37c24667898b32de9c906a71.webp",
+          "alt": "兴趣爱好与休闲：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "你什么时候开始的？"
+      },
+      "lines": [
+        {
+          "en": "When did you start?",
+          "zh": "你什么时候开始的？",
+          "kind": "phrase"
+        },
+        {
+          "en": "About five years ago.",
+          "zh": "大约五年前。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Why do you like it?",
+          "zh": "你为什么喜欢？",
+          "kind": "phrase"
+        },
+        {
+          "en": "It helps me relax.",
+          "zh": "它能帮助我放松。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "ASK & ANSWER",
+        "Keep the conversation going",
+        "Ask your partner. Listen and answer.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "19",
+        "When did you start?",
+        "About five years ago.",
+        "你什么时候开始的？",
+        "Why do you like it?",
+        "It helps me relax.",
+        "你为什么喜欢？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-962bf79eb28a315a157ee5fc.webp",
+          "alt": "兴趣爱好与休闲：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "每天"
+      },
+      "lines": [
+        {
+          "en": "Every day",
+          "zh": "每天",
+          "kind": "phrase"
+        },
+        {
+          "en": "I walk every day.",
+          "zh": "我每天散步。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Once a week",
+          "zh": "每周一次",
+          "kind": "phrase"
+        },
+        {
+          "en": "I swim once a week.",
+          "zh": "我每周游泳一次。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Twice a week",
+          "zh": "每周两次",
+          "kind": "phrase"
+        },
+        {
+          "en": "I dance twice a week.",
+          "zh": "我每周跳舞两次。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "On weekends",
+          "zh": "周末",
+          "kind": "phrase"
+        },
+        {
+          "en": "I garden on weekends.",
+          "zh": "我周末做园艺。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL WORDS",
+        "Talking about frequency",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "20",
+        "Every day",
+        "I walk every day.",
+        "每天",
+        "Once a week",
+        "I swim once a week.",
+        "每周一次",
+        "Twice a week",
+        "I dance twice a week.",
+        "每周两次",
+        "On weekends",
+        "I garden on weekends. ",
+        "周末"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-46e304baf92d8344c16e3fe4.webp",
+          "alt": "兴趣爱好与休闲：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "让人放松的"
+      },
+      "lines": [
+        {
+          "en": "Relaxing",
+          "zh": "让人放松的",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It helps me relax.",
+          "zh": "它能帮助我放松。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Fun",
+          "zh": "有趣的",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It is fun.",
+          "zh": "这很有趣。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Healthy",
+          "zh": "有益健康的",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "It keeps me active.",
+          "zh": "它让我保持活力。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Social",
+          "zh": "社交的",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I meet new friends.",
+          "zh": "我认识新朋友。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "USEFUL WORDS",
+        "Why do you enjoy it?",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "21",
+        "Relaxing",
+        "It helps me relax.",
+        "让人放松",
+        "Fun",
+        "It is fun.",
+        "有趣",
+        "Healthy",
+        "It keeps me active.",
+        "有益健康",
+        "Social",
+        "I meet new friends.",
+        "认识新朋友"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f548069924e0e50dca03a149.webp",
+          "alt": "兴趣爱好与休闲：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "What do you do for fun?",
+          "zh": "你平时喜欢做什么？",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "What do you do for fun?",
+          "displayEn": "A: What do you do for fun?"
+        },
+        {
+          "en": "I enjoy gardening.",
+          "zh": "我喜欢园艺。",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "I enjoy gardening.",
+          "displayEn": "B: I enjoy gardening."
+        },
+        {
+          "en": "That sounds nice!",
+          "zh": "听起来不错！",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "That sounds nice!",
+          "displayEn": "A: That sounds nice!"
+        },
+        {
+          "en": "How about you?",
+          "zh": "你呢？",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "How about you?",
+          "displayEn": "B: How about you?"
+        },
+        {
+          "en": "I like taking photos.",
+          "zh": "我喜欢拍照。",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "I like taking photos.",
+          "displayEn": "A: I like taking photos."
+        }
+      ],
+      "sourceTexts": [
+        "CONVERSATION",
+        "Meeting a new friend",
+        "Read with a partner. Switch roles.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "22",
+        "A",
+        "What do you do for fun?",
+        "你平时喜欢做什么？",
+        "B",
+        "I enjoy gardening.",
+        "我喜欢园艺。",
+        "A",
+        "That sounds nice!",
+        "听起来不错！",
+        "B",
+        "How about you?",
+        "你呢？",
+        "A",
+        "I like taking photos.",
+        "我喜欢拍照。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2e3b1c5abe09f22ee6fcb6c5.webp",
+          "alt": "兴趣爱好与休闲：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Do you like walking?",
+          "zh": "你喜欢散步吗？",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "Do you like walking?",
+          "displayEn": "A: Do you like walking?"
+        },
+        {
+          "en": "Yes, I do.",
+          "zh": "是的。",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "Yes, I do.",
+          "displayEn": "B: Yes, I do."
+        },
+        {
+          "en": "How often do you walk?",
+          "zh": "你多久散步一次？",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "How often do you walk?",
+          "displayEn": "A: How often do you walk?"
+        },
+        {
+          "en": "Every morning.",
+          "zh": "每天早上。",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "Every morning.",
+          "displayEn": "B: Every morning."
+        },
+        {
+          "en": "That sounds healthy!",
+          "zh": "听起来很健康！",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "That sounds healthy!",
+          "displayEn": "A: That sounds healthy!"
+        }
+      ],
+      "sourceTexts": [
+        "CONVERSATION",
+        "Talking about routines",
+        "Read with a partner. Switch roles.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "23",
+        "A",
+        "Do you like walking?",
+        "你喜欢散步吗？",
+        "B",
+        "Yes, I do.",
+        "是的。",
+        "A",
+        "How often do you walk?",
+        "你多久散步一次？",
+        "B",
+        "Every morning.",
+        "每天早上。",
+        "A",
+        "That sounds healthy!",
+        "听起来很健康！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-574a20b682f722daec388260.webp",
+          "alt": "兴趣爱好与休闲：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Would you like to join me?",
+          "zh": "你想和我一起吗？",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "Would you like to join me?",
+          "displayEn": "A: Would you like to join me?"
+        },
+        {
+          "en": "What are you doing?",
+          "zh": "你在做什么？",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "What are you doing?",
+          "displayEn": "B: What are you doing?"
+        },
+        {
+          "en": "I’m going to the park.",
+          "zh": "我要去公园。",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "I’m going to the park.",
+          "displayEn": "A: I’m going to the park."
+        },
+        {
+          "en": "Sure! What time?",
+          "zh": "好呀！几点？",
+          "kind": "dialogue",
+          "speaker": "B",
+          "readEn": "Sure! What time?",
+          "displayEn": "B: Sure! What time?"
+        },
+        {
+          "en": "At ten o’clock.",
+          "zh": "十点。",
+          "kind": "dialogue",
+          "speaker": "A",
+          "readEn": "At ten o’clock.",
+          "displayEn": "A: At ten o’clock."
+        }
+      ],
+      "sourceTexts": [
+        "CONVERSATION",
+        "Inviting a friend",
+        "Read with a partner. Switch roles.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "24",
+        "A",
+        "Would you like to join me?",
+        "你想和我一起吗？",
+        "B",
+        "What are you doing?",
+        "你准备做什么？",
+        "A",
+        "I’m going to the park.",
+        "我要去公园。",
+        "B",
+        "Sure! What time?",
+        "好呀！几点？",
+        "A",
+        "At ten o’clock.",
+        "十点。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b38833e074d60a4c7606d1f1.webp",
+          "alt": "兴趣爱好与休闲：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "你喜欢做饭吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you like cooking?",
+          "zh": "你喜欢做饭吗？",
+          "kind": "phrase"
+        },
+        {
+          "en": "Yes, I do.",
+          "zh": "是的，我喜欢。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "What do you like to cook?",
+          "zh": "你喜欢做什么菜？",
+          "kind": "phrase"
+        },
+        {
+          "en": "I like making soup.",
+          "zh": "我喜欢做汤。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "SPEAKING ACTIVITY",
+        "Ask a follow-up question",
+        "不要只回答 Yes / No",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "28",
+        "Do you like cooking?",
+        "Yes, I do.",
+        "你喜欢做饭吗？",
+        "What do you like to cook?",
+        "I like making soup.",
+        "你喜欢做什么菜？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-551518b6c17f84c9f59ad0c5.webp",
+          "alt": "兴趣爱好与休闲：原课件第24页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "我喜欢游泳。"
+      },
+      "lines": [
+        {
+          "en": "I enjoy swimming.",
+          "zh": "我喜欢游泳。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She likes dancing.",
+          "zh": "她喜欢跳舞。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "QUICK CHECK",
+        "Choose the correct sentence",
+        "Which sentences sound natural?",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "29",
+        "A",
+        "I enjoy to swim.",
+        "B ",
+        "I enjoy swimming.",
+        "A ",
+        "She likes dancing.",
+        "B",
+        "She likes dance."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-cbf72f3a927c48e613c88af4.webp",
+          "alt": "兴趣爱好与休闲：原课件第25页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "QUICK CHECK Complete the sentences Say your answers out loud. 1. I enjoy ________. 2."
+      },
+      "lines": [
+        {
+          "en": "QUICK CHECK Complete the sentences Say your answers out loud. 1. I enjoy ________. 2. I’m interested in ________. 3. I do it ________. 4. I like it because ________.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "QUICK CHECK",
+        "Complete the sentences",
+        "Say your answers out loud.",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "30",
+        "1. I enjoy ________.\n\n2. I’m interested in ________.\n\n3. I do it ________.\n\n4. I like it because ________."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c4116fa8029b02236b6d58ec.webp",
+          "alt": "兴趣爱好与休闲：原课件第26页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "用四句话介绍自己"
+      },
+      "lines": [
+        {
+          "en": "MINI PRESENTATION My favorite hobby",
+          "zh": "用四句话介绍自己",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "My favorite hobby is ________. I do it ________. I usually do it with ________. I like it because ________.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "MINI PRESENTATION",
+        "My favorite hobby",
+        "用四句话介绍自己",
+        "INTERMEDIATE ENGLISH  •  HOBBIES & FREE TIME",
+        "31",
+        "My favorite hobby is ________.\n\nI do it ________.\n\nI usually do it with ________.\n\nI like it because ________."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dc8307d0da8bec4f0b2bd8fd.webp",
+          "alt": "兴趣爱好与休闲：原课件第27页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "Great job! What will you do for fun this week? See you next class!"
+      },
+      "lines": [
+        {
+          "en": "Great job! What will you do for fun this week? See you next class!",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Great job!",
+        "What will you do for fun this week?",
+        "See you next class!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6a6128345e0d8c8b0d7a5bd7.webp",
+          "alt": "兴趣爱好与休闲：原课件第28页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

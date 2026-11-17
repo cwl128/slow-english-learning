@@ -15,7 +15,8 @@
       "downloadBytes": 5449337,
       "sourceUrl": "https://docs.google.com/presentation/d/1ygXKWyIgX1t87YAHoEHa-Nndyb_LTadJgv3U0H5pCzU/edit",
       "sourceSha256": "0fc35fb8af022ed95961baaad0ffa8ceb4a5dc23190dd7c34d3bc9a35e6596d3",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "weather2",
@@ -30,7 +31,8 @@
       "downloadBytes": 16069102,
       "sourceUrl": "https://docs.google.com/presentation/d/1oUf3ZDjCO3F8Rvo-9QBFBb_si62j12JXdaDDRf7QhSI/edit",
       "sourceSha256": "77d0ff77449208ce7490719c74ce57d4d2ed257c60cb65abdab0f8a451a6540d",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "routine3",
@@ -45,7 +47,8 @@
       "downloadBytes": 9647044,
       "sourceUrl": "https://docs.google.com/presentation/d/1ggOJ7Eb-sWdarQopd0i5rF9G_oMc0QLw/edit",
       "sourceSha256": "c59cfdacd3a7ee7bcf765e818f926f417f990538e92d79b0e715d2b37fbdcfb5",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "furniture4",
@@ -60,7 +63,8 @@
       "downloadBytes": 25491477,
       "sourceUrl": "https://docs.google.com/presentation/d/1FoURtS9ijPaHdUpp2kM1yTFyFL8c7gA_/edit",
       "sourceSha256": "4f31ac388efcd8d422f7a5187f5a74d74ada2d17ea258c2240118da4bc75de65",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "summer5",
@@ -75,7 +79,8 @@
       "downloadBytes": 22236806,
       "sourceUrl": "https://docs.google.com/presentation/d/1CxpWY1rjz3yTnfAZVUaJrvdDOR8ALw64/edit",
       "sourceSha256": "36665d0c0d336da9c9006a87a8586ff970b460f2de340139b9ccda67778b2891",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "table6",
@@ -90,7 +95,8 @@
       "downloadBytes": 9562573,
       "sourceUrl": "https://docs.google.com/presentation/d/1FQOSxkzNLVu3Vw6cReWx6vyDprcFtVVG/edit",
       "sourceSha256": "bef3f6ab34cf694da99aac7c5120c0392a65aed950a02f39db41d2c1b471338a",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "directions7",
@@ -105,7 +111,8 @@
       "downloadBytes": 12302449,
       "sourceUrl": "https://docs.google.com/presentation/d/1vPoh1aUluPR4zBW2_NZcvp_Pa2DLW9Ep/edit",
       "sourceSha256": "46618b02cf10b5dd9b879c68d62a33eb5d3bfe56d9babd97448fff549161f452",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "transport8",
@@ -120,7 +127,8 @@
       "downloadBytes": 10197038,
       "sourceUrl": "https://docs.google.com/presentation/d/1ZkWED6je-kKwUsolBbB9OrQZjg_7lJt9/edit",
       "sourceSha256": "ed01afb8fa98320e0f9b6d42c0fd213339a42e21dda7675f3226937b955912d0",
-      "level": "intermediate"
+      "level": "intermediate",
+      "term": "2026-summer"
     },
     {
       "id": "b26f-letters1",
@@ -286,12 +294,244 @@
       "itemCount": 39,
       "data": "courses/b26f-routine9.json",
       "download": "docs/b26f-routine9.pptx",
-      "downloadBytes": 7512041,
+      "downloadBytes": 7517036,
       "sourceUrl": "https://docs.google.com/presentation/d/1J17G3V5Gva11qJJGZvLwfdZq19cbXMdq/edit",
-      "sourceSha256": "d2e21244dfe7797f0657f77b24c7a1cf380c973f980539041d9db0bea17a0e02",
-      "snapshotDate": "2026-11-03",
+      "sourceSha256": "b4c7b68b605a098324a9ebd88e2d84ca13218e8860695bf0ec3b78cdd9e3896d",
+      "snapshotDate": "2026-11-16",
       "previewMethod": "platform-exported-pdf",
-      "previewPdfSha256": "5f034d1c7a65b4b265cabe23cf84d86bcac8159cbbb23379e79673d8ff2e921c"
+      "previewPdfSha256": "c37813e83412aea2d7a3a84c9d7e94d4318b3176e3d20d988a3b08ee91069d2a",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-airport1",
+      "number": 1,
+      "title": "第1课 · 在机场",
+      "name": "在机场",
+      "titleEn": "At the Airport",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 47,
+      "itemCount": 60,
+      "data": "courses/i26f-airport1.json",
+      "download": "docs/i26f-airport1.pptx",
+      "downloadBytes": 1442286,
+      "sourceUrl": "https://www.canva.com/design/DAHTWy7fOJg/I1Ix56vUSUFGWFgdVuAV1w/edit",
+      "sourceSha256": "dec5e422dbf21c1954021a2ae76dad2c31f25872c6f30463b4ba70ec95994d24",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "eaa7a2bca89fcff059cdf4152eb1407158b3eeb20a6a677fbb1aaf742a5130ce",
+      "sheetCell": "B6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-shopping2",
+      "number": 2,
+      "title": "第2课 · 购物",
+      "name": "购物",
+      "titleEn": "Shopping",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 31,
+      "itemCount": 55,
+      "data": "courses/i26f-shopping2.json",
+      "download": "docs/i26f-shopping2.pptx",
+      "downloadBytes": 145831,
+      "sourceUrl": "https://docs.google.com/presentation/d/1MnpH0zZwVwR9dv_xcoBPIQFKu2x-r9m0/edit",
+      "sourceSha256": "13006af9b71a04de3a140a34e4669f1f42f7c8503b9563b7563234cc515359e8",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "734b0c2809e1619ef5cf33e2856e8077811f59daf98087606d05a106047ccbe0",
+      "sheetCell": "C6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-restaurant3",
+      "number": 3,
+      "title": "第3课 · 餐厅",
+      "name": "餐厅",
+      "titleEn": "At a Restaurant",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 19,
+      "itemCount": 42,
+      "data": "courses/i26f-restaurant3.json",
+      "download": "docs/i26f-restaurant3.pptx",
+      "downloadBytes": 10903098,
+      "sourceUrl": "https://www.canva.com/design/DAHUwg68iG8/2lgT7EF6GVTIe4Px0WGRRQ/edit",
+      "sourceSha256": "530c600eb87a8726d59af2efe62d434a2a82758c59281e48063f8221131fcdaf",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "5fd8e7f182f9640c71ca0e3fbef122c7ac707f3ce6390507c70f2bfcf1682bd4",
+      "sheetCell": "D6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-transport4",
+      "number": 4,
+      "title": "第4课 · 交通出行",
+      "name": "交通出行",
+      "titleEn": "Transportation",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 28,
+      "itemCount": 59,
+      "data": "courses/i26f-transport4.json",
+      "download": "docs/i26f-transport4.pptx",
+      "downloadBytes": 4108021,
+      "sourceUrl": "https://docs.google.com/presentation/d/19-y7Cpl1oHQL1qRNTygWWWTeaK_LgVc8/edit",
+      "sourceSha256": "9e79dc20b0a9b4a890100fd6da6db879864c75a6f8f5c975cbb12a20a51b1ab2",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "c1e8c03d3614f145f6cb61fcad39538f72e579d40e41ad4a0767052b0888eae8",
+      "sheetCell": "E6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-doctor5",
+      "number": 5,
+      "title": "第5课 · 看医生与药房",
+      "name": "看医生与药房",
+      "titleEn": "At the Doctor and Pharmacy",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 19,
+      "itemCount": 36,
+      "data": "courses/i26f-doctor5.json",
+      "download": "docs/i26f-doctor5.pptx",
+      "downloadBytes": 3473923,
+      "sourceUrl": "https://docs.google.com/presentation/d/1oTQYLj5AmokkZB1aPeev1Vf9tdWXwc4CcS7cXPUD7VU/edit",
+      "sourceSha256": "50bc29de6e2f49863bd700f6a44c7cbae5ec7cf65bc922deae7c56706511719a",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "a46a740743acf53a2116040bbb5b72c1caa4c2610bf94f9709a0ba5d20d5c5e8",
+      "sheetCell": "F6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-hobbies8",
+      "number": 8,
+      "title": "第8课 · 兴趣爱好与休闲",
+      "name": "兴趣爱好与休闲",
+      "titleEn": "Hobbies and Free Time",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 28,
+      "itemCount": 87,
+      "data": "courses/i26f-hobbies8.json",
+      "download": "docs/i26f-hobbies8.pptx",
+      "downloadBytes": 126256,
+      "sourceUrl": "https://docs.google.com/presentation/d/1XT7Q9NcKk__MA5FetCWKn1_QfYXD2vII/edit",
+      "sourceSha256": "c9f753873cf1aa92f64211f4026665af02e12e9e6938dedee083c7a2c9a24e4b",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "0e61f2e6ed42ee7d9c63ed0174ed019d5c4f69cb9d2b7a9fbcafbe6263f6aa35",
+      "sheetCell": "I6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-present9",
+      "number": 9,
+      "title": "第9课 · 一般现在时",
+      "name": "一般现在时",
+      "titleEn": "Present Simple",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 22,
+      "itemCount": 84,
+      "data": "courses/i26f-present9.json",
+      "download": "docs/i26f-present9.pptx",
+      "downloadBytes": 9516844,
+      "sourceUrl": "https://www.canva.com/design/DAHYhO51Ipc/7rRLtDU9eazTWj8G1L6lpw/edit",
+      "sourceSha256": "5d49fd91132b3d79fd97b28e9772a0912cada8b2f4a56a0a6e9dd46a5205cbf6",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "7ef69d6893903615416dc792869d9f01105112450f6ddfba15ba3d832509caca",
+      "sheetCell": "J6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-past10",
+      "number": 10,
+      "title": "第10课 · 一般过去时",
+      "name": "一般过去时",
+      "titleEn": "Past Tense",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 23,
+      "itemCount": 100,
+      "data": "courses/i26f-past10.json",
+      "download": "docs/i26f-past10.pptx",
+      "downloadBytes": 102829,
+      "sourceUrl": "https://docs.google.com/presentation/d/1ehKVGRmm8b_uwlbWtckIs30QviQ6fGC71LNattkBwF4/edit",
+      "sourceSha256": "1e539899a05d45bb83cc2e3b3024e8c5342d03b58867ce6a50704ebcdd6b6e3e",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "adafbb4b7ff32136fbe1fa352722d80f939e81826f2a43366efe5d0265bc98d0",
+      "sheetCell": "K6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "i26f-future11",
+      "number": 11,
+      "title": "第11课 · 一般将来时",
+      "name": "一般将来时",
+      "titleEn": "The Future Tense",
+      "level": "intermediate",
+      "term": "2026-fall",
+      "pageCount": 14,
+      "itemCount": 21,
+      "data": "courses/i26f-future11.json",
+      "download": "docs/i26f-future11.pptx",
+      "downloadBytes": 505917,
+      "sourceUrl": "https://www.canva.com/design/DAHaHfL8AHM/2cceQ62vF4PpJiRP7Qczxg/edit",
+      "sourceSha256": "aeca397bcd850b8f2a4578502176667a597baaec169ca3ab23b01130fab9554f",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "4272e09e7ff035fcf8b95d019e4cb6150f628abda61f9515a72ec9fa85ec8334",
+      "sheetCell": "L6",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "b26f-holidays10",
+      "number": 10,
+      "title": "第10课 · 度假",
+      "name": "度假",
+      "titleEn": "Vacation",
+      "level": "beginner",
+      "term": "2026-fall",
+      "pageCount": 49,
+      "itemCount": 30,
+      "data": "courses/b26f-holidays10.json",
+      "download": "docs/b26f-holidays10.pptx",
+      "downloadBytes": 12062943,
+      "sourceUrl": "https://www.canva.com/design/DAHZb3zsmLc/LtqaYXy_3ZOsco4qTCgM5Q/edit",
+      "sourceSha256": "34a977343957a09fc7b827c2dfe46c12ee27dd97769445ff793733ba9637652b",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "5d4c0b8da53dc1831a1cf7a52f6e20546b4435a81ece6417fdf26c5c93e4340f",
+      "sheetCell": "L18",
+      "contentVersion": "2026-11-16"
+    },
+    {
+      "id": "b26f-food11",
+      "number": 11,
+      "title": "第11课 · 食物",
+      "name": "食物",
+      "titleEn": "Food",
+      "level": "beginner",
+      "term": "2026-fall",
+      "pageCount": 19,
+      "itemCount": 52,
+      "data": "courses/b26f-food11.json",
+      "download": "docs/b26f-food11.pptx",
+      "downloadBytes": 13447871,
+      "sourceUrl": "https://www.canva.com/design/DAHapBeQuNI/53btgwSuhYQn4fXPrH5ylg/edit",
+      "sourceSha256": "17404cebcaf9d31e3f21fbaff4ec94804a1048e1197e0372bedc9fed9151e265",
+      "snapshotDate": "2026-11-16",
+      "previewMethod": "platform-exported-pdf",
+      "previewPdfSha256": "feb4c6a6bffc475ebbc2ecf78d1a40420d9f4a303ea0ad909389546347811ccc",
+      "sheetCell": "M18",
+      "contentVersion": "2026-11-16"
     }
   ],
   "beginnerSnapshot": {
@@ -308,6 +548,45 @@
       "b26f-weather7",
       "b26f-body8",
       "b26f-routine9"
+    ]
+  },
+  "fallRefresh": {
+    "date": "2026-11-16",
+    "sheetUrl": "https://docs.google.com/spreadsheets/d/1Dq3IDYZYEznKTCEjjnRtIRE1V8VKfMtQGyVBwOpWg-8/edit?gid=50689816",
+    "newCourses": [
+      "i26f-airport1",
+      "i26f-shopping2",
+      "i26f-restaurant3",
+      "i26f-transport4",
+      "i26f-doctor5",
+      "i26f-hobbies8",
+      "i26f-present9",
+      "i26f-past10",
+      "i26f-future11",
+      "b26f-holidays10",
+      "b26f-food11"
+    ],
+    "updatedCourses": [
+      "b26f-routine9"
+    ],
+    "omittedSources": [
+      {
+        "cells": [
+          "G6",
+          "H6"
+        ],
+        "topic": "Home & Neighborhood",
+        "url": "https://drive.google.com/file/d/1QkVxVjCLw3UpeAfDw2AYOWhJfy3dQYTG/view",
+        "reason": "当前账号无访问权限；相同PDF被两次课程共用，未放置空入口"
+      },
+      {
+        "cells": [
+          "M6"
+        ],
+        "topic": "Present Continuous",
+        "url": "https://docs.google.com/presentation/d/1yX5q5autwjheE8YYDmZVbHK91TfWJW27/edit",
+        "reason": "当前账号无访问权限；用户选择暂不加入"
+      }
     ]
   }
 }

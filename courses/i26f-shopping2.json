@@ -1,0 +1,2140 @@
+{
+  "id": "i26f-shopping2",
+  "number": 2,
+  "title": "第2课 · 购物",
+  "name": "购物",
+  "titleEn": "Shopping",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 31,
+  "itemCount": 55,
+  "data": "courses/i26f-shopping2.json",
+  "download": "docs/i26f-shopping2.pptx",
+  "downloadBytes": 145831,
+  "sourceUrl": "https://docs.google.com/presentation/d/1MnpH0zZwVwR9dv_xcoBPIQFKu2x-r9m0/edit",
+  "sourceSha256": "13006af9b71a04de3a140a34e4669f1f42f7c8503b9563b7563234cc515359e8",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "734b0c2809e1619ef5cf33e2856e8077811f59daf98087606d05a106047ccbe0",
+  "sheetCell": "C6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "supermarket",
+      "zh": "超市",
+      "kind": "vocabulary",
+      "py": "chāo shì",
+      "hint": "苏珀马科特",
+      "sourcePage": 3
+    },
+    {
+      "en": "department store",
+      "zh": "百货商店",
+      "kind": "vocabulary",
+      "py": "bǎi huò shāng diàn",
+      "hint": "迪帕特门特",
+      "sourcePage": 3
+    },
+    {
+      "en": "convenience store",
+      "zh": "便利店",
+      "kind": "vocabulary",
+      "py": "biàn lì diàn",
+      "hint": "肯文尼恩斯",
+      "sourcePage": 3
+    },
+    {
+      "en": "pharmacy",
+      "zh": "药店",
+      "kind": "vocabulary",
+      "py": "yào diàn",
+      "hint": "法马西",
+      "sourcePage": 4
+    },
+    {
+      "en": "bakery",
+      "zh": "面包店",
+      "kind": "vocabulary",
+      "py": "miàn bāo diàn",
+      "hint": "贝克瑞",
+      "sourcePage": 4
+    },
+    {
+      "en": "butcher shop",
+      "zh": "肉店",
+      "kind": "vocabulary",
+      "py": "ròu diàn",
+      "hint": "布切尔",
+      "sourcePage": 4
+    },
+    {
+      "en": "bookstore",
+      "zh": "书店",
+      "kind": "vocabulary",
+      "py": "shū diàn",
+      "hint": "布克斯多尔",
+      "sourcePage": 5
+    },
+    {
+      "en": "shoe store",
+      "zh": "鞋店",
+      "kind": "vocabulary",
+      "py": "xié diàn",
+      "hint": "秀斯多尔",
+      "sourcePage": 5
+    },
+    {
+      "en": "electronics store",
+      "zh": "电子产品店",
+      "kind": "vocabulary",
+      "py": "diàn zǐ chǎn pǐn diàn",
+      "hint": "伊莱克特罗尼克斯",
+      "sourcePage": 5
+    },
+    {
+      "en": "hardware store",
+      "zh": "五金店",
+      "kind": "vocabulary",
+      "py": "wǔ jīn diàn",
+      "hint": "哈德维尔",
+      "sourcePage": 6
+    },
+    {
+      "en": "shopping mall",
+      "zh": "商场",
+      "kind": "vocabulary",
+      "py": "shāng chǎng",
+      "hint": "摩尔",
+      "sourcePage": 6
+    },
+    {
+      "en": "boutique",
+      "zh": "精品店",
+      "kind": "vocabulary",
+      "py": "jīng pǐn diàn",
+      "hint": "布提克",
+      "sourcePage": 6
+    },
+    {
+      "en": "farmers market",
+      "zh": "农贸市场",
+      "kind": "vocabulary",
+      "py": "nóng mào shì chǎng",
+      "hint": "法默斯马科特",
+      "sourcePage": 7
+    },
+    {
+      "en": "flower shop",
+      "zh": "花店",
+      "kind": "vocabulary",
+      "py": "huā diàn",
+      "hint": "弗劳尔",
+      "sourcePage": 7
+    },
+    {
+      "en": "jewelry store",
+      "zh": "珠宝店",
+      "kind": "vocabulary",
+      "py": "zhū bǎo diàn",
+      "hint": "珠尔瑞",
+      "sourcePage": 7
+    },
+    {
+      "en": "shopping cart",
+      "zh": "购物车",
+      "kind": "vocabulary",
+      "py": "gòu wù chē",
+      "hint": "卡特",
+      "sourcePage": 9
+    },
+    {
+      "en": "basket",
+      "zh": "篮子",
+      "kind": "vocabulary",
+      "py": "lán zi",
+      "hint": "巴斯基特",
+      "sourcePage": 9
+    },
+    {
+      "en": "aisle",
+      "zh": "过道",
+      "kind": "vocabulary",
+      "py": "guò dào",
+      "hint": "艾尔了",
+      "sourcePage": 9
+    },
+    {
+      "en": "cashier",
+      "zh": "收银员",
+      "kind": "vocabulary",
+      "py": "shōu yín yuán",
+      "hint": "卡什尔",
+      "sourcePage": 10
+    },
+    {
+      "en": "checkout",
+      "zh": "收银台",
+      "kind": "vocabulary",
+      "py": "shōu yín tái",
+      "hint": "切克奥特",
+      "sourcePage": 10
+    },
+    {
+      "en": "receipt",
+      "zh": "小票",
+      "kind": "vocabulary",
+      "py": "xiǎo piào",
+      "hint": "瑞西特",
+      "sourcePage": 10
+    },
+    {
+      "en": "discount",
+      "zh": "折扣",
+      "kind": "vocabulary",
+      "py": "zhé kòu",
+      "hint": "迪斯考特",
+      "sourcePage": 11
+    },
+    {
+      "en": "price tag",
+      "zh": "价格标签",
+      "kind": "vocabulary",
+      "py": "jià gé biāo qiān",
+      "hint": "普莱斯泰格",
+      "sourcePage": 11
+    },
+    {
+      "en": "expiration date",
+      "zh": "保质期",
+      "kind": "vocabulary",
+      "py": "bǎo zhì qī",
+      "hint": "埃克斯派瑞森",
+      "sourcePage": 11
+    },
+    {
+      "en": "produce",
+      "zh": "生鲜区",
+      "kind": "vocabulary",
+      "py": "shēng xiān qū",
+      "hint": "普罗杜斯",
+      "sourcePage": 12
+    },
+    {
+      "en": "dairy",
+      "zh": "乳制品",
+      "kind": "vocabulary",
+      "py": "rǔ zhì pǐn",
+      "hint": "戴瑞",
+      "sourcePage": 12
+    },
+    {
+      "en": "frozen food",
+      "zh": "冷冻食品",
+      "kind": "vocabulary",
+      "py": "lěng dòng shí pǐn",
+      "hint": "弗罗森",
+      "sourcePage": 12
+    },
+    {
+      "en": "checkout line",
+      "zh": "结账队",
+      "kind": "vocabulary",
+      "py": "jié zhàng duì",
+      "hint": "莱恩",
+      "sourcePage": 13
+    },
+    {
+      "en": "plastic bag",
+      "zh": "塑料袋",
+      "kind": "vocabulary",
+      "py": "sù liào dài",
+      "hint": "普拉斯提克",
+      "sourcePage": 13
+    },
+    {
+      "en": "member card",
+      "zh": "会员卡",
+      "kind": "vocabulary",
+      "py": "huì yuán kǎ",
+      "hint": "麦姆伯卡",
+      "sourcePage": 13
+    },
+    {
+      "en": "shirt",
+      "zh": "衬衫",
+      "kind": "vocabulary",
+      "py": "chèn shān",
+      "hint": "舍特",
+      "sourcePage": 15
+    },
+    {
+      "en": "pants",
+      "zh": "裤子",
+      "kind": "vocabulary",
+      "py": "kù zi",
+      "hint": "潘茨",
+      "sourcePage": 15
+    },
+    {
+      "en": "dress",
+      "zh": "连衣裙",
+      "kind": "vocabulary",
+      "py": "lián yī qún",
+      "hint": "德瑞斯",
+      "sourcePage": 15
+    },
+    {
+      "en": "jacket",
+      "zh": "夹克",
+      "kind": "vocabulary",
+      "py": "jiā kè",
+      "hint": "加克特",
+      "sourcePage": 16
+    },
+    {
+      "en": "skirt",
+      "zh": "裙子",
+      "kind": "vocabulary",
+      "py": "qún zi",
+      "hint": "斯克特",
+      "sourcePage": 16
+    },
+    {
+      "en": "sweater",
+      "zh": "毛衣",
+      "kind": "vocabulary",
+      "py": "máo yī",
+      "hint": "斯维特尔",
+      "sourcePage": 16
+    },
+    {
+      "en": "jeans",
+      "zh": "牛仔裤",
+      "kind": "vocabulary",
+      "py": "niú zǎi kù",
+      "hint": "金斯",
+      "sourcePage": 17
+    },
+    {
+      "en": "socks",
+      "zh": "袜子",
+      "kind": "vocabulary",
+      "py": "wà zi",
+      "hint": "萨克斯",
+      "sourcePage": 17
+    },
+    {
+      "en": "shoes",
+      "zh": "鞋子",
+      "kind": "vocabulary",
+      "py": "xié zi",
+      "hint": "舒兹",
+      "sourcePage": 17
+    },
+    {
+      "en": "coat",
+      "zh": "大衣",
+      "kind": "vocabulary",
+      "py": "dà yī",
+      "hint": "科特",
+      "sourcePage": 18
+    },
+    {
+      "en": "hat",
+      "zh": "帽子",
+      "kind": "vocabulary",
+      "py": "mào zi",
+      "hint": "哈特",
+      "sourcePage": 18
+    },
+    {
+      "en": "scarf",
+      "zh": "围巾",
+      "kind": "vocabulary",
+      "py": "wéi jīn",
+      "hint": "斯卡夫",
+      "sourcePage": 18
+    },
+    {
+      "en": "gloves",
+      "zh": "手套",
+      "kind": "vocabulary",
+      "py": "shǒu tào",
+      "hint": "格拉夫斯",
+      "sourcePage": 19
+    },
+    {
+      "en": "underwear",
+      "zh": "内衣",
+      "kind": "vocabulary",
+      "py": "nèi yī",
+      "hint": "安德维尔",
+      "sourcePage": 19
+    },
+    {
+      "en": "belt",
+      "zh": "皮带",
+      "kind": "vocabulary",
+      "py": "pí dài",
+      "hint": "贝尔特",
+      "sourcePage": 19
+    },
+    {
+      "en": "How much does this cost?",
+      "zh": "这个多少钱？",
+      "kind": "phrase",
+      "py": "zhè ge duō shǎo qián",
+      "hint": "好马池 达兹 迪斯 考斯特",
+      "sourcePage": 21
+    },
+    {
+      "en": "Do you have this in a different size?",
+      "zh": "这个有别的尺码吗？",
+      "kind": "phrase",
+      "py": "zhè ge yǒu bié de chǐ mǎ ma",
+      "hint": "度尤 哈夫 迪斯 因 阿 迪佛伦特 赛兹",
+      "sourcePage": 22
+    },
+    {
+      "en": "Can I try this on?",
+      "zh": "我可以试穿一下吗？",
+      "kind": "phrase",
+      "py": "wǒ kě yǐ shì chuān yí xià ma",
+      "hint": "坎爱 特莱 迪斯 昂",
+      "sourcePage": 23
+    },
+    {
+      "en": "Where is the fitting room?",
+      "zh": "试衣间在哪里？",
+      "kind": "phrase",
+      "py": "shì yī jiān zài nǎ lǐ",
+      "hint": "威尔 伊兹 泽 菲廷 入木",
+      "sourcePage": 24
+    },
+    {
+      "en": "Do you accept credit cards?",
+      "zh": "可以刷信用卡吗？",
+      "kind": "phrase",
+      "py": "kě yǐ shuā xìn yòng kǎ ma",
+      "hint": "度尤 阿克塞普特 克瑞迪特 卡兹",
+      "sourcePage": 25
+    },
+    {
+      "en": "I would like to return this.",
+      "zh": "我想退货。",
+      "kind": "phrase",
+      "py": "wǒ xiǎng tuì huò",
+      "hint": "爱 无得 莱克 图 瑞腾 迪斯",
+      "sourcePage": 26
+    },
+    {
+      "en": "Is this on sale?",
+      "zh": "这个打折吗？",
+      "kind": "phrase",
+      "py": "zhè ge dǎ zhé ma",
+      "hint": "伊兹 迪斯 昂 塞尔",
+      "sourcePage": 27
+    },
+    {
+      "en": "Can you give me a discount?",
+      "zh": "能便宜一点吗？",
+      "kind": "phrase",
+      "py": "néng pián yi yì diǎn ma",
+      "hint": "坎尤 吉夫 密 阿 迪斯考特",
+      "sourcePage": 28
+    },
+    {
+      "en": "Where can I find the checkout?",
+      "zh": "收银台在哪里？",
+      "kind": "phrase",
+      "py": "shōu yín tái zài nǎ lǐ",
+      "hint": "威尔 坎爱 凡德 泽 切克奥特",
+      "sourcePage": 29
+    },
+    {
+      "en": "Do you need a bag?",
+      "zh": "需要袋子吗？",
+      "kind": "phrase",
+      "py": "xū yào dài zi ma",
+      "hint": "度尤 尼德 阿 拜格",
+      "sourcePage": 30
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Shopping",
+        "zh": "购物"
+      },
+      "lines": [
+        {
+          "en": "Let's Go Shopping!",
+          "zh": "我们去购物吧！购物相关英语词汇（中级）",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "What We'll Cover",
+          "zh": "今天的内容",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "1. Types of stores — supermarket, pharmacy, mall, and more.",
+          "zh": "各种商店类型 —— 超市、药店、商场等等。",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "2. Supermarket vocabulary — carts, checkout, discounts, and sections.",
+          "zh": "超市词汇 —— 购物车、收银台、折扣、各区域名称。",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "3. Clothing items — what to look for in a clothing store.",
+          "zh": "衣服种类 —— 在服装店会用到的词汇。",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "4. Practice phrases you can use while shopping.",
+          "zh": "购物时可以用到的实用短语。",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Let's Go Shopping!",
+        "我们去购物吧！",
+        "Intermediate English Vocabulary for Shopping\n购物相关英语词汇（中级）",
+        "What We'll Cover  今天的内容",
+        "1. Types of stores — supermarket, pharmacy, mall, and more.\u000b    各种商店类型 —— 超市、药店、商场等等。\u000b2. Supermarket vocabulary — carts, checkout, discounts, and sections.\u000b    超市词汇 —— 购物车、收银台、折扣、各区域名称。\u000b3. Clothing items — what to look for in a clothing store.\u000b    衣服种类 —— 在服装店会用到的词汇。\u000b4. Practice phrases you can use while shopping.\u000b    购物时可以用到的实用短语。",
+        "1 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-26607e1015c1dcc21016c410.webp",
+          "alt": "购物：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "商店种类"
+      },
+      "lines": [
+        {
+          "en": "Types of Stores",
+          "zh": "商店种类",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "Where would you go to buy what you need?",
+          "zh": "你需要买东西时会去哪里？",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Types of Stores",
+        "商店种类",
+        "Where would you go to buy what you need?\n你需要买东西时会去哪里？",
+        "2 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bad788c2ca21493871505b43.webp",
+          "alt": "购物：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "超市"
+      },
+      "lines": [
+        {
+          "en": "supermarket",
+          "zh": "超市",
+          "kind": "vocabulary",
+          "py": "chāo shì",
+          "hint": "苏珀马科特"
+        },
+        {
+          "en": "department store",
+          "zh": "百货商店",
+          "kind": "vocabulary",
+          "py": "bǎi huò shāng diàn",
+          "hint": "迪帕特门特"
+        },
+        {
+          "en": "convenience store",
+          "zh": "便利店",
+          "kind": "vocabulary",
+          "py": "biàn lì diàn",
+          "hint": "肯文尼恩斯"
+        }
+      ],
+      "sourceTexts": [
+        "ST",
+        "Types of Stores  ·  Words 1–3 of 15",
+        "商店种类",
+        "supermarket",
+        "Meaning 意思",
+        "超市",
+        "chāo shì",
+        "Pronounce it like  发音近似",
+        "苏珀马科特",
+        "sū pò mǎ kē tè",
+        "department store",
+        "Meaning 意思",
+        "百货商店",
+        "bǎi huò shāng diàn",
+        "Pronounce it like  发音近似",
+        "迪帕特门特",
+        "dí pà tè mén tè",
+        "convenience store",
+        "Meaning 意思",
+        "便利店",
+        "biàn lì diàn",
+        "Pronounce it like  发音近似",
+        "肯文尼恩斯",
+        "kěn wén ní ēn sī",
+        "3 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bed438e86f96b32b3c81436a.webp",
+          "alt": "购物：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "药店"
+      },
+      "lines": [
+        {
+          "en": "pharmacy",
+          "zh": "药店",
+          "kind": "vocabulary",
+          "py": "yào diàn",
+          "hint": "法马西"
+        },
+        {
+          "en": "bakery",
+          "zh": "面包店",
+          "kind": "vocabulary",
+          "py": "miàn bāo diàn",
+          "hint": "贝克瑞"
+        },
+        {
+          "en": "butcher shop",
+          "zh": "肉店",
+          "kind": "vocabulary",
+          "py": "ròu diàn",
+          "hint": "布切尔"
+        }
+      ],
+      "sourceTexts": [
+        "ST",
+        "Types of Stores  ·  Words 4–6 of 15",
+        "商店种类",
+        "pharmacy",
+        "Meaning 意思",
+        "药店",
+        "yào diàn",
+        "Pronounce it like  发音近似",
+        "法马西",
+        "fǎ mǎ xī",
+        "bakery",
+        "Meaning 意思",
+        "面包店",
+        "miàn bāo diàn",
+        "Pronounce it like  发音近似",
+        "贝克瑞",
+        "bèi kè ruì",
+        "butcher shop",
+        "Meaning 意思",
+        "肉店",
+        "ròu diàn",
+        "Pronounce it like  发音近似",
+        "布切尔",
+        "bù qiè ěr",
+        "4 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5e3395bb51cd37413ac7d57f.webp",
+          "alt": "购物：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "书店"
+      },
+      "lines": [
+        {
+          "en": "bookstore",
+          "zh": "书店",
+          "kind": "vocabulary",
+          "py": "shū diàn",
+          "hint": "布克斯多尔"
+        },
+        {
+          "en": "shoe store",
+          "zh": "鞋店",
+          "kind": "vocabulary",
+          "py": "xié diàn",
+          "hint": "秀斯多尔"
+        },
+        {
+          "en": "electronics store",
+          "zh": "电子产品店",
+          "kind": "vocabulary",
+          "py": "diàn zǐ chǎn pǐn diàn",
+          "hint": "伊莱克特罗尼克斯"
+        }
+      ],
+      "sourceTexts": [
+        "ST",
+        "Types of Stores  ·  Words 7–9 of 15",
+        "商店种类",
+        "bookstore",
+        "Meaning 意思",
+        "书店",
+        "shū diàn",
+        "Pronounce it like  发音近似",
+        "布克斯多尔",
+        "bù kè sī duō ěr",
+        "shoe store",
+        "Meaning 意思",
+        "鞋店",
+        "xié diàn",
+        "Pronounce it like  发音近似",
+        "秀斯多尔",
+        "xiù sī duō ěr",
+        "electronics store",
+        "Meaning 意思",
+        "电子产品店",
+        "diàn zǐ chǎn pǐn diàn",
+        "Pronounce it like  发音近似",
+        "伊莱克特罗尼克斯",
+        "yī lái kè tè luó ní kè sī",
+        "5 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-775a08f730334806e1b1a407.webp",
+          "alt": "购物：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "五金店"
+      },
+      "lines": [
+        {
+          "en": "hardware store",
+          "zh": "五金店",
+          "kind": "vocabulary",
+          "py": "wǔ jīn diàn",
+          "hint": "哈德维尔"
+        },
+        {
+          "en": "shopping mall",
+          "zh": "商场",
+          "kind": "vocabulary",
+          "py": "shāng chǎng",
+          "hint": "摩尔"
+        },
+        {
+          "en": "boutique",
+          "zh": "精品店",
+          "kind": "vocabulary",
+          "py": "jīng pǐn diàn",
+          "hint": "布提克"
+        }
+      ],
+      "sourceTexts": [
+        "ST",
+        "Types of Stores  ·  Words 10–12 of 15",
+        "商店种类",
+        "hardware store",
+        "Meaning 意思",
+        "五金店",
+        "wǔ jīn diàn",
+        "Pronounce it like  发音近似",
+        "哈德维尔",
+        "hā dé wéi ěr",
+        "shopping mall",
+        "Meaning 意思",
+        "商场",
+        "shāng chǎng",
+        "Pronounce it like  发音近似",
+        "摩尔",
+        "mó ěr",
+        "boutique",
+        "Meaning 意思",
+        "精品店",
+        "jīng pǐn diàn",
+        "Pronounce it like  发音近似",
+        "布提克",
+        "bù tí kè",
+        "6 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-59c40f1b2448314f51b6fff1.webp",
+          "alt": "购物：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "农贸市场"
+      },
+      "lines": [
+        {
+          "en": "farmers market",
+          "zh": "农贸市场",
+          "kind": "vocabulary",
+          "py": "nóng mào shì chǎng",
+          "hint": "法默斯马科特"
+        },
+        {
+          "en": "flower shop",
+          "zh": "花店",
+          "kind": "vocabulary",
+          "py": "huā diàn",
+          "hint": "弗劳尔"
+        },
+        {
+          "en": "jewelry store",
+          "zh": "珠宝店",
+          "kind": "vocabulary",
+          "py": "zhū bǎo diàn",
+          "hint": "珠尔瑞"
+        }
+      ],
+      "sourceTexts": [
+        "ST",
+        "Types of Stores  ·  Words 13–15 of 15",
+        "商店种类",
+        "farmers market",
+        "Meaning 意思",
+        "农贸市场",
+        "nóng mào shì chǎng",
+        "Pronounce it like  发音近似",
+        "法默斯马科特",
+        "fǎ mò sī mǎ kē tè",
+        "flower shop",
+        "Meaning 意思",
+        "花店",
+        "huā diàn",
+        "Pronounce it like  发音近似",
+        "弗劳尔",
+        "fú láo ěr",
+        "jewelry store",
+        "Meaning 意思",
+        "珠宝店",
+        "zhū bǎo diàn",
+        "Pronounce it like  发音近似",
+        "珠尔瑞",
+        "zhū ěr ruì",
+        "7 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3d4ec0532bea5de9bb42478b.webp",
+          "alt": "购物：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "超市里面"
+      },
+      "lines": [
+        {
+          "en": "Inside the Supermarket",
+          "zh": "超市里面",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "Vocabulary for a typical grocery trip.",
+          "zh": "日常超市购物会用到的词汇。",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Inside the Supermarket",
+        "超市里面",
+        "Vocabulary for a typical grocery trip.\n日常超市购物会用到的词汇。",
+        "8 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3e4ac04c80c77b3a2e2d856b.webp",
+          "alt": "购物：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "购物车"
+      },
+      "lines": [
+        {
+          "en": "shopping cart",
+          "zh": "购物车",
+          "kind": "vocabulary",
+          "py": "gòu wù chē",
+          "hint": "卡特"
+        },
+        {
+          "en": "basket",
+          "zh": "篮子",
+          "kind": "vocabulary",
+          "py": "lán zi",
+          "hint": "巴斯基特"
+        },
+        {
+          "en": "aisle",
+          "zh": "过道",
+          "kind": "vocabulary",
+          "py": "guò dào",
+          "hint": "艾尔了"
+        }
+      ],
+      "sourceTexts": [
+        "SM",
+        "Supermarket Vocabulary  ·  Words 1–3 of 15",
+        "超市词汇",
+        "shopping cart",
+        "Meaning 意思",
+        "购物车",
+        "gòu wù chē",
+        "Pronounce it like  发音近似",
+        "卡特",
+        "kǎ tè",
+        "basket",
+        "Meaning 意思",
+        "篮子",
+        "lán zi",
+        "Pronounce it like  发音近似",
+        "巴斯基特",
+        "bā sī jī tè",
+        "aisle",
+        "Meaning 意思",
+        "过道",
+        "guò dào",
+        "Pronounce it like  发音近似",
+        "艾尔了",
+        "ài ěr",
+        "9 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ba8dd01b34ada3d543b3f8fc.webp",
+          "alt": "购物：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "收银员"
+      },
+      "lines": [
+        {
+          "en": "cashier",
+          "zh": "收银员",
+          "kind": "vocabulary",
+          "py": "shōu yín yuán",
+          "hint": "卡什尔"
+        },
+        {
+          "en": "checkout",
+          "zh": "收银台",
+          "kind": "vocabulary",
+          "py": "shōu yín tái",
+          "hint": "切克奥特"
+        },
+        {
+          "en": "receipt",
+          "zh": "小票",
+          "kind": "vocabulary",
+          "py": "xiǎo piào",
+          "hint": "瑞西特"
+        }
+      ],
+      "sourceTexts": [
+        "SM",
+        "Supermarket Vocabulary  ·  Words 4–6 of 15",
+        "超市词汇",
+        "cashier",
+        "Meaning 意思",
+        "收银员",
+        "shōu yín yuán",
+        "Pronounce it like  发音近似",
+        "卡什尔",
+        "kǎ shí ěr",
+        "checkout",
+        "Meaning 意思",
+        "收银台",
+        "shōu yín tái",
+        "Pronounce it like  发音近似",
+        "切克奥特",
+        "qiè kè ào tè",
+        "receipt",
+        "Meaning 意思",
+        "小票",
+        "xiǎo piào",
+        "Pronounce it like  发音近似",
+        "瑞西特",
+        "ruì xī tè",
+        "10 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e0b5f5adea402eb8fdf2931b.webp",
+          "alt": "购物：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "折扣"
+      },
+      "lines": [
+        {
+          "en": "discount",
+          "zh": "折扣",
+          "kind": "vocabulary",
+          "py": "zhé kòu",
+          "hint": "迪斯考特"
+        },
+        {
+          "en": "price tag",
+          "zh": "价格标签",
+          "kind": "vocabulary",
+          "py": "jià gé biāo qiān",
+          "hint": "普莱斯泰格"
+        },
+        {
+          "en": "expiration date",
+          "zh": "保质期",
+          "kind": "vocabulary",
+          "py": "bǎo zhì qī",
+          "hint": "埃克斯派瑞森"
+        }
+      ],
+      "sourceTexts": [
+        "SM",
+        "Supermarket Vocabulary  ·  Words 7–9 of 15",
+        "超市词汇",
+        "discount",
+        "Meaning 意思",
+        "折扣",
+        "zhé kòu",
+        "Pronounce it like  发音近似",
+        "迪斯考特",
+        "dí sī kǎo tè",
+        "price tag",
+        "Meaning 意思",
+        "价格标签",
+        "jià gé biāo qiān",
+        "Pronounce it like  发音近似",
+        "普莱斯泰格",
+        "pǔ lái sī tài gé",
+        "expiration date",
+        "Meaning 意思",
+        "保质期",
+        "bǎo zhì qī",
+        "Pronounce it like  发音近似",
+        "埃克斯派瑞森",
+        "āi kè sī pài ruì sēn",
+        "11 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-752c2fd8bf0231e973e7874f.webp",
+          "alt": "购物：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "生鲜区"
+      },
+      "lines": [
+        {
+          "en": "produce",
+          "zh": "生鲜区",
+          "kind": "vocabulary",
+          "py": "shēng xiān qū",
+          "hint": "普罗杜斯"
+        },
+        {
+          "en": "dairy",
+          "zh": "乳制品",
+          "kind": "vocabulary",
+          "py": "rǔ zhì pǐn",
+          "hint": "戴瑞"
+        },
+        {
+          "en": "frozen food",
+          "zh": "冷冻食品",
+          "kind": "vocabulary",
+          "py": "lěng dòng shí pǐn",
+          "hint": "弗罗森"
+        }
+      ],
+      "sourceTexts": [
+        "SM",
+        "Supermarket Vocabulary  ·  Words 10–12 of 15",
+        "超市词汇",
+        "produce",
+        "Meaning 意思",
+        "生鲜区",
+        "shēng xiān qū",
+        "Pronounce it like  发音近似",
+        "普罗杜斯",
+        "pǔ luó dù sī",
+        "dairy",
+        "Meaning 意思",
+        "乳制品",
+        "rǔ zhì pǐn",
+        "Pronounce it like  发音近似",
+        "戴瑞",
+        "dài ruì",
+        "frozen food",
+        "Meaning 意思",
+        "冷冻食品",
+        "lěng dòng shí pǐn",
+        "Pronounce it like  发音近似",
+        "弗罗森",
+        "fú luó sēn",
+        "12 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9eec6ab2d43ec9639b102e80.webp",
+          "alt": "购物：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "结账队"
+      },
+      "lines": [
+        {
+          "en": "checkout line",
+          "zh": "结账队",
+          "kind": "vocabulary",
+          "py": "jié zhàng duì",
+          "hint": "莱恩"
+        },
+        {
+          "en": "plastic bag",
+          "zh": "塑料袋",
+          "kind": "vocabulary",
+          "py": "sù liào dài",
+          "hint": "普拉斯提克"
+        },
+        {
+          "en": "member card",
+          "zh": "会员卡",
+          "kind": "vocabulary",
+          "py": "huì yuán kǎ",
+          "hint": "麦姆伯卡"
+        }
+      ],
+      "sourceTexts": [
+        "SM",
+        "Supermarket Vocabulary  ·  Words 13–15 of 15",
+        "超市词汇",
+        "checkout line",
+        "Meaning 意思",
+        "结账队",
+        "jié zhàng duì",
+        "Pronounce it like  发音近似",
+        "莱恩",
+        "lái ēn",
+        "plastic bag",
+        "Meaning 意思",
+        "塑料袋",
+        "sù liào dài",
+        "Pronounce it like  发音近似",
+        "普拉斯提克",
+        "pǔ lā sī tí kè",
+        "member card",
+        "Meaning 意思",
+        "会员卡",
+        "huì yuán kǎ",
+        "Pronounce it like  发音近似",
+        "麦姆伯卡",
+        "mài mǔ bó kǎ",
+        "13 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-49d19413fe95ac42aa6d7ce9.webp",
+          "alt": "购物：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "衣服种类"
+      },
+      "lines": [
+        {
+          "en": "Clothing Items",
+          "zh": "衣服种类",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "What to look for at a clothing store.",
+          "zh": "在服装店会用到的词汇。",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Clothing Items",
+        "衣服种类",
+        "What to look for at a clothing store.\n在服装店会用到的词汇。",
+        "14 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-864d102c1d3e01a30e712498.webp",
+          "alt": "购物：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "衬衫"
+      },
+      "lines": [
+        {
+          "en": "shirt",
+          "zh": "衬衫",
+          "kind": "vocabulary",
+          "py": "chèn shān",
+          "hint": "舍特"
+        },
+        {
+          "en": "pants",
+          "zh": "裤子",
+          "kind": "vocabulary",
+          "py": "kù zi",
+          "hint": "潘茨"
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙",
+          "kind": "vocabulary",
+          "py": "lián yī qún",
+          "hint": "德瑞斯"
+        }
+      ],
+      "sourceTexts": [
+        "CL",
+        "Clothing Items  ·  Words 1–3 of 15",
+        "衣服种类",
+        "shirt",
+        "Meaning 意思",
+        "衬衫",
+        "chèn shān",
+        "Pronounce it like  发音近似",
+        "舍特",
+        "shě tè",
+        "pants",
+        "Meaning 意思",
+        "裤子",
+        "kù zi",
+        "Pronounce it like  发音近似",
+        "潘茨",
+        "pān cí",
+        "dress",
+        "Meaning 意思",
+        "连衣裙",
+        "lián yī qún",
+        "Pronounce it like  发音近似",
+        "德瑞斯",
+        "dé ruì sī",
+        "15 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-098dd01c541d337887ad9084.webp",
+          "alt": "购物：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "夹克"
+      },
+      "lines": [
+        {
+          "en": "jacket",
+          "zh": "夹克",
+          "kind": "vocabulary",
+          "py": "jiā kè",
+          "hint": "加克特"
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子",
+          "kind": "vocabulary",
+          "py": "qún zi",
+          "hint": "斯克特"
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣",
+          "kind": "vocabulary",
+          "py": "máo yī",
+          "hint": "斯维特尔"
+        }
+      ],
+      "sourceTexts": [
+        "CL",
+        "Clothing Items  ·  Words 4–6 of 15",
+        "衣服种类",
+        "jacket",
+        "Meaning 意思",
+        "夹克",
+        "jiā kè",
+        "Pronounce it like  发音近似",
+        "加克特",
+        "jiā kè tè",
+        "skirt",
+        "Meaning 意思",
+        "裙子",
+        "qún zi",
+        "Pronounce it like  发音近似",
+        "斯克特",
+        "sī kè tè",
+        "sweater",
+        "Meaning 意思",
+        "毛衣",
+        "máo yī",
+        "Pronounce it like  发音近似",
+        "斯维特尔",
+        "sī wéi tè ěr",
+        "16 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2f4bfdb5ff34e3a9ef784a0f.webp",
+          "alt": "购物：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "牛仔裤"
+      },
+      "lines": [
+        {
+          "en": "jeans",
+          "zh": "牛仔裤",
+          "kind": "vocabulary",
+          "py": "niú zǎi kù",
+          "hint": "金斯"
+        },
+        {
+          "en": "socks",
+          "zh": "袜子",
+          "kind": "vocabulary",
+          "py": "wà zi",
+          "hint": "萨克斯"
+        },
+        {
+          "en": "shoes",
+          "zh": "鞋子",
+          "kind": "vocabulary",
+          "py": "xié zi",
+          "hint": "舒兹"
+        }
+      ],
+      "sourceTexts": [
+        "CL",
+        "Clothing Items  ·  Words 7–9 of 15",
+        "衣服种类",
+        "jeans",
+        "Meaning 意思",
+        "牛仔裤",
+        "niú zǎi kù",
+        "Pronounce it like  发音近似",
+        "金斯",
+        "jīn sī",
+        "socks",
+        "Meaning 意思",
+        "袜子",
+        "wà zi",
+        "Pronounce it like  发音近似",
+        "萨克斯",
+        "sà kè sī",
+        "shoes",
+        "Meaning 意思",
+        "鞋子",
+        "xié zi",
+        "Pronounce it like  发音近似",
+        "舒兹",
+        "shū zī",
+        "17 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-cdc85e6a7ffc9ce8f114b2da.webp",
+          "alt": "购物：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "大衣"
+      },
+      "lines": [
+        {
+          "en": "coat",
+          "zh": "大衣",
+          "kind": "vocabulary",
+          "py": "dà yī",
+          "hint": "科特"
+        },
+        {
+          "en": "hat",
+          "zh": "帽子",
+          "kind": "vocabulary",
+          "py": "mào zi",
+          "hint": "哈特"
+        },
+        {
+          "en": "scarf",
+          "zh": "围巾",
+          "kind": "vocabulary",
+          "py": "wéi jīn",
+          "hint": "斯卡夫"
+        }
+      ],
+      "sourceTexts": [
+        "CL",
+        "Clothing Items  ·  Words 10–12 of 15",
+        "衣服种类",
+        "coat",
+        "Meaning 意思",
+        "大衣",
+        "dà yī",
+        "Pronounce it like  发音近似",
+        "科特",
+        "kē tè",
+        "hat",
+        "Meaning 意思",
+        "帽子",
+        "mào zi",
+        "Pronounce it like  发音近似",
+        "哈特",
+        "hā tè",
+        "scarf",
+        "Meaning 意思",
+        "围巾",
+        "wéi jīn",
+        "Pronounce it like  发音近似",
+        "斯卡夫",
+        "sī kǎ fū",
+        "18 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-162c05b758827073bcab3958.webp",
+          "alt": "购物：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "手套"
+      },
+      "lines": [
+        {
+          "en": "gloves",
+          "zh": "手套",
+          "kind": "vocabulary",
+          "py": "shǒu tào",
+          "hint": "格拉夫斯"
+        },
+        {
+          "en": "underwear",
+          "zh": "内衣",
+          "kind": "vocabulary",
+          "py": "nèi yī",
+          "hint": "安德维尔"
+        },
+        {
+          "en": "belt",
+          "zh": "皮带",
+          "kind": "vocabulary",
+          "py": "pí dài",
+          "hint": "贝尔特"
+        }
+      ],
+      "sourceTexts": [
+        "CL",
+        "Clothing Items  ·  Words 13–15 of 15",
+        "衣服种类",
+        "gloves",
+        "Meaning 意思",
+        "手套",
+        "shǒu tào",
+        "Pronounce it like  发音近似",
+        "格拉夫斯",
+        "gé lā fū sī",
+        "underwear",
+        "Meaning 意思",
+        "内衣",
+        "nèi yī",
+        "Pronounce it like  发音近似",
+        "安德维尔",
+        "ān dé wéi ěr",
+        "belt",
+        "Meaning 意思",
+        "皮带",
+        "pí dài",
+        "Pronounce it like  发音近似",
+        "贝尔特",
+        "bèi ěr tè",
+        "19 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3c41b1bbe43181a72e769ac6.webp",
+          "alt": "购物：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "现在我们来练习短语！"
+      },
+      "lines": [
+        {
+          "en": "Now Let's Practice Phrases!",
+          "zh": "现在我们来练习短语！",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "Ten useful phrases for real shopping situations.",
+          "zh": "十句购物时用得上的实用短语。",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Now Let's Practice Phrases!",
+        "现在我们来练习短语！",
+        "Ten useful phrases for real shopping situations.\n十句购物时用得上的实用短语。",
+        "20 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-24dcea4c464ed9de3e05732d.webp",
+          "alt": "购物：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "这个多少钱？"
+      },
+      "lines": [
+        {
+          "en": "How much does this cost?",
+          "zh": "这个多少钱？",
+          "kind": "phrase",
+          "py": "zhè ge duō shǎo qián",
+          "hint": "好马池 达兹 迪斯 考斯特"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 1 OF 10   短语 1 / 10",
+        "How much does this cost?",
+        "Meaning  意思",
+        "这个多少钱？",
+        "zhè ge duō shǎo qián",
+        "Pronounce it like this  发音近似",
+        "好马池 达兹 迪斯 考斯特",
+        "hǎo mǎ qí dá zī dí sī kǎo sī tè",
+        "Topic   主题：",
+        "Prices 价格",
+        "21 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f20d04c19b6a7b6643fd0fb2.webp",
+          "alt": "购物：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "这个有别的尺码吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you have this in a different size?",
+          "zh": "这个有别的尺码吗？",
+          "kind": "phrase",
+          "py": "zhè ge yǒu bié de chǐ mǎ ma",
+          "hint": "度尤 哈夫 迪斯 因 阿 迪佛伦特 赛兹"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 2 OF 10   短语 2 / 10",
+        "Do you have this in a different size?",
+        "Meaning  意思",
+        "这个有别的尺码吗？",
+        "zhè ge yǒu bié de chǐ mǎ ma",
+        "Pronounce it like this  发音近似",
+        "度尤 哈夫 迪斯 因 阿 迪佛伦特 赛兹",
+        "dù yóu hā fū dí sī yīn ā dí fó lún tè sài zī",
+        "Topic   主题：",
+        "Clothing 服装",
+        "22 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ab54d12237f92e26bf6e2da7.webp",
+          "alt": "购物：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "我可以试穿一下吗？"
+      },
+      "lines": [
+        {
+          "en": "Can I try this on?",
+          "zh": "我可以试穿一下吗？",
+          "kind": "phrase",
+          "py": "wǒ kě yǐ shì chuān yí xià ma",
+          "hint": "坎爱 特莱 迪斯 昂"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 3 OF 10   短语 3 / 10",
+        "Can I try this on?",
+        "Meaning  意思",
+        "我可以试穿一下吗？",
+        "wǒ kě yǐ shì chuān yí xià ma",
+        "Pronounce it like this  发音近似",
+        "坎爱 特莱 迪斯 昂",
+        "kǎn ài tè lái dí sī áng",
+        "Topic   主题：",
+        "Clothing 服装",
+        "23 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8ef801afe96326cb97ab8799.webp",
+          "alt": "购物：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "试衣间在哪里？"
+      },
+      "lines": [
+        {
+          "en": "Where is the fitting room?",
+          "zh": "试衣间在哪里？",
+          "kind": "phrase",
+          "py": "shì yī jiān zài nǎ lǐ",
+          "hint": "威尔 伊兹 泽 菲廷 入木"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 4 OF 10   短语 4 / 10",
+        "Where is the fitting room?",
+        "Meaning  意思",
+        "试衣间在哪里？",
+        "shì yī jiān zài nǎ lǐ",
+        "Pronounce it like this  发音近似",
+        "威尔 伊兹 泽 菲廷 入木",
+        "wéi ěr yī zī zé fēi tíng rù mù",
+        "Topic   主题：",
+        "Fitting Room 试衣间",
+        "24 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-91dcb5cd7be3a33925be62c8.webp",
+          "alt": "购物：原课件第24页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "可以刷信用卡吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you accept credit cards?",
+          "zh": "可以刷信用卡吗？",
+          "kind": "phrase",
+          "py": "kě yǐ shuā xìn yòng kǎ ma",
+          "hint": "度尤 阿克塞普特 克瑞迪特 卡兹"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 5 OF 10   短语 5 / 10",
+        "Do you accept credit cards?",
+        "Meaning  意思",
+        "可以刷信用卡吗？",
+        "kě yǐ shuā xìn yòng kǎ ma",
+        "Pronounce it like this  发音近似",
+        "度尤 阿克塞普特 克瑞迪特 卡兹",
+        "dù yóu ā kè sāi pǔ tè kè ruì dí tè kǎ zī",
+        "Topic   主题：",
+        "Payment 付款",
+        "25 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-874bd9796da6e83601f00970.webp",
+          "alt": "购物：原课件第25页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "我想退货。"
+      },
+      "lines": [
+        {
+          "en": "I would like to return this.",
+          "zh": "我想退货。",
+          "kind": "phrase",
+          "py": "wǒ xiǎng tuì huò",
+          "hint": "爱 无得 莱克 图 瑞腾 迪斯"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 6 OF 10   短语 6 / 10",
+        "I would like to return this.",
+        "Meaning  意思",
+        "我想退货。",
+        "wǒ xiǎng tuì huò",
+        "Pronounce it like this  发音近似",
+        "爱 无得 莱克 图 瑞腾 迪斯",
+        "ài wú dé lái kè tú ruì téng dí sī",
+        "Topic   主题：",
+        "Returns 退货",
+        "26 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-13933f25d5e3e7ec0b6e6b71.webp",
+          "alt": "购物：原课件第26页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "这个打折吗？"
+      },
+      "lines": [
+        {
+          "en": "Is this on sale?",
+          "zh": "这个打折吗？",
+          "kind": "phrase",
+          "py": "zhè ge dǎ zhé ma",
+          "hint": "伊兹 迪斯 昂 塞尔"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 7 OF 10   短语 7 / 10",
+        "Is this on sale?",
+        "Meaning  意思",
+        "这个打折吗？",
+        "zhè ge dǎ zhé ma",
+        "Pronounce it like this  发音近似",
+        "伊兹 迪斯 昂 塞尔",
+        "yī zī dí sī áng sài ěr",
+        "Topic   主题：",
+        "Discount 折扣",
+        "27 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1a9da826b16798c6e9897679.webp",
+          "alt": "购物：原课件第27页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "能便宜一点吗？"
+      },
+      "lines": [
+        {
+          "en": "Can you give me a discount?",
+          "zh": "能便宜一点吗？",
+          "kind": "phrase",
+          "py": "néng pián yi yì diǎn ma",
+          "hint": "坎尤 吉夫 密 阿 迪斯考特"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 8 OF 10   短语 8 / 10",
+        "Can you give me a discount?",
+        "Meaning  意思",
+        "能便宜一点吗？",
+        "néng pián yi yì diǎn ma",
+        "Pronounce it like this  发音近似",
+        "坎尤 吉夫 密 阿 迪斯考特",
+        "kǎn yóu jí fū mì ā dí sī kǎo tè",
+        "Topic   主题：",
+        "Discount 折扣",
+        "28 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-759158c944c16896f30ee1ac.webp",
+          "alt": "购物：原课件第28页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 29,
+      "kind": "activity",
+      "head": {
+        "zh": "收银台在哪里？"
+      },
+      "lines": [
+        {
+          "en": "Where can I find the checkout?",
+          "zh": "收银台在哪里？",
+          "kind": "phrase",
+          "py": "shōu yín tái zài nǎ lǐ",
+          "hint": "威尔 坎爱 凡德 泽 切克奥特"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 9 OF 10   短语 9 / 10",
+        "Where can I find the checkout?",
+        "Meaning  意思",
+        "收银台在哪里？",
+        "shōu yín tái zài nǎ lǐ",
+        "Pronounce it like this  发音近似",
+        "威尔 坎爱 凡德 泽 切克奥特",
+        "wéi ěr kǎn ài fán dé zé qiè kè ào tè",
+        "Topic   主题：",
+        "Checkout 收银台",
+        "29 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-401aa07a9c2e0be896ac5823.webp",
+          "alt": "购物：原课件第29页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 30,
+      "kind": "activity",
+      "head": {
+        "zh": "需要袋子吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you need a bag?",
+          "zh": "需要袋子吗？",
+          "kind": "phrase",
+          "py": "xū yào dài zi ma",
+          "hint": "度尤 尼德 阿 拜格"
+        }
+      ],
+      "sourceTexts": [
+        "PHRASE 10 OF 10   短语 10 / 10",
+        "Do you need a bag?",
+        "Meaning  意思",
+        "需要袋子吗？",
+        "xū yào dài zi ma",
+        "Pronounce it like this  发音近似",
+        "度尤 尼德 阿 拜格",
+        "dù yóu ní dé ā bài gé",
+        "Topic   主题：",
+        "Checkout 收银台",
+        "30 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-55814af40ee2b4513e4e2af5.webp",
+          "alt": "购物：原课件第30页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 31,
+      "kind": "activity",
+      "head": {
+        "zh": "购物愉快！"
+      },
+      "lines": [
+        {
+          "en": "Happy Shopping!",
+          "zh": "购物愉快！",
+          "py": "",
+          "practice": false
+        },
+        {
+          "en": "Try using these words next time you go shopping.",
+          "zh": "下次购物时试着用一用这些词吧。",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Happy Shopping!",
+        "购物愉快！",
+        "Try using these words next time you go shopping.\n下次购物时试着用一用这些词吧。",
+        "31 / 31"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5362aefbb67878c610587d18.webp",
+          "alt": "购物：原课件第31页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

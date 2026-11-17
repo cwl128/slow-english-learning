@@ -1,0 +1,1078 @@
+{
+  "id": "i26f-doctor5",
+  "number": 5,
+  "title": "第5课 · 看医生与药房",
+  "name": "看医生与药房",
+  "titleEn": "At the Doctor and Pharmacy",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 19,
+  "itemCount": 36,
+  "data": "courses/i26f-doctor5.json",
+  "download": "docs/i26f-doctor5.pptx",
+  "downloadBytes": 3473923,
+  "sourceUrl": "https://docs.google.com/presentation/d/1oTQYLj5AmokkZB1aPeev1Vf9tdWXwc4CcS7cXPUD7VU/edit",
+  "sourceSha256": "50bc29de6e2f49863bd700f6a44c7cbae5ec7cf65bc922deae7c56706511719a",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "a46a740743acf53a2116040bbb5b72c1caa4c2610bf94f9709a0ba5d20d5c5e8",
+  "sheetCell": "F6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Doctor",
+      "zh": "医生",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "The doctor will see you now.",
+      "zh": "医生现在要为您看诊。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "Nurse",
+      "zh": "护士",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "The nurse took my temperature.",
+      "zh": "护士量了我的体温。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Patient",
+      "zh": "病人 / 患者",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "The patient is waiting in the clinic.",
+      "zh": "病人在诊所等待。",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Pharmacy",
+      "zh": "药房 / 药店",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I bought this medicine at the pharmacy",
+      "zh": "我在药房买了这种药。",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Medicine",
+      "zh": "药物 / 药",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Take this medicine twice a day after meals.",
+      "zh": "饭后每天吃两次这种药。",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Pharmacist",
+      "zh": "药剂师",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Ask the pharmacist  how to take this medicine.",
+      "zh": "请向药剂师咨询如何服用此药。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Prescription",
+      "zh": "处方 / 药方",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "You need a prescription to buy this medicine.",
+      "zh": "购买这种药需要处方。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "Stethoscope",
+      "zh": "听诊器",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "The doctor listened to my lungs with a stethoscope.",
+      "zh": "医生用听诊器听了我的肺部。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Fever",
+      "zh": "发烧",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "I have a high fever and a sore throat.",
+      "zh": "我发高烧，咽喉疼痛。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "Cough",
+      "zh": "咳嗽",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "Drink warm water if you have a bad cough.",
+      "zh": "如果咳嗽得厉害，就多喝温水。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "Headache",
+      "zh": "头痛",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "I have a severe headache today.",
+      "zh": "我今天头痛得厉害。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Allergy",
+      "zh": "过敏",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Do you have any drug or food allergies?",
+      "zh": "您有什么药物或食物过敏吗？",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Appointment",
+      "zh": "预约",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "I made a doctor's appointment for tomorrow.",
+      "zh": "我预约了明天的看诊。",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Pain",
+      "zh": "疼痛 / 痛",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "Where do you feel the pain?",
+      "zh": "您哪里感到疼痛？",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "Examination",
+      "zh": "检查",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "The doctor gave me a thorough examination.",
+      "zh": "医生对我进行了全面的检查。",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Hello! What seems to be the problem today?",
+      "zh": "您好！您今天哪里不舒服？",
+      "kind": "dialogue",
+      "speaker": "Doctor",
+      "readEn": "Hello! What seems to be the problem today?",
+      "sourcePage": 17
+    },
+    {
+      "en": "I have a high fever and a bad headache.",
+      "zh": "我发高烧，而且头痛得厉害。",
+      "kind": "dialogue",
+      "speaker": "Patient",
+      "readEn": "I have a high fever and a bad headache.",
+      "sourcePage": 17
+    },
+    {
+      "en": "Let me examine you. I will write a prescription for medicine.",
+      "zh": "让我为您检查一下。我会开一份药方。",
+      "kind": "dialogue",
+      "speaker": "Doctor",
+      "readEn": "Let me examine you. I will write a prescription for medicine.",
+      "sourcePage": 17
+    },
+    {
+      "en": "Hello, I need to fill this prescription.",
+      "zh": "您好，我需要按这个处方拿药。",
+      "kind": "dialogue",
+      "speaker": "Customer",
+      "readEn": "Hello, I need to fill this prescription.",
+      "sourcePage": 18
+    },
+    {
+      "en": "Here is your medicine. Take it twice a day with water.",
+      "zh": "这是您的药。每天用水服用两次。",
+      "kind": "dialogue",
+      "speaker": "Pharmacist",
+      "readEn": "Here is your medicine. Take it twice a day with water.",
+      "sourcePage": 18
+    },
+    {
+      "en": "Thank you! Are there any side effects?",
+      "zh": "谢谢！有什么副作用吗？",
+      "kind": "dialogue",
+      "speaker": "Customer",
+      "readEn": "Thank you! Are there any side effects?",
+      "sourcePage": 18
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "At the Doctor and Pharmacy",
+        "zh": "看医生与药房"
+      },
+      "lines": [
+        {
+          "en": "English Lesson: At the Doctor & Pharmacy",
+          "zh": "英语课程：看医生与药房",
+          "py": "(Yīngyŭ kèchéng: Kàn yīshēng yǔ yàofáng)",
+          "practice": false
+        },
+        {
+          "en": "Intermediate Class 15 Essential Vocabulary Words • Interactive Speaking Practice",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "English Lesson: At the Doctor & Pharmacy",
+        "英语课程：看医生与药房",
+        "(Yīngyŭ kèchéng: Kàn yīshēng yǔ yàofáng)",
+        "Intermediate Class",
+        "15 Essential Vocabulary Words",
+        "•",
+        "Interactive Speaking Practice"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d7bfd5fbd94e4e1a920a9fdb.webp",
+          "alt": "看医生与药房：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "医生"
+      },
+      "lines": [
+        {
+          "en": "Doctor",
+          "zh": "医生",
+          "kind": "phrase"
+        },
+        {
+          "en": "The doctor will see you now.",
+          "zh": "医生现在要为您看诊。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 01 / 15",
+        "Medical Staff",
+        "Doctor",
+        "医生",
+        "yī shēng",
+        "SAMPLE SENTENCE (例句)",
+        "\"The doctor will see you now.\"",
+        "医生现在要为您看诊。",
+        "(Yīshēng xiànzài yào wèi nín kànzhěn.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-799d653457778b56b8cf9ef0.webp",
+          "alt": "看医生与药房：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "护士"
+      },
+      "lines": [
+        {
+          "en": "Nurse",
+          "zh": "护士",
+          "kind": "phrase"
+        },
+        {
+          "en": "The nurse took my temperature.",
+          "zh": "护士量了我的体温。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 02 / 15",
+        "Medical Staff",
+        "Nurse",
+        "护士",
+        "hù shi",
+        "SAMPLE SENTENCE (例句)",
+        "\"The nurse took my temperature.\"",
+        "护士量了我的体温。",
+        "(Hùshi liángle wǒ de tǐwēn.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-375ab98d6f29b471efd1d13d.webp",
+          "alt": "看医生与药房：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "病人 / 患者"
+      },
+      "lines": [
+        {
+          "en": "Patient",
+          "zh": "病人 / 患者",
+          "kind": "phrase"
+        },
+        {
+          "en": "The patient is waiting in the clinic.",
+          "zh": "病人在诊所等待。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 03 / 15",
+        "People",
+        "Patient",
+        "病人 / 患者",
+        "bìng rén / huàn zhě",
+        "SAMPLE SENTENCE (例句)",
+        "\"The patient is waiting in the clinic.\"",
+        "病人在诊所等待。",
+        "(Bìngrén zài zhěnsuǒ děngdài.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f8c928881c5865e68bebb0a0.webp",
+          "alt": "看医生与药房：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "药房 / 药店"
+      },
+      "lines": [
+        {
+          "en": "Pharmacy",
+          "zh": "药房 / 药店",
+          "kind": "phrase"
+        },
+        {
+          "en": "I bought this medicine at the pharmacy",
+          "zh": "我在药房买了这种药。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 04 / 15",
+        "Location",
+        "Pharmacy",
+        "药房 / 药店",
+        "yào fáng / yào diàn",
+        "SAMPLE SENTENCE (例句)",
+        "\"I bought this medicine at the pharmacy\"",
+        "我在药房买了这种药。",
+        "(Wǒ zài yàofáng mǎile zhè zhǒng yào.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b99fff2feea77e0cb0a53a14.webp",
+          "alt": "看医生与药房：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "药物 / 药"
+      },
+      "lines": [
+        {
+          "en": "Medicine",
+          "zh": "药物 / 药",
+          "kind": "phrase"
+        },
+        {
+          "en": "Take this medicine twice a day after meals.",
+          "zh": "饭后每天吃两次这种药。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 06 / 15",
+        "Treatment",
+        "Medicine",
+        "药物 / 药",
+        "yào wù / yào",
+        "SAMPLE SENTENCE (例句)",
+        "\"Take this medicine twice a day after meals.\"",
+        "饭后每天吃两次这种药。",
+        "(Fànhòu měitiān chī liǎng cì zhè zhǒng yào.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6094b45c710f9377fc33e703.webp",
+          "alt": "看医生与药房：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "药剂师"
+      },
+      "lines": [
+        {
+          "en": "Pharmacist",
+          "zh": "药剂师",
+          "kind": "phrase"
+        },
+        {
+          "en": "Ask the pharmacist  how to take this medicine.",
+          "zh": "请向药剂师咨询如何服用此药。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 05 / 15",
+        "Profession",
+        "pharmacist          Pharmacist",
+        "药剂师",
+        "yào jì shī",
+        "SAMPLE SENTENCE (例句)",
+        "\"Ask the pharmacist  how to take this medicine.\"",
+        "请向药剂师咨询如何服用此药。",
+        "(Qǐng xiàng yàojìshī zīxún rúhé fúyòng cǐ yào.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c951680155dc5db0f58c293f.webp",
+          "alt": "看医生与药房：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "处方 / 药方"
+      },
+      "lines": [
+        {
+          "en": "Prescription",
+          "zh": "处方 / 药方",
+          "kind": "phrase"
+        },
+        {
+          "en": "You need a prescription to buy this medicine.",
+          "zh": "购买这种药需要处方。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 07 / 15",
+        "Medical Note",
+        "Prescription",
+        "处方 / 药方",
+        "chǔ fāng / yào fāng",
+        "SAMPLE SENTENCE (例句)",
+        "\"You need a prescription to buy this medicine.\"",
+        "购买这种药需要处方。",
+        "(Gòumǎi zhè zhǒng yào xūyào chǔfāng.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1878bd91867137dafc9e2312.webp",
+          "alt": "看医生与药房：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "听诊器"
+      },
+      "lines": [
+        {
+          "en": "Stethoscope",
+          "zh": "听诊器",
+          "kind": "phrase"
+        },
+        {
+          "en": "The doctor listened to my lungs with a stethoscope.",
+          "zh": "医生用听诊器听了我的肺部。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 08 / 15",
+        "Equipment",
+        "Stethoscope      ",
+        "听诊器",
+        "tīng zhěn qì",
+        "SAMPLE SENTENCE (例句)",
+        "\"The doctor listened to my lungs with a stethoscope.\"",
+        "医生用听诊器听了我的肺部。",
+        "(Yīshēng yòng tīngzhěnqì tīngle wǒ de fèibù.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-30a27d4c6e034af6a45558b7.webp",
+          "alt": "看医生与药房：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "发烧"
+      },
+      "lines": [
+        {
+          "en": "Fever",
+          "zh": "发烧",
+          "kind": "phrase"
+        },
+        {
+          "en": "I have a high fever and a sore throat.",
+          "zh": "我发高烧，咽喉疼痛。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 09 / 15",
+        "Symptom",
+        "Fever",
+        "发烧",
+        "fā shāo",
+        "SAMPLE SENTENCE (例句)",
+        "\"I have a high fever and a sore throat.\"",
+        "我发高烧，咽喉疼痛。",
+        "(Wǒ fā gāoshāo, yānhóu téngtòng.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-373faeee777d82f450f98afb.webp",
+          "alt": "看医生与药房：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "咳嗽"
+      },
+      "lines": [
+        {
+          "en": "Cough",
+          "zh": "咳嗽",
+          "kind": "phrase"
+        },
+        {
+          "en": "Drink warm water if you have a bad cough.",
+          "zh": "如果咳嗽得厉害，就多喝温水。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 10 / 15",
+        "Symptom",
+        "Cough",
+        "咳嗽",
+        "ké sou",
+        "SAMPLE SENTENCE (例句)",
+        "\"Drink warm water if you have a bad cough.\"",
+        "如果咳嗽得厉害，就多喝温水。",
+        "(Rúguǒ késou de lìhai, jiù duō hē wēnshuǐ.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-77dbd4f85c1c2f59802ea10b.webp",
+          "alt": "看医生与药房：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "头痛"
+      },
+      "lines": [
+        {
+          "en": "Headache",
+          "zh": "头痛",
+          "kind": "phrase"
+        },
+        {
+          "en": "I have a severe headache today.",
+          "zh": "我今天头痛得厉害。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 11 / 15",
+        "Symptom",
+        "Headache",
+        "头痛",
+        "tóu tòng",
+        "SAMPLE SENTENCE (例句)",
+        "\"I have a severe headache today.\"",
+        "我今天头痛得厉害。",
+        "(Wǒ jīntiān tóutòng de lìhai.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6b948722d147a32c19cd8204.webp",
+          "alt": "看医生与药房：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "过敏"
+      },
+      "lines": [
+        {
+          "en": "Allergy",
+          "zh": "过敏",
+          "kind": "phrase"
+        },
+        {
+          "en": "Do you have any drug or food allergies?",
+          "zh": "您有什么药物或食物过敏吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 12 / 15",
+        "Condition",
+        "Allergy",
+        "过敏",
+        "guò mǐn",
+        "SAMPLE SENTENCE (例句)",
+        "\"Do you have any drug or food allergies?\"",
+        "您有什么药物或食物过敏吗？",
+        "(Nín yǒu shénme yàowù huò shíwù guòmǐn ma?)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d6f02b09d2d1fceba9886f6e.webp",
+          "alt": "看医生与药房：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "预约"
+      },
+      "lines": [
+        {
+          "en": "Appointment",
+          "zh": "预约",
+          "kind": "phrase"
+        },
+        {
+          "en": "I made a doctor's appointment for tomorrow.",
+          "zh": "我预约了明天的看诊。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 13 / 15",
+        "Action / Scheduling",
+        "Appointment",
+        "预约",
+        "yù yuē",
+        "SAMPLE SENTENCE (例句)",
+        "\"I made a doctor's appointment for tomorrow.\"",
+        "我预约了明天的看诊。",
+        "(Wǒ yùyuēle míngtiān de kànzhěn.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-41b0a9895e89743b2dda3d5b.webp",
+          "alt": "看医生与药房：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "疼痛 / 痛"
+      },
+      "lines": [
+        {
+          "en": "Pain",
+          "zh": "疼痛 / 痛",
+          "kind": "phrase"
+        },
+        {
+          "en": "Where do you feel the pain?",
+          "zh": "您哪里感到疼痛？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 14 / 15",
+        "Symptom",
+        "Pain",
+        "疼痛 / 痛",
+        "téng tòng / tòng",
+        "SAMPLE SENTENCE (例句)",
+        "\"Where do you feel the pain?\"",
+        "您哪里感到疼痛？",
+        "(Nín nǎlǐ gǎndào téngtòng?)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-213da194896707d00c7afb70.webp",
+          "alt": "看医生与药房：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "检查"
+      },
+      "lines": [
+        {
+          "en": "Examination",
+          "zh": "检查",
+          "kind": "phrase"
+        },
+        {
+          "en": "The doctor gave me a thorough examination.",
+          "zh": "医生对我进行了全面的检查。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Word 15 / 15",
+        "Medical Care",
+        "Examination",
+        "检查",
+        "jiǎn chá",
+        "SAMPLE SENTENCE (例句)",
+        "\"The doctor gave me a thorough examination.\"   Thur rou   thorough thur o    examination exam ination   examination",
+        "医生对我进行了全面的检查。",
+        "(Yīshēng duì wǒ jìnxíngle quánmiàn de jiǎnchá.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-a17c53324dec3c9b33d6e586.webp",
+          "alt": "看医生与药房：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Hello! What seems to be the problem today?",
+          "zh": "您好！您今天哪里不舒服？",
+          "kind": "dialogue",
+          "speaker": "Doctor",
+          "readEn": "Hello! What seems to be the problem today?",
+          "displayEn": "Doctor: Hello! What seems to be the problem today?"
+        },
+        {
+          "en": "I have a high fever and a bad headache.",
+          "zh": "我发高烧，而且头痛得厉害。",
+          "kind": "dialogue",
+          "speaker": "Patient",
+          "readEn": "I have a high fever and a bad headache.",
+          "displayEn": "Patient: I have a high fever and a bad headache."
+        },
+        {
+          "en": "Let me examine you. I will write a prescription for medicine.",
+          "zh": "让我为您检查一下。我会开一份药方。",
+          "kind": "dialogue",
+          "speaker": "Doctor",
+          "readEn": "Let me examine you. I will write a prescription for medicine.",
+          "displayEn": "Doctor: Let me examine you. I will write a prescription for medicine."
+        }
+      ],
+      "sourceTexts": [
+        "Speaking Practice 1: At the Doctor's Office (看医生对话练习)",
+        "Roleplay Dialogue",
+        "DOCTOR (医生):",
+        "\"Hello! What seems to be the problem today?\"",
+        "您好！您今天哪里不舒服？ (Nín hǎo! Nín jīntiān nǎlǐ bù shūfu?)",
+        "PATIENT (病人):",
+        "\"I have a high fever and a bad headache.\"",
+        "我发高烧而且头痛得厉害。 (Wǒ fā gāoshāo érqiě tóutòng de lìhai.)",
+        "DOCTOR (医生):",
+        "\"Let me examine you. I will write a prescription for medicine.\"",
+        "让我为您检查一下。我会开一份药方。(Ràng wǒ wèi nín jiǎnchá yīxià. Wǒ huì kāi yī fèn yàofāng.)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5e579245c54f72d7e7bb20b4.webp",
+          "alt": "看医生与药房：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Hello, I need to fill this prescription.",
+          "zh": "您好，我需要按这个处方拿药。",
+          "kind": "dialogue",
+          "speaker": "Customer",
+          "readEn": "Hello, I need to fill this prescription.",
+          "displayEn": "Customer: Hello, I need to fill this prescription."
+        },
+        {
+          "en": "Here is your medicine. Take it twice a day with water.",
+          "zh": "这是您的药。每天用水服用两次。",
+          "kind": "dialogue",
+          "speaker": "Pharmacist",
+          "readEn": "Here is your medicine. Take it twice a day with water.",
+          "displayEn": "Pharmacist: Here is your medicine. Take it twice a day with water."
+        },
+        {
+          "en": "Thank you! Are there any side effects?",
+          "zh": "谢谢！有什么副作用吗？",
+          "kind": "dialogue",
+          "speaker": "Customer",
+          "readEn": "Thank you! Are there any side effects?",
+          "displayEn": "Customer: Thank you! Are there any side effects?"
+        },
+        {
+          "en": "No, have a great day!",
+          "zh": "没有，祝您愉快！",
+          "kind": "dialogue",
+          "speaker": "Pharmacist",
+          "readEn": "",
+          "displayEn": "Pharmacist: No, have a great day!",
+          "practice": false,
+          "note": "待核对：原对话笼统回答“没有副作用”，不能作为用药建议；保留原文，不列为跟读示范。"
+        }
+      ],
+      "sourceTexts": [
+        "Speaking Practice 2: At the Pharmacy Counter (药房购药对话练习)",
+        "Roleplay Dialogue",
+        "CUSTOMER (顾客):",
+        "\"Hello, I need to fill this prescription.\"",
+        "您好，我需要按这个处方拿药。 (Nín hǎo, wǒ xūyào àn zhège chǔfāng ná yào.)",
+        "PHARMACIST (药剂师):",
+        "\"Here is your medicine. Take it twice a day with water.\"",
+        "这是您的药。每天用水服用两次。 (Zhè shì nín de yào. Měitiān yòngshuǐ fúyòng liǎng cì.)",
+        "CUSTOMER (顾客):",
+        "\"Thank you! Are there any side effects?\"",
+        "谢谢！有什么副作用吗？ (Xièxie! Yǒu shénme fùzuòyòng ma?)",
+        "PHARMACIST (药剂师):",
+        "\"No, have a great day!”",
+        "没有，祝您愉快! “ méiyǒu, zhù nín yúkuài!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-903b78c85a3d26b66162ee3e.webp",
+          "alt": "看医生与药房：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "待核对：原对话笼统回答药物“没有副作用”，不能作为用药建议；保留原文，不列为跟读示范。"
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "做得好!"
+      },
+      "lines": [
+        {
+          "en": "Great Job!",
+          "zh": "做得好!",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        },
+        {
+          "en": "You completed 15 vocabulary words and 2 speaking practice activities!",
+          "zh": "感谢您今天的努力学习。",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "Great Job!",
+        "做得好!",
+        "You completed 15 vocabulary words and 3 speaking practice activities!",
+        "感谢您今天的努力学习。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2bf5ede46f43e02b4d03558a.webp",
+          "alt": "看医生与药房：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

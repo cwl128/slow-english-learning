@@ -10,12 +10,12 @@
   "itemCount": 39,
   "data": "courses/b26f-routine9.json",
   "download": "docs/b26f-routine9.pptx",
-  "downloadBytes": 7512041,
+  "downloadBytes": 7517036,
   "sourceUrl": "https://docs.google.com/presentation/d/1J17G3V5Gva11qJJGZvLwfdZq19cbXMdq/edit",
-  "sourceSha256": "d2e21244dfe7797f0657f77b24c7a1cf380c973f980539041d9db0bea17a0e02",
-  "snapshotDate": "2026-11-03",
+  "sourceSha256": "b4c7b68b605a098324a9ebd88e2d84ca13218e8860695bf0ec3b78cdd9e3896d",
+  "snapshotDate": "2026-11-16",
   "previewMethod": "platform-exported-pdf",
-  "previewPdfSha256": "5f034d1c7a65b4b265cabe23cf84d86bcac8159cbbb23379e79673d8ff2e921c",
+  "previewPdfSha256": "c37813e83412aea2d7a3a84c9d7e94d4318b3176e3d20d988a3b08ee91069d2a",
   "items": [
     {
       "en": "Wake up",
@@ -25,11 +25,13 @@
       "py": "Qǐchuáng"
     },
     {
-      "en": "I wake up at 7 o’clock every morning.",
-      "zh": "我每天早上七点醒来。",
+      "en": "I wake up at a quarter before seven every morning.",
+      "zh": "我每天早上六点四十五分醒来。",
       "kind": "example",
       "sourcePage": 3,
-      "py": "Wǒ měi tiān zǎo shang qī diǎn qǐ chuáng."
+      "py": "",
+      "readEn": "I wake up at a quarter before seven every morning.",
+      "note": "源课件英文已更新；网页将原中文七点修正为六点四十五分。"
     },
     {
       "en": "Shower",
@@ -365,26 +367,27 @@
       },
       "lines": [
         {
-          "en": "I wake up at 7 o’clock every morning.",
-          "zh": "我每天早上七点醒来。",
+          "en": "I wake up at a quarter before seven every morning.",
+          "zh": "我每天早上六点四十五分醒来。",
           "kind": "example",
-          "py": "Wǒ měi tiān zǎo shang qī diǎn qǐ chuáng."
+          "py": "",
+          "readEn": "I wake up at a quarter before seven every morning."
         }
       ],
       "sourceTexts": [
-        "Wake up\n起床\nQǐchuáng\n\n\nI wake up at 7 o’clock every morning.\n我每天早上七点醒来。\nWǒ měi tiān zǎo shang qī diǎn qǐ chuáng.\n"
+        "Wake up\n起床\nQǐchuáng\n\n\nI wake up at a quarter before seven every morning. \n我每天早上七点醒来。\nWǒ měi tiān zǎo shang qī diǎn qǐ chuáng.\n"
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-d879ca420401087aee521f9b.webp",
-          "alt": "初级班日常作息：原课件第3页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-f175102ae7cb9ae1683553eb.webp",
+          "alt": "初级班日常作息：原课件第3页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
           "sourcePagePreview": true
         }
       ],
-      "note": ""
+      "note": "源课件新英文为七点前一刻，即6:45；原中文仍写七点，网页已修正。"
     },
     {
       "page": 4,
@@ -403,12 +406,12 @@
         }
       ],
       "sourceTexts": [
-        "Shower\n洗澡\nXǐzǎo\n\n\nI shower six times a week。\n我每个星期洗六次澡。\nWǒ měi gè xīng qí xǐ liù cì zǎo.\n"
+        "Shower\n洗澡\nXǐzǎo\n\n\nI shower six times a week 我每个星期洗六次澡。\nWǒ měi gè xīng qí xǐ liù cì zǎo.\n"
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-b8cba43e182add441838f0e8.webp",
-          "alt": "初级班日常作息：原课件第4页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-a3cd6d15113bbc7f2ee26678.webp",
+          "alt": "初级班日常作息：原课件第4页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
@@ -438,8 +441,8 @@
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-797ea8b848f265715f31770b.webp",
-          "alt": "初级班日常作息：原课件第5页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-797ea8b848f265715f31770b.webp",
+          "alt": "初级班日常作息：原课件第5页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
@@ -465,12 +468,12 @@
         }
       ],
       "sourceTexts": [
-        "Breakfast\n早饭\nZǎofàn\n\nAre we having cereal for breakfast again?\n我们早上又要吃麦片吗？\nWǒ men zǎo shang yòu yào chī mài piàn ma?\n"
+        "Breakfast \n早饭\nZǎofàn\n\nAre we having cereal for breakfast again?\n我们早上又要吃麦片吗？\nWǒ men zǎo shang yòu yào chī mài piàn ma?\n"
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-2a94359f8d52f120d187544f.webp",
-          "alt": "初级班日常作息：原课件第6页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-2a94359f8d52f120d187544f.webp",
+          "alt": "初级班日常作息：原课件第6页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
@@ -526,12 +529,12 @@
         }
       ],
       "sourceTexts": [
-        "Brush my hair\n梳我的头发\nShū wǒ de tóufǎ\n\nI was brushing my hair this morning.\n我今天早上梳了我的头发.\nwǒ jīntiān zǎo shang shūle wǒ de tóu fǎ.\n"
+        "Brush my hair\n梳我的头发\nShū wǒ de tóufǎ\n\nI was brushing my hair this morning. \n我今天早上梳了我的头发.\nwǒ jīntiān zǎo shang shūle wǒ de tóu fǎ.\n"
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-6db38c8862e14fa624a82fb5.webp",
-          "alt": "初级班日常作息：原课件第8页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-e3966456f9d796429d89c3b7.webp",
+          "alt": "初级班日常作息：原课件第8页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
@@ -557,12 +560,12 @@
         }
       ],
       "sourceTexts": [
-        "Watch the news \n看新闻\nkàn xīnwén\n\nI was watching the news this morning \n我今天早上看了新闻\nwǒ jīntiān zǎoshang kànle xīnwén\n"
+        "Watch the news  \n看新闻\nkàn xīnwén\n\nI was watching the news this morning.\n我今天早上看了新闻\nwǒ jīntiān zǎoshang kànle xīnwén\n"
       ],
       "images": [
         {
-          "src": "assets/course-images/beginner-670a56b1f2af0dcec1e0f1c5.webp",
-          "alt": "初级班日常作息：原课件第9页整页预览，保留教学图片与图标",
+          "src": "assets/course-images/refresh-ae71ec8d2db9f3108ede1999.webp",
+          "alt": "初级班日常作息：原课件第9页完整教学图",
           "width": 1600,
           "height": 900,
           "decorative": false,
@@ -1456,6 +1459,56 @@
         }
       ],
       "note": ""
+    }
+  ],
+  "contentVersion": "2026-11-16",
+  "progressMigrations": [
+    {
+      "from": [
+        "2026-11-03",
+        null
+      ],
+      "indexMap": [
+        0,
+        null,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
     }
   ]
 }

@@ -95,7 +95,7 @@
     },
     "are": {
       "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
-      "text": "are",
+      "text": "Are",
       "spokenText": "are",
       "duration": 0.546,
       "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
@@ -176,7 +176,7 @@
     },
     "be": {
       "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
-      "text": "be",
+      "text": "Be",
       "spokenText": "be",
       "duration": 0.5,
       "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
@@ -185,7 +185,7 @@
     },
     "beach": {
       "src": "assets/speech/clips/ab36e84344729d2bc762ee67.mp3",
-      "text": "beach",
+      "text": "Beach",
       "spokenText": "beach",
       "duration": 0.738,
       "sha256": "4e233d9e9922a1e3a5c3a57955487d5585cb268e4ac49bf2aee14706af655794",
@@ -302,7 +302,7 @@
     },
     "can": {
       "src": "assets/speech/clips/9f584196e7fe6de85d3898bc.mp3",
-      "text": "can",
+      "text": "Can",
       "spokenText": "can",
       "duration": 0.755,
       "sha256": "1b15c6b79a9f3d2a37fb40834ecd796b5cc9fd9e31f0b8fcfeb77df5b1d00014",
@@ -455,7 +455,7 @@
     },
     "enjoy": {
       "src": "assets/speech/clips/75fba329cb6ee8907a1f009b.mp3",
-      "text": "enjoy",
+      "text": "Enjoy",
       "spokenText": "enjoy",
       "duration": 0.844,
       "sha256": "28c3568b0e5a9368a369c65696be257866187920e0d103d7f928b8bf422b7f2a",
@@ -599,7 +599,7 @@
     },
     "fun": {
       "src": "assets/speech/clips/00c4285274fcc5d6fba2ee58.mp3",
-      "text": "fun",
+      "text": "Fun",
       "spokenText": "fun",
       "duration": 0.559,
       "sha256": "e13d2007c04adfbb7f570cf12957042ae1e38b4dbf5cb6c790866fcc295e8d3d",
@@ -617,7 +617,7 @@
     },
     "go": {
       "src": "assets/speech/clips/4cd0e21a9a0795a14ec9aa5f.mp3",
-      "text": "go",
+      "text": "Go",
       "spokenText": "go",
       "duration": 0.509,
       "sha256": "9729e74e5106f4e5bb8c86072ab5f6ac307f62a6bcab9652ad94e6a75f972d51",
@@ -680,7 +680,7 @@
     },
     "have": {
       "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
-      "text": "have",
+      "text": "Have",
       "spokenText": "have",
       "duration": 0.603,
       "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
@@ -779,7 +779,7 @@
     },
     "is": {
       "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
-      "text": "is",
+      "text": "Is",
       "spokenText": "is",
       "duration": 0.47,
       "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
@@ -1157,7 +1157,7 @@
     },
     "practice": {
       "src": "assets/speech/clips/ada750e3f8464e9e1fd6a882.mp3",
-      "text": "practice",
+      "text": "Practice",
       "spokenText": "practice",
       "duration": 0.721,
       "sha256": "940bd0c32c81cae5b39a87d9264a28ca784cfde91c1427f4f6379a47a892ff64",
@@ -1355,7 +1355,7 @@
     },
     "stay": {
       "src": "assets/speech/clips/39be15289c7942a8e7765d75.mp3",
-      "text": "stay",
+      "text": "Stay",
       "spokenText": "stay",
       "duration": 0.813,
       "sha256": "64f540c8b55e23cd6c4e27db2d8d9e643b9195621e108ebe2000dce0eb0d78cc",
@@ -1544,7 +1544,7 @@
     },
     "traveling": {
       "src": "assets/speech/clips/0ccab61f677d1994d8b61db3.mp3",
-      "text": "traveling",
+      "text": "Traveling",
       "spokenText": "traveling",
       "duration": 0.897,
       "sha256": "0ad4d0280af0801a19fcdda479e613ce965720203afc9f7dcb7e58d024c99bc7",
@@ -1733,7 +1733,7 @@
     },
     "with": {
       "src": "assets/speech/clips/0695b563acde461fc2f8d9ae.mp3",
-      "text": "with",
+      "text": "With",
       "spokenText": "with",
       "duration": 0.398,
       "sha256": "fcdc3ee267ad1a4b674e185fb7e2cf3918757bff29b120c7f16b495836276cc1",

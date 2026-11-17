@@ -32,7 +32,7 @@
     },
     "are": {
       "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
-      "text": "are",
+      "text": "Are",
       "spokenText": "are",
       "duration": 0.546,
       "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
@@ -167,7 +167,7 @@
     },
     "is": {
       "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
-      "text": "is",
+      "text": "Is",
       "spokenText": "is",
       "duration": 0.47,
       "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",

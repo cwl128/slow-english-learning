@@ -1,0 +1,1015 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "after": {
+      "src": "assets/speech/clips/f39592393ef0859cb196a526.mp3",
+      "text": "after",
+      "spokenText": "after",
+      "duration": 0.645,
+      "sha256": "ec609d382ab47d13f6bcc7e53a7250675064f7f34584be749c174df7d869aee3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "allergies": {
+      "src": "assets/speech/clips/6834a85b77971c8717fc55ed.mp3",
+      "text": "allergies",
+      "spokenText": "allergies",
+      "duration": 0.993,
+      "sha256": "8100da5cc22700e2a231ad370ef6174ab569d13d1965e031a638c2aa92f24774",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "allergy": {
+      "src": "assets/speech/clips/d128b6760194ca9924546306.mp3",
+      "text": "Allergy",
+      "spokenText": "Allergy",
+      "duration": 0.773,
+      "sha256": "d7e20b2a90afcf80bf35608fdaf225f0978a4e7447c90fee0bccb75a76d0716f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "and": {
+      "src": "assets/speech/clips/6201111b83a0cb5b0922cb37.mp3",
+      "text": "and",
+      "spokenText": "and",
+      "duration": 0.32,
+      "sha256": "5247b19395dd6bbcb5c553c6386380f686544d216094f77f84dd502cf0e4ce6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "any": {
+      "src": "assets/speech/clips/d6a7cd2a7371b1a15d543196.mp3",
+      "text": "any",
+      "spokenText": "any",
+      "duration": 0.582,
+      "sha256": "53aeb5ba4b654780f2945406a719cb2c6f7b88b8823fa20873b7ce65670e79a3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "appointment": {
+      "src": "assets/speech/clips/fd37f875ad2991f4970fa81e.mp3",
+      "text": "Appointment",
+      "spokenText": "Appointment",
+      "duration": 0.747,
+      "sha256": "db493bd97b16e8826de9a25609b834fd23c2ddfc4e404f3da6db7f1c24aa8d09",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "are": {
+      "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
+      "text": "Are",
+      "spokenText": "are",
+      "duration": 0.546,
+      "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ask": {
+      "src": "assets/speech/clips/2f2fc7f2e9ce13b09b84f63d.mp3",
+      "text": "ask",
+      "spokenText": "ask",
+      "duration": 0.551,
+      "sha256": "108c0a85ff6b4a4bc515aa9a52fde4b4f19fcd87744d0c1d5753cc5cbd3fb01a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ask the pharmacist how to take this medicine.": {
+      "src": "assets/speech/clips/f442174b6d4078fdff282674.mp3",
+      "text": "Ask the pharmacist  how to take this medicine.",
+      "spokenText": "Ask the pharmacist  how to take this medicine.",
+      "duration": 3.008,
+      "sha256": "27f7712231011d64e1624818bb0fe354c838b9b92dfabbc6fc212827119b66b8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "at": {
+      "src": "assets/speech/clips/b1d6b91b67c2afa5e322988d.mp3",
+      "text": "at",
+      "spokenText": "at",
+      "duration": 0.32,
+      "sha256": "22b6f75e5b93f135e252c86f73d87a40eb843cd02e8fc2c9b0c4ed07bab61425",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "at the doctor and pharmacy": {
+      "src": "assets/speech/clips/27bb0f2eb7c1992728e868da.mp3",
+      "text": "At the Doctor and Pharmacy",
+      "spokenText": "At the Doctor and Pharmacy",
+      "duration": 1.71,
+      "sha256": "fd3d50bcd5d09135b98c1d9ef476f3b59aacd314f2145854013658cd75e1d3f4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bad": {
+      "src": "assets/speech/clips/2f05d4b689d270cafb02285f.mp3",
+      "text": "bad",
+      "spokenText": "bad",
+      "duration": 0.503,
+      "sha256": "5560be965a49e398e6ff397bb83a56b0e37cbedbe682404f5fa080a572bd7afb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "be": {
+      "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
+      "text": "Be",
+      "spokenText": "be",
+      "duration": 0.5,
+      "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bought": {
+      "src": "assets/speech/clips/39deaf7caa6bbb3289b8e9ff.mp3",
+      "text": "bought",
+      "spokenText": "bought",
+      "duration": 0.574,
+      "sha256": "1fc0ca3802006e42fd3c57aeb63c8f22caca121f43e3ddf01e936ba50c878e43",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "buy": {
+      "src": "assets/speech/clips/e8197b20f8e71e429645f83c.mp3",
+      "text": "Buy",
+      "spokenText": "buy",
+      "duration": 0.632,
+      "sha256": "d3271fa1aa092923abe2823cc7df3b3827ffd162b7eaf7dd02da9a27400bbbd5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "clinic": {
+      "src": "assets/speech/clips/bbfeb74a4b4216dfd0f7b10e.mp3",
+      "text": "clinic",
+      "spokenText": "clinic",
+      "duration": 0.56,
+      "sha256": "9aedd4a7a6895515566932b77ccd52a29de864941646cb5921a4effb0bbe9257",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cough": {
+      "src": "assets/speech/clips/866ab33b8463db1b3906ff42.mp3",
+      "text": "Cough",
+      "spokenText": "Cough",
+      "duration": 0.567,
+      "sha256": "33cdb1c407aa6b0dd60e0d4e0f11fefcbd62e042503344b47c8c4f4b1dc9698c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "day": {
+      "src": "assets/speech/clips/944c27e5b97ab7793e4b6e9f.mp3",
+      "text": "day",
+      "spokenText": "day",
+      "duration": 0.557,
+      "sha256": "7ebd52f8e9272be51ecac10697cbc1dc8faccb3e53e88a0658e85d6170ecf5d7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do": {
+      "src": "assets/speech/clips/ac0b52a2ae6ef99999bc08fb.mp3",
+      "text": "Do",
+      "spokenText": "Do",
+      "duration": 0.608,
+      "sha256": "6aacd20ff40978ed5f0dd258260c15d84a7cb77bfea4890f71eb6633d6952b7c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do you have any drug or food allergies?": {
+      "src": "assets/speech/clips/34877094d33ad875dd457d22.mp3",
+      "text": "Do you have any drug or food allergies?",
+      "spokenText": "Do you have any drug or food allergies?",
+      "duration": 2.747,
+      "sha256": "b68a38a14a35ddb09762076dec2093b91aeb2273e1086e2ca27ee4648273254f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "doctor": {
+      "src": "assets/speech/clips/72f4be89d6ebab1496e21e38.mp3",
+      "text": "Doctor",
+      "spokenText": "Doctor",
+      "duration": 0.818,
+      "sha256": "8e9661941536ddfcf5620d5fb0c5709fec77aaccc9c376123def39f2d5755e73",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "doctor's": {
+      "src": "assets/speech/clips/1aac4541738eb57b844a2d3b.mp3",
+      "text": "doctor's",
+      "spokenText": "doctor's",
+      "duration": 0.638,
+      "sha256": "9d65b34a4fc4331ba4e3edbc8fd7d41ca7ce03e24e7a06124f9a56653679dab7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drink": {
+      "src": "assets/speech/clips/218ae6b44966c8a9913e78ef.mp3",
+      "text": "Drink",
+      "spokenText": "Drink",
+      "duration": 0.506,
+      "sha256": "91711e637d04e4268a9ca2cc9531a62c9fb3c30c9efb3ce66436e22abecbd9c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drink warm water if you have a bad cough.": {
+      "src": "assets/speech/clips/03e19b2296b4e0b342ecb503.mp3",
+      "text": "Drink warm water if you have a bad cough.",
+      "spokenText": "Drink warm water if you have a bad cough.",
+      "duration": 2.763,
+      "sha256": "ccd17fa9ddddfe9530a770190f9710322463787410e03546cea2a961393b187b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drug": {
+      "src": "assets/speech/clips/f4a85a7509a0a75611ef3949.mp3",
+      "text": "drug",
+      "spokenText": "drug",
+      "duration": 0.636,
+      "sha256": "8551c6889bcdc8793614258b4100191746eb4944c2c4ba14bf88ff84685e3150",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "effects": {
+      "src": "assets/speech/clips/888ad3a8bb06276a7824388d.mp3",
+      "text": "effects",
+      "spokenText": "effects",
+      "duration": 0.81,
+      "sha256": "d1556da032eaa49dd8fac5e2af669f00b5a9fb865305101a5c9f396bb4ad4a8f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "english lesson: at the doctor & pharmacy": {
+      "src": "assets/speech/clips/4f2416b6e66af08dfdafc5db.mp3",
+      "text": "English Lesson: At the Doctor & Pharmacy",
+      "spokenText": "English Lesson: At the Doctor & Pharmacy",
+      "duration": 2.739,
+      "sha256": "3d9d7dffd7b6863aa1554d39b633dad2df4448c002cfc371f284fd4537bcbc46",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "examination": {
+      "src": "assets/speech/clips/abe678684890a06eab61a2aa.mp3",
+      "text": "Examination",
+      "spokenText": "Examination",
+      "duration": 1.184,
+      "sha256": "c3e1222a136c38f81d0cb8c8bdd61d33589b8172d42cb582ae8bf46defec9fb4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "examine": {
+      "src": "assets/speech/clips/ccb261d43dccffa747581557.mp3",
+      "text": "examine",
+      "spokenText": "examine",
+      "duration": 0.835,
+      "sha256": "f3657207f104aa85470349ca6103be81f9e4c626e4d06f5f03e171cc92e4f903",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "feel": {
+      "src": "assets/speech/clips/116c49130f14f514b8109bfb.mp3",
+      "text": "feel",
+      "spokenText": "feel",
+      "duration": 0.743,
+      "sha256": "b1ec1e3b378b25dc74152dac92ab364538cbd7da23e95de562add93e2333b4cf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fever": {
+      "src": "assets/speech/clips/1e44a1c45388c81c1a4bba7c.mp3",
+      "text": "Fever",
+      "spokenText": "Fever",
+      "duration": 0.794,
+      "sha256": "9373bbd53ae3301a16e83e089f2e2ac72d7a46816afaa7841cdc1aae28864e22",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fill": {
+      "src": "assets/speech/clips/dcd32479a72e55b29a03a586.mp3",
+      "text": "fill",
+      "spokenText": "fill",
+      "duration": 0.504,
+      "sha256": "c987c27a9d89749fd086fd9713d86822cb272b2a4750a5765f56ab8c09392a9b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "food": {
+      "src": "assets/speech/clips/c1f026582fe6e8cb620d0c85.mp3",
+      "text": "food",
+      "spokenText": "food",
+      "duration": 0.732,
+      "sha256": "aa90c3608b7b6b774aad3eaa91125da9290043cc8fe0e2e1b0ccfd7b0360a8e9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "for": {
+      "src": "assets/speech/clips/10c22bcf4c768b515be4e94b.mp3",
+      "text": "for",
+      "spokenText": "for",
+      "duration": 0.718,
+      "sha256": "cd8ab8d29294457794b08d21ed359e07bda08ebb72bdd9a8b45f180849d26356",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "gave": {
+      "src": "assets/speech/clips/e559f1a651605ce27e7a044c.mp3",
+      "text": "gave",
+      "spokenText": "gave",
+      "duration": 0.59,
+      "sha256": "00108dfafefaa625798a68e16b6efe771b806a3a26bc475550d84ffe363ca792",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "Have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "headache": {
+      "src": "assets/speech/clips/cfa9ac1e084975b5d6463e32.mp3",
+      "text": "Headache",
+      "spokenText": "Headache",
+      "duration": 0.677,
+      "sha256": "e77524345155e9590273aafbf741103a8511c5f600a1fa49135ab0ad5dad1a38",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello": {
+      "src": "assets/speech/clips/2cf24dba5fb0a30e26e83b2a.mp3",
+      "text": "Hello",
+      "spokenText": "Hello",
+      "duration": 0.677,
+      "sha256": "0f99ce36b9f596c5d5b3e5cc2ceca722f47373991e8876e5ac7098ccf80f834d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello! what seems to be the problem today?": {
+      "src": "assets/speech/clips/cf1662fe67c9b661cc822220.mp3",
+      "text": "Hello! What seems to be the problem today?",
+      "spokenText": "Hello! What seems to be the problem today?",
+      "duration": 3.077,
+      "sha256": "de897ceeee374cb2d96c727b124ac8ad92359271cf1faccd21e38de58d91f4bd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hello, i need to fill this prescription.": {
+      "src": "assets/speech/clips/2866049ebf576e7b2fc99745.mp3",
+      "text": "Hello, I need to fill this prescription.",
+      "spokenText": "Hello, I need to fill this prescription.",
+      "duration": 3.053,
+      "sha256": "178865bf76e5c97595176a73eef35fa4dd7c307486a18b5e6cfa179ad36da7a0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "here": {
+      "src": "assets/speech/clips/fcec91509759ad995c2cd14b.mp3",
+      "text": "Here",
+      "spokenText": "Here",
+      "duration": 0.624,
+      "sha256": "e8bfcdee92e1d3d3a8c64deb9b4ac1382f85662f1da5ccd35eaa99d61b40463e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "here is your medicine. take it twice a day with water.": {
+      "src": "assets/speech/clips/7495138abf50acace026c919.mp3",
+      "text": "Here is your medicine. Take it twice a day with water.",
+      "spokenText": "Here is your medicine. Take it twice a day with water.",
+      "duration": 3.346,
+      "sha256": "92457c54115ab7831dae10fb241976ad48c75769787501051d280a2bcb6efa01",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "high": {
+      "src": "assets/speech/clips/6ef7c9b15ecdd69083724b84.mp3",
+      "text": "high",
+      "spokenText": "high",
+      "duration": 0.591,
+      "sha256": "4b890fadc2a4a46c1359d1edb3cc2e0f46ce72d5f33c091f4d3b755e6d854f17",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how": {
+      "src": "assets/speech/clips/8044aae1f86875d993f20d7f.mp3",
+      "text": "How",
+      "spokenText": "How",
+      "duration": 0.666,
+      "sha256": "231fd75092561d462e3bd8913732c5e39dad1de87bb4893bd2f0811ab71296e0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i bought this medicine at the pharmacy": {
+      "src": "assets/speech/clips/7508d67b761dc05c6a27a5e3.mp3",
+      "text": "I bought this medicine at the pharmacy",
+      "spokenText": "I bought this medicine at the pharmacy",
+      "duration": 2.56,
+      "sha256": "b8071a86c028698789af77d1e9a6523dfdfb7097231ea3aef2662ac7b5a815d0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have a high fever and a bad headache.": {
+      "src": "assets/speech/clips/a725ae59b1503dd9492dd558.mp3",
+      "text": "I have a high fever and a bad headache.",
+      "spokenText": "I have a high fever and a bad headache.",
+      "duration": 2.586,
+      "sha256": "e044beeb39a5e418c4f9cb522cdb6bf6097725df06200321f6ca83790e56d1ce",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have a high fever and a sore throat.": {
+      "src": "assets/speech/clips/705436788244ffa0722df6c5.mp3",
+      "text": "I have a high fever and a sore throat.",
+      "spokenText": "I have a high fever and a sore throat.",
+      "duration": 2.652,
+      "sha256": "025ad05f44012def8aa2feb996fb5b94c91e23699caa3c1fd8ef7d1c90cd1be7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i have a severe headache today.": {
+      "src": "assets/speech/clips/36c66c4ef50f6f351ab63489.mp3",
+      "text": "I have a severe headache today.",
+      "spokenText": "I have a severe headache today.",
+      "duration": 3.04,
+      "sha256": "10577b3eb613beb52fad9bcd85f54bf80d09705744f9e5394d63979aff74a598",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i made a doctor's appointment for tomorrow.": {
+      "src": "assets/speech/clips/5d8047513b99ac2532416eae.mp3",
+      "text": "I made a doctor's appointment for tomorrow.",
+      "spokenText": "I made a doctor's appointment for tomorrow.",
+      "duration": 2.53,
+      "sha256": "76a33a758d5660e840be5f2d80910902f650856aebe7237c26b615c5734e836a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "if": {
+      "src": "assets/speech/clips/935f68319d4f227e02bfd54a.mp3",
+      "text": "If",
+      "spokenText": "If",
+      "duration": 0.36,
+      "sha256": "dbbb4aa0467140ca3a455d210b19e7712422a07a5c4405d9ab8814531a991d29",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "in": {
+      "src": "assets/speech/clips/582967534d0f909d196b97f9.mp3",
+      "text": "in",
+      "spokenText": "in",
+      "duration": 0.357,
+      "sha256": "0e483e7fa2cc312b50772b609dc7fb021816fea5cd34b16c064d0799b4f67fe3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "Is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "it": {
+      "src": "assets/speech/clips/2ad8a7049d7c5511ac254f5f.mp3",
+      "text": "it",
+      "spokenText": "it",
+      "duration": 0.317,
+      "sha256": "ee250954d17a7e51fd6550352ca12c7693ea49875dbc3488ddc75cea701addaf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let": {
+      "src": "assets/speech/clips/5654d4106d7025c2578858f4.mp3",
+      "text": "Let",
+      "spokenText": "Let",
+      "duration": 0.272,
+      "sha256": "330a2ef7c916af4380c8eb1e70d3f89cca70a1be42aa2f78f2d2e1cde3d08110",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let me examine you. i will write a prescription for medicine.": {
+      "src": "assets/speech/clips/accc88508c4da56ad00868b4.mp3",
+      "text": "Let me examine you. I will write a prescription for medicine.",
+      "spokenText": "Let me examine you. I will write a prescription for medicine.",
+      "duration": 4.082,
+      "sha256": "a57ae12b88a374e0f287c5a9319643476dfe149f0942fe66337b78fc488723e1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "listened": {
+      "src": "assets/speech/clips/32713804516cb755aacfdb80.mp3",
+      "text": "listened",
+      "spokenText": "listened",
+      "duration": 0.65,
+      "sha256": "8ea8578632d7eaf64b600989f848f3b482f83e474e8017d0076ebf4952076dae",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lungs": {
+      "src": "assets/speech/clips/69d651fbde41b2f0ee0867b4.mp3",
+      "text": "lungs",
+      "spokenText": "lungs",
+      "duration": 0.644,
+      "sha256": "8d6af0b092c34a8e1edb7d4f3cc8c2a3edd6284baf910c5bbd0bf55e3619f96d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "made": {
+      "src": "assets/speech/clips/ea0890697a77af0a2e054ccc.mp3",
+      "text": "made",
+      "spokenText": "made",
+      "duration": 0.556,
+      "sha256": "9daafc400ac6cfe5cae6635484367bf5b05e9d27929b9b135cb21f3f6ef5997b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "me": {
+      "src": "assets/speech/clips/2744ccd10c7533bd736ad890.mp3",
+      "text": "me",
+      "spokenText": "me",
+      "duration": 0.702,
+      "sha256": "e4756711d05f06089ad9da0de1466b9a048b365595f685e8e5d4b97baab819cb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "meals": {
+      "src": "assets/speech/clips/f146172c0036ebcaa60e01b3.mp3",
+      "text": "meals",
+      "spokenText": "meals",
+      "duration": 0.795,
+      "sha256": "26e074da5b66a95778a797b7243406a72c15830f2bd56468414cacaf1f99adc0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "medicine": {
+      "src": "assets/speech/clips/a82ce870f999b01b17b9135b.mp3",
+      "text": "Medicine",
+      "spokenText": "Medicine",
+      "duration": 0.74,
+      "sha256": "f650e6fe44ece9a4fcf19e146d528e4825e3b35f743c3387f37c6df663c7dc68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "need": {
+      "src": "assets/speech/clips/be8dff00b0d468b29d804886.mp3",
+      "text": "need",
+      "spokenText": "need",
+      "duration": 0.586,
+      "sha256": "69caf1171b5c1fb308365a30255b1fa5400b785620a147d7d5521f40536430ae",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "now": {
+      "src": "assets/speech/clips/ed5eb9a37e2d8231af338831.mp3",
+      "text": "now",
+      "spokenText": "now",
+      "duration": 0.517,
+      "sha256": "7d2655f4092180429c12864f96567b4cd798ee025394fa4015527bd1792d6101",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "nurse": {
+      "src": "assets/speech/clips/781e5116a1e14a34eada5015.mp3",
+      "text": "Nurse",
+      "spokenText": "Nurse",
+      "duration": 0.641,
+      "sha256": "f39ba44f629746fe6e7ccb618b3c53dcf913277ac0cd4bc1a4f2c4c1f4b984b2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "or": {
+      "src": "assets/speech/clips/7175517a370b5cd2e664e3fd.mp3",
+      "text": "or",
+      "spokenText": "or",
+      "duration": 0.578,
+      "sha256": "1c380b736179cc1775db0e64f21e138e2ff3932fc051787ce4e7df7ab1c28ca0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pain": {
+      "src": "assets/speech/clips/5c78c8e7160e76ba9b6c41f7.mp3",
+      "text": "Pain",
+      "spokenText": "Pain",
+      "duration": 0.559,
+      "sha256": "8ce1dd083d0d13a1fd0017770722c6d3e1742f097b6ddffe65af5e973494c841",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "patient": {
+      "src": "assets/speech/clips/2295ff7a8bd8b3f2884c6482.mp3",
+      "text": "Patient",
+      "spokenText": "Patient",
+      "duration": 0.823,
+      "sha256": "3183aea512daed5a3c2e87a7554de86f23a1387e209f5dfc96d291dbc3837fba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pharmacist": {
+      "src": "assets/speech/clips/2e9926caf5a34b3625f9f735.mp3",
+      "text": "Pharmacist",
+      "spokenText": "Pharmacist",
+      "duration": 0.91,
+      "sha256": "dfe9a7b17edeecb49e82efab578d5c74d6bea7bc74ed71cecf4b69bfd53d1c61",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pharmacy": {
+      "src": "assets/speech/clips/20b04a4f018b89f369ce0092.mp3",
+      "text": "pharmacy",
+      "spokenText": "pharmacy",
+      "duration": 0.866,
+      "sha256": "3cce61c982a737953cc2f3327bdd1af68980215d71407e08d0df39003128603f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "prescription": {
+      "src": "assets/speech/clips/758768c3ca261d8585e6b015.mp3",
+      "text": "Prescription",
+      "spokenText": "Prescription",
+      "duration": 0.969,
+      "sha256": "42b06099046d833fb259c88612ba895631e0b54ddd6e368c785316438aafa093",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "problem": {
+      "src": "assets/speech/clips/47a49356720831b66f38bbe1.mp3",
+      "text": "problem",
+      "spokenText": "problem",
+      "duration": 0.736,
+      "sha256": "73bd465b603988e7300560af42834994d32cc64b716345a6c816c5c7b5301b9e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see": {
+      "src": "assets/speech/clips/aa9e9b5c907d50feb410f2a8.mp3",
+      "text": "see",
+      "spokenText": "see",
+      "duration": 0.742,
+      "sha256": "eedcacc77914eeeac6631b8465b585fd86027b9143e5f63a4049302002cba70d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "seems": {
+      "src": "assets/speech/clips/4c8c0234a06f4859e5e59e37.mp3",
+      "text": "seems",
+      "spokenText": "seems",
+      "duration": 0.726,
+      "sha256": "e6270ffcfa47f888d593e80711c7459a6d8bcd6f14934e44c9e1ac94fb3fdb42",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "severe": {
+      "src": "assets/speech/clips/3bb61db1bc03ff467681b512.mp3",
+      "text": "severe",
+      "spokenText": "severe",
+      "duration": 0.9,
+      "sha256": "3ef640ac025e6cd6525a8bb68573c9d0ae0450138b4e6f8fdc5a6b0864b08db9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "side": {
+      "src": "assets/speech/clips/ea7bf4bb723041e7d63fe6c7.mp3",
+      "text": "side",
+      "spokenText": "side",
+      "duration": 0.779,
+      "sha256": "7eeefd271548e90dd91f8d5275158376cc85cdc41b6f00f7b0445dbd0217a41a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sore": {
+      "src": "assets/speech/clips/2eab005be0d086bc981564bc.mp3",
+      "text": "sore",
+      "spokenText": "sore",
+      "duration": 0.831,
+      "sha256": "bdfe69b7c7c895891830b017304892b53605cc296eb1c1648600cff037747cc6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stethoscope": {
+      "src": "assets/speech/clips/593fe4bc6c8ebaca84ffa6e0.mp3",
+      "text": "Stethoscope",
+      "spokenText": "Stethoscope",
+      "duration": 1.008,
+      "sha256": "a085d929e8fca19dc9a3f94fff2f87eb15847e350214b649b41044fbad70c8e7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "take": {
+      "src": "assets/speech/clips/d1905cf90af29a5ac3f99e10.mp3",
+      "text": "take",
+      "spokenText": "take",
+      "duration": 0.377,
+      "sha256": "00a8fff9ff15b16889bc0914bd7ca3debdf6ce18165442b1f8655ed2760b455e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "take this medicine twice a day after meals.": {
+      "src": "assets/speech/clips/d8cdd5a7ae1ee2baa1af1534.mp3",
+      "text": "Take this medicine twice a day after meals.",
+      "spokenText": "Take this medicine twice a day after meals.",
+      "duration": 2.946,
+      "sha256": "f2a4bd2d8bddbdcfee9ebca32475478e5726e2c8da3d14ada7d9263c54e177c1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "temperature": {
+      "src": "assets/speech/clips/b314ae60cb741e69f1cc9105.mp3",
+      "text": "temperature",
+      "spokenText": "temperature",
+      "duration": 0.963,
+      "sha256": "5c6473a77d49ddab38bbc72e7193a4723aa41e91eb7b84f67bab51f72e968302",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank": {
+      "src": "assets/speech/clips/e67fd73a84918e64c84f082c.mp3",
+      "text": "Thank",
+      "spokenText": "Thank",
+      "duration": 0.558,
+      "sha256": "2ca11a48fadd396a4f5770dae6121aff50f7c2614bd404577ae0fd465631fb6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you! are there any side effects?": {
+      "src": "assets/speech/clips/775d8be2f281c5c87fc130e8.mp3",
+      "text": "Thank you! Are there any side effects?",
+      "spokenText": "Thank you! Are there any side effects?",
+      "duration": 2.553,
+      "sha256": "8ad84b22edf46b7eccedd9418679ee4c870cc84ecfb4fd98bf021ba40274f737",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the doctor gave me a thorough examination.": {
+      "src": "assets/speech/clips/ff4ca7f22eacc65b51e55d8d.mp3",
+      "text": "The doctor gave me a thorough examination.",
+      "spokenText": "The doctor gave me a thorough examination.",
+      "duration": 2.961,
+      "sha256": "1847fb1bda980d7cfe22bdc33b8dd0d4d86ff0bf4af8cdba805b106996a780e7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the doctor listened to my lungs with a stethoscope.": {
+      "src": "assets/speech/clips/26763520acfbcb758c4e8f48.mp3",
+      "text": "The doctor listened to my lungs with a stethoscope.",
+      "spokenText": "The doctor listened to my lungs with a stethoscope.",
+      "duration": 3.073,
+      "sha256": "c47e18c59343e813985ab34063cd9a6dba09892a2f0a96c1010d2b125d934121",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the doctor will see you now.": {
+      "src": "assets/speech/clips/355e78396068d50b6cc775c3.mp3",
+      "text": "The doctor will see you now.",
+      "spokenText": "The doctor will see you now.",
+      "duration": 1.811,
+      "sha256": "c32f66c731ed984ff89e9f33ebf3fee1dc0c973f500fa0f241b61d985469609e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the nurse took my temperature.": {
+      "src": "assets/speech/clips/e5255b3a2774febef24f7e01.mp3",
+      "text": "The nurse took my temperature.",
+      "spokenText": "The nurse took my temperature.",
+      "duration": 1.871,
+      "sha256": "629ce2dfeb67736dedbd8a59e2942f8df0e17adc0c541676ef27a3329d3171ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the patient is waiting in the clinic.": {
+      "src": "assets/speech/clips/3ddf9b2ccb8c177f8899c0e3.mp3",
+      "text": "The patient is waiting in the clinic.",
+      "spokenText": "The patient is waiting in the clinic.",
+      "duration": 2.069,
+      "sha256": "4b5d049cf1de68bdcde0587f95066db4e9916994f46e5e6e4f1fd0dab8492a75",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "there": {
+      "src": "assets/speech/clips/e244f187f696561d5fd7e00f.mp3",
+      "text": "there",
+      "spokenText": "there",
+      "duration": 0.481,
+      "sha256": "02608f0e12bd6171d5130cf4f86db2b659aa6d4b99bec18792a1ca405d05dadb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thorough": {
+      "src": "assets/speech/clips/a06d7b2b0415505dbf709d97.mp3",
+      "text": "thorough",
+      "spokenText": "thorough",
+      "duration": 0.834,
+      "sha256": "114ba2edf5fe91678d99e4ed59e1822d3c618772edddafdc55e69e4ffa56369d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "throat": {
+      "src": "assets/speech/clips/48cf13f481ae6828d98963f1.mp3",
+      "text": "throat",
+      "spokenText": "throat",
+      "duration": 0.64,
+      "sha256": "31e949053d373bf19616747ecabcc1350692f3e6166b6c0445085526675e7d30",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "to": {
+      "src": "assets/speech/clips/663ea1bfffe5038f3f0cf667.mp3",
+      "text": "to",
+      "spokenText": "to",
+      "duration": 0.629,
+      "sha256": "a92046e83865aae276aad89d4bc0a55780807fc12db773ba5fb8451b894f72fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "today": {
+      "src": "assets/speech/clips/e0f4f767ac88a9303e731784.mp3",
+      "text": "today",
+      "spokenText": "today",
+      "duration": 0.742,
+      "sha256": "a0f9560c1f49fa0ae3625d218691e7d4cd7150af02c0b7870119525fbfce3464",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tomorrow": {
+      "src": "assets/speech/clips/bafd151a86f9a573b153e76e.mp3",
+      "text": "Tomorrow",
+      "spokenText": "Tomorrow",
+      "duration": 0.781,
+      "sha256": "86b9bf2e65198d4adbc60331a9374d4337873e11a0fa170ff108e3b3b0bf12a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "took": {
+      "src": "assets/speech/clips/e0a6230e370d20dece7ca96c.mp3",
+      "text": "took",
+      "spokenText": "took",
+      "duration": 0.347,
+      "sha256": "a8f426b333b1fdcff753bfe3b5c95525ee062378d2f1d5e57256733d4f61f840",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "twice": {
+      "src": "assets/speech/clips/dc8ffdbf2736dbdf39508017.mp3",
+      "text": "twice",
+      "spokenText": "twice",
+      "duration": 0.65,
+      "sha256": "02e4dd3208edfad87f88502cfd2d9503a87c6f1eb3a05cc44d3f84947dc0d0c8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "waiting": {
+      "src": "assets/speech/clips/80cfa3e7f28dde4df64436b6.mp3",
+      "text": "waiting",
+      "spokenText": "waiting",
+      "duration": 0.675,
+      "sha256": "85c76d52cea8ccc398ce663dd2f3b5c5a17c657cc860445266d725c4ed571a84",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "warm": {
+      "src": "assets/speech/clips/0f0aa408c1832abefd06bced.mp3",
+      "text": "warm",
+      "spokenText": "warm",
+      "duration": 0.582,
+      "sha256": "38ce327d8d5b471587adaad9d6a7d0b126eb30045c8b0d964472e38893566e99",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "water": {
+      "src": "assets/speech/clips/0f4168490e38b8447e11ba4b.mp3",
+      "text": "Water",
+      "spokenText": "Water",
+      "duration": 0.532,
+      "sha256": "951139b5301c44b8a90aa2f845e4b46d0e67c547732a168f23b13ab7ec5f0c4d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what": {
+      "src": "assets/speech/clips/749ab2c0d06c42ae3b841b79.mp3",
+      "text": "What",
+      "spokenText": "What",
+      "duration": 0.418,
+      "sha256": "c27f7e12a7553cc006378eedfae63bc0ecfade02e6f310c6cd29f77a02adf0af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where": {
+      "src": "assets/speech/clips/b48111c10c65fc119368edaf.mp3",
+      "text": "where",
+      "spokenText": "where",
+      "duration": 0.564,
+      "sha256": "3723a6ac22b97846c6dc3bef7b30b2fc2f9083681f541af9419e29bf0ce37589",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where do you feel the pain?": {
+      "src": "assets/speech/clips/e64468852592ac62ffc84bbf.mp3",
+      "text": "Where do you feel the pain?",
+      "spokenText": "Where do you feel the pain?",
+      "duration": 1.665,
+      "sha256": "49867382773a9e6a079de3d468e4e6ed901c59e6204b70ad255326ac70606db6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "will": {
+      "src": "assets/speech/clips/bc16f5825a9dafc8c245dc7c.mp3",
+      "text": "will",
+      "spokenText": "will",
+      "duration": 0.397,
+      "sha256": "ba21d5f5c49d8b0745d2f13765d5b7a7494f25ecbfebe1e621eafe6337145d48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "with": {
+      "src": "assets/speech/clips/0695b563acde461fc2f8d9ae.mp3",
+      "text": "With",
+      "spokenText": "with",
+      "duration": 0.398,
+      "sha256": "fcdc3ee267ad1a4b674e185fb7e2cf3918757bff29b120c7f16b495836276cc1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "write": {
+      "src": "assets/speech/clips/10fd874b68dad080ed706762.mp3",
+      "text": "write",
+      "spokenText": "write",
+      "duration": 0.52,
+      "sha256": "db1a0f35009a531ed3c7672fbec991654398dabd3fda3998e10406f96944d367",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you need a prescription to buy this medicine.": {
+      "src": "assets/speech/clips/a9ed4b330806ceefc0079a01.mp3",
+      "text": "You need a prescription to buy this medicine.",
+      "spokenText": "You need a prescription to buy this medicine.",
+      "duration": 2.709,
+      "sha256": "8d3ee07bcf774f4367ddab16f0e354fc7183300709175987a16a3405bf524ae2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "your": {
+      "src": "assets/speech/clips/4d040d3f6466018c568aadf6.mp3",
+      "text": "your",
+      "spokenText": "your",
+      "duration": 0.408,
+      "sha256": "503fa38642dde5092302f147de0839be59835174ef5d927af5ee37ad50d04546",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

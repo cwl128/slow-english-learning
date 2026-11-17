@@ -163,18 +163,36 @@ h1:focus,main:focus {
   margin-bottom:12px
 }
 .home-hero {
-  padding:28px 0 36px;
+  padding:12px 0 18px;
   text-align:center
 }
 .home-hero h1 {
-  font-size:2.6rem;
-  letter-spacing:2px
+  font-size:2rem;
+  letter-spacing:1px
 }
 .hero-sub {
   font-size:1.2rem;
   color:var(--muted);
-  margin-bottom:26px
+  margin-bottom:12px
 }
+
+.class-intro {text-align:center;padding:18px 0 24px}
+.class-intro h1 {font-size:2.2rem}
+.class-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.class-choice {display:flex;flex-direction:column;align-items:flex-start;gap:16px;text-align:left;min-height:300px;padding:32px;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:24px;font:inherit;overflow-wrap:anywhere}
+.class-choice:hover {border-color:var(--brand);background:#f0f4e9}
+.class-choice b {font-size:2rem;color:var(--brand-deep)}
+.class-choice strong {color:var(--brand-deep);margin-top:auto}
+.class-icon {font-size:2.2rem;line-height:1}
+.class-tip {text-align:center;margin:28px 0;color:var(--muted)}
+.review-start {text-align:center;padding:28px 0}
+.volume-heading {display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:1.3rem}
+.volume-range {width:100%;min-height:56px;margin:12px 0;accent-color:var(--brand);cursor:pointer}
+.volume-range::-webkit-slider-thumb {width:28px;height:28px}
+.volume-scale {display:flex;justify-content:space-between;gap:8px;color:var(--muted);margin-bottom:20px;font-size:1rem}
+.volume-presets {display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.volume-presets .btn {flex:1 1 110px}
+@media(max-width:600px) {.class-choices {grid-template-columns:1fr;gap:16px}.class-choice {min-height:230px;padding:24px}.class-choice b {font-size:1.8rem}.header-actions .btn {flex:1 1 95px}.class-intro {padding:12px 0 18px}.class-intro h1 {font-size:1.8rem}}
 .progress-note {
   margin:18px 0 4px;
   font-weight:700
@@ -603,9 +621,19 @@ dialog::backdrop {
 .header-actions {
   width:100%
 }
+.header-actions {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr))
+}
 .header-actions .btn {
-  flex:1;
+  grid-column:span 2;
   padding:12px 10px
+}
+#btn-home,#btn-change-class {
+  grid-column:span 3
+}
+#btn-home[hidden]+#btn-change-class {
+  grid-column:1 / -1
 }
 .home-hero {
   padding-top:12px

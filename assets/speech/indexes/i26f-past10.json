@@ -1,0 +1,1132 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "at": {
+      "src": "assets/speech/clips/b1d6b91b67c2afa5e322988d.mp3",
+      "text": "at",
+      "spokenText": "at",
+      "duration": 0.32,
+      "sha256": "22b6f75e5b93f135e252c86f73d87a40eb843cd02e8fc2c9b0c4ed07bab61425",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ate": {
+      "src": "assets/speech/clips/6983e434cc382a05f656841a.mp3",
+      "text": "ate",
+      "spokenText": "ate",
+      "duration": 0.48,
+      "sha256": "20012964898757c6678f1aad0c8311fd3ff388588f503197204c236d8fdf86af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "became": {
+      "src": "assets/speech/clips/3f5c81b45da7f1f27fbcfc7c.mp3",
+      "text": "became",
+      "spokenText": "became",
+      "duration": 0.731,
+      "sha256": "b8dbd5e14c6aa17fcdc8aa264208c086744253577f0f19982a5702c2d37c496a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "become": {
+      "src": "assets/speech/clips/9ebb1e6f5b2adf424b662ab2.mp3",
+      "text": "become",
+      "spokenText": "become",
+      "duration": 0.748,
+      "sha256": "2230f7ed232234783e0088b94ab545acf5df00334f38f249d3682cb043af1e3a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "before": {
+      "src": "assets/speech/clips/6db7d803e74f1ffa7d8f5adc.mp3",
+      "text": "before",
+      "spokenText": "before",
+      "duration": 0.905,
+      "sha256": "c04ed67d02292167e0a27c433aee9d10fb08f302afe4eca0779af864489e5730",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "call": {
+      "src": "assets/speech/clips/7edb360f06acaef2cc80dba1.mp3",
+      "text": "call",
+      "spokenText": "call",
+      "duration": 0.679,
+      "sha256": "fb21cb2704ecd1d559f5c99b503893e2559eb2e0e25b31125a6fb57ebe8e1a32",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "called": {
+      "src": "assets/speech/clips/8c90cbf5d27d61f534ee012e.mp3",
+      "text": "called",
+      "spokenText": "called",
+      "duration": 0.65,
+      "sha256": "8d95afd617b7cea0344855583529d05468a5352ec4aa62f26eabbda82a2eda28",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "came": {
+      "src": "assets/speech/clips/76806e2c372db5358a574ba1.mp3",
+      "text": "came",
+      "spokenText": "came",
+      "duration": 0.367,
+      "sha256": "c84eb1ad1f3bf5dc07373274d5f97a1513200dfbf705400b74390e4a8a983e13",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "car": {
+      "src": "assets/speech/clips/2b2961a431b23c9007efe270.mp3",
+      "text": "Car",
+      "spokenText": "Car",
+      "duration": 0.722,
+      "sha256": "863a57edd2ec922e15a06f2b0b4397ff1f6f389ccd3c820cf22af5698cce54a1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "clean": {
+      "src": "assets/speech/clips/3b066804f6d1d077173cfe4d.mp3",
+      "text": "clean",
+      "spokenText": "clean",
+      "duration": 0.662,
+      "sha256": "afbf5e167c6d7d85265d4f4b2fe115721c011766b2fe26c9f17caac2c4c9e195",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cleaned": {
+      "src": "assets/speech/clips/c80f02a38f0a5550ec228093.mp3",
+      "text": "cleaned",
+      "spokenText": "cleaned",
+      "duration": 0.671,
+      "sha256": "5f0a24f3dc87bc817d7ee70f7e98fcc4942c4070e43f6caf5046660cb315287d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "come": {
+      "src": "assets/speech/clips/9c19636ddea25f0a13357d01.mp3",
+      "text": "come",
+      "spokenText": "come",
+      "duration": 0.59,
+      "sha256": "f8510d7a9412e713bac6f9aa091dca8acf565ce6d3808092952800fe93a0357e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cook": {
+      "src": "assets/speech/clips/03fb94180aa0ff2c583d97bb.mp3",
+      "text": "cook",
+      "spokenText": "cook",
+      "duration": 0.446,
+      "sha256": "145e8210f07285cf8ccb47ccd4e3c4b8e5ddaf1f9567731bd4dacefd45a35117",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cooked": {
+      "src": "assets/speech/clips/e6eac82a189f455371b8dd0b.mp3",
+      "text": "cooked",
+      "spokenText": "cooked",
+      "duration": 0.469,
+      "sha256": "c0ac94d3bbbf91e289465503122c7dd3c7b79fc21d2e53f4d07a170b1361e2af",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cried": {
+      "src": "assets/speech/clips/f00eb33218724145d80a7faa.mp3",
+      "text": "cried",
+      "spokenText": "cried",
+      "duration": 0.592,
+      "sha256": "2d69ed0820d986b97c1711c836f5361393af8e144a1ef136e6ebb6d8585854c4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cry": {
+      "src": "assets/speech/clips/58a69b8bb1f5e666c354a4b8.mp3",
+      "text": "cry",
+      "spokenText": "cry",
+      "duration": 0.778,
+      "sha256": "87a7a0b00038d5e615e40d5e1d95a0dd37104a07d00e618fb66e9a4e60de5936",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "did": {
+      "src": "assets/speech/clips/75ca3ca2ece243555f0ecd83.mp3",
+      "text": "did",
+      "spokenText": "Did",
+      "duration": 0.37,
+      "sha256": "b2cee5780e7e9c511a2e9182f0cd68660463766c1d503ef320948178623b60f9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do": {
+      "src": "assets/speech/clips/ac0b52a2ae6ef99999bc08fb.mp3",
+      "text": "Do",
+      "spokenText": "Do",
+      "duration": 0.608,
+      "sha256": "6aacd20ff40978ed5f0dd258260c15d84a7cb77bfea4890f71eb6633d6952b7c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drank": {
+      "src": "assets/speech/clips/0dcf3c465e3e58de6eb15bd3.mp3",
+      "text": "drank",
+      "spokenText": "drank",
+      "duration": 0.638,
+      "sha256": "d06a19ca5039bd144585453ccb68eaef67d339a272c24edc208b2066352cc931",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "drink": {
+      "src": "assets/speech/clips/218ae6b44966c8a9913e78ef.mp3",
+      "text": "Drink",
+      "spokenText": "Drink",
+      "duration": 0.506,
+      "sha256": "91711e637d04e4268a9ca2cc9531a62c9fb3c30c9efb3ce66436e22abecbd9c3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "eat": {
+      "src": "assets/speech/clips/e57bd924047ef39d2a206c8b.mp3",
+      "text": "eat",
+      "spokenText": "eat",
+      "duration": 0.681,
+      "sha256": "8cda6b948f4d98f70e8c001a9810bca6937f83f7ddfd0ea504376d3e09f89471",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "enjoy": {
+      "src": "assets/speech/clips/75fba329cb6ee8907a1f009b.mp3",
+      "text": "Enjoy",
+      "spokenText": "enjoy",
+      "duration": 0.844,
+      "sha256": "28c3568b0e5a9368a369c65696be257866187920e0d103d7f928b8bf422b7f2a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "enjoyed": {
+      "src": "assets/speech/clips/629bee9da3fd666040deb612.mp3",
+      "text": "enjoyed",
+      "spokenText": "enjoyed",
+      "duration": 0.752,
+      "sha256": "7587299d0c896017a2eb7f241b14533d8625ff7ba217f82c07a1c2447c6612ee",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "go": {
+      "src": "assets/speech/clips/4cd0e21a9a0795a14ec9aa5f.mp3",
+      "text": "Go",
+      "spokenText": "go",
+      "duration": 0.509,
+      "sha256": "9729e74e5106f4e5bb8c86072ab5f6ac307f62a6bcab9652ad94e6a75f972d51",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "gym": {
+      "src": "assets/speech/clips/e326cff641fb950a5bdb458e.mp3",
+      "text": "gym",
+      "spokenText": "gym",
+      "duration": 0.586,
+      "sha256": "85517f502b9c539c792b6c4c760cc4072fd667d2ec88534beb8bb135aa6c0153",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "had": {
+      "src": "assets/speech/clips/e02a753f0c060173d1facd7b.mp3",
+      "text": "had",
+      "spokenText": "had",
+      "duration": 0.442,
+      "sha256": "cb145d27b35578e4c310c6c4abbaea8a0a8463bb1351b225b96bb5a2cea8e8a9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "Have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "home": {
+      "src": "assets/speech/clips/4ea140588150773ce3aace78.mp3",
+      "text": "home",
+      "spokenText": "home",
+      "duration": 0.593,
+      "sha256": "bfdd8e03c464ca3af5d27907dbac18bc87b2dbfb5ad796100e420f0e446af481",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "house": {
+      "src": "assets/speech/clips/d6e21286621a8586f7e54720.mp3",
+      "text": "house",
+      "spokenText": "house",
+      "duration": 0.813,
+      "sha256": "5d536bf4419f10e05ca0339dfd2529a61430b0c4d876731c6e9eaccf2e3ee835",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i cleaned my house this morning.": {
+      "src": "assets/speech/clips/936fbe926701aa8bf5763c58.mp3",
+      "text": "I cleaned my house this morning.",
+      "spokenText": "I cleaned my house this morning.",
+      "duration": 1.974,
+      "sha256": "c67603000766fec2326b46c2cf0d3952ca38d6ea974290d111a6b0247baf9714",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i cooked yesterday.": {
+      "src": "assets/speech/clips/9bea648d592543825058bb35.mp3",
+      "text": "I cooked yesterday.",
+      "spokenText": "I cooked yesterday.",
+      "duration": 1.486,
+      "sha256": "ef303718a5d30d957a58f005c87f405c54597328adbe0dfcc502cea5d83ca59e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i studied until midnight.": {
+      "src": "assets/speech/clips/edc3d1c31504d293210dece6.mp3",
+      "text": "I studied until midnight.",
+      "spokenText": "I studied until midnight.",
+      "duration": 1.813,
+      "sha256": "d0f5305b7cf083ed4e691e34dd1ae98574517219d592bd9a9ece14ebf3f42c71",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i walked to my office last week.": {
+      "src": "assets/speech/clips/a5bd54085534d47387dabf0b.mp3",
+      "text": "I walked to my office last week.",
+      "spokenText": "I walked to my office last week.",
+      "duration": 1.934,
+      "sha256": "b38bf8ab7f7ad577024acd158659009c2b562c92348de2c3594df72379d7aaba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i wanted to have a car before.": {
+      "src": "assets/speech/clips/d389894a98df7323114d2d33.mp3",
+      "text": "I wanted to have a car before.",
+      "spokenText": "I wanted to have a car before.",
+      "duration": 2.188,
+      "sha256": "78e10afff74759940381c536ae5e136b77c99e409b2dd0f595a4e16e45ce48cb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jog": {
+      "src": "assets/speech/clips/c30b983b5860e04812884d78.mp3",
+      "text": "jog",
+      "spokenText": "jog",
+      "duration": 0.572,
+      "sha256": "c6657668fb4ef732ac1eadb32e1768832db8a6e08c4da4d026f660a7d1e3c821",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jogged": {
+      "src": "assets/speech/clips/bf88db9ee47d5a3758f5d42e.mp3",
+      "text": "jogged",
+      "spokenText": "jogged",
+      "duration": 0.719,
+      "sha256": "01607eaaf5545b7e9e677903d603d32eb39bc6c9b9652e2bc7fc37fceb63a695",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "join": {
+      "src": "assets/speech/clips/58393216032be6257784ac0c.mp3",
+      "text": "join",
+      "spokenText": "join",
+      "duration": 0.59,
+      "sha256": "5742a353a895e65e4720012cee6e0ed027917348f76abb1aff44aadce3fe5f3e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "joined": {
+      "src": "assets/speech/clips/6b963cc1c2d7d3a4efdc2aac.mp3",
+      "text": "joined",
+      "spokenText": "joined",
+      "duration": 0.596,
+      "sha256": "eba69a3c0ceb8eac8b7de0c5f2e2be339278fc70d698a18c4d72faca9b30f86c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "knew": {
+      "src": "assets/speech/clips/6262041f6f18a00528e56175.mp3",
+      "text": "knew",
+      "spokenText": "knew",
+      "duration": 0.872,
+      "sha256": "5fe9af78f322686f30308ec8e969f66992965508419fe40ce2b2f17e2fa95c6c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "know": {
+      "src": "assets/speech/clips/cd1bb3012bcfaa0c50e954d0.mp3",
+      "text": "know",
+      "spokenText": "know",
+      "duration": 0.554,
+      "sha256": "dbd2aa58688c2e7b570a15a3bdab63eb16915c69f801da7309d0f0620d0d9945",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "last": {
+      "src": "assets/speech/clips/3547cb112ac4489af2310c06.mp3",
+      "text": "last",
+      "spokenText": "last",
+      "duration": 0.659,
+      "sha256": "74891c74756f8b21dda3ea5886d8343e2233fcd43cef0153c4cac3289321cc82",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "learn": {
+      "src": "assets/speech/clips/6a8da52e920664ef15b3c36c.mp3",
+      "text": "learn",
+      "spokenText": "learn",
+      "duration": 0.597,
+      "sha256": "119d74a86e13393d4d99ad8ce0b1edf3b56b5e7aeb0efc79520f5a2ee6b57eb8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "learned": {
+      "src": "assets/speech/clips/d78e3c38d98d17d7355ec4a9.mp3",
+      "text": "learned",
+      "spokenText": "learned",
+      "duration": 0.591,
+      "sha256": "c5fef7c538dbb0c11f359254a4654f6b7c00bfde0b32116a78a5d87d815825e6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "letter-name:a": {
+      "src": "assets/speech/clips/64e53627120191b2cd8824a6.mp3",
+      "text": "A",
+      "spokenText": "ay",
+      "duration": 0.699,
+      "sha256": "4269f28a5cd266c41f715b3ccda36a061b3e24629ea206cc667cd1278400da40",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "letter-name:e": {
+      "src": "assets/speech/clips/f101e926ba273367a397bffc.mp3",
+      "text": "E",
+      "spokenText": "ee",
+      "duration": 0.698,
+      "sha256": "7fc66d833819911bff68991cce64f5e2857f82ebfb700c1d613827b24f96d996",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "letter-name:i": {
+      "src": "assets/speech/clips/22e61e7c01a0133cc3ee535c.mp3",
+      "text": "I",
+      "spokenText": "eye",
+      "duration": 0.704,
+      "sha256": "32057f1ed205aab0e83a630c06b3cba84a318763e065314d3eedcc304d3807ad",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "letter-name:o": {
+      "src": "assets/speech/clips/0e0baa69f83e0dca3ba82148.mp3",
+      "text": "O",
+      "spokenText": "oh",
+      "duration": 0.393,
+      "sha256": "741ed0a9c48ec6929857061314cf4a860a9b51945eb4b467e91f98544d3113bb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "letter-name:u": {
+      "src": "assets/speech/clips/716c56e0dc8601a7e291992d.mp3",
+      "text": "U",
+      "spokenText": "you",
+      "duration": 0.556,
+      "sha256": "b6842c9b51c7b4fef63db35a59c29819c64e35df7c12fa541df3b245a8cc4cf2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "liked": {
+      "src": "assets/speech/clips/e2db60066d245392f3ef540c.mp3",
+      "text": "liked",
+      "spokenText": "liked",
+      "duration": 0.657,
+      "sha256": "9961bc85ba6e814fd03fc6611e1db554029aba00dbb28652afadc65eae2d2c93",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "live": {
+      "src": "assets/speech/clips/247610f4dedd4ab7247d07db.mp3",
+      "text": "live",
+      "spokenText": "live",
+      "duration": 0.52,
+      "sha256": "092204b56946ec3c53384cf5e3406e130358c7ca6d1c2fa4f0fd7ce39ed31dbf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "lived": {
+      "src": "assets/speech/clips/f4a048aaa845c7547fb52214.mp3",
+      "text": "lived",
+      "spokenText": "lived",
+      "duration": 0.471,
+      "sha256": "eadcf7a42b91f5c2fab5865877899d8c9d2ddbe5eb8fcababc82da2cd24f7e71",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "love": {
+      "src": "assets/speech/clips/686f746a95b6f836d7d70567.mp3",
+      "text": "love",
+      "spokenText": "love",
+      "duration": 0.583,
+      "sha256": "a62591fd184053a2b87b61771311a776ca8448856e7da39543d33f76929db99c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "loved": {
+      "src": "assets/speech/clips/98c1baa8894655453297ea63.mp3",
+      "text": "loved",
+      "spokenText": "loved",
+      "duration": 0.597,
+      "sha256": "90b36ae9a10f6fac5404068206b46849ef6e056cef7ee4b786470aca78a4f234",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "made": {
+      "src": "assets/speech/clips/ea0890697a77af0a2e054ccc.mp3",
+      "text": "made",
+      "spokenText": "made",
+      "duration": 0.556,
+      "sha256": "9daafc400ac6cfe5cae6635484367bf5b05e9d27929b9b135cb21f3f6ef5997b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "make": {
+      "src": "assets/speech/clips/d05aa2a15fb3c40efeeb03be.mp3",
+      "text": "make",
+      "spokenText": "Make",
+      "duration": 0.373,
+      "sha256": "cafc9816ec92793a60e9119dbea038a2699e7042b2b51a7689f4fbb38a01cf4d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "midnight": {
+      "src": "assets/speech/clips/35af25f5a5fdac6401dd4baf.mp3",
+      "text": "midnight",
+      "spokenText": "midnight",
+      "duration": 0.916,
+      "sha256": "e454b72c55d1257aec6eccbd856f2bd09a9d71bf625864caab70ad9d914c608e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "morning": {
+      "src": "assets/speech/clips/c23b31a0179b550f8a18fb06.mp3",
+      "text": "morning",
+      "spokenText": "morning",
+      "duration": 0.808,
+      "sha256": "856dc40e246c94a5c83a39841d708c4352887812375433b27d4accbc5a53af39",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "my": {
+      "src": "assets/speech/clips/038468518ad8122e13112743.mp3",
+      "text": "My",
+      "spokenText": "My",
+      "duration": 0.842,
+      "sha256": "0b339fcdc87950b14f2e1a2663ac9ab39285c921ccad863c0fd7c20a01980d65",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "need": {
+      "src": "assets/speech/clips/be8dff00b0d468b29d804886.mp3",
+      "text": "need",
+      "spokenText": "need",
+      "duration": 0.586,
+      "sha256": "69caf1171b5c1fb308365a30255b1fa5400b785620a147d7d5521f40536430ae",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "needed": {
+      "src": "assets/speech/clips/c0cea2dd285281f7893d49fb.mp3",
+      "text": "needed",
+      "spokenText": "needed",
+      "duration": 0.676,
+      "sha256": "6dc35f10eabf3150ec9f2a681e45c55f1afe6fc1e73a18677dce5743617e508e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "office": {
+      "src": "assets/speech/clips/5cc3f82838ba7260203e4590.mp3",
+      "text": "office",
+      "spokenText": "office",
+      "duration": 0.559,
+      "sha256": "4b6d0677176ff8d1093464ab8c7cc4fc688e9a2272b945e3d2ff226b2c985819",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "overcame": {
+      "src": "assets/speech/clips/606e97a785b6b08c873d7571.mp3",
+      "text": "overcame",
+      "spokenText": "overcame",
+      "duration": 0.888,
+      "sha256": "77adc39e5ea130f72798d846e625f2134a246f3993f546441cc8515fa6fcb16b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "overcome": {
+      "src": "assets/speech/clips/2e4d65166ca1411d011dc78f.mp3",
+      "text": "overcome",
+      "spokenText": "overcome",
+      "duration": 0.805,
+      "sha256": "e4030572f934756832812e686b51dc5726269c7cbf117a583c86e7fe32f1c690",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "overdid": {
+      "src": "assets/speech/clips/820ebeb7c89b4e35a808bcbb.mp3",
+      "text": "overdid",
+      "spokenText": "overdid",
+      "duration": 0.726,
+      "sha256": "0284300de437700eaf1b6abda71b0fc25593bc23fab800197a3acce879b5f9f9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "overdo": {
+      "src": "assets/speech/clips/982b2b5ca74ffd828b675076.mp3",
+      "text": "overdo",
+      "spokenText": "overdo",
+      "duration": 0.894,
+      "sha256": "5ea136d576f1d4bc224dacd7fed3cc13aeb65be32d0ec6510a262d44f2e9f969",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "past tense": {
+      "src": "assets/speech/clips/fcbeb0ff878d6186141547a4.mp3",
+      "text": "Past Tense",
+      "spokenText": "Past Tense",
+      "duration": 1.08,
+      "sha256": "aba4632818b52ece1218acd422f276d59f750a78fecfb137d24ab6eb8aa9fbd0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "plan": {
+      "src": "assets/speech/clips/64879f7d6b960a01909762d9.mp3",
+      "text": "plan",
+      "spokenText": "plan",
+      "duration": 0.669,
+      "sha256": "b700ba2af2f1afaf18eca47a9bee86ce950a84d2be9a5555dd3813374b21efc7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "planned": {
+      "src": "assets/speech/clips/9b0f1b10aff55228716a1fbb.mp3",
+      "text": "planned",
+      "spokenText": "planned",
+      "duration": 0.721,
+      "sha256": "80c378bfbf50bff2a0ebfc2001cb3073888ea1ea0f8ddcfc3b8c3811b1e10121",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "play": {
+      "src": "assets/speech/clips/aba4cc9b8af82df5d4efaade.mp3",
+      "text": "play",
+      "spokenText": "play",
+      "duration": 0.706,
+      "sha256": "38147a8e46785186f489a2f33a312d11f35e93d54d9fe1318ba604832cab1df5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "played": {
+      "src": "assets/speech/clips/8000dce068b164c20509fbcd.mp3",
+      "text": "played",
+      "spokenText": "played",
+      "duration": 0.601,
+      "sha256": "2c5ac8e6cd3d4aff95355cff8357d1af4a7bdd28196c8aa1c0b0985662df5bed",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "practice!": {
+      "src": "assets/speech/clips/7dbc38ddd875e14fc1e99ed6.mp3",
+      "text": "Practice!",
+      "spokenText": "Practice!",
+      "duration": 0.83,
+      "sha256": "1d8d19f85a9fc2f2b50fa265905d25dd00875b01641c0b3ffd321a4a19d58351",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "saw": {
+      "src": "assets/speech/clips/dfc1a1888f01d9476764b3d0.mp3",
+      "text": "saw",
+      "spokenText": "saw",
+      "duration": 0.581,
+      "sha256": "91d41de7f4aa8843ea023a6396ceae1eff55ea178e7300ff7f341278d6f9cb16",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "see": {
+      "src": "assets/speech/clips/aa9e9b5c907d50feb410f2a8.mp3",
+      "text": "see",
+      "spokenText": "see",
+      "duration": 0.742,
+      "sha256": "eedcacc77914eeeac6631b8465b585fd86027b9143e5f63a4049302002cba70d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she": {
+      "src": "assets/speech/clips/2cda85e504e155f30a40f1f1.mp3",
+      "text": "she",
+      "spokenText": "she",
+      "duration": 0.591,
+      "sha256": "cbc9c0278417f070e342d9a3eca0a45a8ca439a500aa9caaba6d72444e0bbaa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "she cried at the gym.": {
+      "src": "assets/speech/clips/9f37bab00f9f8b8ba803777c.mp3",
+      "text": "She cried at the gym.",
+      "spokenText": "She cried at the gym.",
+      "duration": 1.525,
+      "sha256": "7150484aad22644578645ac277e993f3c1f82483d89b8cd0f6410163fb935c5d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shout": {
+      "src": "assets/speech/clips/b6efa0bad673d029a3dd5182.mp3",
+      "text": "shout",
+      "spokenText": "shout",
+      "duration": 0.644,
+      "sha256": "4d901a18a210f42f86c7bd2ffb712b7f0d9e9c142da37643c78480bf6986ef3d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shouted": {
+      "src": "assets/speech/clips/7c220d1be98394fb93f7c913.mp3",
+      "text": "shouted",
+      "spokenText": "shouted",
+      "duration": 0.781,
+      "sha256": "c0fa1b3318bb5b668bc10d7fa8dc0933aacfc9b9d98d915b706aa72e354a74d3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sleep": {
+      "src": "assets/speech/clips/0afa5bb5d5f1787945e555e9.mp3",
+      "text": "sleep",
+      "spokenText": "sleep",
+      "duration": 0.587,
+      "sha256": "54dbed515e1def56d280b77b61eeee21141c01efe51c8a1f64ab42fb59e85d8e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "slept": {
+      "src": "assets/speech/clips/fec75727dc4f655009ab1932.mp3",
+      "text": "slept",
+      "spokenText": "slept",
+      "duration": 0.641,
+      "sha256": "c2de29c2ce90980a6766516852ab5365fb746d50f361af3b92515b16269f4419",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stand": {
+      "src": "assets/speech/clips/d37a24b801c6e2e338243b73.mp3",
+      "text": "stand",
+      "spokenText": "stand",
+      "duration": 0.679,
+      "sha256": "abc89d57a358cbe6537c816538961701e3f14315524b0565d09fa641dab79de6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "start": {
+      "src": "assets/speech/clips/cced28c6dc3f99c2396a5eaa.mp3",
+      "text": "start",
+      "spokenText": "start",
+      "duration": 0.681,
+      "sha256": "8e5ac3aea2ab308d81834e03700ec2fee31ca99cfaa12d0fc4b4ea9cfc7a3c7b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "started": {
+      "src": "assets/speech/clips/03494afd4248c42f5fa1237b.mp3",
+      "text": "started",
+      "spokenText": "started",
+      "duration": 0.634,
+      "sha256": "2dbafde037ba53a7bab2daf31965ec36f6b3c2077bb54116e792f49418b104cf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stay": {
+      "src": "assets/speech/clips/39be15289c7942a8e7765d75.mp3",
+      "text": "Stay",
+      "spokenText": "stay",
+      "duration": 0.813,
+      "sha256": "64f540c8b55e23cd6c4e27db2d8d9e643b9195621e108ebe2000dce0eb0d78cc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stayed": {
+      "src": "assets/speech/clips/9fdaa51991822b2ed57de891.mp3",
+      "text": "stayed",
+      "spokenText": "stayed",
+      "duration": 0.8,
+      "sha256": "68595d77fa05738c0a8b4ae23b47ae76bc89304883f7b8d0fb3c27b33572c19d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stood": {
+      "src": "assets/speech/clips/96cbf33afdf16e9464b93918.mp3",
+      "text": "stood",
+      "spokenText": "stood",
+      "duration": 0.594,
+      "sha256": "9641f5d82fe1c4bf6a9053d6c6f832eb47c793dc8e9ca5e04d188d005f5221ef",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stop": {
+      "src": "assets/speech/clips/6c45cb72a36e63d522aa54ed.mp3",
+      "text": "stop",
+      "spokenText": "Stop",
+      "duration": 0.599,
+      "sha256": "e2634bf473716e9d6d03a138bd2ea173ea16a48921b3a0246eb38f9fdc8d1397",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "stopped": {
+      "src": "assets/speech/clips/8322e87d24582952e5c996da.mp3",
+      "text": "stopped",
+      "spokenText": "stopped",
+      "duration": 0.603,
+      "sha256": "b4e2fec7186278094f2f222e5810af0a53c0c477f54ab3581e823640343b55cc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "studied": {
+      "src": "assets/speech/clips/312d4d2ec507f40c50487c91.mp3",
+      "text": "studied",
+      "spokenText": "studied",
+      "duration": 0.726,
+      "sha256": "ba7c22a686f5fca84026b74a4e35e4375a02e540b04a74d232ec83aa3911f177",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "study": {
+      "src": "assets/speech/clips/0c87ed818fb90f3f88faa6b3.mp3",
+      "text": "Study",
+      "spokenText": "Study",
+      "duration": 0.783,
+      "sha256": "d4a38122408c17f4eba0f0648d105261215a65d7c749bc920343ebaaa3953e60",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "take": {
+      "src": "assets/speech/clips/d1905cf90af29a5ac3f99e10.mp3",
+      "text": "take",
+      "spokenText": "take",
+      "duration": 0.377,
+      "sha256": "00a8fff9ff15b16889bc0914bd7ca3debdf6ce18165442b1f8655ed2760b455e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thank you!": {
+      "src": "assets/speech/clips/b8bd5abbecf181de794e2899.mp3",
+      "text": "Thank you!",
+      "spokenText": "Thank you!",
+      "duration": 0.816,
+      "sha256": "2fe25881c922f712509f2f598a31afc1667d6b76e135cc199fe2fb3a5b2bd12c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "think": {
+      "src": "assets/speech/clips/dc2fc19d8fce376c47641cf1.mp3",
+      "text": "think",
+      "spokenText": "think",
+      "duration": 0.52,
+      "sha256": "816e5bc4f56f5ea56c1d360670f9663ffea4833828e008a253c8c56954009f92",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "thought": {
+      "src": "assets/speech/clips/b8192353a3982b4fe7ac9a1f.mp3",
+      "text": "thought",
+      "spokenText": "thought",
+      "duration": 0.554,
+      "sha256": "be57febc9cffc7ea53b2265b6b8fbb8b37dd129e53a736f83c3a3a9449000b12",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "to": {
+      "src": "assets/speech/clips/663ea1bfffe5038f3f0cf667.mp3",
+      "text": "to",
+      "spokenText": "to",
+      "duration": 0.629,
+      "sha256": "a92046e83865aae276aad89d4bc0a55780807fc12db773ba5fb8451b894f72fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "took": {
+      "src": "assets/speech/clips/e0a6230e370d20dece7ca96c.mp3",
+      "text": "took",
+      "spokenText": "took",
+      "duration": 0.347,
+      "sha256": "a8f426b333b1fdcff753bfe3b5c95525ee062378d2f1d5e57256733d4f61f840",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tv": {
+      "src": "assets/speech/clips/a46e5d2bbe2d3b05b2d28b60.mp3",
+      "text": "TV",
+      "spokenText": "TV",
+      "duration": 0.732,
+      "sha256": "f6ab98c5525fb35e290fe200021dee38b10afb4968dd8b906a79608d8315baa8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "understand": {
+      "src": "assets/speech/clips/f9dc689e6d50ad6f35cc9705.mp3",
+      "text": "understand",
+      "spokenText": "understand",
+      "duration": 0.904,
+      "sha256": "96e257b6ca1a5a77949d2f49dd787109530981f0248045de6ce3cb328275ff36",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "understood": {
+      "src": "assets/speech/clips/53501f58f1926163efc53f16.mp3",
+      "text": "understood",
+      "spokenText": "understood",
+      "duration": 0.757,
+      "sha256": "027a3acb0b59fd885cc6b379a083c1eeb9c81527af92a3f5af762c1c55668c5d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "undid": {
+      "src": "assets/speech/clips/ee17e0cab8a5774d9ab64a39.mp3",
+      "text": "undid",
+      "spokenText": "undid",
+      "duration": 0.723,
+      "sha256": "bc29ea346fea29a2212e5355604855f262bb0ddf75681d02b29fcbb5d22852f3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "undo": {
+      "src": "assets/speech/clips/f015346ae3563d83d3a9cad3.mp3",
+      "text": "undo",
+      "spokenText": "undo",
+      "duration": 1.087,
+      "sha256": "ffa863d9ac4bae5cc3760b04a7a76ab699c137ba4a158c85029b31a12b142b16",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "until": {
+      "src": "assets/speech/clips/2e3200de84b9cada83900111.mp3",
+      "text": "until",
+      "spokenText": "until",
+      "duration": 0.704,
+      "sha256": "10a36a899b821de9cfa732185d3fe398ccfc40e1198a388e1a3819ae84d053e0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "use": {
+      "src": "assets/speech/clips/a3b142af6e97cfc3bb23e409.mp3",
+      "text": "use",
+      "spokenText": "use",
+      "duration": 0.6,
+      "sha256": "8bf6dc2f0394b53db385d84de688a72f918e5649b40cb7836a9c426fa7b68e27",
+      "reviewStatus": "needs_teacher_review",
+      "reviewNote": "这个词的千问读音尚待老师核听；可在“字号语速”中改用浏览器声音。"
+    },
+    "used": {
+      "src": "assets/speech/clips/f839161355091fcd9e33f571.mp3",
+      "text": "used",
+      "spokenText": "used",
+      "duration": 0.683,
+      "sha256": "3c58b87ab4697b736b17da94e3da1178ff8ccd5c65e78c33a61a17cfa54fc076",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "visit": {
+      "src": "assets/speech/clips/f0e68ac26df2184062ae2a94.mp3",
+      "text": "visit",
+      "spokenText": "visit",
+      "duration": 0.772,
+      "sha256": "30c69c150ea91fb935ff7390c571d8509d1eaaab0f7ef23a358b8ad2934c24f0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "visited": {
+      "src": "assets/speech/clips/a96a5b946ce5cda6948aff72.mp3",
+      "text": "visited",
+      "spokenText": "visited",
+      "duration": 0.631,
+      "sha256": "f7637d64d3418510a9c2e28963f45fbfb338e1491d841ea6bcdbd2f22a04268d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "walk": {
+      "src": "assets/speech/clips/7a6c4fac6c5cd7209ee2eecd.mp3",
+      "text": "Walk",
+      "spokenText": "walk",
+      "duration": 0.642,
+      "sha256": "543e1902c685d6611e91eef30a12e929fc7019951efe760752bf284055070225",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "walked": {
+      "src": "assets/speech/clips/2c158582949f34c9ef03daee.mp3",
+      "text": "walked",
+      "spokenText": "walked",
+      "duration": 0.553,
+      "sha256": "29e3e17fe05710e14cbf679558024bdf65f1aadaa96d539edabfcb69f448985f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "want": {
+      "src": "assets/speech/clips/8656aa55d393b032b7f05fd4.mp3",
+      "text": "want",
+      "spokenText": "want",
+      "duration": 0.485,
+      "sha256": "ac11801e4ecd9f246d70b8a0c8de08f169b008dda4d9a09c2423254a8fe1ed24",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wanted": {
+      "src": "assets/speech/clips/ca9066873bf335f3c1d9f0f6.mp3",
+      "text": "wanted",
+      "spokenText": "wanted",
+      "duration": 0.618,
+      "sha256": "97e1431689c14e12cc43ed397d8b0e512ae5add3f764d106d7000137db11e985",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wanted enjoyed needed lived went made had took stayed undid": {
+      "src": "assets/speech/clips/35e384164a825523d30abf35.mp3",
+      "text": "wanted enjoyed needed lived went made had took stayed undid",
+      "spokenText": "wanted enjoyed needed lived went made had took stayed undid",
+      "duration": 5.084,
+      "sha256": "fc43a6d187e848e227ce5c09c03b0cae0bf2e0b43a717ecff2f77a5ab0cb49ba",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "wash": {
+      "src": "assets/speech/clips/476994559e873a621c524b49.mp3",
+      "text": "Wash",
+      "spokenText": "Wash",
+      "duration": 0.694,
+      "sha256": "112fd5492651c9436ec30fddd64823cd4825589640a5d16ee17830ecc7df925d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "washed": {
+      "src": "assets/speech/clips/8e24b0d78a4ee1e49d28a0dd.mp3",
+      "text": "washed",
+      "spokenText": "washed",
+      "duration": 0.849,
+      "sha256": "6e0d9b8f3c045c5924495d119cf8ebc7cf49ce4e2281e2dc476c807ca4bc549f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "watch": {
+      "src": "assets/speech/clips/baed831623943be39ebf0ef4.mp3",
+      "text": "Watch",
+      "spokenText": "Watch",
+      "duration": 0.572,
+      "sha256": "3ce450edc3a39043ca8392df6232b5bf0a37b8312d0cb37ddb5704942fff2e69",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "watched": {
+      "src": "assets/speech/clips/80adc17f4177175afa07b616.mp3",
+      "text": "watched",
+      "spokenText": "watched",
+      "duration": 0.551,
+      "sha256": "ad3e98a36274fc0f544fd3b70fd05059fcf4ee19c4026da247fb86dd4d392a52",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "week": {
+      "src": "assets/speech/clips/6df37daaa46ce714fa410768.mp3",
+      "text": "week",
+      "spokenText": "week",
+      "duration": 0.492,
+      "sha256": "f007beb9b7659dda01bf4636f8b37c96a026fad7b348a60d98aff0ee22858639",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "went": {
+      "src": "assets/speech/clips/bd7e83102fa3e6aa125f3b4c.mp3",
+      "text": "went",
+      "spokenText": "went",
+      "duration": 0.574,
+      "sha256": "0ba2c29fa3cdb22daa05671fea6feaf0d9a454d4d28b1a8253396320daed5046",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "withstand": {
+      "src": "assets/speech/clips/725ecdf25fb5a545ee201ac4.mp3",
+      "text": "withstand",
+      "spokenText": "withstand",
+      "duration": 0.961,
+      "sha256": "348e6d540890ab37df32b1c0a4016eb03852d4cc106d24b1a90c2ad111c87f15",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "withstood": {
+      "src": "assets/speech/clips/7e56415326f8a27351aed9b4.mp3",
+      "text": "withstood",
+      "spokenText": "withstood",
+      "duration": 0.737,
+      "sha256": "e29f6c8dd8e8d908b2ef920f46d4a0dc370c89fee526ab7aeb66f26dff817735",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yesterday": {
+      "src": "assets/speech/clips/9523d9fbe79bcf3ee5f9f664.mp3",
+      "text": "yesterday",
+      "spokenText": "yesterday",
+      "duration": 0.812,
+      "sha256": "bb0f019a4bfd0341d7b6bd98667a17d9c2b2a60df267563423d71713bf54e872",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "yesterday i watched tv at home.": {
+      "src": "assets/speech/clips/6de6bf290c87fbcd5b345581.mp3",
+      "text": "Yesterday I watched TV at home.",
+      "spokenText": "Yesterday I watched TV at home.",
+      "duration": 2.238,
+      "sha256": "70c78adffaf540eea11136c022e4a30c2886008ca7901a3feadcfa3784280e3d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

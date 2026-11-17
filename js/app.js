@@ -5,7 +5,7 @@ const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selec
 const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tokenize = text => text.match(/[A-Za-z]+(?:['’‘-][A-Za-z]+)*|\d+(?::\d+)?(?:[-–]\d+)?/g) || [];
 const GROUP_SIZE = 5;
-const DEFAULT_SETTINGS = {speed:"0.8", fontScale:"1", autoSpeak:true, hint:false, voiceURI:"", recognition:true, audioSource:"qwen", analysisMode:"azure"};
+const DEFAULT_SETTINGS = {speed:"0.8", fontScale:"1", volume:100, autoSpeak:true, hint:false, voiceURI:"", recognition:true, audioSource:"qwen", analysisMode:"azure"};
 let storageAvailable = true;
 function readStored(key) {
   try { return JSON.parse(localStorage.getItem(key) || "null"); }
@@ -13,6 +13,8 @@ function readStored(key) {
 }
 const oldSettings = readStored("yl-en-settings") || {};
 const settings = {...DEFAULT_SETTINGS};
+if (oldSettings.volume !== undefined) settings.volume = AudioOutput.clamp(oldSettings.volume);
+AudioOutput.setVolume(settings.volume);
 for (const key of ["speed", "fontScale"]) {
   const allowed = key === "speed" ? ["0.65","0.8","0.95"] : ["1","1.14","1.28"];
   if (allowed.includes(String(oldSettings[key]))) settings[key] = String(oldSettings[key]);
@@ -25,9 +27,14 @@ if (!SpeechServices.local) settings.analysisMode="browser";
 const legacyProgress = readStored("yl-en-progress-v1");
 const savedCourses = readStored("yl-en-progress-v2");
 const courseProgress = {version:2, lastCourseId:legacyProgress?.lessonId==="greet1"?"greet1":(LESSONS.find(l=>l.level==="beginner")?.id||"greet1"), courses:{}};
+courseProgress.lastCourseByLevel = {};
 if (savedCourses?.version === 2 && savedCourses.courses && typeof savedCourses.courses === "object") {
   for (const lesson of LESSONS) if (savedCourses.courses[lesson.id]) courseProgress.courses[lesson.id] = savedCourses.courses[lesson.id];
   if (LESSONS.some(l => l.id === savedCourses.lastCourseId)) courseProgress.lastCourseId = savedCourses.lastCourseId;
+  for (const level of ["beginner","intermediate"]) {
+    const id = savedCourses.lastCourseByLevel?.[level];
+    if (LESSONS.some(l => l.id === id && (l.level || "intermediate") === level)) courseProgress.lastCourseByLevel[level] = id;
+  }
 }
 if (!courseProgress.courses.greet1 && legacyProgress?.lessonId === "greet1") courseProgress.courses.greet1 = legacyProgress;
 let currentLesson = {...LESSONS[0], items:[], slides:[]};
@@ -36,10 +43,19 @@ let progress = {index:0, reviewed:[], started:false, pptIndex:0};
 let currentIndex = 0;
 let courseLoadToken = 0;
 let courseLoading = false;
+let selectedLevel = null;
 const courseCache = new Map();
 function normalizeProgress(lesson) {
-  const old = courseProgress.courses[lesson.id] || {};
+  const old = {...(courseProgress.courses[lesson.id] || {})};
+  const migration = lesson.progressMigrations?.find(m => m.from.includes(old.contentVersion ?? null));
+  if (migration) {
+    const mapped = i => Number.isInteger(i) ? migration.indexMap[i] : null;
+    old.reviewed = Array.isArray(old.reviewed) ? old.reviewed.map(mapped) : [];
+    const index = mapped(old.index);
+    old.index = Number.isInteger(index) ? index : Math.min(Math.max(0, old.index || 0), Math.max(0, lesson.items.length - 1));
+  }
   return {lessonId:lesson.id,
+    contentVersion:lesson.contentVersion || "2026-11-03",
     index:Number.isInteger(old.index) && old.index >= 0 && old.index < lesson.items.length ? old.index : 0,
     reviewed:Array.isArray(old.reviewed) ? [...new Set(old.reviewed.filter(i => Number.isInteger(i) && i >= 0 && i < lesson.items.length))] : [],
     started:old.started === true,
@@ -48,14 +64,17 @@ function normalizeProgress(lesson) {
 async function selectCourse(id) {
   const meta = LESSONS.find(l => l.id === id);
   if (!meta) return;
+  selectedLevel = meta.level || "intermediate";
   stopSpeaking(); stopRecSoft();
   const token = ++courseLoadToken;
+  currentLesson = {...meta, items:[], slides:[]}; totalItems = 0;
+  progress = {index:0, reviewed:[], started:false, pptIndex:0};
   courseLoading = true; showScreen("home");
   $("#course-status").textContent = "正在打开「" + meta.title + "」…";
   try {
     let lesson = courseCache.get(id);
     if (!lesson) {
-      const response = await fetch(meta.data + "?v=20261103-beginner2");
+      const response = await fetch(meta.data + "?v=20261116-class-volume3");
       if (!response.ok) throw new Error("course load failed");
       lesson = await response.json();
       if (lesson.id !== id || lesson.items.length !== meta.itemCount || lesson.slides.length !== meta.pageCount) throw new Error("invalid course");
@@ -65,7 +84,7 @@ async function selectCourse(id) {
     currentLesson = lesson; totalItems = lesson.items.length;
     void SpeechServices.loadCourse(id);
     progress = normalizeProgress(lesson); currentIndex = progress.index;
-    courseProgress.lastCourseId = id; courseLoading = false; saveProgress();
+    courseProgress.lastCourseId = id; courseProgress.lastCourseByLevel[selectedLevel] = id; courseLoading = false; saveProgress();
     $("#course-status").textContent = "已打开「" + meta.title + "」，请选择复习方式。";
     showScreen("home");
   } catch {
@@ -78,13 +97,31 @@ function returnHome() {
   ++courseLoadToken; courseLoading = false;
   $("#course-status").textContent = ""; showScreen("home");
 }
+function chooseClass() {
+  ++courseLoadToken; courseLoading = false; selectedLevel = null;
+  showScreen("classes");
+}
+function openClass(level) {
+  if (!["beginner","intermediate"].includes(level)) return;
+  ++courseLoadToken; courseLoading = false; selectedLevel = level;
+  showScreen("catalog");
+}
+function showCatalog() {
+  ++courseLoadToken; courseLoading = false;
+  if (!selectedLevel) { chooseClass(); return; }
+  showScreen("catalog");
+}
 function renderCatalog() {
   const catalog = $("#course-catalog"); catalog.replaceChildren();
-  for(const level of ["beginner","intermediate"]) {
+  $("#catalog-title").textContent = selectedLevel === "beginner" ? "初级班课程" : "中级班课程";
+  for(const term of ["2026-fall","archive"]) {
+    const level = selectedLevel;
+    const courses = LESSONS.filter(l => (l.level || "intermediate") === level && (term === "archive" ? l.term !== "2026-fall" : l.term === term));
+    if (!courses.length) continue;
     const group=document.createElement("section");group.className="catalog-level";
-    const title=document.createElement("h3");title.textContent=level==="beginner"?"初级班 · 秋季九课":"中级班 · 原有八课";group.append(title);
+    const title=document.createElement("h2");title.textContent=term === "archive" ? "往期课程 · 夏季班" : "秋季课程";group.append(title);
     const grid=document.createElement("div");grid.className="course-catalog";grid.setAttribute("aria-label",level==="beginner"?"初级班课程":"中级班课程");group.append(grid);catalog.append(group);
-    for (const meta of LESSONS.filter(l=>(l.level||"intermediate")===level)) {
+    for (const meta of courses) {
     const button = document.createElement("button"); button.type = "button";
     button.className = "course-choice"; button.dataset.course = meta.id;
     button.setAttribute("aria-pressed", String(meta.id === currentLesson.id));
@@ -94,7 +131,7 @@ function renderCatalog() {
     }
   }
 }
-let screen = "home";
+let screen = "classes";
 let completedGroup = 0;
 let speakToken = 0;
 let pendingSpeech = null;
@@ -146,7 +183,7 @@ function stopSpeaking() {
   pendingSpeech = null;
   currentUtterance = null;
   if (window.speechSynthesis) { try { window.speechSynthesis.cancel(); } catch {} }
-  if (activeAudio) { activeAudio.pause(); activeAudio = null; }
+  if (activeAudio) { activeAudio.pause(); AudioOutput.release(activeAudio); activeAudio = null; }
   if (activeAudioURL) { URL.revokeObjectURL(activeAudioURL); activeAudioURL = null; }
   $$(".is-speaking").forEach(el => el.classList.remove("is-speaking"));
 }
@@ -188,12 +225,16 @@ function playTeachingAudio(clip,rate,token) {
       if(settled)return;settled=true;clearTimeout(timer);
       audio.onended=null;audio.onerror=null;audio.oncanplay=null;audio.onloadedmetadata=null;
       audio.pause();audio.removeAttribute("src");audio.load();
+      AudioOutput.release(audio);
       if(activeAudio===audio)activeAudio=null;
       if(pendingSpeech===finish)pendingSpeech=null;
       if(ok&&token===speakToken)setAudioNote("已播放千问示范音 · 美式英语女教师。"+(clip.reviewNote?" "+clip.reviewNote:""));
       resolve(ok&&token===speakToken);
     };
     pendingSpeech=finish;audio.preload="auto";
+    const enhanced = AudioOutput.prepare(audio);
+    updateVolumeUI();
+    if (!enhanced && settings.volume > 100) setAudioNote(AudioOutput.description());
     audio.playbackRate=rate;audio.preservesPitch=true;
     audio.onended=()=>finish(true);audio.onerror=()=>finish(false);
     timer=setTimeout(()=>finish(false),Math.max(12000,(clip.duration/rate+10)*1000));
@@ -221,6 +262,8 @@ function speakBrowserText(text, {rate = getRate()} = {}) {
     const utterance = new SpeechSynthesisUtterance(text);
     currentUtterance = utterance;
     utterance.lang = "en-US"; utterance.rate = rate;
+    utterance.volume = Math.min(1, settings.volume / 100);
+    if (settings.volume > 100) setAudioNote(AudioOutput.description(true));
     const voice = voicesCache.find(v => v.voiceURI === settings.voiceURI) || voicesCache[0];
     if (voice) utterance.voice = voice;
     utterance.onend = () => finish(true);
@@ -238,6 +281,7 @@ function speakBrowserText(text, {rate = getRate()} = {}) {
 async function playSequence(texts, button) {
   if (rec) { setAudioNote("请先结束录音，再听示范音。"); return false; }
   stopSpeaking(); setAudioNote("");
+  AudioOutput.unlock();
   const token = speakToken;
   if (button) button.classList.add("is-speaking");
   let played = true;
@@ -252,6 +296,7 @@ function speakWholePhrase() { return playSequence([teachingInput(getCurrentItem(
 async function speakWordByWord() {
   if (rec) return;
   stopSpeaking(); setAudioNote("");
+  AudioOutput.unlock();
   const token = speakToken;
   const words = practiceWords(getCurrentItem());
   const chips = $$("#word-chips .word-chip");
@@ -289,7 +334,9 @@ function showScreen(name) {
   $$('dialog[open]').forEach(dialog => dialog.close());
   screen = name;
   $$(".screen").forEach(el => el.hidden = el.id !== "screen-" + name);
-  $("#btn-home").hidden = name === "home";
+  $("#btn-home").hidden = ["classes","catalog"].includes(name);
+  $("#btn-change-class").hidden = name === "classes";
+  if (name === "catalog") renderCatalog();
   if (name === "home") renderHome();
   if (name === "lesson") renderLesson();
   if (name === "practice") renderPractice();
@@ -311,7 +358,7 @@ function renderHome() {
   download.textContent = "下载「" + currentLesson.title + "」原版 PPT（" + Math.ceil(currentLesson.downloadBytes/1048576) + " MB）";
   download.hidden = !totalItems || courseLoading;
   $("#ppt-course-download").href = currentLesson.download;
-  renderCatalog(); updateStorageNote();
+  updateStorageNote();
 }
 function enterPractice(index, {play = true} = {}) {
   if (courseLoading || !totalItems) return;
@@ -344,7 +391,7 @@ function renderPractice() {
   const item = getCurrentItem(); const group = groupOf(currentIndex);
   $("#practice-progress").textContent = "第 " + (group+1) + " 组 · 本组第 " + (currentIndex%GROUP_SIZE+1) + "／" + Math.min(GROUP_SIZE,totalItems-group*GROUP_SIZE) + " 句";
   $("#phrase-en").textContent = item.en; $("#phrase-zh").textContent = item.zh;
-  $("#phrase-source").textContent = courseDisplayTitle() + " · 原课件第 " + item.sourcePage + " 页" + (item.note ? " · " + item.note : "");
+  $("#phrase-source").textContent = courseDisplayTitle() + " · 原课件第 " + item.sourcePage + " 页" + (item.speaker ? " · " + item.speaker : "") + (item.note ? " · " + item.note : "");
   $("#phrase-hint").textContent = item.hint || ""; $("#hint-details").hidden = !item.hint; $("#hint-details").open = false;
   $(".word-details").open = false; $("#audio-note").textContent = "";
   const chips = $("#word-chips"); chips.replaceChildren();
@@ -580,7 +627,8 @@ function playMyRecording(blob = recordingBlob) {
   if (rec) return;
   stopSpeaking(); activeAudioURL = URL.createObjectURL(blob);
   const audio = new Audio(activeAudioURL); activeAudio = audio;
-  const cleanup = () => { if (activeAudio === audio) { activeAudio = null; URL.revokeObjectURL(activeAudioURL); activeAudioURL = null; } };
+  AudioOutput.prepare(audio);
+  const cleanup = () => { AudioOutput.release(audio); if (activeAudio === audio) { activeAudio = null; URL.revokeObjectURL(activeAudioURL); activeAudioURL = null; } };
   audio.onended = cleanup; audio.onerror = () => { setAudioNote("录音暂时无法播放，可以再录一次。"); cleanup(); };
   audio.play().catch(() => { setAudioNote("录音暂时无法播放，请检查设备音量或再录一次。"); cleanup(); });
 }
@@ -605,15 +653,33 @@ function updateSettingsUI() {
   document.documentElement.style.fontSize = (20*Number(settings.fontScale)) + "px";
   $("#sel-fontsize").value = settings.fontScale; $("#sel-speed").value = settings.speed;
   $("#chk-autospeak").checked = settings.autoSpeak;
+  updateVolumeUI();
+}
+function updateVolumeUI() {
+  $("#volume-control").value = String(settings.volume);
+  $("#volume-value").textContent = settings.volume + "%";
+  $("#btn-volume").textContent = settings.volume === 0 ? "音量：静音" : "音量 " + settings.volume + "%";
+  $("#volume-note").textContent = AudioOutput.description(settings.audioSource === "browser");
+}
+function changeVolume(value) {
+  settings.volume = AudioOutput.setVolume(value);
+  if (currentUtterance) currentUtterance.volume = Math.min(1, settings.volume / 100);
+  saveSettings(); updateVolumeUI();
 }
 function openDialog(id) { stopSpeaking(); $("#"+id).showModal(); }
 function bindEvents() {
-  $(".brand").addEventListener("click", event => {event.preventDefault(); returnHome();});
-  $("#btn-home").addEventListener("click", returnHome);
+  $(".brand").addEventListener("click", event => {event.preventDefault(); chooseClass();});
+  $("#btn-home").addEventListener("click", showCatalog);
+  $("#btn-change-class").addEventListener("click", chooseClass);
+  $$("[data-level]").forEach(button => button.addEventListener("click", () => openClass(button.dataset.level)));
+  $("#btn-volume").addEventListener("click", () => {updateVolumeUI(); $("#dialog-volume").showModal();});
+  $("#volume-control").addEventListener("input", event => changeVolume(event.target.value));
+  $$("[data-volume]").forEach(button => button.addEventListener("click", () => changeVolume(button.dataset.volume)));
+  $("#volume-test").addEventListener("click", () => {AudioOutput.unlock();playSequence(["Hello! Nice to meet you."],$("#volume-test"));});
   $("#btn-open-settings").addEventListener("click", () => {refreshVoices(); openDialog("dialog-settings");});
   $("#btn-help").addEventListener("click", () => openDialog("dialog-help"));
   $$(".close-dialog").forEach(button => button.addEventListener("click", () => button.closest("dialog").close()));
-  $$("dialog").forEach(dialog => dialog.addEventListener("close", stopSpeaking));
+  $$("dialog").forEach(dialog => dialog.addEventListener("close", () => {if(dialog.id !== "dialog-volume") stopSpeaking();}));
   $("#dialog-done").addEventListener("cancel", event => {event.preventDefault(); returnHome();});
   $("#btn-start-practice").addEventListener("click", () => enterPractice(progress.index));
   $("#btn-open-practice").addEventListener("click", () => showScreen("lesson"));
@@ -636,7 +702,7 @@ function bindEvents() {
   $("#sel-fontsize").addEventListener("change", event => {settings.fontScale=event.target.value;saveSettings();updateSettingsUI();});
   $("#sel-speed").addEventListener("change", event => {settings.speed=event.target.value;saveSettings();});
   $("#sel-voice").addEventListener("change", event => {settings.voiceURI=event.target.value;saveSettings();});
-  $("#sel-audio-source").addEventListener("change",event=>{stopSpeaking();settings.audioSource=event.target.value;saveSettings();$("#sel-voice").disabled=settings.audioSource!=="browser";});
+  $("#sel-audio-source").addEventListener("change",event=>{stopSpeaking();settings.audioSource=event.target.value;saveSettings();updateVolumeUI();$("#sel-voice").disabled=settings.audioSource!=="browser";});
   $("#sel-analysis-mode").addEventListener("change",event=>{stopRecSoft();settings.analysisMode=event.target.value;saveSettings();resetRecordUI();});
   $("#chk-autospeak").addEventListener("change", event => {settings.autoSpeak=event.target.checked;saveSettings();});
   $("#chk-recognition").addEventListener("change", event => {settings.recognition=event.target.checked;saveSettings();});
@@ -648,8 +714,7 @@ function init() {
   document.addEventListener("speech-services-ready",setSupportNote);void SpeechServices.init();
   if(window.speechSynthesis) speechSynthesis.addEventListener("voiceschanged", refreshVoices);
   $("#wechat-guide").hidden = !/MicroMessenger/i.test(navigator.userAgent);
-  showScreen("home");
-  selectCourse(courseProgress.lastCourseId);
+  showScreen("classes");
   window.addEventListener("pagehide", () => {stopSpeaking();stopRecSoft();});
   document.addEventListener("visibilitychange", () => {if(document.hidden) {stopSpeaking();if(rec) {const owner=rec.owner;stopRecSoft();if(owner==="practice")resetRecordUI();else {$("#sound-rec").textContent="🎤 录下我读的声音";$("#sound-rec-status").textContent="已停止录音，可以重新录。";}}}});
 }

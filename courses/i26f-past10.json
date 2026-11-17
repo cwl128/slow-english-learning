@@ -1,0 +1,1814 @@
+{
+  "id": "i26f-past10",
+  "number": 10,
+  "title": "第10课 · 一般过去时",
+  "name": "一般过去时",
+  "titleEn": "Past Tense",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 23,
+  "itemCount": 100,
+  "data": "courses/i26f-past10.json",
+  "download": "docs/i26f-past10.pptx",
+  "downloadBytes": 102829,
+  "sourceUrl": "https://docs.google.com/presentation/d/1ehKVGRmm8b_uwlbWtckIs30QviQ6fGC71LNattkBwF4/edit",
+  "sourceSha256": "1e539899a05d45bb83cc2e3b3024e8c5342d03b58867ce6a50704ebcdd6b6e3e",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "adafbb4b7ff32136fbe1fa352722d80f939e81826f2a43366efe5d0265bc98d0",
+  "sheetCell": "K6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "cook",
+      "zh": "做饭",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "cooked",
+      "zh": "做饭（过去式）",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "wash",
+      "zh": "洗",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "washed",
+      "zh": "洗（过去式）",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "watch",
+      "zh": "观看",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "watched",
+      "zh": "观看（过去式）",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "play",
+      "zh": "玩",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "played",
+      "zh": "玩（过去式）",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "clean",
+      "zh": "打扫",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "cleaned",
+      "zh": "打扫（过去式）",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "call",
+      "zh": "打电话",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "called",
+      "zh": "打电话（过去式）",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "want",
+      "zh": "想要",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "wanted",
+      "zh": "想要（过去式）",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "start",
+      "zh": "开始",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "started",
+      "zh": "开始（过去式）",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "visit",
+      "zh": "拜访",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "visited",
+      "zh": "拜访（过去式）",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "need",
+      "zh": "需要",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "needed",
+      "zh": "需要（过去式）",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "eat",
+      "zh": "吃",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "ate",
+      "zh": "吃（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "drink",
+      "zh": "喝",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "drank",
+      "zh": "喝（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "sleep",
+      "zh": "睡",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "slept",
+      "zh": "睡（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "do",
+      "zh": "做",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "did",
+      "zh": "做（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "come",
+      "zh": "来",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "came",
+      "zh": "来（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "have",
+      "zh": "有",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "had",
+      "zh": "有（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "know",
+      "zh": "知道",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "knew",
+      "zh": "知道（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "see",
+      "zh": "看见",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "saw",
+      "zh": "看见（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "think",
+      "zh": "想",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "thought",
+      "zh": "想（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "take",
+      "zh": "拿；乘坐",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "took",
+      "zh": "拿；乘坐（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "make",
+      "zh": "制作",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "made",
+      "zh": "制作（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "go",
+      "zh": "去",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "went",
+      "zh": "去（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "stand",
+      "zh": "站",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "stood",
+      "zh": "站（过去式）",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "understand",
+      "zh": "理解",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "understood",
+      "zh": "理解（过去式）",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "withstand",
+      "zh": "抵挡",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "withstood",
+      "zh": "抵挡（过去式）",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "overcome",
+      "zh": "克服",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "overcame",
+      "zh": "克服（过去式）",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "become",
+      "zh": "变成",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "became",
+      "zh": "变成（过去式）",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "overdo",
+      "zh": "做得过头",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "overdid",
+      "zh": "做得过头（过去式）",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "undo",
+      "zh": "撤销",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "undid",
+      "zh": "撤销（过去式）",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Yesterday I watched TV at home.",
+      "zh": "昨天我在家里看了电视。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "I cooked yesterday.",
+      "zh": "我昨天做饭了。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "walk",
+      "zh": "行走",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "walked",
+      "zh": "行走（过去式）",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I cleaned my house this morning.",
+      "zh": "我今天早上打扫了房子。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I walked to my office last week.",
+      "zh": "我上周走去办公室。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I wanted to have a car before.",
+      "zh": "我以前想拥有一辆车。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "cry",
+      "zh": "哭",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "cried",
+      "zh": "哭（过去式）",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "study",
+      "zh": "学习",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "studied",
+      "zh": "学习（过去式）",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "She cried at the gym.",
+      "zh": "她在体育馆哭了。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "I studied until midnight.",
+      "zh": "我一直学习到午夜。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "A / a",
+      "readEn": "A",
+      "zh": "元音字母 A",
+      "speechKey": "letter-name:a",
+      "kind": "letter",
+      "assessmentSupported": false,
+      "sourcePage": 13
+    },
+    {
+      "en": "E / e",
+      "readEn": "E",
+      "zh": "元音字母 E",
+      "speechKey": "letter-name:e",
+      "kind": "letter",
+      "assessmentSupported": false,
+      "sourcePage": 13
+    },
+    {
+      "en": "I / i",
+      "readEn": "I",
+      "zh": "元音字母 I",
+      "speechKey": "letter-name:i",
+      "kind": "letter",
+      "assessmentSupported": false,
+      "sourcePage": 13
+    },
+    {
+      "en": "O / o",
+      "readEn": "O",
+      "zh": "元音字母 O",
+      "speechKey": "letter-name:o",
+      "kind": "letter",
+      "assessmentSupported": false,
+      "sourcePage": 13
+    },
+    {
+      "en": "U / u",
+      "readEn": "U",
+      "zh": "元音字母 U",
+      "speechKey": "letter-name:u",
+      "kind": "letter",
+      "assessmentSupported": false,
+      "sourcePage": 13
+    },
+    {
+      "en": "enjoy",
+      "zh": "享受；喜欢",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "enjoyed",
+      "zh": "享受；喜欢（过去式）",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "stay",
+      "zh": "停留",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "stayed",
+      "zh": "停留（过去式）",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "love",
+      "zh": "爱",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "loved",
+      "zh": "爱（过去式）",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "like",
+      "zh": "喜欢",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "liked",
+      "zh": "喜欢（过去式）",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "live",
+      "zh": "居住",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "lived",
+      "zh": "居住（过去式）",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "stop",
+      "zh": "停下",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "stopped",
+      "zh": "停下（过去式）",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "plan",
+      "zh": "计划",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "planned",
+      "zh": "计划（过去式）",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "jog",
+      "zh": "慢跑",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "jogged",
+      "zh": "慢跑（过去式）",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "join",
+      "zh": "加入",
+      "kind": "phrase",
+      "sourcePage": 21
+    },
+    {
+      "en": "use",
+      "zh": "使用",
+      "kind": "phrase",
+      "sourcePage": 21
+    },
+    {
+      "en": "learn",
+      "zh": "学习",
+      "kind": "phrase",
+      "sourcePage": 21
+    },
+    {
+      "en": "shout",
+      "zh": "呼喊",
+      "kind": "phrase",
+      "sourcePage": 21
+    },
+    {
+      "en": "joined",
+      "zh": "加入（过去式）",
+      "kind": "phrase",
+      "sourcePage": 22
+    },
+    {
+      "en": "used",
+      "zh": "使用（过去式）",
+      "kind": "phrase",
+      "sourcePage": 22
+    },
+    {
+      "en": "learned",
+      "zh": "学习（过去式）",
+      "kind": "phrase",
+      "sourcePage": 22
+    },
+    {
+      "en": "shouted",
+      "zh": "呼喊（过去式）",
+      "kind": "phrase",
+      "sourcePage": 22
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Past Tense",
+        "zh": "一般过去时"
+      },
+      "lines": [
+        {
+          "en": "Past tense",
+          "zh": "过去式",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Past tense",
+        "过去式"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-5f01662229140d352d5ce278.webp",
+          "alt": "一般过去时：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "做饭"
+      },
+      "lines": [
+        {
+          "en": "cook",
+          "zh": "做饭",
+          "kind": "phrase"
+        },
+        {
+          "en": "cooked",
+          "zh": "做饭（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "wash",
+          "zh": "洗",
+          "kind": "phrase"
+        },
+        {
+          "en": "washed",
+          "zh": "洗（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "watch",
+          "zh": "观看",
+          "kind": "phrase"
+        },
+        {
+          "en": "watched",
+          "zh": "观看（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "过去式读音",
+        "结尾发音需要吹气\ncook, wash, watch…\n过去式读 t （特）\ncooked (cookt), wash (washt), watch (watcht)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dfb618ea22254e4f13c067ff.webp",
+          "alt": "一般过去时：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "词尾为清辅音（/t/除外）时，-ed通常读/t/；网页使用正常过去式拼写。"
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "玩"
+      },
+      "lines": [
+        {
+          "en": "play",
+          "zh": "玩",
+          "kind": "phrase"
+        },
+        {
+          "en": "played",
+          "zh": "玩（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "clean",
+          "zh": "打扫",
+          "kind": "phrase"
+        },
+        {
+          "en": "cleaned",
+          "zh": "打扫（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "call",
+          "zh": "打电话",
+          "kind": "phrase"
+        },
+        {
+          "en": "called",
+          "zh": "打电话（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "结尾发音声带震动\nplay, clean, call…\n过去式读 d （德）\nplay(playd), clean(cleand), call(calld)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d9c04afaf4abce483b310a09.webp",
+          "alt": "一般过去时：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "词尾为元音或浊辅音（/d/除外）时，-ed通常读/d/。"
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "想要"
+      },
+      "lines": [
+        {
+          "en": "want",
+          "zh": "想要",
+          "kind": "phrase"
+        },
+        {
+          "en": "wanted",
+          "zh": "想要（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "start",
+          "zh": "开始",
+          "kind": "phrase"
+        },
+        {
+          "en": "started",
+          "zh": "开始（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "visit",
+          "zh": "拜访",
+          "kind": "phrase"
+        },
+        {
+          "en": "visited",
+          "zh": "拜访（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "结尾已经是t或者d\nt:\nwant, start, visit…\n过去式读 td （替德）\nwant(wanttd), start(starttd), visit(visittd)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7a0060d7a616e31adef33fac.webp",
+          "alt": "一般过去时：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "词尾为/t/或/d/时，-ed读/ɪd/。原课件的记忆写法保留在原文中。"
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "需要"
+      },
+      "lines": [
+        {
+          "en": "need",
+          "zh": "需要",
+          "kind": "phrase"
+        },
+        {
+          "en": "needed",
+          "zh": "需要（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "d:\nneed\n过去式读 did （滴德）\nneed(needdid)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-26ba2a53216f96a63d56a52a.webp",
+          "alt": "一般过去时：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "needed的-ed读/ɪd/；发音记忆拼写不作为英语单词朗读。"
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "吃"
+      },
+      "lines": [
+        {
+          "en": "eat",
+          "zh": "吃",
+          "kind": "phrase"
+        },
+        {
+          "en": "ate",
+          "zh": "吃（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "drink",
+          "zh": "喝",
+          "kind": "phrase"
+        },
+        {
+          "en": "drank",
+          "zh": "喝（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "sleep",
+          "zh": "睡",
+          "kind": "phrase"
+        },
+        {
+          "en": "slept",
+          "zh": "睡（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "do",
+          "zh": "做",
+          "kind": "phrase"
+        },
+        {
+          "en": "did",
+          "zh": "做（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "come",
+          "zh": "来",
+          "kind": "phrase"
+        },
+        {
+          "en": "came",
+          "zh": "来（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "have",
+          "zh": "有",
+          "kind": "phrase"
+        },
+        {
+          "en": "had",
+          "zh": "有（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "know",
+          "zh": "知道",
+          "kind": "phrase"
+        },
+        {
+          "en": "knew",
+          "zh": "知道（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "see",
+          "zh": "看见",
+          "kind": "phrase"
+        },
+        {
+          "en": "saw",
+          "zh": "看见（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "think",
+          "zh": "想",
+          "kind": "phrase"
+        },
+        {
+          "en": "thought",
+          "zh": "想（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "take",
+          "zh": "拿；乘坐",
+          "kind": "phrase"
+        },
+        {
+          "en": "took",
+          "zh": "拿；乘坐（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "make",
+          "zh": "制作",
+          "kind": "phrase"
+        },
+        {
+          "en": "made",
+          "zh": "制作（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "go",
+          "zh": "去",
+          "kind": "phrase"
+        },
+        {
+          "en": "went",
+          "zh": "去（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "stand",
+          "zh": "站",
+          "kind": "phrase"
+        },
+        {
+          "en": "stood",
+          "zh": "站（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "常用不规则式",
+        "eat - ate 吃     drink - drank 喝     sleep - slept 睡\ndo - did 做     come - came 来   have - had 有\nknow - knew 知道    see - saw 看见   \nthink - thought 想    take - took 拿\nmake - made 做   go - went 去   stand - stood 站"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7bd45fb25ccb4f4d473c63e1.webp",
+          "alt": "一般过去时：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "站立"
+      },
+      "lines": [
+        {
+          "en": "stand",
+          "zh": "站立",
+          "kind": "phrase"
+        },
+        {
+          "en": "stood",
+          "zh": "站立（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "understand",
+          "zh": "理解",
+          "kind": "phrase"
+        },
+        {
+          "en": "understood",
+          "zh": "理解（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "withstand",
+          "zh": "抵挡",
+          "kind": "phrase"
+        },
+        {
+          "en": "withstood",
+          "zh": "抵挡（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "不规则常用基础词",
+        "stand - stood 站立\n\nunder:在下面    理解：能听懂底层意思，站在句子下面\nunderstand - understood 理解\nwith:和    抵挡：和自己或朋友抵挡某件事情\nwithstand - withstood  抵挡"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-197ae33a2640c83f53efc6d8.webp",
+          "alt": "一般过去时：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "来"
+      },
+      "lines": [
+        {
+          "en": "come",
+          "zh": "来",
+          "kind": "phrase"
+        },
+        {
+          "en": "came",
+          "zh": "来（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "overcome",
+          "zh": "克服",
+          "kind": "phrase"
+        },
+        {
+          "en": "overcame",
+          "zh": "克服（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "become",
+          "zh": "变成",
+          "kind": "phrase"
+        },
+        {
+          "en": "became",
+          "zh": "变成（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "come - came  来",
+        "over: 超过     克服：超过解决过来的事情\novercome - overcame 克服\nbe: 是       变成：一个新的到来\nbecome - became    变成"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e0b528a21da0723a69502b2e.webp",
+          "alt": "一般过去时：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "做"
+      },
+      "lines": [
+        {
+          "en": "do",
+          "zh": "做",
+          "kind": "phrase"
+        },
+        {
+          "en": "did",
+          "zh": "做（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "overdo",
+          "zh": "做得过头",
+          "kind": "phrase"
+        },
+        {
+          "en": "overdid",
+          "zh": "做得过头（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "undo",
+          "zh": "撤销",
+          "kind": "phrase"
+        },
+        {
+          "en": "undid",
+          "zh": "撤销（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "do - did 做",
+        "over: 超过    \noverdo - overdid   做的过头\nun: 通常表达反义，比如happy是开心，unhappy是不开心\n撤销：做过的反义词\nundo - undid  撤销"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7e5e82021a84a00fa88dee51.webp",
+          "alt": "一般过去时：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "观看"
+      },
+      "lines": [
+        {
+          "en": "watch",
+          "zh": "观看",
+          "kind": "phrase"
+        },
+        {
+          "en": "watched",
+          "zh": "观看（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "cook",
+          "zh": "做饭",
+          "kind": "phrase"
+        },
+        {
+          "en": "cooked",
+          "zh": "做饭（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "Yesterday I watched TV at home.",
+          "zh": "昨天我在家里看了电视。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I cooked yesterday.",
+          "zh": "我昨天做饭了。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "ed    适用于大部分情况",
+        "watch - watched      看\nYesterday I watched TV at home. \n昨天我在家里看了电视。\ncook - cooked      做饭\nI cooked yesterday. \n我昨天做饭了。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-568128353b506ab544c8d297.webp",
+          "alt": "一般过去时：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "打扫"
+      },
+      "lines": [
+        {
+          "en": "clean",
+          "zh": "打扫",
+          "kind": "phrase"
+        },
+        {
+          "en": "cleaned",
+          "zh": "打扫（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "walk",
+          "zh": "行走",
+          "kind": "phrase"
+        },
+        {
+          "en": "walked",
+          "zh": "行走（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "want",
+          "zh": "想要",
+          "kind": "phrase"
+        },
+        {
+          "en": "wanted",
+          "zh": "想要（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "I cleaned my house this morning.",
+          "zh": "我今天早上打扫了房子。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I walked to my office last week.",
+          "zh": "我上周走去办公室。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I wanted to have a car before.",
+          "zh": "我以前想拥有一辆车。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "clean - cleaned   打扫\nI cleaned my house this morning. \n我早上打扫了房间。\nwalk - walked  走\nI walked to my office last week. \n我上周走去办公室。\nwant - wanted 想\nI wanted to have a car before.\n我之前想有过一辆车。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d861d7c0af4a6ff525359129.webp",
+          "alt": "一般过去时：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "哭"
+      },
+      "lines": [
+        {
+          "en": "cry",
+          "zh": "哭",
+          "kind": "phrase"
+        },
+        {
+          "en": "cried",
+          "zh": "哭（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "study",
+          "zh": "学习",
+          "kind": "phrase"
+        },
+        {
+          "en": "studied",
+          "zh": "学习（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "She cried at the gym.",
+          "zh": "她在体育馆哭了。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I studied until midnight.",
+          "zh": "我一直学习到午夜。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "去y加ied",
+        "cry - cried  哭\nShe cried at the gym. 她在体育馆哭了。\nstudy - studied 学习\nI studied until the midnight. 我学习直到深夜。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0cf4bebf263669e6d7dc5e09.webp",
+          "alt": "一般过去时：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "元音字母 A"
+      },
+      "lines": [
+        {
+          "en": "A / a",
+          "readEn": "A",
+          "zh": "元音字母 A",
+          "speechKey": "letter-name:a",
+          "kind": "letter",
+          "assessmentSupported": false
+        },
+        {
+          "en": "E / e",
+          "readEn": "E",
+          "zh": "元音字母 E",
+          "speechKey": "letter-name:e",
+          "kind": "letter",
+          "assessmentSupported": false
+        },
+        {
+          "en": "I / i",
+          "readEn": "I",
+          "zh": "元音字母 I",
+          "speechKey": "letter-name:i",
+          "kind": "letter",
+          "assessmentSupported": false
+        },
+        {
+          "en": "O / o",
+          "readEn": "O",
+          "zh": "元音字母 O",
+          "speechKey": "letter-name:o",
+          "kind": "letter",
+          "assessmentSupported": false
+        },
+        {
+          "en": "U / u",
+          "readEn": "U",
+          "zh": "元音字母 U",
+          "speechKey": "letter-name:u",
+          "kind": "letter",
+          "assessmentSupported": false
+        }
+      ],
+      "sourceTexts": [
+        "元音",
+        "A, E, I, O, U\na, e, i, o, u\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ef629d1a44b07d0ada670337.webp",
+          "alt": "一般过去时：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "玩"
+      },
+      "lines": [
+        {
+          "en": "play",
+          "zh": "玩",
+          "kind": "phrase"
+        },
+        {
+          "en": "played",
+          "zh": "玩（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "enjoy",
+          "zh": "享受；喜欢",
+          "kind": "phrase"
+        },
+        {
+          "en": "enjoyed",
+          "zh": "享受；喜欢（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "stay",
+          "zh": "停留",
+          "kind": "phrase"
+        },
+        {
+          "en": "stayed",
+          "zh": "停留（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "当y前面有元音\na,e,i,o,u",
+        "play - played  玩\nenjoy - enjoyed 享受\nstay - stayed 留下\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-36292d7249b379be0aa02541.webp",
+          "alt": "一般过去时：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "爱"
+      },
+      "lines": [
+        {
+          "en": "love",
+          "zh": "爱",
+          "kind": "phrase"
+        },
+        {
+          "en": "loved",
+          "zh": "爱（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "like",
+          "zh": "喜欢",
+          "kind": "phrase"
+        },
+        {
+          "en": "liked",
+          "zh": "喜欢（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "live",
+          "zh": "居住",
+          "kind": "phrase"
+        },
+        {
+          "en": "lived",
+          "zh": "居住（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "当结尾已经有e，则只用加d",
+        "love - loved  爱\nlike - liked 喜欢\nlive - lived 住"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-dba1d4f38f188aebf1377e63.webp",
+          "alt": "一般过去时：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "停下"
+      },
+      "lines": [
+        {
+          "en": "stop",
+          "zh": "停下",
+          "kind": "phrase"
+        },
+        {
+          "en": "stopped",
+          "zh": "停下（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "plan",
+          "zh": "计划",
+          "kind": "phrase"
+        },
+        {
+          "en": "planned",
+          "zh": "计划（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "jog",
+          "zh": "慢跑",
+          "kind": "phrase"
+        },
+        {
+          "en": "jogged",
+          "zh": "慢跑（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "当两个辅音（除元音a,e,i,o,u以外的字母）夹着一个元音\n双写最后字母再加ed",
+        "stop - stopped  停下\nplan - planned 计划\njog - jogged 慢跑"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-0c7de8d2d2869c2552212650.webp",
+          "alt": "一般过去时：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "练习"
+      },
+      "lines": [
+        {
+          "en": "Practice!",
+          "zh": "练习",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Practice!\n练习"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-aedae07de667e786e258df28.webp",
+          "alt": "一般过去时：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "want - ( ) enjoy - ( ) need - ( ) live - ( ) play - ( ) have - ( ) go - ( ) make - ( "
+      },
+      "lines": [
+        {
+          "en": "want - ( ) enjoy - ( ) need - ( ) live - ( ) play - ( ) have - ( ) go - ( ) make - ( ) have - ( ) take - ( ) stay - ( ) undo - ( )",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "want - (      )                     enjoy - (      )\nneed - (      )                     live - (      )\nplay - (      )                      have - (      )\ngo - (      )                          make - (      )\nhave - (      )                    take - (      )\nstay - (      )                      undo - (      )"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9cac0b175d6c7bce54fc43a8.webp",
+          "alt": "一般过去时：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "wanted enjoyed needed lived went made had took stayed undid"
+      },
+      "lines": [
+        {
+          "en": "wanted enjoyed needed lived went made had took stayed undid",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "wanted                      enjoyed\nneeded                        lived\nwent                           made\nhad                              took\nstayed                          undid"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b997a499009dd044982f3a7.webp",
+          "alt": "一般过去时：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "待核对：原答案页未覆盖前页的全部空格。网页保留原题与答案，不补写缺失答案。"
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "按照前面的逻辑扩展"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "按照前面的逻辑扩展",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "按照前面的逻辑扩展"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d4330f31e573073f43ee6b29.webp",
+          "alt": "一般过去时：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "加入"
+      },
+      "lines": [
+        {
+          "en": "join",
+          "zh": "加入",
+          "kind": "phrase"
+        },
+        {
+          "en": "use",
+          "zh": "使用",
+          "kind": "phrase"
+        },
+        {
+          "en": "learn",
+          "zh": "学习",
+          "kind": "phrase"
+        },
+        {
+          "en": "shout",
+          "zh": "呼喊",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "join - (     )   加入\nuse - (     )    使用\nlearn - (     )     学习\nshout - (     )    呼喊\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-84b983a1e1051eae7e831914.webp",
+          "alt": "一般过去时：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "加入（过去式）"
+      },
+      "lines": [
+        {
+          "en": "joined",
+          "zh": "加入（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "used",
+          "zh": "使用（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "learned",
+          "zh": "学习（过去式）",
+          "kind": "phrase"
+        },
+        {
+          "en": "shouted",
+          "zh": "呼喊（过去式）",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "joined\nused\nlearned\nshouted"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b3f7b84ebb858281f988962.webp",
+          "alt": "一般过去时：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you!"
+      },
+      "lines": [
+        {
+          "en": "Thank you!",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Thank you!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2bdfb160c3f993c0bf6fb091.webp",
+          "alt": "一般过去时：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

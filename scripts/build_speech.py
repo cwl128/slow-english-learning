@@ -58,11 +58,21 @@ def fingerprint(item,reference_sha):
 
 def corpus():
     previous=json.loads((WORK/'corpus.json').read_text()) if (WORK/'corpus.json').exists() else {}
+    previous_entries={x.get('key',key(x['text'])):x for x in previous.get('entries',[])}
+    canonical_path=WORK/'reading-canonical.json'
+    canonical=json.loads(canonical_path.read_text()) if canonical_path.exists() else previous_entries
     entries={}; by_course={}; sound_keys=[]
     def add(text, source, kind='phrase',speech_key=None,spoken_override=None):
         if not text or not TOKEN.search(text): return
         k=speech_key or key(text); ident=hashlib.sha256(k.encode()).hexdigest()[:24]
-        if k not in entries: entries[k]=dict(id=ident,key=k,text=text,spokenText=spoken_override or spoken(text),kind=kind,sources=[])
+        if k not in entries:
+            reading=spoken_override or spoken(text)
+            prior=canonical.get(k) or previous_entries.get(k)
+            # A new heading such as "Use" must not replace an already reviewed
+            # "use" clip. Explicit context/letter keys still distinguish readings.
+            if prior and key(prior['spokenText'])==key(reading) and (prior['kind']=='letter')==(kind=='letter'):
+                reading=prior['spokenText']
+            entries[k]=dict(id=ident,key=k,text=text,spokenText=reading,kind=kind,sources=[])
         if source not in entries[k]['sources']:entries[k]['sources'].append(source)
         return k
     manifest=json.loads((ROOT/'courses/manifest.json').read_text())

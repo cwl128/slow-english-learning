@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "voiceId": "teacher-en-us-female-v1",
+  "label": "千问 · 美式英语女教师",
+  "clips": {
+    "1. types of stores - supermarket, pharmacy, mall, and more.": {
+      "src": "assets/speech/clips/e181cc6c5c78bdeed1171108.mp3",
+      "text": "1. Types of stores — supermarket, pharmacy, mall, and more.",
+      "spokenText": "one. Types of stores — supermarket, pharmacy, mall, and more.",
+      "duration": 5.293,
+      "sha256": "1e595ef50f3defa89572a38b51c3fa40f283323e3b5b9e19a8ae4768b96699e2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "2. supermarket vocabulary - carts, checkout, discounts, and sections.": {
+      "src": "assets/speech/clips/b966568606d2fa1ef7ee5ce9.mp3",
+      "text": "2. Supermarket vocabulary — carts, checkout, discounts, and sections.",
+      "spokenText": "two. Supermarket vocabulary — carts, checkout, discounts, and sections.",
+      "duration": 5.67,
+      "sha256": "0bd00c8f49c0aaf3533f6dbf924df6dcb1790e0a616531a092c73ff9593ccbf7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "3. clothing items - what to look for in a clothing store.": {
+      "src": "assets/speech/clips/1dd0f812135133c9eed23904.mp3",
+      "text": "3. Clothing items — what to look for in a clothing store.",
+      "spokenText": "three. Clothing items — what to look for in a clothing store.",
+      "duration": 5.037,
+      "sha256": "67de6c735dbb129a439d65bd34c088d1c4b9e20fdf458d4338dd459442f4f2ce",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "4. practice phrases you can use while shopping.": {
+      "src": "assets/speech/clips/a603e098578c7bacb05accb0.mp3",
+      "text": "4. Practice phrases you can use while shopping.",
+      "spokenText": "four. Practice phrases you can use while shopping.",
+      "duration": 3.915,
+      "sha256": "ba572484a39f46d55b4275b6643e45f4f274c4d7faa0f09871d21e77630336a7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "a": {
+      "src": "assets/speech/clips/ca978112ca1bbdcafac231b3.mp3",
+      "text": "A",
+      "spokenText": "A",
+      "duration": 0.48,
+      "sha256": "606fc9f5f7477e368e0d14a0c5ebb6598192f19e33878ec6292a2d12094f4900",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "accept": {
+      "src": "assets/speech/clips/c125d0397b605657bc893409.mp3",
+      "text": "accept",
+      "spokenText": "accept",
+      "duration": 0.637,
+      "sha256": "48bab7320f8835864e199d1dd9151f927ced226e0b7f39773121ec40079459f3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "aisle": {
+      "src": "assets/speech/clips/0145be012aa0a4428a20b444.mp3",
+      "text": "aisle",
+      "spokenText": "aisle",
+      "duration": 0.612,
+      "sha256": "d78775b7eb4d1dfb27b06ef3b5d152e86c98e5390192151a96fc2f3b47a00fc5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bag": {
+      "src": "assets/speech/clips/c018019b6a8b01ab5868cf4b.mp3",
+      "text": "bag",
+      "spokenText": "bag",
+      "duration": 0.511,
+      "sha256": "6cb93ea9b563ff9f75268c6c6fdce3ee40bbf390698d770dff42a8aed2ace896",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bakery": {
+      "src": "assets/speech/clips/144ac86d05c00f559949c5db.mp3",
+      "text": "bakery",
+      "spokenText": "bakery",
+      "duration": 0.822,
+      "sha256": "15e5a8e1999b504af6faf93654955696b80c94c34e197861b9edf31a4776dbf3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "basket": {
+      "src": "assets/speech/clips/fa76d99ad957d952fb3738ae.mp3",
+      "text": "basket",
+      "spokenText": "basket",
+      "duration": 0.823,
+      "sha256": "ac06e718843987a491f44801bdd6431573ffad7cd70ea84ec94a67dcc265c262",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "belt": {
+      "src": "assets/speech/clips/5f4f045d317c6bb4cce5e8c4.mp3",
+      "text": "belt",
+      "spokenText": "belt",
+      "duration": 0.495,
+      "sha256": "b75808e2d02f6d8f681df86d3a982afff8cdc3b4f8d6f0868b5595edf806fd15",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "bookstore": {
+      "src": "assets/speech/clips/24507df15ae5fe5c32ffd2cc.mp3",
+      "text": "bookstore",
+      "spokenText": "bookstore",
+      "duration": 0.72,
+      "sha256": "6dba18718133a86566716f09e2812bc12805f998152d0c1b5535acefc817d6cf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "boutique": {
+      "src": "assets/speech/clips/67793d164df9779d26cf795e.mp3",
+      "text": "boutique",
+      "spokenText": "boutique",
+      "duration": 0.742,
+      "sha256": "478f02ff5b3360a4cd78bc0083f9016a1d2c18c452f2ddaab520457fdaf37ddd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "butcher": {
+      "src": "assets/speech/clips/01303d3beb16b992be93426c.mp3",
+      "text": "butcher",
+      "spokenText": "butcher",
+      "duration": 0.663,
+      "sha256": "633a43a5fcc63b92ca77b86a5bf4c1666ca1ea78646a59e2a49863ab4fd64f8b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "butcher shop": {
+      "src": "assets/speech/clips/cc105f8a2e8ce306fceb65a4.mp3",
+      "text": "butcher shop",
+      "spokenText": "butcher shop",
+      "duration": 0.881,
+      "sha256": "44cc9b32d83e4c6a6b8537a2386d55fa687f5145aead826067901a4c1342ab38",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "can": {
+      "src": "assets/speech/clips/9f584196e7fe6de85d3898bc.mp3",
+      "text": "Can",
+      "spokenText": "can",
+      "duration": 0.755,
+      "sha256": "1b15c6b79a9f3d2a37fb40834ecd796b5cc9fd9e31f0b8fcfeb77df5b1d00014",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "can i try this on?": {
+      "src": "assets/speech/clips/34b4f4b58c109b95aecca054.mp3",
+      "text": "Can I try this on?",
+      "spokenText": "Can I try this on?",
+      "duration": 1.359,
+      "sha256": "9b36bf6219467f149dadc29d33957f0a09183338a590359b95030d1705996a22",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "can you give me a discount?": {
+      "src": "assets/speech/clips/ed93b0028f29d32b5e5c3007.mp3",
+      "text": "Can you give me a discount?",
+      "spokenText": "Can you give me a discount?",
+      "duration": 1.535,
+      "sha256": "a26d5f59fd1186d58197b382de87509522be0213cecec80fe8e3ffcce58ef63c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "card": {
+      "src": "assets/speech/clips/8367cd66fdd136bba8ba23f8.mp3",
+      "text": "card",
+      "spokenText": "card",
+      "duration": 0.582,
+      "sha256": "a8294fc1192525d0ab5b602b7f1f0de7c9855f83ba9c06f2d510475b9ff0b3e7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cards": {
+      "src": "assets/speech/clips/6ac9a32c0ca8e84e5bf0c3ec.mp3",
+      "text": "cards",
+      "spokenText": "cards",
+      "duration": 0.671,
+      "sha256": "260ca9cf6c9a917d1d245cdc4fcee047aacbf24153fabee0a06eaeef5e6480bc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cart": {
+      "src": "assets/speech/clips/1c42ddc0285b9c25135be3bf.mp3",
+      "text": "cart",
+      "spokenText": "cart",
+      "duration": 0.586,
+      "sha256": "18db657ff0cf523b7b20d73eba0997e06c53acb9c3282bcbdf8c2aa601e3d8cc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cashier": {
+      "src": "assets/speech/clips/6a79b51fec89db977e62d3b5.mp3",
+      "text": "cashier",
+      "spokenText": "cashier",
+      "duration": 0.842,
+      "sha256": "ea22feee4af08874d82db73197208915f1e9493bb4765b8a6af256447273e3fa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "checkout": {
+      "src": "assets/speech/clips/c7761e58969f7edd49818664.mp3",
+      "text": "checkout",
+      "spokenText": "checkout",
+      "duration": 0.747,
+      "sha256": "bd6de756dc8fe766087ef8cf5f885ea9dc025ad4d2e7b5ce21d20892cfca6cea",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "checkout line": {
+      "src": "assets/speech/clips/3c3f0dd0a08c7041b29ffba1.mp3",
+      "text": "checkout line",
+      "spokenText": "checkout line",
+      "duration": 1.228,
+      "sha256": "cf0c3359cf34563d214a99fed484fdec1e1333e7d7af839ae34f16183acb45ca",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "clothing items": {
+      "src": "assets/speech/clips/83c3f1cb3f6d3431accbc1fe.mp3",
+      "text": "Clothing Items",
+      "spokenText": "Clothing Items",
+      "duration": 1.245,
+      "sha256": "70079e4bfdb662d8ae3b02ee59c51fe5e0a66cb2f98228e82a342ba9b3a02694",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "coat": {
+      "src": "assets/speech/clips/8218f3d6780abf45a5a43657.mp3",
+      "text": "coat",
+      "spokenText": "coat",
+      "duration": 0.678,
+      "sha256": "365f48c4c2f6c86eb8a1961dd4e293725a220a514de05eb96093c3b86b5c2618",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "convenience": {
+      "src": "assets/speech/clips/d7ae368c14991b808b0820c0.mp3",
+      "text": "convenience",
+      "spokenText": "convenience",
+      "duration": 0.912,
+      "sha256": "90833a9237af8750ddaba35d50d1f8c50858f69df64d2d7433136ea658c905b3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "convenience store": {
+      "src": "assets/speech/clips/f940fb66bb86811e6c1b9db2.mp3",
+      "text": "convenience store",
+      "spokenText": "convenience store",
+      "duration": 1.571,
+      "sha256": "21f6813730374134da58016d05e128d39b273852ba1452c11696e96e70155880",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "cost": {
+      "src": "assets/speech/clips/9f82f7b375f4aa1bd7d50abe.mp3",
+      "text": "cost",
+      "spokenText": "cost",
+      "duration": 0.854,
+      "sha256": "887259648994adae73ac3dcb9d75cd3c2fb5d2f05b12fd55a48a6f4d51d982e2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "credit": {
+      "src": "assets/speech/clips/ecc4873a1694eb0de0b33d68.mp3",
+      "text": "credit",
+      "spokenText": "credit",
+      "duration": 0.597,
+      "sha256": "2621fc8fd6d97fa260b19545e53f9a6e7d51325475f711878333ee154aaf6861",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "dairy": {
+      "src": "assets/speech/clips/7881eddfe386c9831f86d586.mp3",
+      "text": "dairy",
+      "spokenText": "dairy",
+      "duration": 0.671,
+      "sha256": "38cae2d1758b0f065af2d6e3b8c59f605265ac6064fd7ba80fc4bd80f22e0ea1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "date": {
+      "src": "assets/speech/clips/0e87632cd46bd4907c516317.mp3",
+      "text": "date",
+      "spokenText": "date",
+      "duration": 0.575,
+      "sha256": "21356c0e96147b0752fc11e5249cb2124aa7a5c1ed1f0763edd0340c6cfa67cc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "department": {
+      "src": "assets/speech/clips/2ad29f65743a0524d916bfb3.mp3",
+      "text": "department",
+      "spokenText": "department",
+      "duration": 0.883,
+      "sha256": "029c5dd7ba4cb7f149c58957abc8b172207cc033d831a6d1c41fed90caa834fa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "department store": {
+      "src": "assets/speech/clips/0aaa047508112ac8288d8c2f.mp3",
+      "text": "department store",
+      "spokenText": "department store",
+      "duration": 1.38,
+      "sha256": "de5ca375b092f960b5d913d1abb606de348a2230cf955474b21b75974d5fd418",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "different": {
+      "src": "assets/speech/clips/9d6f965ac832e40a5df6c06a.mp3",
+      "text": "different",
+      "spokenText": "different",
+      "duration": 0.749,
+      "sha256": "b8808edb17e6faa11894ed8742aa1a96946c5d78f9ffe84c8c51a4f9f4b5c78a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "discount": {
+      "src": "assets/speech/clips/221617318bcf512885af0e07.mp3",
+      "text": "discount",
+      "spokenText": "discount",
+      "duration": 0.835,
+      "sha256": "0fc6e31ea4b8c61ac6c89c9086eb9e50ee542a9261c21d4653e1b69d0c94629e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do": {
+      "src": "assets/speech/clips/ac0b52a2ae6ef99999bc08fb.mp3",
+      "text": "Do",
+      "spokenText": "Do",
+      "duration": 0.608,
+      "sha256": "6aacd20ff40978ed5f0dd258260c15d84a7cb77bfea4890f71eb6633d6952b7c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do you accept credit cards?": {
+      "src": "assets/speech/clips/25773f43c4a411bb1b19d20b.mp3",
+      "text": "Do you accept credit cards?",
+      "spokenText": "Do you accept credit cards?",
+      "duration": 1.775,
+      "sha256": "ce237f2b184d8ca2a9c4c801470839f2852b31313998cc4c69efdd88203631c6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do you have this in a different size?": {
+      "src": "assets/speech/clips/a3468fbe3ba29c342081258c.mp3",
+      "text": "Do you have this in a different size?",
+      "spokenText": "Do you have this in a different size?",
+      "duration": 2.17,
+      "sha256": "d9bf1825816f58357463252983dd799a4707ce175f66588ccdc53d5774d560e8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "do you need a bag?": {
+      "src": "assets/speech/clips/80d941a2b84a2b94e9e3bd42.mp3",
+      "text": "Do you need a bag?",
+      "spokenText": "Do you need a bag?",
+      "duration": 1.161,
+      "sha256": "7810cf41e0048fbc73d446fb469cad54cbc681ec079e79020617f22c267aeb52",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "does": {
+      "src": "assets/speech/clips/961eb43699731759fd0d04f1.mp3",
+      "text": "Does",
+      "spokenText": "Does",
+      "duration": 0.479,
+      "sha256": "79be5e5c8df7e0f6cf85a181fbb6c6a911d5a715564aada4c69d09ef93a004b7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "dress": {
+      "src": "assets/speech/clips/5b612edb571c479d1a33c235.mp3",
+      "text": "dress",
+      "spokenText": "dress",
+      "duration": 0.496,
+      "sha256": "9e5611acb748af91bf5fa03088e4b859563b059343f6e5fb751f90c64f4424fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "electronics": {
+      "src": "assets/speech/clips/a848a87fec458f1f61a317ff.mp3",
+      "text": "electronics",
+      "spokenText": "electronics",
+      "duration": 0.932,
+      "sha256": "81eca089c02e78fd874e34e51879cca474fdb9eaf43a35bcb10be7a6f6dece77",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "electronics store": {
+      "src": "assets/speech/clips/ece40cf46078ddaebc7340fc.mp3",
+      "text": "electronics store",
+      "spokenText": "electronics store",
+      "duration": 1.393,
+      "sha256": "901a1b0484d0b33a07e1a7c54fb9b1c116c20682c4a5415a78ec3085a0d96052",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "expiration": {
+      "src": "assets/speech/clips/2eea88ac2baa11e3a7468126.mp3",
+      "text": "expiration",
+      "spokenText": "expiration",
+      "duration": 1.095,
+      "sha256": "bea23c081619f325652104c8e01f32a0c1f0eb4e894a6dce10950705c975b814",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "expiration date": {
+      "src": "assets/speech/clips/b34ddc5d7cebd4f8737c7f4f.mp3",
+      "text": "expiration date",
+      "spokenText": "expiration date",
+      "duration": 1.399,
+      "sha256": "5787a4abd5671cefccb40e4cf64994a589706294e69ae150ec2f206d1f3ba469",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "farmers": {
+      "src": "assets/speech/clips/f13c3757ca75cef28e3b40fe.mp3",
+      "text": "farmers",
+      "spokenText": "farmers",
+      "duration": 0.874,
+      "sha256": "73044320250010e5b366f504b24ea991d397d5855967cde9ced433f4a22630b4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "farmers market": {
+      "src": "assets/speech/clips/85d1410a0988b9fdbcb43ba9.mp3",
+      "text": "farmers market",
+      "spokenText": "farmers market",
+      "duration": 1.466,
+      "sha256": "eb4518903b59f4d8f801ef1584afa7ea3015acd9168d702539ab70c474f9e003",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "find": {
+      "src": "assets/speech/clips/e6640de835ad09fb0a7367ee.mp3",
+      "text": "find",
+      "spokenText": "find",
+      "duration": 0.826,
+      "sha256": "983c0ab07ca38d6622ee4a29d3413a41ca14acb4d5ed1f99abd9a2e6fc85fef7",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "fitting": {
+      "src": "assets/speech/clips/14d7952a779ce5181d6e62cd.mp3",
+      "text": "fitting",
+      "spokenText": "fitting",
+      "duration": 0.599,
+      "sha256": "ff589318485dd694f165e8f499d79e3d2b7791aedc2210f6af4ca3ea6e953838",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "flower": {
+      "src": "assets/speech/clips/c06b0cfe0cc5e900c5778448.mp3",
+      "text": "flower",
+      "spokenText": "flower",
+      "duration": 0.864,
+      "sha256": "a189267facba358a3270ea3c0ca583083133dd99c528b1fb893767a6fee636fb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "flower shop": {
+      "src": "assets/speech/clips/324b893a5b4b810c557ce622.mp3",
+      "text": "flower shop",
+      "spokenText": "flower shop",
+      "duration": 0.983,
+      "sha256": "32ef7b090311ed4d762dece400f30a2ea14db804b5ee25281e88921f1fb08dee",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "food": {
+      "src": "assets/speech/clips/c1f026582fe6e8cb620d0c85.mp3",
+      "text": "food",
+      "spokenText": "food",
+      "duration": 0.732,
+      "sha256": "aa90c3608b7b6b774aad3eaa91125da9290043cc8fe0e2e1b0ccfd7b0360a8e9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "frozen": {
+      "src": "assets/speech/clips/ffb304816a1090313e833215.mp3",
+      "text": "frozen",
+      "spokenText": "frozen",
+      "duration": 0.813,
+      "sha256": "89c97187f9877b7271e61896e7d193c5912502d23980b5bfd02b263bbf94f40e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "frozen food": {
+      "src": "assets/speech/clips/f112f4429cea1fe051c8da19.mp3",
+      "text": "frozen food",
+      "spokenText": "frozen food",
+      "duration": 1.161,
+      "sha256": "e0d7f23d4bddbcdfeffef8472f096a9893c6a4eca3343ec275d0a6d90e9be10c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "give": {
+      "src": "assets/speech/clips/0895a532e404a5c9ea96eac7.mp3",
+      "text": "give",
+      "spokenText": "give",
+      "duration": 0.485,
+      "sha256": "834243212e1fae766bd466d9d6805295604a2847b4f099bd7486f30c57b21ad8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "gloves": {
+      "src": "assets/speech/clips/0e376c13c26b9a46256c487e.mp3",
+      "text": "gloves",
+      "spokenText": "gloves",
+      "duration": 0.742,
+      "sha256": "0281f8155ce14e43e0f0d0469b01cb51733a36d807753ece6c7a39462858e902",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "happy shopping!": {
+      "src": "assets/speech/clips/d55edad48b39f5718cb2f14a.mp3",
+      "text": "Happy Shopping!",
+      "spokenText": "Happy Shopping!",
+      "duration": 1.071,
+      "sha256": "821cebcd770c37ace48772d59ac5d8c1011edd8b9f26d7d15cd444406bb8897e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hardware": {
+      "src": "assets/speech/clips/26787dd2f72cc993706ee820.mp3",
+      "text": "hardware",
+      "spokenText": "hardware",
+      "duration": 0.882,
+      "sha256": "181669543ae6d1d2fa7d9fd3c5aa189d1ef18b34fe5098aae32894b7987fbd62",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hardware store": {
+      "src": "assets/speech/clips/06b6a7a5e16ea5bed6d90899.mp3",
+      "text": "hardware store",
+      "spokenText": "hardware store",
+      "duration": 1.333,
+      "sha256": "b4c23c09534557242dab483bb93b5bdafea8bf8a4e889bdf838b1fc35b870eaa",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "hat": {
+      "src": "assets/speech/clips/18e1dd392168f601d0e56861.mp3",
+      "text": "Hat",
+      "spokenText": "Hat",
+      "duration": 0.648,
+      "sha256": "7bfe5de6f0214249e69516c9fa2a62e55280fc93b9ffbffbd35eebeb1bfb188c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "have": {
+      "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
+      "text": "Have",
+      "spokenText": "have",
+      "duration": 0.603,
+      "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how": {
+      "src": "assets/speech/clips/8044aae1f86875d993f20d7f.mp3",
+      "text": "How",
+      "spokenText": "How",
+      "duration": 0.666,
+      "sha256": "231fd75092561d462e3bd8913732c5e39dad1de87bb4893bd2f0811ab71296e0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "how much does this cost?": {
+      "src": "assets/speech/clips/6dd00cbf7ac8f31366d8c515.mp3",
+      "text": "How much does this cost?",
+      "spokenText": "How much does this cost?",
+      "duration": 1.998,
+      "sha256": "8cdb84e8ef226b8bd133772c6a3289ed1858443c0ad25526795280057696e446",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i": {
+      "src": "assets/speech/clips/de7d1b721a1e0632b7cf04ed.mp3",
+      "text": "I",
+      "spokenText": "I",
+      "duration": 0.749,
+      "sha256": "7d5b8c7bc913f09774c4a607fad1f0629e207029d93468269a40e8d274d1a713",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "i would like to return this.": {
+      "src": "assets/speech/clips/03ea10a633d43228df94f62d.mp3",
+      "text": "I would like to return this.",
+      "spokenText": "I would like to return this.",
+      "duration": 1.63,
+      "sha256": "868b0644e63f4fc51cbc47de7112b7dbe8f743d410f32b3626c5ba960073a544",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "in": {
+      "src": "assets/speech/clips/582967534d0f909d196b97f9.mp3",
+      "text": "in",
+      "spokenText": "in",
+      "duration": 0.357,
+      "sha256": "0e483e7fa2cc312b50772b609dc7fb021816fea5cd34b16c064d0799b4f67fe3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "inside the supermarket": {
+      "src": "assets/speech/clips/35a26843b494e4a739f60cb7.mp3",
+      "text": "Inside the Supermarket",
+      "spokenText": "Inside the Supermarket",
+      "duration": 1.848,
+      "sha256": "b46de05b64eb37e3ec8b34cbdbaff18cc3e5f4a926220702e1ae3e87e06131f9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is": {
+      "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
+      "text": "Is",
+      "spokenText": "is",
+      "duration": 0.47,
+      "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "is this on sale?": {
+      "src": "assets/speech/clips/44b1682ffe0f76d81f31f632.mp3",
+      "text": "Is this on sale?",
+      "spokenText": "Is this on sale?",
+      "duration": 1.258,
+      "sha256": "1c34ce5fc84393d22a82362e4268ec1a47604cfca1a98ce4869ebc3a2f19cbf9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jacket": {
+      "src": "assets/speech/clips/554f4d3dafc80844871aa165.mp3",
+      "text": "jacket",
+      "spokenText": "jacket",
+      "duration": 0.674,
+      "sha256": "9837db55104e60809b29826ea8013aace6119b03b4e6c12b330992600b9bfff0",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jeans": {
+      "src": "assets/speech/clips/3eb874ba01490ab92db6fba4.mp3",
+      "text": "jeans",
+      "spokenText": "jeans",
+      "duration": 0.73,
+      "sha256": "86daa525327ace208bf7fd446368293aa809690a6ab65a3e4b4bc82bd4ea9274",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jewelry": {
+      "src": "assets/speech/clips/d68ebe3c27c836bfffddcc80.mp3",
+      "text": "jewelry",
+      "spokenText": "jewelry",
+      "duration": 0.722,
+      "sha256": "f772235839273fbe34423619d12d723c121be136ad8aa3a206c6a5e34d1b4d93",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "jewelry store": {
+      "src": "assets/speech/clips/1f7b5c2e76ba825439e0ff29.mp3",
+      "text": "jewelry store",
+      "spokenText": "jewelry store",
+      "duration": 1.135,
+      "sha256": "4122a73ef1421ff222e616ff32f218d587baa2564ed0e5c79ca928b72c876e72",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "let's go shopping!": {
+      "src": "assets/speech/clips/f37e587c2d697c7e28833229.mp3",
+      "text": "Let's Go Shopping!",
+      "spokenText": "Let's Go Shopping!",
+      "duration": 1.34,
+      "sha256": "d548388851574dbdc7c554c8d26031b0897f0269986c1a6b67dbd08fbf30e1bd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "like": {
+      "src": "assets/speech/clips/cab2644828bcc1f220612fde.mp3",
+      "text": "like",
+      "spokenText": "like",
+      "duration": 0.377,
+      "sha256": "09437fe3fbb1fa697ce7b245c2d8c1d77b99dbf99ea50c2c43deb7c99d3a8252",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "line": {
+      "src": "assets/speech/clips/38a9c1e721584da284b90cee.mp3",
+      "text": "Line",
+      "spokenText": "Line",
+      "duration": 0.667,
+      "sha256": "a2b78930f7a8113235a9d11fa5306fcd932f41820e5b1d58baea2e32fda5db87",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "mall": {
+      "src": "assets/speech/clips/029d33cff213147256c2c08d.mp3",
+      "text": "mall",
+      "spokenText": "mall",
+      "duration": 0.757,
+      "sha256": "2c72f0fd91e7e592410121a46368f9fd135c3a992faea00ad1df6eab69e560ca",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "market": {
+      "src": "assets/speech/clips/e4d693d24e646cb787842622.mp3",
+      "text": "market",
+      "spokenText": "market",
+      "duration": 0.617,
+      "sha256": "0f6c9350e9675909fcddf4061adcbe46c1da9f577e2dcf61d7676914328a8803",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "me": {
+      "src": "assets/speech/clips/2744ccd10c7533bd736ad890.mp3",
+      "text": "me",
+      "spokenText": "me",
+      "duration": 0.702,
+      "sha256": "e4756711d05f06089ad9da0de1466b9a048b365595f685e8e5d4b97baab819cb",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "member": {
+      "src": "assets/speech/clips/e31ab643c44f7a0ec824b59d.mp3",
+      "text": "member",
+      "spokenText": "member",
+      "duration": 0.583,
+      "sha256": "21918c40ceee9ff6d3b3e46af9d0ded51b9cdd6c29c389dbae8aaf0f10eb3fc1",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "member card": {
+      "src": "assets/speech/clips/69333fa3aaa103d8980c39f2.mp3",
+      "text": "member card",
+      "spokenText": "member card",
+      "duration": 1.067,
+      "sha256": "275f407602923377a0b244edfbe9cb1ee88067a95b7c9a38fef4d6eb0d649f6a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "much": {
+      "src": "assets/speech/clips/543b1c4bd4f6b184ca2aef09.mp3",
+      "text": "much",
+      "spokenText": "much",
+      "duration": 0.599,
+      "sha256": "9f7f8a4b0c026cb74ab5e02e89ae36c6aa4ff2ff0d4a982472234719df4ae29b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "need": {
+      "src": "assets/speech/clips/be8dff00b0d468b29d804886.mp3",
+      "text": "need",
+      "spokenText": "need",
+      "duration": 0.586,
+      "sha256": "69caf1171b5c1fb308365a30255b1fa5400b785620a147d7d5521f40536430ae",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "now let's practice phrases!": {
+      "src": "assets/speech/clips/e086719600d7a471f57e898f.mp3",
+      "text": "Now Let's Practice Phrases!",
+      "spokenText": "Now Let's Practice Phrases!",
+      "duration": 2.112,
+      "sha256": "078b8212a001312bb8c1ff652aac28f4b78186034257ceb697d702c359d1d798",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "on": {
+      "src": "assets/speech/clips/b8d31e852725afb1e26d53ba.mp3",
+      "text": "on",
+      "spokenText": "on",
+      "duration": 0.572,
+      "sha256": "33d6bae1cab30b5568725e20750ace5cb69337a59e3a262982e6422512b09e48",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pants": {
+      "src": "assets/speech/clips/2c50624bea38c570f59fb28e.mp3",
+      "text": "pants",
+      "spokenText": "pants",
+      "duration": 0.674,
+      "sha256": "bafe5496c1dab11121e0fb180bd7bb54f63cc4abdede58a34692f9be77da019e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "pharmacy": {
+      "src": "assets/speech/clips/20b04a4f018b89f369ce0092.mp3",
+      "text": "pharmacy",
+      "spokenText": "pharmacy",
+      "duration": 0.866,
+      "sha256": "3cce61c982a737953cc2f3327bdd1af68980215d71407e08d0df39003128603f",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "plastic": {
+      "src": "assets/speech/clips/72f7c894ad6c4ce2ef5483c7.mp3",
+      "text": "plastic",
+      "spokenText": "plastic",
+      "duration": 1.003,
+      "sha256": "8e727570d73aad590cbecefe975b2e639e7d501ba6f0721b0744f2e77701f89b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "plastic bag": {
+      "src": "assets/speech/clips/c30166f35759f402dcd73d47.mp3",
+      "text": "plastic bag",
+      "spokenText": "plastic bag",
+      "duration": 1.135,
+      "sha256": "02ff9b9f842e6a9636bd6dd0ac7f31aa0eabf1310d5d1d912eba0987043b8d96",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "price": {
+      "src": "assets/speech/clips/683b531f41ec88a2f345b727.mp3",
+      "text": "price",
+      "spokenText": "price",
+      "duration": 0.642,
+      "sha256": "7e007d1a5991a77ccd28c111a77700c23b793c3de4a8f9bc3cc15dda80df3910",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "price tag": {
+      "src": "assets/speech/clips/44412d97e500d3acfef75a85.mp3",
+      "text": "price tag",
+      "spokenText": "price tag",
+      "duration": 1.07,
+      "sha256": "b8a22010c571c0dabf6ef1754cc69920172b0082752b238f5271defa97559abf",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "produce": {
+      "src": "assets/speech/clips/1198780b3af7203cac87d6f4.mp3",
+      "text": "produce",
+      "spokenText": "produce",
+      "duration": 0.702,
+      "sha256": "bedd5357a3039b2f1265c881b1bcdb07b416204b77674b96892402afbbed6571",
+      "reviewStatus": "needs-teacher-review",
+      "reviewNote": "这里的 produce 指“生鲜农产品”，名词读音待老师核听；可以结合本课原句学习。"
+    },
+    "receipt": {
+      "src": "assets/speech/clips/6f32860910ca0fb2a20c7fda.mp3",
+      "text": "receipt",
+      "spokenText": "receipt",
+      "duration": 0.752,
+      "sha256": "0c19d1da5745e0cc3b4aeff9e50244712016ed79c5bf84f63b5dd41bc74c854e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "return": {
+      "src": "assets/speech/clips/7187f0675eb3827939741acf.mp3",
+      "text": "return",
+      "spokenText": "return",
+      "duration": 0.666,
+      "sha256": "d2f18daf5bea7376b733f9201be296e2779184714758efe86b6649f7e1992277",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "room": {
+      "src": "assets/speech/clips/1f1c5b2fad778434024f1537.mp3",
+      "text": "room",
+      "spokenText": "room",
+      "duration": 0.605,
+      "sha256": "a4404001ccb8a372deb589ca3ce6b3e1844c5a8ce15892eda69a709d062a4f16",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sale": {
+      "src": "assets/speech/clips/1f7101fe71011ba0872a2e06.mp3",
+      "text": "sale",
+      "spokenText": "sale",
+      "duration": 0.781,
+      "sha256": "4b76c2b8e88040315cfcf6bbf611a72da84406de6bdd0b6e43f0c3d7f8c367e6",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "scarf": {
+      "src": "assets/speech/clips/b4a8d31d8a1108129ac544bc.mp3",
+      "text": "scarf",
+      "spokenText": "scarf",
+      "duration": 0.67,
+      "sha256": "21c75481c58ee1302f1c05963ca5c4381328fd44f44c16d42789710ae03166a4",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shirt": {
+      "src": "assets/speech/clips/a52514252adf86066966790e.mp3",
+      "text": "shirt",
+      "spokenText": "shirt",
+      "duration": 0.569,
+      "sha256": "774e697c6f7f025463144f9e25b95d5b0233ec2e5c7586fce962712d5038e228",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shoe": {
+      "src": "assets/speech/clips/efda1c925291a74c51bb958e.mp3",
+      "text": "shoe",
+      "spokenText": "shoe",
+      "duration": 0.706,
+      "sha256": "57bdc8a9a275b5ad3a22344be29973c8cd100471deb9e769e487003fc4c22e21",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shoe store": {
+      "src": "assets/speech/clips/7f178960e44b0afe72732b03.mp3",
+      "text": "shoe store",
+      "spokenText": "shoe store",
+      "duration": 1.115,
+      "sha256": "0404da34f26168c9deb6d7da2ed1dca8a732a9253089da6ac12a8fad5b176728",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shoes": {
+      "src": "assets/speech/clips/01ea5ddd3be5477ac3eae236.mp3",
+      "text": "shoes",
+      "spokenText": "shoes",
+      "duration": 0.924,
+      "sha256": "507456c66abfe5924a32045588204826227f037cd25e9a84ab81e5b179822b2a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shop": {
+      "src": "assets/speech/clips/8d9001d32c6a703d95921a77.mp3",
+      "text": "shop",
+      "spokenText": "shop",
+      "duration": 0.541,
+      "sha256": "e5d301d1641fb1ae2027b13672d7432c5d61fb60ed17f1fd0f681ac308aa6778",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shopping": {
+      "src": "assets/speech/clips/1180412af43d78604a73f14d.mp3",
+      "text": "Shopping",
+      "spokenText": "shopping",
+      "duration": 0.759,
+      "sha256": "5bc08fd6d253dcbe107f92807f1a9b6f9fca1f2895ba5a86d9e1692f3029f61d",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shopping cart": {
+      "src": "assets/speech/clips/4aa2346a97bf34741791a72a.mp3",
+      "text": "shopping cart",
+      "spokenText": "shopping cart",
+      "duration": 1.207,
+      "sha256": "720633170bb4f205cc324bdb04472121e5b221c04702148615c35186daaa2d06",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "shopping mall": {
+      "src": "assets/speech/clips/31a390b2336f7e0201dc3f77.mp3",
+      "text": "shopping mall",
+      "spokenText": "shopping mall",
+      "duration": 1.107,
+      "sha256": "23e4e336268009e4520314c59604aa48f3226ba8b9dfaa15124affae6b972725",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "size": {
+      "src": "assets/speech/clips/ccdcbe846f3da4eb044fbdf6.mp3",
+      "text": "size",
+      "spokenText": "size",
+      "duration": 0.817,
+      "sha256": "48d9e462a314a5d39c9973dfc61bf7006a0e0246af508fb645225ad7c218cfad",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "skirt": {
+      "src": "assets/speech/clips/3abafce5bc548613ff47ae39.mp3",
+      "text": "skirt",
+      "spokenText": "skirt",
+      "duration": 0.634,
+      "sha256": "d9840c25aff520c55441b43b254d433993f1af7446bb61b59cc1c3b0632729f3",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "socks": {
+      "src": "assets/speech/clips/54f6d9fbe8ee576f82d6eb7e.mp3",
+      "text": "socks",
+      "spokenText": "socks",
+      "duration": 0.682,
+      "sha256": "6b3e85c8f91d29f51a7305edf508f3f8161e8dd6bd1624c1a008ad4f1ec9539a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "store": {
+      "src": "assets/speech/clips/824d80d71985f082a26997a8.mp3",
+      "text": "store",
+      "spokenText": "store",
+      "duration": 0.745,
+      "sha256": "8be4aeed9a2c3ce00add02a6592b0b298f1a5fd183f77bed54782e17ff3a4041",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "supermarket": {
+      "src": "assets/speech/clips/16d1c76df24f2f303ad1fd4f.mp3",
+      "text": "supermarket",
+      "spokenText": "supermarket",
+      "duration": 1.082,
+      "sha256": "9378b1980d20082d50e63b9bf8cb9fb547af4c692b97e0f131db9fe92e7e3002",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "sweater": {
+      "src": "assets/speech/clips/a3a89efbca9e4f45426b18f5.mp3",
+      "text": "sweater",
+      "spokenText": "sweater",
+      "duration": 0.804,
+      "sha256": "6fb375808ef78bedb0afc9dd72be154cea1f1756ca1cc0ea99adbf9b40f2392e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "tag": {
+      "src": "assets/speech/clips/2a1073a6e67f0e5f09a5957c.mp3",
+      "text": "tag",
+      "spokenText": "tag",
+      "duration": 0.496,
+      "sha256": "40668bc5ecc87c6e2621ca74cfa082279282472ed103f2abf6fb17c4c4650185",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "ten useful phrases for real shopping situations.": {
+      "src": "assets/speech/clips/d2db3b4efc1bc8e99a555fc6.mp3",
+      "text": "Ten useful phrases for real shopping situations.",
+      "spokenText": "Ten useful phrases for real shopping situations.",
+      "duration": 3.192,
+      "sha256": "f35f60f65c156def0d660ab0f69947c7eb9234b80ec3b1b01429f24f1470e217",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "the": {
+      "src": "assets/speech/clips/b9776d7ddf459c9ad5b0e1d6.mp3",
+      "text": "The",
+      "spokenText": "The",
+      "duration": 0.249,
+      "sha256": "cfe10f4ca7281f8a69248179b96481563c5ad897b00cbd15ace6b3954e89bbcc",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "this": {
+      "src": "assets/speech/clips/1eb79602411ef02cf6fe1178.mp3",
+      "text": "This",
+      "spokenText": "This",
+      "duration": 0.498,
+      "sha256": "47f17c65025efe5e7c3f83378c14d76e195114e9bca469421e0cfd1314594474",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "to": {
+      "src": "assets/speech/clips/663ea1bfffe5038f3f0cf667.mp3",
+      "text": "to",
+      "spokenText": "to",
+      "duration": 0.629,
+      "sha256": "a92046e83865aae276aad89d4bc0a55780807fc12db773ba5fb8451b894f72fd",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "try": {
+      "src": "assets/speech/clips/1e262cd7d110812f5726055a.mp3",
+      "text": "try",
+      "spokenText": "try",
+      "duration": 0.815,
+      "sha256": "d25af3c428c0148ed412140abacbf506bdd97b7df9349d660868aa3f7d481aa2",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "try using these words next time you go shopping.": {
+      "src": "assets/speech/clips/e4174c2f0b4c4269a7d52a52.mp3",
+      "text": "Try using these words next time you go shopping.",
+      "spokenText": "Try using these words next time you go shopping.",
+      "duration": 3.331,
+      "sha256": "0aa9f7905425436b42800bb32864b5208baec9ec21e8d10456187353cd044119",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "types of stores": {
+      "src": "assets/speech/clips/b933b23c30f3b702675b5e96.mp3",
+      "text": "Types of Stores",
+      "spokenText": "Types of Stores",
+      "duration": 1.326,
+      "sha256": "2ffa5d4f48fbe5a5df0d8455c38542c92014d73be2e2ede91531e1b7d7bd2ae5",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "underwear": {
+      "src": "assets/speech/clips/431e876d148bdfb0e477d9f3.mp3",
+      "text": "underwear",
+      "spokenText": "underwear",
+      "duration": 0.8,
+      "sha256": "94e96260bd93bcaec213ef73113ceea6c2ec46e76839fb640387b8709bbab8c8",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "vocabulary for a typical grocery trip.": {
+      "src": "assets/speech/clips/6bb0300c82a288a4558e3446.mp3",
+      "text": "Vocabulary for a typical grocery trip.",
+      "spokenText": "Vocabulary for a typical grocery trip.",
+      "duration": 2.663,
+      "sha256": "6aaa89660a2a7f306114323ac51e5559aee6045f359a22b17c449ffde147739b",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what to look for at a clothing store.": {
+      "src": "assets/speech/clips/111c5ed145dd35af376a2694.mp3",
+      "text": "What to look for at a clothing store.",
+      "spokenText": "What to look for at a clothing store.",
+      "duration": 2.384,
+      "sha256": "1d39aa0e975e56f380f9186c451ddfadc4b64937ebae985ec70100a7264926df",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "what we'll cover": {
+      "src": "assets/speech/clips/47ad80029da3891ee241bd6f.mp3",
+      "text": "What We'll Cover",
+      "spokenText": "What We'll Cover",
+      "duration": 1.057,
+      "sha256": "949c2dc94d2a50b925a442eaaba263752de6ccab6a0a3eef3044d386e52d963c",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where": {
+      "src": "assets/speech/clips/b48111c10c65fc119368edaf.mp3",
+      "text": "where",
+      "spokenText": "where",
+      "duration": 0.564,
+      "sha256": "3723a6ac22b97846c6dc3bef7b30b2fc2f9083681f541af9419e29bf0ce37589",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where can i find the checkout?": {
+      "src": "assets/speech/clips/723b8d07ce8939e48a7a21f5.mp3",
+      "text": "Where can I find the checkout?",
+      "spokenText": "Where can I find the checkout?",
+      "duration": 1.783,
+      "sha256": "0f95418e0dd4bf24145a6d09128247f7b83f34d9a5b4135260e7c926807c605e",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where is the fitting room?": {
+      "src": "assets/speech/clips/228c48f8ce71c74037aeba45.mp3",
+      "text": "Where is the fitting room?",
+      "spokenText": "Where is the fitting room?",
+      "duration": 1.44,
+      "sha256": "adb89e9304e35439ee61d04cca757dfd9646a6e75502bf819b582e060af85b64",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "where would you go to buy what you need?": {
+      "src": "assets/speech/clips/00574d75f8699c6d0ebf44dd.mp3",
+      "text": "Where would you go to buy what you need?",
+      "spokenText": "Where would you go to buy what you need?",
+      "duration": 2.142,
+      "sha256": "2e4e7a08ecc07e289fe04cac3823aa153b2bc44df0376ffea49d461d8d50817a",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "would": {
+      "src": "assets/speech/clips/c6323a2117013ed6844d6411.mp3",
+      "text": "would",
+      "spokenText": "would",
+      "duration": 0.317,
+      "sha256": "ea8476bd7d649bda71a3858f51c90f1c73d079b6f962810e97cf225b519a42ab",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    },
+    "you": {
+      "src": "assets/speech/clips/bb0347a468d97e98a9c00e37.mp3",
+      "text": "you",
+      "spokenText": "you",
+      "duration": 0.588,
+      "sha256": "bbda48bcef02b138ea25dbb07f7f69ed85dae48a631b7d61bedc1757ad0d03b9",
+      "reviewStatus": "machine-checked",
+      "reviewNote": ""
+    }
+  }
+}

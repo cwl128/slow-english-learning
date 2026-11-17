@@ -6,35 +6,53 @@
   <title>银龄英语 · 开口说</title>
   <meta name="description" content="初级班与中级班课后复习：大字、慢读，每次练5句。听一听，跟着读，下次接着学。">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=20261103-beginner2">
+  <link rel="stylesheet" href="css/styles.css?v=20261116-class-volume3">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到学习内容</a>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="银龄英语，返回首页"><span aria-hidden="true">🌱</span><span>银龄英语 · 开口说<small>公益英语启蒙小课堂</small></span></a>
+    <a class="brand" href="#classes" aria-label="银龄英语，返回班级选择"><span aria-hidden="true">🌱</span><span>银龄英语 · 开口说<small>公益英语启蒙小课堂</small></span></a>
     <nav class="header-actions" aria-label="常用工具">
-      <button class="btn btn-soft" id="btn-home">返回首页</button>
+      <button class="btn btn-soft" id="btn-home" hidden>选择课程</button>
+      <button class="btn btn-soft" id="btn-change-class" hidden>换班级</button>
+      <button class="btn btn-soft" id="btn-volume">音量 100%</button>
       <button class="btn btn-soft" id="btn-open-settings">字号语速</button>
       <button class="btn btn-soft" id="btn-help">帮助</button>
     </nav>
   </header>
   <main id="main" class="container" tabindex="-1">
-    <section class="screen" id="screen-home" aria-labelledby="home-title">
+    <section class="screen" id="screen-classes" aria-labelledby="classes-title">
+      <div class="class-intro"><p class="eyebrow">公益英语启蒙小课堂</p><h1 id="classes-title" tabindex="-1">今天学习哪个班？</h1><p>先选择班级，再选择要复习的课程。</p></div>
+      <div class="class-choices" aria-label="选择班级">
+        <button class="class-choice" data-level="beginner"><span class="class-icon" aria-hidden="true">🌱</span><b>初级班</b><span>从字母、数字和日常用语开始</span><strong>进入初级班 →</strong></button>
+        <button class="class-choice" data-level="intermediate"><span class="class-icon" aria-hidden="true">🌿</span><b>中级班</b><span>练习生活场景与英语对话</span><strong>进入中级班 →</strong></button>
+      </div>
+      <p class="class-tip">听不清？点上方“音量”，还可以开启声音增强。</p>
+      <div class="support-box"><img src="assets/logo-miguo.png" alt="米果教育" width="70" height="70"><p>本公益项目获得<br><b>米果教育</b> 和 <b>Heritage Bridges</b> 协助支持</p><img src="assets/logo-heritage.png" alt="Heritage Bridges" width="70" height="70"></div>
+    </section>
+    <section class="screen" id="screen-catalog" aria-labelledby="catalog-title" hidden>
+      <p class="eyebrow">选择要复习的课件</p><h1 id="catalog-title" tabindex="-1">班级课程</h1><p>点一门课，就能看课件、选练习或继续复习。</p>
+      <div id="course-catalog" aria-label="本班课程列表"></div>
+      <p class="storage-note">每课的学习位置分别保存在这台设备上。</p>
+    </section>
+    <section class="screen" id="screen-home" aria-labelledby="home-title" hidden>
       <div class="home-hero">
         <p class="eyebrow" id="home-course-label">英语课程 · 课后复习</p>
         <h1 id="home-title" tabindex="-1">用英语问候</h1>
         <p class="hero-sub">听一听，跟着读。<br>每次练 5 句，按自己的节奏来。</p>
-        <button class="btn btn-primary btn-xl" id="btn-start-practice">开始复习 →</button>
-        <p class="progress-note" id="home-progress" aria-live="polite">正在准备课程…</p>
-        <p class="storage-note" id="storage-note">学习位置只保存在这台设备上。</p>
       </div>
-      <div id="wechat-guide" class="notice" hidden><b>在微信里打开的？</b><p>若听不到声音或无法录音，请点右上角“…” → 选择“在浏览器中打开”。苹果手机选 Safari，安卓手机选系统浏览器或 Chrome。没有这个选项时，可复制链接到浏览器。您也可以先看句子、自己跟读。</p></div>
-      <p id="course-status" class="notice" role="status"></p><h2>选择适合自己的课程</h2><p>初级班从字母、数字开始。每课的复习位置分别保存。</p><div id="course-catalog" aria-label="初级班与中级班课程列表"></div><h2>这课可以这样复习</h2>
       <div class="menu-cards">
         <button class="menu-card" id="btn-open-ppt"><span class="menu-icon" aria-hidden="true">📖</span><span><b>看课堂课件</b><small>回顾老师上课讲的内容</small></span><span aria-hidden="true">→</span></button>
         <button class="menu-card" id="btn-open-practice"><span class="menu-icon" aria-hidden="true">👋</span><span><b>选一句练习</b><small id="practice-menu-note">想练哪条就选哪条</small></span><span aria-hidden="true">→</span></button>
         <button class="menu-card" id="btn-open-sound"><span class="menu-icon" aria-hidden="true">👂</span><span><b>辨音练习</b><small>听音选词，分清容易混淆的声音</small></span><span aria-hidden="true">→</span></button>
       </div>
+      <div class="review-start">
+        <button class="btn btn-primary btn-xl" id="btn-start-practice">开始复习 →</button>
+        <p class="progress-note" id="home-progress" aria-live="polite">正在准备课程…</p>
+        <p class="storage-note" id="storage-note">学习位置只保存在这台设备上。</p>
+      </div>
+      <div id="wechat-guide" class="notice" hidden><b>在微信里打开的？</b><p>若听不到声音或无法录音，请点右上角“…” → 选择“在浏览器中打开”。苹果手机选 Safari，安卓手机选系统浏览器或 Chrome。没有这个选项时，可复制链接到浏览器。您也可以先看句子、自己跟读。</p></div>
+      <p id="course-status" class="notice" role="status"></p>
       <div class="support-box"><img src="assets/logo-miguo.png" alt="米果教育" width="70" height="70"><p>本公益项目获得<br><b>米果教育</b> 和 <b>Heritage Bridges</b> 协助支持</p><img src="assets/logo-heritage.png" alt="Heritage Bridges" width="70" height="70"></div>
       <p class="download-note"><a id="ppt-download" href="docs/第一课-Greetings-in-English.pptx" download hidden>下载原版课堂 PPT</a></p>
     </section>
@@ -85,6 +103,14 @@
     </section>
   </main>
 
+  <dialog id="dialog-volume" aria-labelledby="volume-title"><div class="sheet-head"><h2 id="volume-title">调节声音大小</h2><button class="btn btn-outline close-dialog">关闭</button></div>
+    <label class="volume-heading" for="volume-control">音量 <output id="volume-value" for="volume-control">100%</output></label>
+    <input id="volume-control" class="volume-range" type="range" min="0" max="300" step="10" value="100" aria-describedby="volume-note">
+    <div class="volume-scale" aria-hidden="true"><span>静音</span><span>原始音量</span><span>声音增强</span></div>
+    <div class="volume-presets"><button class="btn btn-outline" data-volume="0">静音</button><button class="btn btn-outline" data-volume="100">100%</button><button class="btn btn-soft" data-volume="200">200%</button><button class="btn btn-primary" data-volume="300">最大 300%</button></div>
+    <p id="volume-note" class="support-note" role="status"></p><p>调节英语示范音和本人录音回放，设置只保存在这台设备上。</p>
+    <div class="listen-buttons"><button class="btn btn-primary" id="volume-test">听听现在的音量</button><button class="btn btn-outline stop-audio">停止朗读</button></div><p class="audio-note" role="status"></p>
+  </dialog>
   <dialog id="dialog-settings" aria-labelledby="settings-title"><div class="sheet-head"><h2 id="settings-title">字号与语速</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="setting-group">
     <label class="setting-row" for="sel-fontsize">文字大小<select id="sel-fontsize" class="big-select"><option value="1">大字</option><option value="1.14">更大</option><option value="1.28">特大</option></select></label>
     <label class="setting-row" for="sel-speed">朗读速度<select id="sel-speed" class="big-select"><option value="0.65">很慢</option><option value="0.8">慢速（推荐）</option><option value="0.95">常速</option></select></label>
@@ -93,10 +119,10 @@
     <label class="setting-row">进入下一句时自动朗读<input id="chk-autospeak" type="checkbox"></label>
     <button class="btn btn-primary" id="btn-test-voice">🔊 试听声音</button><button class="btn btn-outline stop-audio">停止朗读</button><p id="settings-audio-note" class="audio-note" role="status"></p>
   </div></dialog>
-  <dialog id="dialog-help" aria-labelledby="help-title"><div class="sheet-head"><h2 id="help-title">怎么复习</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="help-body"><p><b>① 听一遍：</b>点“听一遍”，听英语怎么说。也可以展开逐词慢读。</p><p><b>② 跟着读：</b>自己说一遍。想听自己的声音时，再点录音，读完点结束。</p><p><b>③ 继续：</b>点“我练过了，下一句”。每组 5 句，练完可以休息。</p><p>本机配置 Azure 后，可查看英语单词与音素的发音疑点；结果可能受录音条件影响，不显示总分。选择“仅浏览器文字识别”时，只显示听到的文字，不能据此判断发音。不用录音也能完成复习。</p><p>微信内无法播放或录音时，点右上角“…”选择“在浏览器中打开”。也可复制链接到 Safari、Chrome 或系统浏览器。</p><p>没有声音？先检查设备音量和静音开关，再点试听。仍然无声时，可换浏览器；句子和中文仍可阅读。</p></div></dialog>
+  <dialog id="dialog-help" aria-labelledby="help-title"><div class="sheet-head"><h2 id="help-title">怎么复习</h2><button class="btn btn-outline close-dialog">关闭</button></div><div class="help-body"><p><b>① 听一遍：</b>点“听一遍”，听英语怎么说。也可以展开逐词慢读。</p><p><b>② 跟着读：</b>自己说一遍。想听自己的声音时，再点录音，读完点结束。</p><p><b>③ 继续：</b>点“我练过了，下一句”。每组 5 句，练完可以休息。</p><p>本机配置 Azure 后，可查看英语单词与音素的发音疑点；结果可能受录音条件影响，不显示总分。选择“仅浏览器文字识别”时，只显示听到的文字，不能据此判断发音。不用录音也能完成复习。</p><p>微信内无法播放或录音时，点右上角“…”选择“在浏览器中打开”。也可复制链接到 Safari、Chrome 或系统浏览器。</p><p>声音太小？点页面上方“音量”，向右调大或选200%、300%，再点试听。也请检查设备音量和静音开关。仍然无声时，可换浏览器；句子和中文仍可阅读。</p></div></dialog>
   <dialog id="dialog-done" aria-labelledby="done-heading"><div class="sheet-head"><h2 id="done-heading">这一组练完啦！</h2><button class="btn btn-outline" id="btn-close-done">关闭并返回首页</button></div><div id="done-body"></div><div class="done-actions"><button class="btn btn-primary" id="btn-done-continue">继续下一组</button><button class="btn btn-outline" id="btn-done-again">再练这一组</button><button class="btn btn-soft" id="btn-done-rest">休息，回首页</button></div></dialog>
   <dialog id="dialog-image" aria-labelledby="image-title"><div class="sheet-head"><h2 id="image-title">放大课件图片</h2><button class="btn btn-outline close-dialog">关闭</button></div><p id="image-description"></p><div class="image-scroll"><img id="expanded-image" alt=""></div><p>手机可用两指缩放；图片较宽时可左右移动查看。</p></dialog>
   <noscript><p class="notice">请在浏览器中开启 JavaScript，才能听读和练习。</p></noscript>
-  <script src="js/data.js?v=20261103-beginner2"></script><script src="js/speech-services.js?v=20261103-beginner2"></script><script src="js/english-feedback.js?v=20261103-beginner2"></script><script src="js/app.js?v=20261103-beginner2"></script><script src="js/course.js?v=20261103-beginner2"></script><script src="js/sound.js?v=20261103-beginner2"></script>
+  <script src="js/data.js?v=20261116-class-volume3"></script><script src="js/speech-services.js?v=20261116-class-volume3"></script><script src="js/english-feedback.js?v=20261116-class-volume3"></script><script src="js/audio-output.js?v=20261116-class-volume3"></script><script src="js/app.js?v=20261116-class-volume3"></script><script src="js/course.js?v=20261116-class-volume3"></script><script src="js/sound.js?v=20261116-class-volume3"></script>
 </body>
 </html>

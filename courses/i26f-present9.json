@@ -1,0 +1,1810 @@
+{
+  "id": "i26f-present9",
+  "number": 9,
+  "title": "第9课 · 一般现在时",
+  "name": "一般现在时",
+  "titleEn": "Present Simple",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 22,
+  "itemCount": 84,
+  "data": "courses/i26f-present9.json",
+  "download": "docs/i26f-present9.pptx",
+  "downloadBytes": 9516844,
+  "sourceUrl": "https://www.canva.com/design/DAHYhO51Ipc/7rRLtDU9eazTWj8G1L6lpw/edit",
+  "sourceSha256": "5d49fd91132b3d79fd97b28e9772a0912cada8b2f4a56a0a6e9dd46a5205cbf6",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "7ef69d6893903615416dc792869d9f01105112450f6ddfba15ba3d832509caca",
+  "sheetCell": "J6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "I drink tea.",
+      "zh": "我喝茶。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "He drinks tea.",
+      "zh": "他喝茶。",
+      "kind": "phrase",
+      "sourcePage": 2
+    },
+    {
+      "en": "Walk",
+      "zh": "散步；行走",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Walks",
+      "zh": "散步；行走（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "She walks every day.",
+      "zh": "她每天散步。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Go",
+      "zh": "去",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Goes",
+      "zh": "去（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Do",
+      "zh": "做",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Does",
+      "zh": "做（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "She goes to the park.",
+      "zh": "她去公园。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Watch",
+      "zh": "观看",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Watches",
+      "zh": "观看（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "She watches TV.",
+      "zh": "她看电视。",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Wash",
+      "zh": "洗",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Washes",
+      "zh": "洗（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "He washes his hands.",
+      "zh": "他洗手。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Fix",
+      "zh": "修理",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Fixes",
+      "zh": "修理（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "He fixes his car.",
+      "zh": "他修他的车。",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Success",
+      "zh": "成功（名词）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Successes",
+      "zh": "成功的事（名词复数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "She celebrates her successes.",
+      "zh": "她庆祝自己的成功。",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Study",
+      "zh": "学习",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "Studies",
+      "zh": "学习（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "He studies English every day.",
+      "zh": "他每天都学英语。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Fly",
+      "zh": "飞",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Flies",
+      "zh": "飞（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 7
+    },
+    {
+      "en": "He flies to New York every Monday.",
+      "zh": "他每周一飞往纽约。",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Worry",
+      "zh": "担心",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "Worries",
+      "zh": "担心（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "He worries about her health.",
+      "zh": "他担心她的健康。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Carry",
+      "zh": "提；搬运",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Carries",
+      "zh": "提；搬运（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "He carries a heavy grocery bag.",
+      "zh": "他提着沉重的购物袋。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Buy",
+      "zh": "买",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Buys",
+      "zh": "买（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "He buys groceries on Saturdays.",
+      "zh": "他每周六买菜。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Enjoy",
+      "zh": "享受；喜欢",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "Enjoys",
+      "zh": "享受；喜欢（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "She enjoys reading books.",
+      "zh": "她喜欢读书。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "Stay",
+      "zh": "待；停留",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "Stays",
+      "zh": "待；停留（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "He stays at home because of the rain.",
+      "zh": "因为下雨，他待在家里。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "Convey",
+      "zh": "表达；传达",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "Conveys",
+      "zh": "表达；传达（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "She conveys her gratitude warmly.",
+      "zh": "她热情地表达谢意。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 10
+    },
+    {
+      "en": "Have",
+      "zh": "有",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Has",
+      "zh": "有（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "To have tea",
+      "zh": "喝茶",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "I have a cup of tea.",
+      "zh": "我有一杯茶。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "She has a cup of tea.",
+      "zh": "她有一杯茶。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "To have grandchildren",
+      "zh": "有孙辈",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "My brother has two grandchildren.",
+      "zh": "我的兄弟有两个孙辈。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 12
+    },
+    {
+      "en": "Be",
+      "zh": "是",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Is",
+      "zh": "是（用于he、she、it等）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "Am",
+      "zh": "是（用于I）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "Are",
+      "zh": "是（用于you、we、they等）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "To be happy",
+      "zh": "开心",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "I am happy.",
+      "zh": "我很开心。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "She is happy.",
+      "zh": "她很开心。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "I am extremely patient.",
+      "zh": "我非常有耐心。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "The doctor is extremely patient.",
+      "zh": "这位医生非常有耐心。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 13
+    },
+    {
+      "en": "Can",
+      "zh": "能；会；可以",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Must",
+      "zh": "必须",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 14
+    },
+    {
+      "en": "I can swim.",
+      "zh": "我会游泳。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 14
+    },
+    {
+      "en": "He can swim.",
+      "zh": "他会游泳。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 14
+    },
+    {
+      "en": "He must take his medication.",
+      "zh": "他必须服药。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 14
+    },
+    {
+      "en": "Stretch",
+      "zh": "拉伸",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Exercise",
+      "zh": "锻炼",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Discuss",
+      "zh": "讨论",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Accomplish",
+      "zh": "完成",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "Stretches",
+      "zh": "拉伸（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Exercises",
+      "zh": "锻炼（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Discusses",
+      "zh": "讨论（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "Accomplishes",
+      "zh": "完成（第三人称单数）",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 17
+    },
+    {
+      "en": "She walks in the park every morning.",
+      "zh": "她每天早上在公园里散步。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "He watches TV after dinner.",
+      "zh": "他晚饭后看电视。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "My grandson studies English.",
+      "zh": "我的孙子学习英语。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "She has a nice garden.",
+      "zh": "她有一个漂亮的花园。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 19
+    },
+    {
+      "en": "Dr. Li prepares traditional Chinese tea for all the guests.",
+      "zh": "李医生为所有客人准备中国传统茶饮。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 21
+    },
+    {
+      "en": "My neighbor never worries about small problems.",
+      "zh": "我的邻居从不为小问题担心。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 21
+    },
+    {
+      "en": "She relaxes by walking her dog in the neighborhood park.",
+      "zh": "她在附近公园遛狗来放松。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 21
+    },
+    {
+      "en": "Mr. Zhang accomplishes all his morning errands early.",
+      "zh": "张先生很早就办完了早上的所有杂事。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 21
+    },
+    {
+      "en": "She has three grandchildren who live in Shanghai.",
+      "zh": "她有三个住在上海的孙辈。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 21
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Present Simple",
+        "zh": "一般现在时"
+      },
+      "lines": [
+        {
+          "en": "Present Simple",
+          "zh": "一般现在时",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Present Simple",
+        "By Emma",
+        "1",
+        "一般现在时"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d8bb670b0145ec5dcc1b4b5d.webp",
+          "alt": "一般现在时：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "我喝茶。"
+      },
+      "lines": [
+        {
+          "en": "I drink tea.",
+          "zh": "我喝茶。",
+          "kind": "phrase"
+        },
+        {
+          "en": "He drinks tea.",
+          "zh": "他喝茶。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Grammar Rule(语法规则): ",
+        "2",
+        "Subject (主语)                             Verb (动词)                           Example Sentence (例句)\n\nI / You / We / They                     Base Form (原形).               I drink tea. (我喝茶。)\n(我/你/我们/他们)  \n\nHe / She / It(他/她/它)              Base Form (原形)+ s          He drinks tea. (他喝茶。)",
+        "Example:\n中文:  我喝茶/ 他喝茶 ------------------------动词(喝)不变\nEnglish: I drink tea. / He drinks tea.-------He, She, It的时候：动词(drink)+s."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-87499dad07d1907eaffae08a.webp",
+          "alt": "一般现在时：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "散步；行走"
+      },
+      "lines": [
+        {
+          "en": "Walk",
+          "zh": "散步；行走",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Walks",
+          "zh": "散步；行走（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She walks every day.",
+          "zh": "她每天散步。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "3",
+        "1.Add -s, 直接加-s",
+        "\nWalk---Walks\n例子：She walks every day. (她每天散步。)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c99a7a0e53d3a62f6a5aee4e.webp",
+          "alt": "一般现在时：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "去"
+      },
+      "lines": [
+        {
+          "en": "Go",
+          "zh": "去",
+          "kind": "phrase"
+        },
+        {
+          "en": "Goes",
+          "zh": "去（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Do",
+          "zh": "做",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Does",
+          "zh": "做（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She goes to the park.",
+          "zh": "她去公园。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Watch",
+          "zh": "观看",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Watches",
+          "zh": "观看（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She watches TV.",
+          "zh": "她看电视。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "-o\nGo / do---goes / does\n例子：She goes to the park(他去公园。）\n-ch\nWatch---watches\n例句：She watches TV（她看电视。）\n",
+        "4",
+        "2.Ending in -ch, -sh, -o, -x, -ss: Add \"-es\""
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-78b7309081bc92a6c0e98956.webp",
+          "alt": "一般现在时：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "洗"
+      },
+      "lines": [
+        {
+          "en": "Wash",
+          "zh": "洗",
+          "kind": "phrase"
+        },
+        {
+          "en": "Washes",
+          "zh": "洗（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He washes his hands.",
+          "zh": "他洗手。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Fix",
+          "zh": "修理",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Fixes",
+          "zh": "修理（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He fixes his car.",
+          "zh": "他修他的车。",
+          "kind": "phrase"
+        },
+        {
+          "en": "Success",
+          "zh": "成功（名词）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Successes",
+          "zh": "成功的事（名词复数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She celebrates her successes.",
+          "zh": "她庆祝自己的成功。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "-sh\nWash---washes\n例句：He washes his hands（他洗他的手。）\n\n-x\nFix---fixes\n例句：He fixes his car.（他修他的车。）\n\n-ss\nSuccess---successes\n例句：She celebrates her successes.（她庆祝自己的成功。）\n",
+        "5"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6315f708ab8c7864535c3f04.webp",
+          "alt": "一般现在时：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": "success是名词，successes是复数；此例不是动词第三人称变化。"
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "3.Ending in “-y”"
+      },
+      "lines": [
+        {
+          "en": "3.Ending in “-y”",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "3.Ending in “-y”\n",
+        "6"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2f2f3a1887a6af518131494a.webp",
+          "alt": "一般现在时：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "学习"
+      },
+      "lines": [
+        {
+          "en": "Study",
+          "zh": "学习",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Studies",
+          "zh": "学习（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He studies English every day.",
+          "zh": "他每天都学英语。",
+          "kind": "phrase"
+        },
+        {
+          "en": "Fly",
+          "zh": "飞",
+          "kind": "phrase"
+        },
+        {
+          "en": "Flies",
+          "zh": "飞（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He flies to New York every Monday.",
+          "zh": "他每周一飞往纽约。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "7",
+        "Study---Studies\n例子：He studies english everyday（他每天都学英语。）\n\nFly---Flies\n例句：He flies to New York every Monday.（他每周一飞往纽约。）\n",
+        "1.Change Y to \"-ies\""
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-467ee6ef72c433a1bc14e762.webp",
+          "alt": "一般现在时：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "担心"
+      },
+      "lines": [
+        {
+          "en": "Worry",
+          "zh": "担心",
+          "kind": "phrase"
+        },
+        {
+          "en": "Worries",
+          "zh": "担心（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He worries about her health.",
+          "zh": "他担心她的健康。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Carry",
+          "zh": "提；搬运",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Carries",
+          "zh": "提；搬运（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He carries a heavy grocery bag.",
+          "zh": "他提着沉重的购物袋。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "8",
+        "Worry---Worries\n例子：He worries about her health. (他担心自己的健康。)\n\nCarry---Carries\n例句：He carries a heavy grocery bag. (他提着重重的菜袋。)\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-fb785210c679011944ba79c6.webp",
+          "alt": "一般现在时：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "买"
+      },
+      "lines": [
+        {
+          "en": "Buy",
+          "zh": "买",
+          "kind": "phrase"
+        },
+        {
+          "en": "Buys",
+          "zh": "买（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He buys groceries on Saturdays.",
+          "zh": "他每周六买菜。",
+          "kind": "phrase"
+        },
+        {
+          "en": "Enjoy",
+          "zh": "享受；喜欢",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Enjoys",
+          "zh": "享受；喜欢（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She enjoys reading books.",
+          "zh": "她喜欢读书。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "9",
+        "Buy---Buys\n例子：He buys groceries on Saturdays.（他每周六买菜。）\n\nEnjoy---Enjoys\n例句：She enjoys reading books（他喜欢读书。）\n",
+        "2.Just add \"-s\""
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-9cf7236969bdafe2c0244156.webp",
+          "alt": "一般现在时：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "待；停留"
+      },
+      "lines": [
+        {
+          "en": "Stay",
+          "zh": "待；停留",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Stays",
+          "zh": "待；停留（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He stays at home because of the rain.",
+          "zh": "因为下雨，他待在家里。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Convey",
+          "zh": "表达；传达",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Conveys",
+          "zh": "表达；传达（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She conveys her gratitude warmly.",
+          "zh": "她热情地表达谢意。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "10",
+        "Stay---Stays\n例子：He stays at home because of the rain. (下雨天他待在家里。)\n\n\n\n\n\n\n\nConvey---Conveys\n例句：She conveys her gratitude warmly. (她真诚地表达谢意。)\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-c7c596c8e66f1baaaed98207.webp",
+          "alt": "一般现在时：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "特殊不规则变化"
+      },
+      "lines": [
+        {
+          "en": "4.Irregular Exceptions,",
+          "zh": "特殊不规则变化",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "11",
+        "4.Irregular Exceptions, 特殊不规则变化"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1b51f129544a7ee6e10889a1.webp",
+          "alt": "一般现在时：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "有"
+      },
+      "lines": [
+        {
+          "en": "Have",
+          "zh": "有",
+          "kind": "phrase"
+        },
+        {
+          "en": "Has",
+          "zh": "有（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "To have tea",
+          "zh": "喝茶",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I have a cup of tea.",
+          "zh": "我有一杯茶。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She has a cup of tea.",
+          "zh": "她有一杯茶。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "To have grandchildren",
+          "zh": "有孙辈",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My brother has two grandchildren.",
+          "zh": "我的兄弟有两个孙辈。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "12",
+        "例子：To have tea\nI have a cup of tea.\nShe has a cup of tea. (Not \"haves\")\n\n例子：To have grandchildren\nMy brother has two grandchildren.\n(错误：haves)",
+        "1.Have---Has(拥有/有）"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-af57133dcd54059620f9cdd1.webp",
+          "alt": "一般现在时：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "是"
+      },
+      "lines": [
+        {
+          "en": "Be",
+          "zh": "是",
+          "kind": "phrase"
+        },
+        {
+          "en": "Is",
+          "zh": "是（用于he、she、it等）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Am",
+          "zh": "是（用于I）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Are",
+          "zh": "是（用于you、we、they等）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "To be happy",
+          "zh": "开心",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I am happy.",
+          "zh": "我很开心。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She is happy.",
+          "zh": "她很开心。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I am extremely patient.",
+          "zh": "我非常有耐心。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "The doctor is extremely patient.",
+          "zh": "这位医生非常有耐心。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "13",
+        "例子：To be happy\nI am happy.\nShe is happy. (Not \"ams\")\n\n例子：I am extremely patient\nThe doctor is extremely patient.\n(错误：ams)",
+        "2.Be ---Is / Am / Are(是)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-76a59b8dd54188208eaa7e70.webp",
+          "alt": "一般现在时：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "能；会；可以"
+      },
+      "lines": [
+        {
+          "en": "Can",
+          "zh": "能；会；可以",
+          "kind": "phrase"
+        },
+        {
+          "en": "Must",
+          "zh": "必须",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I can swim.",
+          "zh": "我会游泳。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He can swim.",
+          "zh": "他会游泳。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He must take his medication.",
+          "zh": "他必须服药。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "14",
+        "例子：I can swim.\nHe can swim. (Never add \"-s\")\n\n例子：He must take his medication.\n(绝对不加 -s：musts, cans)",
+        "3.Can/Must---Can(能/会/可以)"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-db6b4dc58af1d3986caae29b.webp",
+          "alt": "一般现在时：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "练习）"
+      },
+      "lines": [
+        {
+          "en": "Practice (",
+          "zh": "练习）",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Practice (练习）",
+        "15"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-8b8dbb59d0725de78d7b9c7c.webp",
+          "alt": "一般现在时：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "拉伸"
+      },
+      "lines": [
+        {
+          "en": "Stretch",
+          "zh": "拉伸",
+          "kind": "phrase"
+        },
+        {
+          "en": "Exercise",
+          "zh": "锻炼",
+          "kind": "phrase"
+        },
+        {
+          "en": "Worry",
+          "zh": "担心",
+          "kind": "phrase"
+        },
+        {
+          "en": "Discuss",
+          "zh": "讨论",
+          "kind": "phrase"
+        },
+        {
+          "en": "Convey",
+          "zh": "表达",
+          "kind": "phrase"
+        },
+        {
+          "en": "Accomplish",
+          "zh": "完成",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "16",
+        "Stretch(拉伸):_______\n\nExercise(锻炼):_______\n\nWorry(担心):_______\n\nDiscuss(讨论):_______\n\nConvey(表达):_______\n\nAccomplish(完成):_______"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3c5ec58a0aa119c3de136dab.webp",
+          "alt": "一般现在时：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "拉伸（第三人称单数）"
+      },
+      "lines": [
+        {
+          "en": "Stretches",
+          "zh": "拉伸（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Exercises",
+          "zh": "锻炼（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Worries",
+          "zh": "担心（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Discusses",
+          "zh": "讨论（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Conveys",
+          "zh": "表达（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Accomplishes",
+          "zh": "完成（第三人称单数）",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "17",
+        "Stretch(拉伸): Stretches\n\nExercise(锻炼): Exercises\n\nWorry(担心): Worries\n\nDiscuss(讨论): Discusses\n\nConvey(表达): Conveys\n\nAccomplish(完成): Accomplishes"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-997950a56c1adf6ee33cb45b.webp",
+          "alt": "一般现在时：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "1. She ________ (walk) in the park every morning. 2. He ________ (watch) TV after din"
+      },
+      "lines": [
+        {
+          "en": "1. She ________ (walk) in the park every morning. 2. He ________ (watch) TV after dinner. 3. My grandson ________ (study) English. 4. She ________ (have) a nice garden.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "18",
+        "1. She ________ (walk) in the park every morning. \n\n2. He ________ (watch) TV after dinner. \n\n3. My grandson ________ (study) English. \n\n4. She ________ (have) a nice garden. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4a93757f76563cb6516307e3.webp",
+          "alt": "一般现在时：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "她每天早上在公园里散步。"
+      },
+      "lines": [
+        {
+          "en": "She walks in the park every morning.",
+          "zh": "她每天早上在公园里散步。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "He watches TV after dinner.",
+          "zh": "他晚饭后看电视。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My grandson studies English.",
+          "zh": "我的孙子学习英语。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She has a nice garden.",
+          "zh": "她有一个漂亮的花园。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "19",
+        "1. She walks in the park every morning. \n\n2. He watches TV after dinner. \n\n3. My grandson studies English. \n\n4. She has a nice garden. "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-08bb480043a4024e0b3c1b35.webp",
+          "alt": "一般现在时：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "activity",
+      "head": {
+        "zh": "Dr. Li ________ (prepars / prepares) traditional Chinese tea for all the guests. My n"
+      },
+      "lines": [
+        {
+          "en": "Dr. Li ________ (prepars / prepares) traditional Chinese tea for all the guests. My neighbor never ________ (worrys / worries) about small problems. She ________ (relaxs / relaxes) by walking her dog in the neighborhood park. Mr. Zhang ________ (accomplishs / accomplishes) all his morning errands early She ________ (haves / has) three grandchildren who live in Shanghai.",
+          "zh": "",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "20",
+        "Dr. Li ________ (prepars / prepares) traditional Chinese tea for all the guests.\n\nMy neighbor never ________ (worrys / worries) about small problems.\n\n She ________ (relaxs / relaxes) by walking her dog in the neighborhood park.\n\nMr. Zhang ________ (accomplishs / accomplishes) all his morning errands early\n\nShe ________ (haves / has) three grandchildren who live in Shanghai."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-590a1f1350b2feaf85efabfc.webp",
+          "alt": "一般现在时：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "李医生为所有客人准备中国传统茶饮。"
+      },
+      "lines": [
+        {
+          "en": "Dr. Li prepares traditional Chinese tea for all the guests.",
+          "zh": "李医生为所有客人准备中国传统茶饮。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My neighbor never worries about small problems.",
+          "zh": "我的邻居从不为小问题担心。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She relaxes by walking her dog in the neighborhood park.",
+          "zh": "她在附近公园遛狗来放松。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Mr. Zhang accomplishes all his morning errands early.",
+          "zh": "张先生很早就办完了早上的所有杂事。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "She has three grandchildren who live in Shanghai.",
+          "zh": "她有三个住在上海的孙辈。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "21",
+        "Dr. Li prepares traditional Chinese tea for all the guests.\n\nMy neighbor never worries about small problems.\n\n She relaxes by walking her dog in the neighborhood park.\n\nMr. Zhang accomplishes all his morning errands early\n\nShe has three grandchildren who live in Shanghai."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d5da1b55c725218e60871f95.webp",
+          "alt": "一般现在时：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "下节课再见！"
+      },
+      "lines": [
+        {
+          "en": "See you next class!",
+          "zh": "下节课再见！",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "See you next class!",
+        "22",
+        "下节课再见！"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-488d2115bafb6fb1c53544e8.webp",
+          "alt": "一般现在时：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,1465 @@
+{
+  "id": "i26f-transport4",
+  "number": 4,
+  "title": "第4课 · 交通出行",
+  "name": "交通出行",
+  "titleEn": "Transportation",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 28,
+  "itemCount": 59,
+  "data": "courses/i26f-transport4.json",
+  "download": "docs/i26f-transport4.pptx",
+  "downloadBytes": 4108021,
+  "sourceUrl": "https://docs.google.com/presentation/d/19-y7Cpl1oHQL1qRNTygWWWTeaK_LgVc8/edit",
+  "sourceSha256": "9e79dc20b0a9b4a890100fd6da6db879864c75a6f8f5c975cbb12a20a51b1ab2",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "c1e8c03d3614f145f6cb61fcad39538f72e579d40e41ad4a0767052b0888eae8",
+  "sheetCell": "E6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Take a car",
+      "zh": "坐车",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I will take a car to the hotel.",
+      "zh": "我会坐车去酒店。",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Take a bus",
+      "zh": "乘坐公交车",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "I always take a bus to the supermarket.",
+      "zh": "我总是乘公交车去超市。",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Take a subway",
+      "zh": "乘坐地铁",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Are you going to take a subway?",
+      "zh": "你要坐地铁吗？",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Take a train",
+      "zh": "乘坐火车",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "We can take a train to New York this weekend.",
+      "zh": "我们这周末可以坐火车去纽约。",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Take a taxi",
+      "zh": "乘坐出租车",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Catch a taxi",
+      "zh": "拦一辆出租车",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Should we take a bus or catch a taxi?",
+      "zh": "我们该坐公交车还是拦一辆出租车？",
+      "kind": "phrase",
+      "sourcePage": 7
+    },
+    {
+      "en": "Ride a bike",
+      "zh": "骑自行车",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "People often ride bikes if the distance is not too long.",
+      "zh": "如果距离不是很远，人们经常骑自行车。",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "On foot",
+      "zh": "步行",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Foot",
+      "zh": "脚",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "I go to work on foot.",
+      "zh": "我步行去上班。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Walk",
+      "zh": "走路",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "I walk to work.",
+      "zh": "我步行去上班。",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Take a boat",
+      "zh": "坐船",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "I want to take a boat and look at the scenery.",
+      "zh": "我想坐船看风景。",
+      "kind": "phrase",
+      "sourcePage": 10
+    },
+    {
+      "en": "Take a plane",
+      "zh": "坐飞机",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I am going to take a plane to Boston this week.",
+      "zh": "我这周要坐飞机去波士顿。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "I’m gonna fly to Boston this week.",
+      "zh": "我这周打算飞往波士顿。",
+      "kind": "phrase",
+      "sourcePage": 11
+    },
+    {
+      "en": "Bound",
+      "zh": "前往某个方向的",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "This train is bound for New York.",
+      "zh": "这趟火车开往纽约。",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Elevator",
+      "zh": "电梯",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "My legs hurt, could you tell me where the elevator is?",
+      "zh": "我的腿疼，你能告诉我电梯在哪吗？",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Uptown-bound",
+      "zh": "开往上城方向的",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Downtown-bound",
+      "zh": "开往下城方向的",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Inbound",
+      "zh": "进城方向的",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Outbound",
+      "zh": "出城方向的",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "A car",
+      "zh": "一辆汽车",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 15
+    },
+    {
+      "en": "The plane",
+      "zh": "这架飞机",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 15
+    },
+    {
+      "en": "My bike",
+      "zh": "我的自行车",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 15
+    },
+    {
+      "en": "In a car",
+      "zh": "在汽车里",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "In the taxi",
+      "zh": "在出租车里",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "I can’t stand up in the car.",
+      "zh": "我不能在车里站起来。",
+      "kind": "phrase",
+      "sourcePage": 16
+    },
+    {
+      "en": "On the bus",
+      "zh": "在公交车上",
+      "kind": "phrase",
+      "sourcePage": 17
+    },
+    {
+      "en": "On a bike",
+      "zh": "骑在自行车上",
+      "kind": "phrase",
+      "sourcePage": 17
+    },
+    {
+      "en": "I can stand on the bus.",
+      "zh": "我可以站在公交车上。",
+      "kind": "phrase",
+      "sourcePage": 17
+    },
+    {
+      "en": "It’s too far! I can’t walk anymore. Let’s take a bus.",
+      "zh": "这太远了！我走不动了，我们去坐公交吧。",
+      "readEn": "It’s too far! I can’t walk anymore. Let’s take a bus.",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 18
+    },
+    {
+      "en": "Okay! Sitting on the bus will be much better than walking.",
+      "zh": "好的，坐在公交车上的确比现在走路好很多。",
+      "readEn": "Okay! Sitting on the bus will be much better than walking.",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 18
+    },
+    {
+      "en": "Can you please read that sign for me? I can’t see it clearly.",
+      "zh": "请你能读一下指示牌吗？我看不太清。",
+      "readEn": "Can you please read that sign for me? I can’t see it clearly.",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 18
+    },
+    {
+      "en": "No problem! It says this bus is downtown-bound. We need to cross the street.",
+      "zh": "没问题！这上面说这个公交只通往市中心。我们需要穿过街道。",
+      "readEn": "No problem! It says this bus is downtown-bound. We need to cross the street.",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 18
+    },
+    {
+      "en": "Excuse me! Sorry for bothering, do you know where I can take a train?",
+      "zh": "抱歉打扰了！你知道我可以在哪里坐火车吗？",
+      "readEn": "Excuse me! Sorry for bothering, do you know where I can take a train?",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "No bother at all! Where are you bound for?",
+      "zh": "没有打扰！你准备去哪？",
+      "readEn": "No bother at all! Where are you bound for?",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "I want to take the train to New York!",
+      "zh": "我想坐火车去纽约！",
+      "readEn": "I want to take the train to New York!",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "Oh! So you need to take an elevator. The New York-bound train is on the second floor.",
+      "zh": "哦！所以你需要坐电梯，纽约线路的火车在二楼。",
+      "readEn": "Oh! So you need to take an elevator. The New York-bound train is on the second floor.",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "Okay, but where is the elevator?",
+      "zh": "好的，但是电梯在哪？",
+      "readEn": "Okay, but where is the elevator?",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "You can go straight to the end and then turn left. The elevator is right there.",
+      "zh": "你需要直走到头然后左转。电梯就在那里。",
+      "readEn": "You can go straight to the end and then turn left. The elevator is right there.",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 19
+    },
+    {
+      "en": "I’m tired. Is your car nearby?",
+      "zh": "我累了，你的车在附近吗？",
+      "readEn": "I’m tired. Is your car nearby?",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "No, I came by subway.",
+      "zh": "没有，我是坐地铁来的。",
+      "readEn": "No, I came by subway.",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "Well, let’s take a subway. I saw a station just over there.",
+      "zh": "好吧，我们坐地铁吧。我看见了一个地铁站就在那。",
+      "readEn": "Well, let’s take a subway. I saw a station just over there.",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "I see it, too. But which way do we go?",
+      "zh": "我也看见了，但是我们该去哪一边呢？",
+      "readEn": "I see it, too. But which way do we go?",
+      "speaker": "B",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "I’ll ask. Hi! Is this subway uptown-bound?",
+      "zh": "我可以问一下。你好！这趟地铁通往上城吗？",
+      "readEn": "I’ll ask. Hi! Is this subway uptown-bound?",
+      "speaker": "A",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "Yes, get on!",
+      "zh": "是的，上车吧！",
+      "readEn": "Yes, get on!",
+      "speaker": "Commuter",
+      "kind": "dialogue",
+      "sourcePage": 20
+    },
+    {
+      "en": "Where can I take a bus?",
+      "zh": "我可以在哪里坐公交车？",
+      "kind": "phrase",
+      "sourcePage": 23
+    },
+    {
+      "en": "Can we take a subway?",
+      "zh": "我们能坐地铁吗？",
+      "kind": "phrase",
+      "sourcePage": 25
+    },
+    {
+      "en": "Let’s take a boat.",
+      "zh": "我们坐船吧。",
+      "kind": "phrase",
+      "sourcePage": 27
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "Transportation",
+        "zh": "交通出行"
+      },
+      "lines": [
+        {
+          "en": "Transportation",
+          "zh": "运输",
+          "py": "Yùnshū",
+          "practice": false
+        },
+        {
+          "en": "phrases and sentences",
+          "zh": "短语 和 句子",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Transportation\n运输\nYùnshū\n\n",
+        "phrases and sentences\n短语     和  句子"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-eed2ff68fd9174d9364c7fe9.webp",
+          "alt": "交通出行：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "短语"
+      },
+      "lines": [
+        {
+          "en": "Phrase",
+          "zh": "短语",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Phrase\n短语\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-529d995f451c1917d48073a0.webp",
+          "alt": "交通出行：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "坐车"
+      },
+      "lines": [
+        {
+          "en": "Take a car",
+          "zh": "坐车",
+          "kind": "phrase"
+        },
+        {
+          "en": "I will take a car to the hotel.",
+          "zh": "我会坐车去酒店。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a car\n坐车\n\nI will take a car to the hotel.\n我会坐车去酒店。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-266b7b4c641cf2bb0184ad08.webp",
+          "alt": "交通出行：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "乘坐公交车"
+      },
+      "lines": [
+        {
+          "en": "Take a bus",
+          "zh": "乘坐公交车",
+          "kind": "phrase"
+        },
+        {
+          "en": "I always take a bus to the supermarket.",
+          "zh": "我总是乘公交车去超市。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a bus\n乘坐公交车\n\nI always take a bus to the supermarket.\n我经常乘坐公交车去超市。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ea67df97ec67fd3130d94d83.webp",
+          "alt": "交通出行：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "乘坐地铁"
+      },
+      "lines": [
+        {
+          "en": "Take a subway",
+          "zh": "乘坐地铁",
+          "kind": "phrase"
+        },
+        {
+          "en": "Are you going to take a subway?",
+          "zh": "你要坐地铁吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a subway  \n乘坐地铁\n\n\nAre you going to take a subway?\n你要去坐地铁吗？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-66c059ed905750d27d14ed25.webp",
+          "alt": "交通出行：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "乘坐火车"
+      },
+      "lines": [
+        {
+          "en": "Take a train",
+          "zh": "乘坐火车",
+          "kind": "phrase"
+        },
+        {
+          "en": "We can take a train to New York this weekend.",
+          "zh": "我们这周末可以坐火车去纽约。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a train \n乘坐火车\n\nWe can take a train to New York this weekend.\n我们这周末可以坐火车去纽约。\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b33938aa9a0667da2d3618c.webp",
+          "alt": "交通出行：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "乘坐出租车"
+      },
+      "lines": [
+        {
+          "en": "Take a taxi",
+          "zh": "乘坐出租车",
+          "kind": "phrase"
+        },
+        {
+          "en": "Catch a taxi",
+          "zh": "拦一辆出租车",
+          "kind": "phrase"
+        },
+        {
+          "en": "Should we take a bus or catch a taxi?",
+          "zh": "我们该坐公交车还是拦一辆出租车？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a taxi\n乘坐出租车\nCatch a taxi\n拦截一辆出租车",
+        "Should we take a bus or catch a taxi?\n我们该坐公交车还是拦一辆出租车？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7964499ad30a3489f5d30595.webp",
+          "alt": "交通出行：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "骑自行车"
+      },
+      "lines": [
+        {
+          "en": "Ride a bike",
+          "zh": "骑自行车",
+          "kind": "phrase"
+        },
+        {
+          "en": "People often ride bikes if the distance is not too long.",
+          "zh": "如果距离不是很远，人们经常骑自行车。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "\n\nRide a bike\n骑自行车 \n\nPeople often ride bikes if the distance is not too long.\n人们经常骑车如果距离不是很远。\n\n\n\n\n\n\n\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e8b2590daa8b49ea868ef85b.webp",
+          "alt": "交通出行：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "步行"
+      },
+      "lines": [
+        {
+          "en": "On foot",
+          "zh": "步行",
+          "kind": "phrase"
+        },
+        {
+          "en": "Foot",
+          "zh": "脚",
+          "kind": "phrase"
+        },
+        {
+          "en": "I go to work on foot.",
+          "zh": "我步行去上班。",
+          "kind": "phrase"
+        },
+        {
+          "en": "Walk",
+          "zh": "走路",
+          "kind": "phrase"
+        },
+        {
+          "en": "I walk to work.",
+          "zh": "我步行去上班。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "on foot\n走路\nfoot: 脚\nI go to work on foot.\n我步行去工作\n我用脚走去工作\n\nWalk(走路 动词): I walk to work.\n我步行去工作"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e8c3ce638fa6d3c17c086ab7.webp",
+          "alt": "交通出行：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "坐船"
+      },
+      "lines": [
+        {
+          "en": "Take a boat",
+          "zh": "坐船",
+          "kind": "phrase"
+        },
+        {
+          "en": "I want to take a boat and look at the scenery.",
+          "zh": "我想坐船看风景。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a boat\n坐船\n \nI want to take a boat and look at the scenery.\n我想坐船看风景。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-887defa2503016467c0e2366.webp",
+          "alt": "交通出行：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "坐飞机"
+      },
+      "lines": [
+        {
+          "en": "Take a plane",
+          "zh": "坐飞机",
+          "kind": "phrase"
+        },
+        {
+          "en": "I am going to take a plane to Boston this week.",
+          "zh": "我这周要坐飞机去波士顿。",
+          "kind": "phrase"
+        },
+        {
+          "en": "I’m gonna fly to Boston this week.",
+          "zh": "我这周打算飞往波士顿。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Take a plane \n坐飞机\n\nI am going to take a plane to Boston this week. \n我这周要坐飞机去波士顿。\nI’m gonna fly to Boston this week."
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f55ccc44e74fcab80c02aa8e.webp",
+          "alt": "交通出行：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "前往某个方向的"
+      },
+      "lines": [
+        {
+          "en": "Bound",
+          "zh": "前往某个方向的",
+          "kind": "phrase"
+        },
+        {
+          "en": "This train is bound for New York.",
+          "zh": "这趟火车开往纽约。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Bound\n前往...方向\n\nThis train is bound for New York.\n这辆火车是通往纽约的方向。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4e3af5ff47990de21c9e4066.webp",
+          "alt": "交通出行：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "电梯"
+      },
+      "lines": [
+        {
+          "en": "Elevator",
+          "zh": "电梯",
+          "kind": "phrase"
+        },
+        {
+          "en": "My legs hurt, could you tell me where the elevator is?",
+          "zh": "我的腿疼，你能告诉我电梯在哪吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Elevator\n电梯",
+        "My legs hurt, could you tell me where the elevator is?\n我的腿疼，你能告诉我电梯在哪吗？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-29340bb3e0809f78ad83c203.webp",
+          "alt": "交通出行：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "开往上城方向的"
+      },
+      "lines": [
+        {
+          "en": "Uptown-bound",
+          "zh": "开往上城方向的",
+          "kind": "phrase"
+        },
+        {
+          "en": "Downtown-bound",
+          "zh": "开往下城方向的",
+          "kind": "phrase"
+        },
+        {
+          "en": "Inbound",
+          "zh": "进城方向的",
+          "kind": "phrase"
+        },
+        {
+          "en": "Outbound",
+          "zh": "出城方向的",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Uptown-bound\n上城（往北）\n\n\nDowntown-bound\n下城（往南）",
+        "In-Bound\n进城\n\n\n\nOut-Bound\n出城"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-041a02b3ea87e65974c3d242.webp",
+          "alt": "交通出行：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "一辆汽车"
+      },
+      "lines": [
+        {
+          "en": "A car",
+          "zh": "一辆汽车",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "The plane",
+          "zh": "这架飞机",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "My bike",
+          "zh": "我的自行车",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "交通工具前有修饰词（a,the,my…）\na car\nthe plane\nmy bike"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d00d3a8c5d28075fd34899d8.webp",
+          "alt": "交通出行：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "在汽车里"
+      },
+      "lines": [
+        {
+          "en": "In a car",
+          "zh": "在汽车里",
+          "kind": "phrase"
+        },
+        {
+          "en": "In the taxi",
+          "zh": "在出租车里",
+          "kind": "phrase"
+        },
+        {
+          "en": "I can’t stand up in the car.",
+          "zh": "我不能在车里站起来。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "空间小，无法站立行走\n比如: in a car\u000b           in the taxi\u000b\u000b句例: I can’t stand up in the car.\n          我不能站在车里。",
+        "in\n里面 "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-77be390c173596722fc6641c.webp",
+          "alt": "交通出行：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "在公交车上"
+      },
+      "lines": [
+        {
+          "en": "On the bus",
+          "zh": "在公交车上",
+          "kind": "phrase"
+        },
+        {
+          "en": "On a bike",
+          "zh": "骑在自行车上",
+          "kind": "phrase"
+        },
+        {
+          "en": "I can stand on the bus.",
+          "zh": "我可以站在公交车上。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "空间大或需要骑乘\n比如: on the bus\n           on a bike\n\n句例: I can stand on the bus.\n          我可以站在公交车上。",
+        "on\n上面"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ca114959a80027e408b5dda1.webp",
+          "alt": "交通出行：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "It’s too far! I can’t walk anymore. Let’s take a bus.",
+          "zh": "这太远了！我走不动了，我们去坐公交吧。",
+          "displayEn": "A: It’s too far! I can’t walk anymore. Let’s take a bus.",
+          "readEn": "It’s too far! I can’t walk anymore. Let’s take a bus.",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Okay! Sitting on the bus will be much better than walking.",
+          "zh": "好的，坐在公交车上的确比现在走路好很多。",
+          "displayEn": "B: Okay! Sitting on the bus will be much better than walking.",
+          "readEn": "Okay! Sitting on the bus will be much better than walking.",
+          "speaker": "B",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Can you please read that sign for me? I can’t see it clearly.",
+          "zh": "请你能读一下指示牌吗？我看不太清。",
+          "displayEn": "A: Can you please read that sign for me? I can’t see it clearly.",
+          "readEn": "Can you please read that sign for me? I can’t see it clearly.",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "No problem! It says this bus is downtown-bound. We need to cross the street.",
+          "zh": "没问题！这上面说这个公交只通往市中心。我们需要穿过街道。",
+          "displayEn": "B: No problem! It says this bus is downtown-bound. We need to cross the street.",
+          "readEn": "No problem! It says this bus is downtown-bound. We need to cross the street.",
+          "speaker": "B",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "A: It’s too far! I can’t walk anymore. Let’s take a bus.\n这太远了！我走不动了，我们去坐公交吧。\nB: Okay! Sitting on the bus will be much better than walking. \n好的，坐在公交车上的确比现在走路好很多。\nA: Can you please read that sign for me? I can’t see it clearly.\n请你能读一下指示牌吗？我看不太清。\nB: No problem! It says this bus is downtown-bound. We need to cross the street.\n没问题！这上面说这个公交只通往市中心。我们需要穿过街道。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ca7298aa2d9d9bee53c71b39.webp",
+          "alt": "交通出行：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "Excuse me! Sorry for bothering, do you know where I can take a train?",
+          "zh": "抱歉打扰了！你知道我可以在哪里坐火车吗？",
+          "displayEn": "A: Excuse me! Sorry for bothering, do you know where I can take a train?",
+          "readEn": "Excuse me! Sorry for bothering, do you know where I can take a train?",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "No bother at all! Where are you bound for?",
+          "zh": "没有打扰！你准备去哪？",
+          "displayEn": "B: No bother at all! Where are you bound for?",
+          "readEn": "No bother at all! Where are you bound for?",
+          "speaker": "B",
+          "kind": "dialogue"
+        },
+        {
+          "en": "I want to take the train to New York!",
+          "zh": "我想坐火车去纽约！",
+          "displayEn": "A: I want to take the train to New York!",
+          "readEn": "I want to take the train to New York!",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Oh! So you need to take an elevator. The New York-bound train is on the second floor.",
+          "zh": "哦！所以你需要坐电梯，纽约线路的火车在二楼。",
+          "displayEn": "B: Oh! So you need to take an elevator. The New York-bound train is on the second floor.",
+          "readEn": "Oh! So you need to take an elevator. The New York-bound train is on the second floor.",
+          "speaker": "B",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Okay, but where is the elevator?",
+          "zh": "好的，但是电梯在哪？",
+          "displayEn": "A: Okay, but where is the elevator?",
+          "readEn": "Okay, but where is the elevator?",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "You can go straight to the end and then turn left. The elevator is right there.",
+          "zh": "你需要直走到头然后左转。电梯就在那里。",
+          "displayEn": "B: You can go straight to the end and then turn left. The elevator is right there.",
+          "readEn": "You can go straight to the end and then turn left. The elevator is right there.",
+          "speaker": "B",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "A: Excuse me! Sorry for bothering, do you know where I can take a train?\n抱歉打扰了！你知道我可以在哪里坐火车吗？\nB: No bother at all! Where are you bound for?\n没有打扰！你准备去哪？\nA: I want to take the train to New York! \n我想坐火车去纽约！\nB: Oh! So you need to take an elevator. The New York-bound train is on the second floor.\n哦！所以你需要坐电梯，纽约线路的火车在二楼。\nA: Okay, but where is the elevator?\n好的，但是电梯在哪？\nB: You can go straight to the end and then turn left. The elevator is right there.\n你需要直走到头然后左转。电梯就在那里。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1d7f1c6b325b9acadedbde4c.webp",
+          "alt": "交通出行：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 20,
+      "kind": "dialogue",
+      "head": {
+        "zh": "对话练习"
+      },
+      "lines": [
+        {
+          "en": "I’m tired. Is your car nearby?",
+          "zh": "我累了，你的车在附近吗？",
+          "displayEn": "A: I’m tired. Is your car nearby?",
+          "readEn": "I’m tired. Is your car nearby?",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "No, I came by subway.",
+          "zh": "没有，我是坐地铁来的。",
+          "displayEn": "B: No, I came by subway.",
+          "readEn": "No, I came by subway.",
+          "speaker": "B",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Well, let’s take a subway. I saw a station just over there.",
+          "zh": "好吧，我们坐地铁吧。我看见了一个地铁站就在那。",
+          "displayEn": "A: Well, let’s take a subway. I saw a station just over there.",
+          "readEn": "Well, let’s take a subway. I saw a station just over there.",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "I see it, too. But which way do we go?",
+          "zh": "我也看见了，但是我们该去哪一边呢？",
+          "displayEn": "B: I see it, too. But which way do we go?",
+          "readEn": "I see it, too. But which way do we go?",
+          "speaker": "B",
+          "kind": "dialogue"
+        },
+        {
+          "en": "I’ll ask. Hi! Is this subway uptown-bound?",
+          "zh": "我可以问一下。你好！这趟地铁通往上城吗？",
+          "displayEn": "A: I’ll ask. Hi! Is this subway uptown-bound?",
+          "readEn": "I’ll ask. Hi! Is this subway uptown-bound?",
+          "speaker": "A",
+          "kind": "dialogue"
+        },
+        {
+          "en": "Yes, get on!",
+          "zh": "是的，上车吧！",
+          "displayEn": "Commuter: Yes, get on!",
+          "readEn": "Yes, get on!",
+          "speaker": "Commuter",
+          "kind": "dialogue"
+        }
+      ],
+      "sourceTexts": [
+        "A: I’m tired. Is your car nearby? \n我累了，你的车在附近吗？\nB: No, I came by subway. \n没有，我是坐地铁来的。\nA: Well, let’s take a subway. I saw a station just over there.\n好吧，我们坐地铁吧。我看见了一个地铁站就在那。\nB: I see it, too. But which way do we go?\n我也看见了，但是我们该去哪一边呢？\nA: I’ll ask. Hi! Is this subway uptown-bound?\n我可以问一下。你好！这趟地铁通往上城吗？\nCommuter: Yes, get on!\n是的，上车吧！\n\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-652e09c6ec3f683b82a8fd12.webp",
+          "alt": "交通出行：原课件第20页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 21,
+      "kind": "activity",
+      "head": {
+        "zh": "尝试看中文翻译成英文"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "尝试看中文翻译成英文",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "尝试看中文翻译成英文"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-92749fac91ae9ada04683b3d.webp",
+          "alt": "交通出行：原课件第21页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 22,
+      "kind": "activity",
+      "head": {
+        "zh": "我可以在哪坐公交？"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "我可以在哪坐公交？",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "我可以在哪坐公交？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-30d150ad70f2c58747a6df62.webp",
+          "alt": "交通出行：原课件第22页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 23,
+      "kind": "activity",
+      "head": {
+        "zh": "我可以在哪里坐公交车？"
+      },
+      "lines": [
+        {
+          "en": "Where can I take a bus?",
+          "zh": "我可以在哪里坐公交车？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Where can I take a bus?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7ccf2751f2b84fb65963a165.webp",
+          "alt": "交通出行：原课件第23页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 24,
+      "kind": "activity",
+      "head": {
+        "zh": "我们能坐地铁吗？"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "我们能坐地铁吗？",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "我们能坐地铁吗？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-63fbdebe24715189db1abf70.webp",
+          "alt": "交通出行：原课件第24页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 25,
+      "kind": "activity",
+      "head": {
+        "zh": "我们能坐地铁吗？"
+      },
+      "lines": [
+        {
+          "en": "Can we take a subway?",
+          "zh": "我们能坐地铁吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Can we take a subway?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-abe9649c54be12eea08c1def.webp",
+          "alt": "交通出行：原课件第25页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 26,
+      "kind": "activity",
+      "head": {
+        "zh": "我们坐船吧"
+      },
+      "lines": [
+        {
+          "en": "",
+          "zh": "我们坐船吧",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "我们坐船吧\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-ff55bf572a522738a61c9acb.webp",
+          "alt": "交通出行：原课件第26页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 27,
+      "kind": "activity",
+      "head": {
+        "zh": "我们坐船吧。"
+      },
+      "lines": [
+        {
+          "en": "Let’s take a boat.",
+          "zh": "我们坐船吧。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Let’s take a boat"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1f56bb140c01541f3ab9d79d.webp",
+          "alt": "交通出行：原课件第27页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 28,
+      "kind": "activity",
+      "head": {
+        "zh": "Thank you!"
+      },
+      "lines": [
+        {
+          "en": "Thank you!",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "Thank you!"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-52a8522a7fa414486294ee35.webp",
+          "alt": "交通出行：原课件第28页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-16",
+  "newCourses": [
+    {
+      "id": "i26f-airport1",
+      "pages": 47,
+      "items": 60,
+      "sourceSha256": "dec5e422dbf21c1954021a2ae76dad2c31f25872c6f30463b4ba70ec95994d24",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 140,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-shopping2",
+      "pages": 31,
+      "items": 55,
+      "sourceSha256": "13006af9b71a04de3a140a34e4669f1f42f7c8503b9563b7563234cc515359e8",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 511,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-restaurant3",
+      "pages": 19,
+      "items": 42,
+      "sourceSha256": "530c600eb87a8726d59af2efe62d434a2a82758c59281e48063f8221131fcdaf",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 43,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-transport4",
+      "pages": 28,
+      "items": 59,
+      "sourceSha256": "9e79dc20b0a9b4a890100fd6da6db879864c75a6f8f5c975cbb12a20a51b1ab2",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 34,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-doctor5",
+      "pages": 19,
+      "items": 36,
+      "sourceSha256": "50bc29de6e2f49863bd700f6a44c7cbae5ec7cf65bc922deae7c56706511719a",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 171,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-hobbies8",
+      "pages": 28,
+      "items": 87,
+      "sourceSha256": "c9f753873cf1aa92f64211f4026665af02e12e9e6938dedee083c7a2c9a24e4b",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 330,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-present9",
+      "pages": 22,
+      "items": 84,
+      "sourceSha256": "5d49fd91132b3d79fd97b28e9772a0912cada8b2f4a56a0a6e9dd46a5205cbf6",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 56,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-past10",
+      "pages": 23,
+      "items": 100,
+      "sourceSha256": "1e539899a05d45bb83cc2e3b3024e8c5342d03b58867ce6a50704ebcdd6b6e3e",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 35,
+      "nativePdf": true
+    },
+    {
+      "id": "i26f-future11",
+      "pages": 14,
+      "items": 21,
+      "sourceSha256": "aeca397bcd850b8f2a4578502176667a597baaec169ca3ab23b01130fab9554f",
+      "imageOnlyPages": [],
+      "sourceTextShapes": 31,
+      "nativePdf": true
+    },
+    {
+      "id": "b26f-holidays10",
+      "pages": 49,
+      "items": 30,
+      "sourceSha256": "34a977343957a09fc7b827c2dfe46c12ee27dd97769445ff793733ba9637652b",
+      "imageOnlyPages": [
+        49
+      ],
+      "sourceTextShapes": 81,
+      "nativePdf": true
+    },
+    {
+      "id": "b26f-food11",
+      "pages": 19,
+      "items": 52,
+      "sourceSha256": "17404cebcaf9d31e3f21fbaff4ec94804a1048e1197e0372bedc9fed9151e265",
+      "imageOnlyPages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "sourceTextShapes": 38,
+      "nativePdf": true
+    }
+  ],
+  "updatedCourses": [
+    {
+      "id": "b26f-routine9",
+      "changedPages": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "itemCount": 39,
+      "progressIndexMap": [
+        0,
+        null,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    }
+  ],
+  "totalCourses": 28,
+  "totalPages": 821,
+  "totalItems": 1294,
+  "omittedSources": [
+    {
+      "cells": [
+        "G6",
+        "H6"
+      ],
+      "topic": "Home & Neighborhood",
+      "url": "https://drive.google.com/file/d/1QkVxVjCLw3UpeAfDw2AYOWhJfy3dQYTG/view",
+      "reason": "当前账号无访问权限；相同PDF被两次课程共用，未放置空入口"
+    },
+    {
+      "cells": [
+        "M6"
+      ],
+      "topic": "Present Continuous",
+      "url": "https://docs.google.com/presentation/d/1yX5q5autwjheE8YYDmZVbHK91TfWJW27/edit",
+      "reason": "当前账号无访问权限；用户选择暂不加入"
+    }
+  ]
+}

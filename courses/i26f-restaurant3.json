@@ -1,0 +1,1074 @@
+{
+  "id": "i26f-restaurant3",
+  "number": 3,
+  "title": "第3课 · 餐厅",
+  "name": "餐厅",
+  "titleEn": "At a Restaurant",
+  "level": "intermediate",
+  "term": "2026-fall",
+  "pageCount": 19,
+  "itemCount": 42,
+  "data": "courses/i26f-restaurant3.json",
+  "download": "docs/i26f-restaurant3.pptx",
+  "downloadBytes": 10903098,
+  "sourceUrl": "https://www.canva.com/design/DAHUwg68iG8/2lgT7EF6GVTIe4Px0WGRRQ/edit",
+  "sourceSha256": "530c600eb87a8726d59af2efe62d434a2a82758c59281e48063f8221131fcdaf",
+  "snapshotDate": "2026-11-16",
+  "previewMethod": "platform-exported-pdf",
+  "previewPdfSha256": "5fd8e7f182f9640c71ca0e3fbef122c7ac707f3ce6390507c70f2bfcf1682bd4",
+  "sheetCell": "D6",
+  "contentVersion": "2026-11-16",
+  "items": [
+    {
+      "en": "Waiter / Waitress",
+      "zh": "服务员",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "The waiter will take your order.",
+      "zh": "服务员会来为您点餐。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Manager",
+      "zh": "经理",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "I would like to see your manager.",
+      "zh": "我想见一下你们的经理。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Menu",
+      "zh": "菜单",
+      "kind": "phrase",
+      "sourcePage": 3
+    },
+    {
+      "en": "Can I have the menu, please?",
+      "zh": "请给我一份菜单，好吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 3
+    },
+    {
+      "en": "Receipt",
+      "zh": "小票",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Would you like your receipt?",
+      "zh": "您需要小票吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Customers",
+      "zh": "顾客",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "The customers seem satisfied.",
+      "zh": "顾客们看起来很满意。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Napkin",
+      "zh": "餐巾纸",
+      "kind": "phrase",
+      "sourcePage": 4
+    },
+    {
+      "en": "Do you need more napkins?",
+      "zh": "您还需要餐巾纸吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 4
+    },
+    {
+      "en": "Plates",
+      "zh": "盘子",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "May I have another plate?",
+      "zh": "能再给我一个盘子吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Forks and knives",
+      "zh": "刀叉",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "I need another set of forks and knives.",
+      "zh": "我还需要一套刀叉。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Check",
+      "zh": "账单",
+      "kind": "phrase",
+      "sourcePage": 5
+    },
+    {
+      "en": "Can I get the check, please?",
+      "zh": "请给我结账，好吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 5
+    },
+    {
+      "en": "Reservation",
+      "zh": "预订",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "I have a reservation for two.",
+      "zh": "我预订了两个人的座位。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Salt",
+      "zh": "盐",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "I need more salt in this dish.",
+      "zh": "这道菜里我需要再加点盐。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Order",
+      "zh": "点餐；订单",
+      "kind": "phrase",
+      "sourcePage": 6
+    },
+    {
+      "en": "Are you ready to order?",
+      "zh": "您准备好点餐了吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 6
+    },
+    {
+      "en": "Appetizer",
+      "zh": "开胃菜",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "Would you like an appetizer?",
+      "zh": "您要来一份开胃菜吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Main course",
+      "zh": "主菜",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "I’ll have the steak as my main course.",
+      "zh": "我的主菜要牛排。",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Sides",
+      "zh": "配菜",
+      "kind": "phrase",
+      "sourcePage": 8
+    },
+    {
+      "en": "What would you like for your sides?",
+      "zh": "您的配菜想要什么？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 8
+    },
+    {
+      "en": "Drinks",
+      "zh": "饮料",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Can I have the drink menu?",
+      "zh": "请给我一份饮品菜单，好吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "Dessert",
+      "zh": "甜品",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Any recommendations for dessert?",
+      "zh": "有什么甜品推荐吗？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "Alcohol",
+      "zh": "酒精",
+      "kind": "phrase",
+      "sourcePage": 9
+    },
+    {
+      "en": "Would you like your drink with or without alcohol?",
+      "zh": "您的饮品想要含酒精还是不含酒精的？",
+      "kind": "phrase",
+      "translationNote": "网页补充译文",
+      "note": "网页补充译文",
+      "sourcePage": 9
+    },
+    {
+      "en": "Would you like sparkling or still water?",
+      "zh": "您想要气泡水还是无气泡水？",
+      "kind": "phrase",
+      "sourcePage": 12
+    },
+    {
+      "en": "Do you have any recommendations?",
+      "zh": "你有什么推荐吗？",
+      "kind": "phrase",
+      "sourcePage": 13
+    },
+    {
+      "en": "Where is the restroom?",
+      "zh": "卫生间在哪里？",
+      "kind": "phrase",
+      "sourcePage": 14
+    },
+    {
+      "en": "Do you have any allergies?",
+      "zh": "您有什么过敏吗？",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "Any allergies I should know?",
+      "zh": "有我应该知道的过敏吗？",
+      "kind": "phrase",
+      "sourcePage": 15
+    },
+    {
+      "en": "I’m ready to order.",
+      "zh": "我准备好点餐了。",
+      "kind": "phrase",
+      "sourcePage": 16
+    }
+  ],
+  "slides": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "head": {
+        "en": "At a Restaurant",
+        "zh": "餐厅"
+      },
+      "lines": [
+        {
+          "en": "RESTAURANT PRESENTATION RESTAURANT",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "RESTAURANT\nPRESENTATION",
+        "RESTAURANT "
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-128bdb0f083342f1310c5b1b.webp",
+          "alt": "餐厅：原课件第1页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 2,
+      "kind": "activity",
+      "head": {
+        "zh": "RESTAURANT PRESENTATION SETTINGS What can we find in a restaurant?"
+      },
+      "lines": [
+        {
+          "en": "RESTAURANT PRESENTATION SETTINGS What can we find in a restaurant?",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "RESTAURANT\nPRESENTATION",
+        "SETTINGS\n",
+        "What can we find in a restaurant?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-2565879449317b70547ec3c9.webp",
+          "alt": "餐厅：原课件第2页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 3,
+      "kind": "activity",
+      "head": {
+        "zh": "服务员"
+      },
+      "lines": [
+        {
+          "en": "Waiter / Waitress",
+          "zh": "服务员",
+          "kind": "phrase"
+        },
+        {
+          "en": "The waiter will take your order.",
+          "zh": "服务员会来为您点餐。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Manager",
+          "zh": "经理",
+          "kind": "phrase"
+        },
+        {
+          "en": "I would like to see your manager.",
+          "zh": "我想见一下你们的经理。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Menu",
+          "zh": "菜单",
+          "kind": "phrase"
+        },
+        {
+          "en": "Can I have the menu, please?",
+          "zh": "请给我一份菜单，好吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Waiter/Waitress（服务员）\n\nThe waiter will take your order.",
+        "Manager （经理）\n\nI would like to see your manager",
+        "Menu （菜单）\n\nCan I have the menu, please?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-eead1501f846e04faf696ff7.webp",
+          "alt": "餐厅：原课件第3页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 4,
+      "kind": "activity",
+      "head": {
+        "zh": "小票"
+      },
+      "lines": [
+        {
+          "en": "Receipt",
+          "zh": "小票",
+          "kind": "phrase"
+        },
+        {
+          "en": "Would you like your receipt?",
+          "zh": "您需要小票吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Customers",
+          "zh": "顾客",
+          "kind": "phrase"
+        },
+        {
+          "en": "The customers seem satisfied.",
+          "zh": "顾客们看起来很满意。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Napkin",
+          "zh": "餐巾纸",
+          "kind": "phrase"
+        },
+        {
+          "en": "Do you need more napkins?",
+          "zh": "您还需要餐巾纸吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Receipt  （小票）\n\nWould you like your receipt?",
+        "Customer(s) （顾客）\n\nThe customers seem satisfied.\n （满意的）",
+        "Napkin  (餐巾纸）\n\nDo you need more napkins?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-52b1895f797897bad65332ce.webp",
+          "alt": "餐厅：原课件第4页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 5,
+      "kind": "activity",
+      "head": {
+        "zh": "盘子"
+      },
+      "lines": [
+        {
+          "en": "Plates",
+          "zh": "盘子",
+          "kind": "phrase"
+        },
+        {
+          "en": "May I have another plate?",
+          "zh": "能再给我一个盘子吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Forks and knives",
+          "zh": "刀叉",
+          "kind": "phrase"
+        },
+        {
+          "en": "I need another set of forks and knives.",
+          "zh": "我还需要一套刀叉。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Check",
+          "zh": "账单",
+          "kind": "phrase"
+        },
+        {
+          "en": "Can I get the check, please?",
+          "zh": "请给我结账，好吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "plate(s) （盘子）\n\nMay I have another plate?",
+        "Forks and knives （刀叉）\n\nI need another set of forks \nand knives\n",
+        "Check （账单）\n\nCan I get the check, please?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-56a778327d80f6c4bcdfcf7c.webp",
+          "alt": "餐厅：原课件第5页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 6,
+      "kind": "activity",
+      "head": {
+        "zh": "预订"
+      },
+      "lines": [
+        {
+          "en": "Reservation",
+          "zh": "预订",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "I have a reservation for two.",
+          "zh": "我预订了两个人的座位。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Salt",
+          "zh": "盐",
+          "kind": "phrase"
+        },
+        {
+          "en": "I need more salt in this dish.",
+          "zh": "这道菜里我需要再加点盐。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Order",
+          "zh": "点餐；订单",
+          "kind": "phrase"
+        },
+        {
+          "en": "Are you ready to order?",
+          "zh": "您准备好点餐了吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "reservation  （预定）\n\nI have a reservation for two.",
+        "salt(spices) （盐（调味品））\n\nI need more salt in this dish.",
+        "order  （点餐/订单）\n\nAre you ready to order?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-bf461105c568537a2690ce4d.webp",
+          "alt": "餐厅：原课件第6页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 7,
+      "kind": "activity",
+      "head": {
+        "zh": "DISHES"
+      },
+      "lines": [
+        {
+          "en": "DISHES",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "               DISHES"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e2e36058edcbeb9dfd158780.webp",
+          "alt": "餐厅：原课件第7页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 8,
+      "kind": "activity",
+      "head": {
+        "zh": "开胃菜"
+      },
+      "lines": [
+        {
+          "en": "Appetizer",
+          "zh": "开胃菜",
+          "kind": "phrase"
+        },
+        {
+          "en": "Would you like an appetizer?",
+          "zh": "您要来一份开胃菜吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Main course",
+          "zh": "主菜",
+          "kind": "phrase"
+        },
+        {
+          "en": "I’ll have the steak as my main course.",
+          "zh": "我的主菜要牛排。",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Sides",
+          "zh": "配菜",
+          "kind": "phrase"
+        },
+        {
+          "en": "What would you like for your sides?",
+          "zh": "您的配菜想要什么？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "Appetizer （开胃菜）\n\nWould you like an appetizer?\n",
+        "Main course（主菜）\n\nI’ll have the steak as my main \ncourse.",
+        "sides （配菜）\n\nWhat would you like for your \nsides?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-3fcec3d274293ab0f8ab78c3.webp",
+          "alt": "餐厅：原课件第8页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 9,
+      "kind": "activity",
+      "head": {
+        "zh": "饮料"
+      },
+      "lines": [
+        {
+          "en": "Drinks",
+          "zh": "饮料",
+          "kind": "phrase"
+        },
+        {
+          "en": "Can I have the drink menu?",
+          "zh": "请给我一份饮品菜单，好吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Dessert",
+          "zh": "甜品",
+          "kind": "phrase"
+        },
+        {
+          "en": "Any recommendations for dessert?",
+          "zh": "有什么甜品推荐吗？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        },
+        {
+          "en": "Alcohol",
+          "zh": "酒精",
+          "kind": "phrase"
+        },
+        {
+          "en": "Would you like your drink with or without alcohol?",
+          "zh": "您的饮品想要含酒精还是不含酒精的？",
+          "kind": "phrase",
+          "translationNote": "网页补充译文",
+          "note": "网页补充译文"
+        }
+      ],
+      "sourceTexts": [
+        "drinks （饮料）\n\nCan I have the drink menu?",
+        "dessert （甜品）\n\nAny recommendations for \ndessert?\n",
+        "alcohol  （酒精）\n\nWould you like your drink with \nalcohol or non-alcohol?"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-76c62bc7adc7034c00151f4b.webp",
+          "alt": "餐厅：原课件第9页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 10,
+      "kind": "activity",
+      "head": {
+        "zh": "RESTAURANT PRESENTATION USEFUL EXPRESSIONS"
+      },
+      "lines": [
+        {
+          "en": "RESTAURANT PRESENTATION USEFUL EXPRESSIONS",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "RESTAURANT\nPRESENTATION",
+        "HOME",
+        "ABOUT",
+        "CONTENT",
+        "OTHERS",
+        "USEFUL EXPRESSIONS"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-6114d68b7c3be7e205f52aa9.webp",
+          "alt": "餐厅：原课件第10页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 11,
+      "kind": "activity",
+      "head": {
+        "zh": "我在——名义下有预约。"
+      },
+      "lines": [
+        {
+          "en": "I have a reservation under the name of ____.",
+          "zh": "我在——名义下有预约。",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "I have a reservation under the name of ____.\n\n我在——名义下有预约。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-b6414406028795efeb9469e5.webp",
+          "alt": "餐厅：原课件第11页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 12,
+      "kind": "activity",
+      "head": {
+        "zh": "您想要气泡水还是无气泡水？"
+      },
+      "lines": [
+        {
+          "en": "Would you like sparkling or still water?",
+          "zh": "您想要气泡水还是无气泡水？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Would you like sparkiling or still?\n\n您想要气泡水还是静水？\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-e81bf41d55f18eb94cf68764.webp",
+          "alt": "餐厅：原课件第12页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 13,
+      "kind": "activity",
+      "head": {
+        "zh": "你有什么推荐吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you have any recommendations?",
+          "zh": "你有什么推荐吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Do you have any recommendations?\n\n你有什么推荐吗？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-1c16d4cfa1a8e5272d10d1bb.webp",
+          "alt": "餐厅：原课件第13页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 14,
+      "kind": "activity",
+      "head": {
+        "zh": "卫生间在哪里？"
+      },
+      "lines": [
+        {
+          "en": "Where is the restroom?",
+          "zh": "卫生间在哪里？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Where is the restroom?\n\n卫生间在哪里？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-25859cae93171241f3557b98.webp",
+          "alt": "餐厅：原课件第14页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 15,
+      "kind": "activity",
+      "head": {
+        "zh": "您有什么过敏吗？"
+      },
+      "lines": [
+        {
+          "en": "Do you have any allergies?",
+          "zh": "您有什么过敏吗？",
+          "kind": "phrase"
+        },
+        {
+          "en": "Any allergies I should know?",
+          "zh": "有我应该知道的过敏吗？",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Do you have any allergies?/Any allergies I should know?\n\n您有什么忌口（过敏）吗？"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-f8a39ec4b99b4927bdd11db0.webp",
+          "alt": "餐厅：原课件第15页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 16,
+      "kind": "activity",
+      "head": {
+        "zh": "我准备好点餐了。"
+      },
+      "lines": [
+        {
+          "en": "I’m ready to order.",
+          "zh": "我准备好点餐了。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "I’m ready to order.\n\n我准备好点餐了。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-7b2a464f288a87b9c5085416.webp",
+          "alt": "餐厅：原课件第16页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 17,
+      "kind": "activity",
+      "head": {
+        "zh": "我想要（要点）——。"
+      },
+      "lines": [
+        {
+          "en": "I would like ___.",
+          "zh": "我想要（要点）——。",
+          "py": "",
+          "practice": false,
+          "readEn": ""
+        }
+      ],
+      "sourceTexts": [
+        "I would like ___.\n\n我想要（要点）——。\n"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-d30d1e70d26035da549e8b72.webp",
+          "alt": "餐厅：原课件第17页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 18,
+      "kind": "activity",
+      "head": {
+        "zh": "请给我结账。"
+      },
+      "lines": [
+        {
+          "en": "Can I get the check, please?",
+          "zh": "请给我结账。",
+          "kind": "phrase"
+        }
+      ],
+      "sourceTexts": [
+        "Can I get the check, please?\n \n请给我结账。"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-31009bc2d28adf0da1ccc8e8.webp",
+          "alt": "餐厅：原课件第18页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    },
+    {
+      "page": 19,
+      "kind": "activity",
+      "head": {
+        "zh": "THANK YOU -"
+      },
+      "lines": [
+        {
+          "en": "THANK YOU -",
+          "zh": "",
+          "py": "",
+          "practice": false
+        }
+      ],
+      "sourceTexts": [
+        "ABOUT",
+        "CONTENT",
+        "OTHERS",
+        "THANK YOU",
+        "-"
+      ],
+      "images": [
+        {
+          "src": "assets/course-images/refresh-4721e34e7bbfcf1e44d511d3.webp",
+          "alt": "餐厅：原课件第19页完整教学图",
+          "width": 1600,
+          "height": 900,
+          "decorative": false,
+          "sourcePagePreview": true
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

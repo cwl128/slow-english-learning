@@ -23,9 +23,13 @@ def main():
         # Flag possible long stalls/repetition for review; not a pronunciation judgement.
         words=len(item['spokenText'].split());flags=[]
         if duration>max(10,words*1.8+3):flags.append('long-for-text')
-        return dict(id=item['id'],text=item['text'],kind=item['kind'],duration=round(duration,3),peak=round(peak,4),rms=round(rms,4),flags=flags)
+        if words>=5 and duration<words*.12:flags.append('short-for-text')
+        return dict(id=item['id'],text=item['text'],kind=item['kind'],duration=round(duration,3),peak=round(peak,4),rms=round(rms,4),sha256=stamp['sha256'],flags=flags)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:rows=list(pool.map(audit,corpus['entries']))
     entries={x.get('key',key(x['text'])):x for x in corpus['entries']}
+    by_audio={}
+    for item,row in zip(corpus['entries'],rows):by_audio.setdefault(row['sha256'],[]).append(dict(id=item['id'],spokenText=item['spokenText']))
+    duplicate_readings=[v for v in by_audio.values() if len({key(x['spokenText']) for x in v})>1]
     indexes={}
     for course,keys in corpus['courses'].items():
         clips=json.loads((PUBLIC/'indexes'/f'{course}.json').read_text())['clips']
@@ -42,7 +46,7 @@ def main():
     assert [{k:x[k] for k in ['en','zh','hint']} for x in current]==baseline['LESSONS'][0]['items']
     sound=json.loads((ROOT/'js/data.js').read_text().split('const SOUND_GROUPS = ',1)[1].strip().rstrip(';'))
     assert sound==baseline['SOUND_GROUPS']
-    report=dict(total=len(rows),decoded=len(rows),allHashesMatch=True,allFingerprintsMatch=True,courses=indexes,pages=pages,practiceItems=items,soundPairs=sum(len(g['pairs']) for g in sound),downloadHashesVerified=len(manifest['courses']),bytes=sum(x.stat().st_size for x in (PUBLIC/'clips').glob('*.mp3')),flagged=[x for x in rows if x['flags']],items=rows,limitation='File/decode checks do not certify phonetic correctness or human teacher review.')
+    report=dict(total=len(rows),decoded=len(rows),allHashesMatch=True,allFingerprintsMatch=True,courses=indexes,pages=pages,practiceItems=items,soundPairs=sum(len(g['pairs']) for g in sound),downloadHashesVerified=len(manifest['courses']),bytes=sum(x.stat().st_size for x in (PUBLIC/'clips').glob('*.mp3')),flagged=[x for x in rows if x['flags']],duplicateAudioForDifferentReadings=duplicate_readings,items=rows,limitation='File/decode checks do not certify phonetic correctness or human teacher review. Duplicate bytes may also be legitimate homophones; candidates require review.')
     (WORK/'audio-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='items'},ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

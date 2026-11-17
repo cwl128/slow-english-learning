@@ -113,7 +113,7 @@
     },
     "are": {
       "src": "assets/speech/clips/ba78973ddcf98d4e5369f5e7.mp3",
-      "text": "are",
+      "text": "Are",
       "spokenText": "are",
       "duration": 0.546,
       "sha256": "959e1939b9d8a6b3637ac71427f2d5f310a8c4b6795fbf9c6a7fdd83572d0100",
@@ -131,7 +131,7 @@
     },
     "be": {
       "src": "assets/speech/clips/46599c5bb5c33101f80cea84.mp3",
-      "text": "be",
+      "text": "Be",
       "spokenText": "be",
       "duration": 0.5,
       "sha256": "9d1f4e9f77db556fe80bb407b74bc5a793550db8b39c4b81ec41fd0ee0a2d989",
@@ -275,7 +275,7 @@
     },
     "did": {
       "src": "assets/speech/clips/75ca3ca2ece243555f0ecd83.mp3",
-      "text": "Did",
+      "text": "did",
       "spokenText": "Did",
       "duration": 0.37,
       "sha256": "b2cee5780e7e9c511a2e9182f0cd68660463766c1d503ef320948178623b60f9",
@@ -428,7 +428,7 @@
     },
     "has": {
       "src": "assets/speech/clips/9150c74c5f92d51a92857f4b.mp3",
-      "text": "has",
+      "text": "Has",
       "spokenText": "has",
       "duration": 0.506,
       "sha256": "74e7679ba6425b30da688f209ef9a5947b3f8e863ea555f8c9e9a8b08adc06f1",
@@ -437,7 +437,7 @@
     },
     "have": {
       "src": "assets/speech/clips/193c45b5281908d2d9c814ba.mp3",
-      "text": "have",
+      "text": "Have",
       "spokenText": "have",
       "duration": 0.603,
       "sha256": "6d8acee7b711507bbdf5813b8a83e1d75c30840a06beeacbdf521a0580197e68",
@@ -554,7 +554,7 @@
     },
     "is": {
       "src": "assets/speech/clips/fa51fd49abf67705d6a35d18.mp3",
-      "text": "is",
+      "text": "Is",
       "spokenText": "is",
       "duration": 0.47,
       "sha256": "b30cde60e74ffb27297456cc23648dbb4c59500d786e09cf51659bfad3b5b72c",
