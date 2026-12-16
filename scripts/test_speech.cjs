@@ -69,5 +69,51 @@ function environment(saved={}) {
  await check('音量设置可保存并迁移，原字号语速不变',()=>{const e=environment({'yl-en-settings':JSON.stringify({volume:240,speed:'0.65',fontScale:'1.28'})});assert.equal(e.run('settings.volume'),240);assert.equal(e.run('settings.speed'),'0.65');e.run('changeVolume(300)');assert.equal(e.run('AudioOutput.volume'),300);assert.equal(e.el('#volume-control').value,'300');});
  await check('源句更新只移除该句完成记录，未改句与页码保留',()=>{const e=environment();e.run('courseProgress.courses.test={index:1,reviewed:[0,1,2],started:true,pptIndex:4};');const p=e.run('normalizeProgress({id:"test",contentVersion:"new",items:[1,2,3],slides:[1,2,3,4,5],progressMigrations:[{from:[null],indexMap:[0,null,2]}]})');assert.deepEqual(Array.from(p.reviewed),[0,2]);assert.equal(p.index,1);assert.equal(p.pptIndex,4);assert.equal(p.contentVersion,'new');});
  await check('更新过的进度再次打开不会重复迁移',()=>{const e=environment();e.run('courseProgress.courses.test={contentVersion:"new",index:1,reviewed:[0,1,2],started:true,pptIndex:0};');const p=e.run('normalizeProgress({id:"test",contentVersion:"new",items:[1,2,3],slides:[1],progressMigrations:[{from:[null],indexMap:[0,null,2]}]})');assert.deepEqual(Array.from(p.reviewed),[0,1,2]);});
+ await check('每课显示真实页数、下载地址、续学位置与末组段数',()=>{
+   const e=environment();
+   for (const meta of e.run('LESSONS')) {
+     const lesson=JSON.parse(fs.readFileSync(path.join(__dirname,'..',meta.data),'utf8'));
+     e.ctx.lessonUnderTest=lesson;
+     e.run('currentLesson=lessonUnderTest; totalItems=currentLesson.items.length; progress={index:1,started:true,reviewed:[0],pptIndex:0};showScreen("home")');
+     assert.equal(e.el('#home-title-en').textContent,meta.titleEn);
+     assert.equal(e.el('#ppt-menu-note').textContent,lesson.slides.length+' 页');
+     assert.equal(e.el('#practice-menu-note').textContent,lesson.items.length+' 句');
+     assert.equal(e.el('#ppt-download').href,meta.download);
+     assert.ok(fs.existsSync(path.join(__dirname,'..',meta.download)));
+     assert.equal(e.el('#btn-start-practice span').textContent,'继续学习');
+     assert.match(e.el('#home-progress').textContent,/第 1 组，第 2 句/);
+     e.run('enterPractice(progress.index,{play:false})');
+     assert.equal(e.el('#phrase-en').textContent,lesson.items[1].en);
+     assert.equal(e.el('#practice-steps').children.filter(x=>x.className==='filled').length,2);
+     assert.equal(e.el('#btn-next span').textContent,'下一句');
+     e.run('enterPractice(totalItems-1,{play:false})');
+     assert.equal(e.el('#practice-steps').children.length,(lesson.items.length-1)%5+1);
+     assert.equal(e.el('#btn-next span').textContent,'完成本组');
+   }
+ });
+ await check('中断朗读后恢复播放按钮，旧朗读不会覆盖新状态',async()=>{
+   const e=environment();
+   e.run('SpeechServices.clip=async()=>({src:"test.mp3",duration:1})');
+   const first=e.run('speakWholePhrase()');
+   await new Promise(r=>setImmediate(r));
+   const button=e.el('#btn-say-phrase');
+   assert.equal(button.dataset.playing,'true');
+   e.run('stopSpeaking()');
+   assert.equal(button.dataset.playing,'false');
+   const second=e.run('speakWholePhrase()');
+   await first;
+   assert.equal(button.dataset.playing,'true');
+   e.run('showScreen("lesson")');
+   await second;
+   assert.equal(button.dataset.playing,'false');
+   assert.equal(e.el('#btn-back-lesson').hidden,true);
+   assert.equal(e.el('#btn-help').hidden,false);
+ });
+ await check('跟读页的语速和音量显示与设置一致',()=>{
+   const e=environment();
+   e.run('settings.speed="0.95"; changeVolume(260); updateSettingsUI()');
+   assert.equal(e.el('#practice-rate').textContent,'（常速）');
+   assert.equal(e.el('#btn-volume')['aria-label'],'音量 260%');
+ });
  process.stdout.write(`\n${passed} speech unit checks passed. Fixtures are not real Azure results.\n`);
 })().catch(error=>{console.error(error);process.exitCode=1;});
